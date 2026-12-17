@@ -1,0 +1,28 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-book"]
+chapter: 49
+page: "derivations"
+tags: ["oc/ch49", "oc/derivations"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 49"]]})
+```
+
+> [!tabs]
+> [[49 Source Notes|Source]] [[49 Simple Notes|Simple]] **Proofs** [[49 Flashcards|Flashcards]] [[49 Practice Questions|Questions]] [[49 Exam Paper|Paper]] [[49 Definitions|Defs]] [[49 Equations|Eqns]] [[48 Derivations|◀ 48]] [[50 Derivations|50 ▶]]
+
+# 49 · Proofs and Derivations
+
+> [!lede]
+> Every proof and derivation in chapter 49, step by step. Practise putting the steps in order in [[Build the Proof]].
+
+> [!note] No proofs in this chapter yet
+> Its formulae are on the [[49 Equations|Equations]] tab.
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -1,0 +1,116 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-exam", "oc-qpage"]
+chapter: 32
+page: "questions"
+tags: ["oc/ch32", "oc/questions"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 32"]]})
+```
+
+> [!tabs]
+> [[32 Source Notes|Source]] [[32 Simple Notes|Simple]] [[32 Derivations|Proofs]] [[32 Flashcards|Flashcards]] **Questions** [[32 Exam Paper|Paper]] [[32 Definitions|Defs]] [[32 Equations|Eqns]] [[31 Practice Questions|◀ 31]] [[33 Practice Questions|33 ▶]]
+
+# 32 · Practice Questions
+
+> [!lede]
+> 9 questions for chapter 32
+
+> [!about]- How this page works
+> 0 written questions (short answers, proofs, explain-why, true or false) and 9 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/qflip", {chapter: 32})
+```
+
+> [!list]- Show all 9 questions as one long list (for searching or printing)
+> ### Question 32-1
+> Find the Maclaurin series of $\ln{\left(1 - x \right)}$ up to and including the $x^3$ term. [4]
+>
+> > [!mine]- Worked answer
+> > $f(x) = f(0) + f'(0)x + \dfrac{f''(0)}{2!}x^2 + \dfrac{f'''(0)}{3!}x^3 + \cdots$
+> > $= - x - \frac{x^{2}}{2} - \frac{x^{3}}{3}$
+> > **Answer: $- x - \frac{x^{2}}{2} - \frac{x^{3}}{3}$**
+>
+>
+> ### Question 32-2
+> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{\ln{\left(x + 1 \right)}}{x}$. [3]
+>
+> > [!mine]- Worked answer
+> > Replace each function by its series and cancel the lowest power of $x$.
+> > $= 1$
+> > **Answer: $1$**
+>
+>
+> ### Question 32-3
+> For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 5x}$ valid? Type the inequality. [2]
+>
+> > [!mine]- Worked answer
+> > Geometric series: valid for $|u| < 1$
+> > with $u = 5x$.
+> > **Answer: $|x| < \frac{1}{5}$**
+>
+>
+> ### Question 32-4
+> Find the Maclaurin series of $e^{x} \sin{\left(x \right)}$ up to and including the $x^3$ term. [4]
+>
+> > [!mine]- Worked answer
+> > $f(x) = f(0) + f'(0)x + \dfrac{f''(0)}{2!}x^2 + \dfrac{f'''(0)}{3!}x^3 + \cdots$
+> > $= x + x^{2} + \frac{x^{3}}{3}$
+> > **Answer: $x + x^{2} + \frac{x^{3}}{3}$**
+>
+>
+> ### Question 32-5
+> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{1 - \cos{\left(2 x \right)}}{x^{2}}$. [3]
+>
+> > [!mine]- Worked answer
+> > Replace each function by its series and cancel the lowest power of $x$.
+> > $= 2$
+> > **Answer: $2$**
+>
+>
+> ### Question 32-6
+> For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 3x}$ valid? Type the inequality. [2]
+>
+> > [!mine]- Worked answer
+> > Geometric series: valid for $|u| < 1$
+> > with $u = 3x$.
+> > **Answer: $|x| < \frac{1}{3}$**
+>
+>
+> ### Question 32-7
+> Find the Maclaurin series of $\cos{\left(x \right)}$ up to and including the $x^3$ term. [4]
+>
+> > [!mine]- Worked answer
+> > $f(x) = f(0) + f'(0)x + \dfrac{f''(0)}{2!}x^2 + \dfrac{f'''(0)}{3!}x^3 + \cdots$
+> > $= 1 - \frac{x^{2}}{2}$
+> > **Answer: $1 - \frac{x^{2}}{2}$**
+>
+>
+> ### Question 32-8
+> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{e^{x} - 1}{\sin{\left(3 x \right)}}$. [3]
+>
+> > [!mine]- Worked answer
+> > Replace each function by its series and cancel the lowest power of $x$.
+> > $= \frac{1}{3}$
+> > **Answer: $\frac{1}{3}$**
+>
+>
+> ### Question 32-9
+> For which values of $x$ is the Maclaurin series of $\ln(1 + 5x)$ valid? Type the inequality. [2]
+>
+> > [!mine]- Worked answer
+> > $\ln(1 + u)$ is valid for $-1 < u \le 1$
+> > with $u = 5x$.
+> > **Answer: $-\frac{1}{5} < x \le \frac{1}{5}$**
+>
+>
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

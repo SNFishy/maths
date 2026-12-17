@@ -1,0 +1,37 @@
+---
+cssclasses: ["oc-page", "oc-refcards", "oc-site", "oc-book"]
+chapter: 4
+page: "eqns"
+tags: ["oc/ch04", "oc/equations"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 4"]]})
+```
+
+> [!tabs]
+> [[04 Source Notes|Source]] [[04 Simple Notes|Simple]] [[04 Derivations|Proofs]] [[04 Flashcards|Flashcards]] [[04 Practice Questions|Questions]] [[04 Exam Paper|Paper]] [[04 Definitions|Defs]] **Eqns** [[03 Equations|◀ 3]] [[05 Equations|5 ▶]]
+
+# 4 · Equations
+
+> [!hero] Chapter 4: Equations and inequalities
+
+> [!lede]
+> Chapter 4: Equations and inequalities
+
+> [!about]- How this page works
+> All chapters together: [[All Equations]].
+
+## Equations this chapter
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
+```
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

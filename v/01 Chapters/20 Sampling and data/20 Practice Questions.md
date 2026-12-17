@@ -1,0 +1,163 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-exam", "oc-qpage"]
+chapter: 20
+page: "questions"
+tags: ["oc/ch20", "oc/questions"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 20"]]})
+```
+
+> [!tabs]
+> [[20 Source Notes|Source]] [[20 Simple Notes|Simple]] [[20 Derivations|Proofs]] [[20 Flashcards|Flashcards]] **Questions** [[20 Exam Paper|Paper]] [[20 Definitions|Defs]] [[20 Equations|Eqns]] [[19 Practice Questions|◀ 19]] [[21 Practice Questions|21 ▶]]
+
+# 20 · Practice Questions
+
+> [!lede]
+> 14 questions for chapter 20
+
+> [!about]- How this page works
+> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/qflip", {chapter: 20})
+```
+
+> [!list]- Show all 14 questions as one long list (for searching or printing)
+> ### Question 20-1
+> For $39$ values, $\sum x = 1298$ and $\sum x^2 = 51612$. Find the mean. [1]
+>
+> > [!mine]- Worked answer
+> > $\bar x = \dfrac{1298}{39} = 33.28$
+> > **Answer: $33.28$**
+>
+>
+> ### Question 20-2
+> Find the interquartile range of: 8, 12, 23, 33, 35, 38, 42, 42, 46, 54, 60. (Use the medians of the lower and upper halves.) [2]
+>
+> > [!mine]- Worked answer
+> > $Q_1 = 23$, $Q_3 = 46$
+> > IQR $= 23$
+> > **Answer: $23$**
+>
+>
+> ### Question 20-3
+> A data set has $Q_1 = 15$ and $Q_3 = 30$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. [2]
+>
+> > [!mine]- Worked answer
+> > IQR $= 15$
+> > $Q_1 - 1.5\times 15 = -7.5$
+> > **Answer: $-7.5$**
+>
+>
+> ### Question 20-4
+> Data are coded with $y = \dfrac{x  - 33}{10}$. The coded data have mean $7$ and standard deviation $9$. Find the mean of $x$. [2]
+>
+> > [!mine]- Worked answer
+> > $x = 10y  + 33$
+> > Apply the same change to the mean.
+> > $= 103$
+> > **Answer: $103$**
+>
+>
+> ### Question 20-5
+> Grouped data (class: frequency) — 0–10: 9, 10–20: 11, 20–30: 15, 30–40: 12, 40–50: 15, 50–60: 8. Estimate the median by linear interpolation, to 3 s.f. [3]
+>
+> > [!mine]- Worked answer
+> > $n = 70$, median position $35$
+> > Median class starts at $20$ with cumulative frequency before it $20$
+> > $= 20 + \dfrac{15}{15}\times 10 = 30$
+> > **Answer: $30$**
+>
+>
+> ### Question 20-6
+> For $24$ values, $\sum x = 941$ and $\sum x^2 = 40675$. Find the mean. [1]
+>
+> > [!mine]- Worked answer
+> > $\bar x = \dfrac{941}{24} = 39.21$
+> > **Answer: $39.21$**
+>
+>
+> ### Question 20-7
+> Find the interquartile range of: 3, 9, 11, 17, 20, 24, 29, 36, 41, 46, 46, 50, 57. (Use the medians of the lower and upper halves.) [2]
+>
+> > [!mine]- Worked answer
+> > $Q_1 = 14$, $Q_3 = 46$
+> > IQR $= 32$
+> > **Answer: $32$**
+>
+>
+> ### Question 20-8
+> A data set has $Q_1 = 29$ and $Q_3 = 39$. Using the rule '1.5 × IQR beyond the quartiles', find the upper limit for outliers. [2]
+>
+> > [!mine]- Worked answer
+> > IQR $= 10$
+> > $Q_3 + 1.5\times 10 = 54$
+> > **Answer: $54$**
+>
+>
+> ### Question 20-9
+> Data are coded with $y = \dfrac{x  + 16}{10}$. The coded data have mean $8$ and standard deviation $8$. Find the mean of $x$. [2]
+>
+> > [!mine]- Worked answer
+> > $x = 10y  - 16$
+> > Apply the same change to the mean.
+> > $= 64$
+> > **Answer: $64$**
+>
+>
+> ### Question 20-10
+> Grouped data (class: frequency) — 0–20: 10, 20–40: 6, 40–60: 6, 60–80: 3, 80–100: 19, 100–120: 5. Estimate the median by linear interpolation, to 3 s.f. [3]
+>
+> > [!mine]- Worked answer
+> > $n = 49$, median position $24.5$
+> > Median class starts at $60$ with cumulative frequency before it $22$
+> > $= 60 + \dfrac{2.5}{3}\times 20 = 76.7$
+> > **Answer: $76.7$**
+>
+>
+> ### Question 20-11
+> For $36$ values, $\sum x = 946$ and $\sum x^2 = 34644$. Find the mean. [1]
+>
+> > [!mine]- Worked answer
+> > $\bar x = \dfrac{946}{36} = 26.28$
+> > **Answer: $26.28$**
+>
+>
+> ### Question 20-12
+> Find the median of: 41, 52, 58, 25, 29, 45, 9. [1]
+>
+> > [!mine]- Worked answer
+> > Order the data.
+> > Middle value: 41
+> > **Answer: $41$**
+>
+>
+> ### Question 20-13
+> A data set has $Q_1 = 32$ and $Q_3 = 40$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. [2]
+>
+> > [!mine]- Worked answer
+> > IQR $= 8$
+> > $Q_1 - 1.5\times 8 = 20$
+> > **Answer: $20$**
+>
+>
+> ### Question 20-14
+> Data are coded with $y = \dfrac{x  + 28}{10}$. The coded data have mean $9$ and standard deviation $5$. Find the mean of $x$. [2]
+>
+> > [!mine]- Worked answer
+> > $x = 10y  - 28$
+> > Apply the same change to the mean.
+> > $= 62$
+> > **Answer: $62$**
+>
+>
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

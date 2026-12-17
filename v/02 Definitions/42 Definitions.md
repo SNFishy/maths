@@ -1,0 +1,37 @@
+---
+cssclasses: ["oc-page", "oc-refcards", "oc-site", "oc-book"]
+chapter: 42
+page: "defs"
+tags: ["oc/ch42", "oc/definitions"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 42"]]})
+```
+
+> [!tabs]
+> [[42 Source Notes|Source]] [[42 Simple Notes|Simple]] [[42 Derivations|Proofs]] [[42 Flashcards|Flashcards]] [[42 Practice Questions|Questions]] [[42 Exam Paper|Paper]] **Defs** [[42 Equations|Eqns]] [[41 Definitions|◀ 41]] [[43 Definitions|43 ▶]]
+
+# 42 · Definitions
+
+> [!hero] Chapter 42: Linear systems and vector spaces
+
+> [!lede]
+> Chapter 42: Linear systems and vector spaces
+
+> [!about]- How this page works
+> All chapters together: [[All Definitions]].
+
+## Definitions this chapter
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
+```
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

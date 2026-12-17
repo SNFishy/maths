@@ -1,0 +1,37 @@
+---
+cssclasses: ["oc-page", "oc-refcards", "oc-site", "oc-book"]
+chapter: 15
+page: "eqns"
+tags: ["oc/ch15", "oc/equations"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 15"]]})
+```
+
+> [!tabs]
+> [[15 Source Notes|Source]] [[15 Simple Notes|Simple]] [[15 Derivations|Proofs]] [[15 Flashcards|Flashcards]] [[15 Practice Questions|Questions]] [[15 Exam Paper|Paper]] [[15 Definitions|Defs]] **Eqns** [[14 Equations|◀ 14]] [[16 Equations|16 ▶]]
+
+# 15 · Equations
+
+> [!hero] Chapter 15: Sequences and series
+
+> [!lede]
+> Chapter 15: Sequences and series
+
+> [!about]- How this page works
+> All chapters together: [[All Equations]].
+
+## Equations this chapter
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
+```
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

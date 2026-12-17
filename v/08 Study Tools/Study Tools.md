@@ -1,0 +1,28 @@
+---
+cssclasses: ["oc-wide", "oc-tool", "oc-site"]
+tags: ["oc/study-tools"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] **[[Trainers|Trainers]]** [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers", "Trainers"], [null, "Study Tools"]]})
+```
+
+> [!subnav]
+> [[Trainers|Overview]] [[Question Drill|Question Drill]] [[Spaced Review|Spaced Review]] [[Mock Exams|Mock Exams]] [[Build the Proof|Build the Proof]] [[Redo Mistakes|Redo Mistakes]] [[Daily 10|Daily 10]] [[Question Bank|Questions]] [[Chapter Questions|Chapter Qs]] [[Flashcard Flip|Flip]]
+
+# Study Tools
+
+> [!lede]
+> Every tool on one page
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/cards", {"items": [["Flashcard Flip", "🃏", "Every card, think then flip"], ["Glossary Quiz", "🔤", "Definition → term, typed"], ["Define It", "📖", "Term → write the definition"], ["Formula Recall", "🧮", "Name → pick the formula"], ["Notation", "🔣", "What each symbol means"], ["Standard Results", "📋", "Derivatives, integrals, series, values"], ["Exact Values", "✨", "Trig, logs and surds without a calculator"], ["Fill the Gap", "✏️", "Type the missing word"], ["True or False", "⚖️", "Quick-fire statements"], ["Speed Round", "⚡", "As many as you can in 60 s"], ["Explain Why", "🧠", "Written explanations, auto-marked"], ["Concept Check", "💡", "Multiple choice on the ideas"], ["Odd One Out", "🧩", "Which doesn't belong, and why"], ["Sort It", "🗂️", "Put each item in its group"], ["Put It in Order", "🔢", "Methods and processes in order"], ["If This, Then That", "🔗", "What follows from this?"], ["Spot the Mistake", "🔍", "Fix the wrong statement"], ["Pick the Method", "🧭", "Which technique solves it?"], ["Build the Proof", "✍️", "Put each proof's steps in order"], ["Teach It Back", "🗣️", "Explain a topic in your own words"], ["Question Drill", "🔢", "Every question type, all chapters"], ["A-level Pure Drill", "📐", "Chapters 1–19"], ["Stats and Mechanics Drill", "🎲", "Chapters 20–27"], ["Further Maths Drill", "➕", "Chapters 28–36"], ["Year 1 Drill", "🎓", "Chapters 37–46"], ["Year 2 Drill", "🎓", "Chapters 47–55"], ["Year 3 Drill", "🎓", "Chapters 56–62"], ["Calculus Drill", "∫", "Differentiate, integrate, solve"], ["Algebra Drill", "🧮", "Equations, matrices, groups, fields"], ["Probability Drill", "🎯", "Probability and statistics, all levels"], ["Question Bank", "❓", "Exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Every chapter's practice questions"], ["Daily 10", "🌟", "10 mixed questions a day"], ["Mini Papers", "⏱️", "250 papers, 30 marks in 30 min"], ["Mock Exams", "🕐", "Timed, auto-marked, grade estimate"], ["Practice Papers", "📄", "100 papers + chapter papers"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Redo Mistakes", "♻️", "Everything you got wrong"], ["Command Words", "🗝️", "Show that, hence, exact, prove…"], ["Mark It Yourself", "🖊️", "Be the examiner: mark an answer"]]})
+```
+
+> [!pagefoot]
+> [[Trainers|← Back to Trainers]] [[00 Home|⌂ Home]]

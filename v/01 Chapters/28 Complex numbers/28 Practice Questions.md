@@ -1,0 +1,164 @@
+---
+cssclasses: ["oc-page", "oc-site", "oc-exam", "oc-qpage"]
+chapter: 28
+page: "questions"
+tags: ["oc/ch28", "oc/questions"]
+---
+
+> [!site]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 28"]]})
+```
+
+> [!tabs]
+> [[28 Source Notes|Source]] [[28 Simple Notes|Simple]] [[28 Derivations|Proofs]] [[28 Flashcards|Flashcards]] **Questions** [[28 Exam Paper|Paper]] [[28 Definitions|Defs]] [[28 Equations|Eqns]] [[27 Practice Questions|◀ 27]] [[29 Practice Questions|29 ▶]]
+
+# 28 · Practice Questions
+
+> [!lede]
+> 14 questions for chapter 28
+
+> [!about]- How this page works
+> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/qflip", {chapter: 28})
+```
+
+> [!list]- Show all 14 questions as one long list (for searching or printing)
+> ### Question 28-1
+> Write $(6 - 2 i)\overline{(2 - i)}$ in the form $a + bi$. [2]
+>
+> > [!mine]- Worked answer
+> > Conjugate: change the sign of the imaginary part, then expand.
+> > $= 14 + 2 i$
+> > **Answer: $14 + 2 i$**
+>
+>
+> ### Question 28-2
+> Find the modulus and argument of $z = -6 - 8 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
+>
+> > [!mine]- Worked answer
+> > $|z| = \sqrt{-6^2 + -8^2} = 10$
+> > Draw it on an Argand diagram to get the quadrant right.
+> > $\arg z = -2.21$
+> > **Answer: $|z| = 10,\ \arg z = -2.21$**
+>
+>
+> ### Question 28-3
+> Solve $x^{2} - 6 x + 25 = 0$. [2]
+>
+> > [!mine]- Worked answer
+> > Discriminant $-64 < 0$
+> > $x = 3 \pm 4i$
+> > **Answer: $x = 3 + 4 i, 3 - 4 i$**
+>
+>
+> ### Question 28-4
+> Find the square roots of $21 - 20 i$. [4]
+>
+> > [!mine]- Worked answer
+> > $(a + bi)^2 = 21 - 20 i$: $a^2 - b^2 = 21$ and $2ab = -20$
+> > $a = 5$, $b = -2$ (or both negated)
+> > **Answer: $\pm(5 - 2 i)$**
+>
+>
+> ### Question 28-5
+> Use de Moivre's theorem to write $\left[2\left(\cos\frac{2 \pi}{3} + i\sin\frac{2 \pi}{3}\right)\right]^{3}$ in the form $a + bi$. [3]
+>
+> > [!mine]- Worked answer
+> > $= 8\left(\cos2 \pi + i\sin2 \pi\right)$
+> > $= 8$
+> > **Answer: $8$**
+>
+>
+> ### Question 28-6
+> Find the Cartesian equation of the locus $|z - 5 - 1i| = 6$, with $z = x + iy$. [2]
+>
+> > [!mine]- Worked answer
+> > A circle centre $(5, 1)$, radius $6$
+> > $(x  - 5)^2 + (y  - 1)^2 = 36$
+> > **Answer: $(x  - 5)^2 + (y  - 1)^2 = 36$**
+>
+>
+> ### Question 28-7
+> Write $2(-3 - 5 i) - (-6 - 4 i)$ in the form $a + bi$. [2]
+>
+> > [!mine]- Worked answer
+> > Collect real and imaginary parts.
+> > $= - 6 i$
+> > **Answer: $- 6 i$**
+>
+>
+> ### Question 28-8
+> Find the modulus and argument of $z = 6 - 8 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
+>
+> > [!mine]- Worked answer
+> > $|z| = \sqrt{6^2 + -8^2} = 10$
+> > Draw it on an Argand diagram to get the quadrant right.
+> > $\arg z = -0.927$
+> > **Answer: $|z| = 10,\ \arg z = -0.927$**
+>
+>
+> ### Question 28-9
+> Solve $x^{2} + 8 x + 41 = 0$. [2]
+>
+> > [!mine]- Worked answer
+> > Discriminant $-100 < 0$
+> > $x = -4 \pm 5i$
+> > **Answer: $x = -4 + 5 i, -4 - 5 i$**
+>
+>
+> ### Question 28-10
+> Find the square roots of $-8 + 6 i$. [4]
+>
+> > [!mine]- Worked answer
+> > $(a + bi)^2 = -8 + 6 i$: $a^2 - b^2 = -8$ and $2ab = 6$
+> > $a = -1$, $b = -3$ (or both negated)
+> > **Answer: $\pm(-1 - 3 i)$**
+>
+>
+> ### Question 28-11
+> Use de Moivre's theorem to write $\left[3\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)\right]^{6}$ in the form $a + bi$. [3]
+>
+> > [!mine]- Worked answer
+> > $= 729\left(\cos3 \pi + i\sin3 \pi\right)$
+> > $= -729$
+> > **Answer: $-729$**
+>
+>
+> ### Question 28-12
+> Find the Cartesian equation of the locus $|z - 5 - 5i| = 2$, with $z = x + iy$. [2]
+>
+> > [!mine]- Worked answer
+> > A circle centre $(5, 5)$, radius $2$
+> > $(x  - 5)^2 + (y  - 5)^2 = 4$
+> > **Answer: $(x  - 5)^2 + (y  - 5)^2 = 4$**
+>
+>
+> ### Question 28-13
+> Write $\dfrac{4 + 4 i}{5 + 2 i}$ in the form $a + bi$. [2]
+>
+> > [!mine]- Worked answer
+> > Multiply top and bottom by the conjugate of the denominator.
+> > $= \frac{28}{29} + \frac{12 i}{29}$
+> > **Answer: $\frac{28}{29} + \frac{12 i}{29}$**
+>
+>
+> ### Question 28-14
+> Find the modulus and argument of $z = 7 + i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
+>
+> > [!mine]- Worked answer
+> > $|z| = \sqrt{7^2 + 1^2} = 5 \sqrt{2}$
+> > Draw it on an Argand diagram to get the quadrant right.
+> > $\arg z = 0.142$
+> > **Answer: $|z| = 5 \sqrt{2},\ \arg z = 0.142$**
+>
+>
+
+> [!pagefoot]
+> [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]
