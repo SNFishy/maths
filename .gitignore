@@ -1,0 +1,5 @@
+src/.cache/
+__pycache__/
+node_modules/
+src/desktop/app/
+src/desktop/dist/

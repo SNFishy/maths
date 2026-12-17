@@ -1,0 +1,22 @@
+{
+  "name": "Maths",
+  "short_name": "Maths",
+  "description": "Maths revision from A-level to university Year 3: notes, auto-marked questions, practice papers and trainers.",
+  "start_url": "./index.html#/00 Home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "orientation": "any",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Daily 10", "url": "./index.html#/08 Study Tools/Daily 10" },
+    { "name": "Chapters", "url": "./index.html#/Chapters" },
+    { "name": "Search", "url": "./index.html#/08 Study Tools/Search" }
+  ]
+}
