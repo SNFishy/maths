@@ -196,7 +196,7 @@ if (typeof dv !== "undefined") {
       }
       card.innerHTML = h;
       const inp = card.querySelector(".tr-mi"), pv = card.querySelector(".tr-pv");
-      const go = async v => { let r = { ok: false }; try { r = v.trim() ? OM.check(v, it.chk) : { ok: false }; } catch (e) {} const s = r.ok ? 1 : 0; done = { s, given: v.trim(), why: r.why || "" }; await record(s, it.q, "$" + it.ans + "$"); draw(); };
+      const go = async v => { let r = { ok: false }; try { r = v.trim() ? OM.check(v, it.chk) : { ok: false }; } catch (e) {} const s = r.ok ? 1 : 0; let why = r.why || ""; if (!r.ok && v.trim() && !why) { try { why = OM.diagnose(v, it.chk, it.q) || ""; } catch (e) {} } done = { s, given: v.trim(), why }; await record(s, it.q, "$" + it.ans + "$"); draw(); };
       if (inp) {
         inp.focus();
         inp.oninput = () => { const tx = OM && inp.value.trim() ? OM.toTex(inp.value) : null; try { pv.innerHTML = tx ? katex.renderToString(tx, { throwOnError: false }) : inp.value.trim() ? "<i>can't read that yet</i>" : ""; } catch (e) { pv.textContent = tx || ""; } };

@@ -226,10 +226,18 @@ const GM_QUESTS = [
       for (const c of cands) { try { if (c && OM.check(c, opt.chk).ok) { final = true; break; } } catch (e) {} }
     } else final = !!(res.length && res[res.length - 1].math);
     if (final) res = res.map((r, i) => Object.assign({}, r, { ok: true, implied: !r.ok }));
+    if (!final && opt.chk && txt.trim() && OM.diagnose) { try { const L = txt.split(/\n/).map(s => s.trim()).filter(Boolean).pop().replace(/^(?:answer|ans|final answer|so|hence|therefore|thus|∴)\s*[:=]?\s*/i, ""); res.hint = OM.diagnose(L, opt.chk, opt.q) || ""; } catch (e) {} }
     return res;
   };
   const sameName = (ans, ref) => {""")
     P.rep("automark/view.js", "res = mark(txt, pts, { q: o.q });", "res = mark(txt, pts, { q: o.q, chk: o.chk });")
+    P.rep("automark/view.js", '${!getTxt().trim() && mode === "auto" ? " <i>(no answer typed)</i>" : ""}</div>', '${!getTxt().trim() && mode === "auto" ? " <i>(no answer typed)</i>" : ""}${mode === "auto" && res && res.hint ? `<div class="am-hint">💡 ${res.hint}</div>` : ""}</div>')
+    P.rep("mini/view.js", "return { ticks: r.map(x => x.ok), got:", "return { hint: r.hint || \"\", ticks: r.map(x => x.ok), got:")
+    P.rep("mini/view.js", "st.am[q.id] = a.ticks;", "st.am[q.id] = a.ticks; (st.hint = st.hint || {})[q.id] = a.hint;")
+    P.rep("mini/view.js", "ta.oninput = () => { st.ans[q.id] = ta.value; save(); };", "ta.oninput = () => { st.ans[q.id] = ta.value; save(); }; if (st.done && st.hint && st.hint[q.id]) card.createDiv({ cls: \"am-hint\", text: \"💡 \" + st.hint[q.id] });")
+    P.rep("mock/view.js", "const ticks = r.map(x => !!x.ok);", "const ticks = r.map(x => !!x.ok); const hint = r.hint || \"\";")
+    P.rep("mock/view.js", "run.m[q.id] = { auto: got, ticks, adj: 0, mode: \"auto\",", "run.m[q.id] = { hint, auto: got, ticks, adj: 0, mode: \"auto\",")
+    P.rep("mock/view.js", '<div class="mke-pts">${P.map((p, j) =>', '${run.m[q.id] && run.m[q.id].hint ? `<div class="am-hint">💡 ${mkEsc(run.m[q.id].hint)}</div>` : ""}<div class="mke-pts">${P.map((p, j) =>')
     P.rep("mini/view.js", "window.ocMark.mark(st.ans[q.id] || \"\", P, { q: q.q })", "window.ocMark.mark(st.ans[q.id] || \"\", P, { q: q.q, chk: q.chk })")
     P.rep("mock/view.js", "window.ocMark.mark(a, P, { q: q.q })", "window.ocMark.mark(a, P, { q: q.q, chk: q.chk })")
     P.rep("qbank/view.js", 'key: "oc-qb-a-" + q.id,', 'key: "oc-qb-a-" + q.id, chk: q.chk,')
