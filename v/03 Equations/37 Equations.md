@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### De Morgan's laws
+$$ (A \cup B)^c = A^c \cap B^c, \qquad (A \cap B)^c = A^c \cup B^c $$
+where $A$, $B$ are sets.
+Use to simplify complements and negations.
+
+### Negating quantifiers
+$$ \neg(\forall x\,P(x)) \equiv \exists x\,\neg P(x), \qquad \neg(\exists x\,P(x)) \equiv \forall x\,\neg P(x) $$
+where $P$ is a predicate.
+Use to negate definitions.
+
+### Size of a power set
+$$ |\mathcal P(A)| = 2^{|A|} $$
+where $A$ is finite.
+Use to count subsets.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

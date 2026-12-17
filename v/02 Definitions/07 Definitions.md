@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Gradient
+The change in $y$ divided by the change in $x$ between two points on a line.
+
+### Perpendicular
+At right angles; for lines, gradients satisfy $m_1m_2 = -1$.
+
+### Midpoint
+The point halfway between two points, the average of their coordinates.
+
+### Tangent to a circle
+A line touching the circle at one point, perpendicular to the radius there.
+
+### Chord
+A line segment joining two points on a circle.
+
+### Perpendicular bisector
+The line at right angles to a segment through its midpoint.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

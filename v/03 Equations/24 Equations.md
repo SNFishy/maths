@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### suvat
+$$ v = u + at, \quad s = ut + \tfrac12at^2, \quad v^2 = u^2 + 2as, \quad s = \tfrac12(u + v)t, \quad s = vt - \tfrac12at^2 $$
+where acceleration $a$ is constant.
+Use for constant-acceleration motion.
+
+### Calculus of motion
+$$ v = \frac{ds}{dt}, \quad a = \frac{dv}{dt}, \quad s = \int v\,dt, \quad v = \int a\,dt $$
+where $s$, $v$, $a$ are functions of $t$.
+Use for variable acceleration.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

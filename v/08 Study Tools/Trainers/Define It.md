@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Define It
 
 > [!lede]
-> Term → write the definition · 0 in the pool · Recall
+> Term → write the definition · 460 in the pool · Recall
 
 > [!about]- How this page works
 > You get the term; write the definition. It is auto-marked against the key words and you can change the mark.

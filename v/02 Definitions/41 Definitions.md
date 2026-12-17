@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Riemann sum
+$\sum f(x_i^*)\Delta x_i$ over a partition of $[a, b]$.
+
+### Integrable
+A function whose Riemann sums converge to a single value as the mesh tends to 0.
+
+### Fundamental theorem of calculus
+$\frac{d}{dx}\int_a^xf = f(x)$ for continuous $f$, and $\int_a^bf = G(b) - G(a)$.
+
+### Trigonometric substitution
+Replacing $x$ by $a\sin\theta$, $a\tan\theta$ or $a\sec\theta$ to remove a square root.
+
+### Improper integral
+An integral over an unbounded interval or of an unbounded function, defined as a limit.
+
+### Simpson's rule
+Numerical integration fitting parabolas through triples of points.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

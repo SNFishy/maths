@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Absolute error
+$|x - \tilde x|$, the size of the difference from the true value.
+
+### Relative error
+$\frac{|x - \tilde x|}{|x|}$.
+
+### Catastrophic cancellation
+Loss of significant figures when subtracting nearly equal quantities.
+
+### Order of convergence
+The $p$ with $|e_{n+1}| \approx C|e_n|^p$.
+
+### Lagrange interpolation
+The unique polynomial of degree $\le n$ through $n + 1$ given points, written with basis polynomials $L_i$.
+
+### Runge's phenomenon
+Large oscillations of high-degree equally spaced interpolants near the ends.
+
+### Euler's method
+$y_{n+1} = y_n + hf(t_n, y_n)$.
+
+### Condition number
+$\kappa(A) = \|A\|\|A^{-1}\|$, measuring sensitivity of $A\mathbf x = \mathbf b$.
+
+### LU decomposition
+Writing $A = LU$ with $L$ lower and $U$ upper triangular.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Covariance
+$$ \mathrm{Cov}(X, Y) = E[XY] - E[X]E[Y] $$
+where the moments exist.
+Use to measure linear dependence.
+
+### Variance of a sum
+$$ \mathrm{Var}(aX + bY) = a^2\mathrm{Var}X + b^2\mathrm{Var}Y + 2ab\,\mathrm{Cov}(X, Y) $$
+where $a, b$ are constants.
+Use for portfolios and combinations.
+
+### Central limit theorem
+$$ \frac{\bar X_n - \mu}{\sigma/\sqrt n} \xrightarrow{d} N(0, 1) $$
+where $X_i$ are i.i.d. with finite variance.
+Use to approximate distributions of means and sums.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 44})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Match the equation to a method (separable, linear, exact, Bernoulli, constant-coefficient), and for systems read solutions and stability off the eigenvalues.
+
+## First order (44.1–44.2)
+- [[44 Definitions#Exact equation|Exact]] if $M_y = N_x$; [[44 Definitions#Bernoulli equation|Bernoulli]] via $v = y^{1-n}$.
+
+## Second order (44.3)
+- [[44 Definitions#Wronskian|Wronskian]] tests independence; variation of parameters for any RHS.
+
+## Systems (44.4–44.5)
+- $\mathbf x = \sum c_ie^{\lambda_it}\mathbf v_i$.
+- Eigenvalue signs give node, saddle, spiral, centre.
+
+## Common mistakes
+- Forgetting to check exactness.
+- Misreading a saddle as stable.
+
+## Links to related chapters
+- [[36 Simple Notes|36 · Differential equations]]: A-level methods.
+- [[54 Simple Notes|54 · Fourier series and PDEs]]: partial differential equations.
 
 ## Teach it back
 ```dataviewjs

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 37, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[37 Equations|Equations]] tab.
+## Equivalence classes partition the set
+
+> [!given] Start
+> Let $\sim$ be an equivalence relation and $[a] = \{x : x \sim a\}$.
+
+1. By reflexivity $a \in [a]$, so every element is in some class.
+2. If $c \in [a] \cap [b]$ then $c \sim a$ and $c \sim b$, so by symmetry and transitivity $a \sim b$.
+3. Then by transitivity every $x \sim a$ satisfies $x \sim b$, so $[a] = [b]$.
+
+> [!result] Result
+> The classes cover the set and any two are equal or disjoint.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

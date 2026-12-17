@@ -21,8 +21,16 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 18, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[18 Equations|Equations]] tab.
+## Integration by parts formula
+
+> [!given] Start
+> The product rule: $\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}$.
+
+1. Integrate both sides: $uv = \int u\frac{dv}{dx}dx + \int v\frac{du}{dx}dx$.
+2. Rearrange.
+
+> [!result] Result
+> $\int u\frac{dv}{dx}dx = uv - \int v\frac{du}{dx}dx$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

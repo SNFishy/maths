@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 41})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> The integral is a limit of Riemann sums; choose a technique by the shape of the integrand, treat infinite ranges as limits, and use Simpson when exact methods fail.
+
+## Theory (41.1)
+- [[41 Definitions#Riemann sum|Riemann sums]]; FTC links integrals and antiderivatives.
+
+## Techniques (41.2–41.3)
+- Odd power: peel one off. [[41 Definitions#Trigonometric substitution|Trig substitution]] for square roots.
+- $\int_1^\infty x^{-p}$ converges iff $p > 1$.
+
+## Numerics and uses (41.4–41.5)
+- [[41 Definitions#Simpson's rule|Simpson]] error $\propto n^{-4}$.
+- Centre of mass, work, probability.
+
+## Common mistakes
+- Forgetting to convert $dx$ in trig substitutions.
+- Using Simpson's rule with odd $n$.
+
+## Links to related chapters
+- [[35 Simple Notes|35 · Further calculus]]: A-level techniques.
+- [[57 Simple Notes|57 · Measure and integration]]: the Lebesgue integral.
 
 ## Teach it back
 ```dataviewjs

@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 47 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 47
+> 21 questions for chapter 47
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 47})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 47-1
+> Use Lagrange multipliers to maximise $xy$ subject to $x + y = 10$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $(y, x) = \lambda(1, 1)$ ✓
+> > - so $x = y$ ✓
+> > - $x = y = 5$ ✓
+> > - maximum 25 ✓
+>
+>
+> ### Question 47-2
+> Why is the gradient perpendicular to level curves? [2]
+>
+> > [!mine]- Model answer
+> > Along a level curve $f$ is constant, so $\frac{df}{dt} = \nabla f\cdot\mathbf r'(t) = 0$: the gradient is perpendicular to every tangent.
+>
+>
+> ### Question 47-3
+> Why does polar integration need an extra $r$? [2]
+>
+> > [!mine]- Model answer
+> > A small polar box has sides $dr$ and $r\,d\theta$, so its area is $r\,dr\,d\theta$.
+>
+>
+> ### Question 47-4
+> True or false? $f_{xy} = f_{yx}$ whenever second partials are continuous. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Clairaut's theorem.
+>
+>
+> ### Question 47-5
+> True or false? The gradient points in the direction of steepest descent. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Steepest ascent.
+>
+>
+> ### Question 47-6
+> True or false? If $\nabla f = \mathbf 0$ then $f$ has an extremum. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It may be a saddle.
+>
+>
+> ### Question 47-7
+> True or false? The order of integration never matters for the answer. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** For continuous functions on nice regions (Fubini), but limits must be adjusted.
+>
+>
+> ### Question 47-8
 > Find $\dfrac{\partial f}{\partial x}$ for $f(x, y) = x \ln{\left(y \right)} - 3 y$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\ln{\left(y \right)}$**
 >
 >
-> ### Question 47-2
+> ### Question 47-9
 > Find the directional derivative of $f = x^{2} - 2 x y - y^{2}$ at $(-3, -1)$ in the direction of $\begin{pmatrix}1 \\ 1\end{pmatrix}$. [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $2 \sqrt{2}$**
 >
 >
-> ### Question 47-3
+> ### Question 47-10
 > $f(x, y) = x^{2} + 4 x - y^{2} + 6 y$ has one stationary point, at $(-2, 3)$. Is it a minimum, maximum or saddle point? [3]
 >
 > > [!mine]- Worked answer
@@ -59,7 +111,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\text{saddle point}$**
 >
 >
-> ### Question 47-4
+> ### Question 47-11
 > Evaluate $\displaystyle\int_{0}^{1}\int_{0}^{2} x y\,dx\,dy$. [3]
 >
 > > [!mine]- Worked answer
@@ -68,7 +120,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $1$**
 >
 >
-> ### Question 47-5
+> ### Question 47-12
 > Evaluate $\displaystyle\iint_D x^{2} + y^{2}\,dA$ where $D$ is the disc $x^2 + y^2 \le 4$. [4]
 >
 > > [!mine]- Worked answer
@@ -77,7 +129,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $8 \pi$**
 >
 >
-> ### Question 47-6
+> ### Question 47-13
 > Find the minimum of $x^2 + y^2$ subject to $x + y = 11$. [4]
 >
 > > [!mine]- Worked answer
@@ -87,7 +139,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\frac{121}{2}$**
 >
 >
-> ### Question 47-7
+> ### Question 47-14
 > Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = 3 u + 2 v$, $y = - 4 u + v$. [2]
 >
 > > [!mine]- Worked answer
@@ -96,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $11$**
 >
 >
-> ### Question 47-8
+> ### Question 47-15
 > Find $\dfrac{\partial f}{\partial x}$ for $f(x, y) = x \ln{\left(y \right)} + y$. [2]
 >
 > > [!mine]- Worked answer
@@ -105,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\ln{\left(y \right)}$**
 >
 >
-> ### Question 47-9
+> ### Question 47-16
 > Find the directional derivative of $f = x^{2} + 2 x y - 2 y^{2}$ at $(-2, 2)$ in the direction of $\begin{pmatrix}1 \\ 1\end{pmatrix}$. [3]
 >
 > > [!mine]- Worked answer
@@ -115,7 +167,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $- 6 \sqrt{2}$**
 >
 >
-> ### Question 47-10
+> ### Question 47-17
 > $f(x, y) = x^{2} - 6 x + 2 y^{2} + 12 y + 28$ has one stationary point, at $(3, -3)$. Is it a minimum, maximum or saddle point? [3]
 >
 > > [!mine]- Worked answer
@@ -125,7 +177,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\text{minimum}$**
 >
 >
-> ### Question 47-11
+> ### Question 47-18
 > Evaluate $\displaystyle\iint_R x y\,dA$ where $R$ is the triangle $0 \le y \le x \le 3$. [4]
 >
 > > [!mine]- Worked answer
@@ -134,7 +186,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $\frac{81}{8}$**
 >
 >
-> ### Question 47-12
+> ### Question 47-19
 > Evaluate $\displaystyle\iint_D 1\,dA$ where $D$ is the disc $x^2 + y^2 \le 9$. [4]
 >
 > > [!mine]- Worked answer
@@ -143,7 +195,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $9 \pi$**
 >
 >
-> ### Question 47-13
+> ### Question 47-20
 > Find the maximum of $f = xy$ subject to $x + y = 10$. [4]
 >
 > > [!mine]- Worked answer
@@ -153,7 +205,7 @@ await dv.view("_Scripts/qflip", {chapter: 47})
 > > **Answer: $25$**
 >
 >
-> ### Question 47-14
+> ### Question 47-21
 > Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = - 2 u - v$, $y = u + 3 v$. [2]
 >
 > > [!mine]- Worked answer

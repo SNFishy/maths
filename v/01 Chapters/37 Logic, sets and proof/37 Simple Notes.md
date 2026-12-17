@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 37})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Read statements precisely: know what implication, quantifiers and their negations mean, and prove set equalities by double inclusion.
+
+## Logic (37.1–37.2)
+- [[37 Definitions#Contrapositive|Contrapositive]] is equivalent; converse isn't.
+- Negating swaps $\forall$ and $\exists$.
+
+## Sets and functions (37.3–37.4)
+- [[37 Definitions#Injective|Injective]], [[37 Definitions#Surjective|surjective]], bijective.
+- $\mathbb Q$ countable, $\mathbb R$ not.
+
+## Relations and proof (37.5–37.6)
+- [[37 Definitions#Equivalence relation|Equivalence relations]] partition sets.
+
+## Common mistakes
+- Proving the converse instead of the statement.
+- Swapping quantifier order.
+
+## Links to related chapters
+- [[01 Simple Notes|01 · Proof]]: A-level proof methods.
+- [[38 Simple Notes|38 · Sequences and limits]]: quantifiers in action.
 
 ## Teach it back
 ```dataviewjs

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 25, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[25 Equations|Equations]] tab.
+## Acceleration of a two-mass pulley system
+
+> [!given] Start
+> Masses $m_1 > m_2$ hang over a smooth pulley.
+
+1. For $m_1$: $m_1g - T = m_1a$.
+2. For $m_2$: $T - m_2g = m_2a$.
+3. Add to remove $T$: $(m_1 - m_2)g = (m_1 + m_2)a$.
+
+> [!result] Result
+> $a = \frac{(m_1 - m_2)g}{m_1 + m_2}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

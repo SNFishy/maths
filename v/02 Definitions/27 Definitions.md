@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Friction
+A contact force along a surface opposing relative motion, with $F \le \mu R$.
+
+### Coefficient of friction
+The constant $\mu$ with maximum friction $\mu R$.
+
+### Limiting equilibrium
+Equilibrium on the point of moving, where $F = \mu R$.
+
+### Moment
+The turning effect of a force about a point, force × perpendicular distance.
+
+### Rigid body
+A body that keeps its shape; its size matters for moments.
+
+### Centre of mass
+The point where the weight of a body can be taken to act.
+
+### Uniform rod
+A rod whose mass is evenly spread, so its centre of mass is at the midpoint.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

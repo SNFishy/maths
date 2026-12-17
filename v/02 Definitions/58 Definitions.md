@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Field extension
+A pair of fields $K \subseteq L$.
+
+### Degree of an extension
+$[L : K]$, the dimension of $L$ as a vector space over $K$.
+
+### Tower law
+$[M : K] = [M : L][L : K]$ for $K \subseteq L \subseteq M$.
+
+### Algebraic element
+An element that is a root of a non-zero polynomial over the base field.
+
+### Minimal polynomial
+The monic irreducible polynomial of least degree with $\alpha$ as a root.
+
+### Splitting field
+The smallest field containing all roots of a polynomial.
+
+### Galois group
+The group of field automorphisms of $L$ fixing $K$ pointwise.
+
+### Fixed field
+The set of elements of $L$ fixed by every automorphism in a subgroup $H$.
+
+### Solvable group
+A group with a chain of subgroups each normal in the next with abelian quotients.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

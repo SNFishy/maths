@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Arc and sector
+$$ s = r\theta, \qquad A = \tfrac12r^2\theta $$
+where $\theta$ is in radians.
+Use for circle sectors and segments.
+
+### Compound angles
+$$ \sin(A \pm B) = \sin A\cos B \pm \cos A\sin B, \quad \cos(A \pm B) = \cos A\cos B \mp \sin A\sin B $$
+where $A$, $B$ are any angles.
+Use to expand or to find exact values like $\sin 75°$.
+
+### Double angles
+$$ \sin2A = 2\sin A\cos A, \quad \cos2A = 1 - 2\sin^2A = 2\cos^2A - 1 $$
+where $A$ is any angle.
+Use to solve equations with $2x$ and in integration.
+
+### Harmonic form
+$$ a\sin x + b\cos x = R\sin(x + \alpha), \quad R = \sqrt{a^2 + b^2}, \ \tan\alpha = \frac ba $$
+where $a, b > 0$.
+Use to find maxima and solve equations.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Inner product
+A symmetric, bilinear, positive definite map $V\times V \to \mathbb R$.
+
+### Norm
+$\|\mathbf v\| = \sqrt{\langle\mathbf v, \mathbf v\rangle}$.
+
+### Orthogonal
+Vectors with $\langle\mathbf u, \mathbf v\rangle = 0$.
+
+### Orthonormal basis
+A basis of mutually orthogonal unit vectors.
+
+### Cauchy–Schwarz inequality
+$|\langle\mathbf u, \mathbf v\rangle| \le \|\mathbf u\|\|\mathbf v\|$.
+
+### Gram–Schmidt process
+An algorithm converting a basis into an orthonormal basis.
+
+### Orthogonal projection
+The closest point to $\mathbf v$ in a subspace $W$.
+
+### Self-adjoint operator
+An operator with $T^* = T$, e.g. a symmetric matrix.
+
+### Spectral theorem
+A self-adjoint operator has an orthonormal basis of eigenvectors with real eigenvalues.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Concept Check
 
 > [!lede]
-> Multiple choice on the ideas · 55 in the pool · Understanding
+> Multiple choice on the ideas · 184 in the pool · Understanding
 
 > [!about]- How this page works
 > Multiple choice on the ideas in every chapter, with the reason for the right answer.

@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 23})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Standardise to $Z$, use symmetry, apply a continuity correction when approximating a binomial, and use $\frac{\sigma}{\sqrt n}$ for sample means.
+
+## The curve (23.1–23.2)
+- 68–95–99.7 rule; [[23 Definitions#Standard normal distribution|$Z$]] $= \frac{X - \mu}{\sigma}$.
+
+## Approximation (23.3)
+- $N(np, npq)$ with a [[23 Definitions#Continuity correction|continuity correction]].
+
+## Means (23.4)
+- [[23 Definitions#Sampling distribution of the mean|$\bar X$]] $\sim N(\mu, \frac{\sigma^2}{n})$; $z = \frac{\bar x - \mu}{\sigma/\sqrt n}$.
+
+## Common mistakes
+- Using $\sigma^2$ instead of $\sigma$ when standardising.
+- Forgetting $\sqrt n$ for sample means.
+
+## Links to related chapters
+- [[22 Simple Notes|22 · The binomial distribution and hypothesis testing]]: discrete tests.
+- [[52 Simple Notes|52 · Joint distributions and limit theorems]]: the central limit theorem.
 
 ## Teach it back
 ```dataviewjs

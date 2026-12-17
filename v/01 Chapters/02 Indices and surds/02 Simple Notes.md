@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 2})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Same base: add powers to multiply, subtract to divide, multiply for a power of a power; negative means reciprocal, fraction means root; simplify surds by square factors and rationalise with the conjugate.
+
+## Laws of indices (2.1–2.2)
+- $a^ma^n = a^{m+n}$, $a^m/a^n = a^{m-n}$, $(a^m)^n = a^{mn}$.
+- $a^0 = 1$, $a^{-n} = 1/a^n$, $a^{m/n} = (\sqrt[n]a)^m$ ([[02 Definitions#Fractional index|fractional index]]).
+
+## Surds (2.3–2.4)
+- $\sqrt{ab} = \sqrt a\sqrt b$; simplify by the largest square factor ([[02 Definitions#Surd|surd]]).
+- [[02 Definitions#Rationalising the denominator|Rationalise]]: multiply by $\sqrt b$ or by the [[02 Definitions#Conjugate|conjugate]].
+
+## Common mistakes
+- $\sqrt{a+b} = \sqrt a + \sqrt b$ (false).
+- $2^3 \times 3^2 = 6^5$ (bases differ).
+- $a^{-2} = -a^2$ (it is $1/a^2$).
+
+## Links to related chapters
+- [[10 Simple Notes|10 · Exponentials and logarithms]]: solving $a^x = b$ when the bases can't match.
+- [[03 Simple Notes|03 · Quadratics]]: exact surd answers from the quadratic formula.
 
 ## Teach it back
 ```dataviewjs

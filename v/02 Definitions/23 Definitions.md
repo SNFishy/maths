@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Normal distribution
+The continuous symmetric bell-shaped distribution $N(\mu, \sigma^2)$.
+
+### Standard normal distribution
+$Z \sim N(0, 1)$, with cumulative distribution function $\Phi$.
+
+### Standardising
+Converting $X$ to $Z = \frac{X - \mu}{\sigma}$.
+
+### Continuity correction
+Adjusting by $\frac12$ when approximating a discrete distribution by a continuous one.
+
+### Sampling distribution of the mean
+The distribution of $\bar X$, which is $N(\mu, \frac{\sigma^2}{n})$ for normal data.
+
+### Point of inflection of the normal curve
+The points $x = \mu \pm \sigma$ where the curve changes concavity.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

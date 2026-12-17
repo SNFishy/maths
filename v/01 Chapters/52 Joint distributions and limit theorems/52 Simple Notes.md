@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 52})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Integrate the joint density for marginals and probabilities, measure dependence with covariance, and use the CLT to treat averages as normal.
+
+## Joint (52.1–52.3)
+- [[52 Definitions#Marginal distribution|Marginal]]: integrate out. Independent: density factorises.
+- [[52 Definitions#Covariance|Covariance]]; tower property.
+
+## Sums (52.4)
+- Convolution or MGFs; Jacobian for transformations.
+
+## Limits (52.5)
+- [[52 Definitions#Law of large numbers|LLN]]: averages settle. [[52 Definitions#Central limit theorem|CLT]]: averages are normal.
+
+## Common mistakes
+- Assuming zero correlation means independence.
+- Forgetting the $\sqrt n$ in the CLT.
+
+## Links to related chapters
+- [[45 Simple Notes|45 · Probability and random variables]]: single variables.
+- [[53 Simple Notes|53 · Statistical inference]]: using the CLT for confidence intervals.
 
 ## Teach it back
 ```dataviewjs

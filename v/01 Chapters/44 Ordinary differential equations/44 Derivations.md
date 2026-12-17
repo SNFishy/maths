@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 44, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[44 Equations|Equations]] tab.
+## Solution of $\dot{\mathbf x} = A\mathbf x$ from an eigenpair
+
+> [!given] Start
+> Try $\mathbf x = e^{\lambda t}\mathbf v$ with constant $\mathbf v$.
+
+1. $\dot{\mathbf x} = \lambda e^{\lambda t}\mathbf v$.
+2. $A\mathbf x = e^{\lambda t}A\mathbf v$.
+3. These are equal for all $t$ iff $A\mathbf v = \lambda\mathbf v$.
+
+> [!result] Result
+> Each eigenpair gives a solution $e^{\lambda t}\mathbf v$.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

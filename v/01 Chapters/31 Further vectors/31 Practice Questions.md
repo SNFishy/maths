@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 31 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 31
+> 21 questions for chapter 31
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 31})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 31-1
+> Find the equation of the plane through $A(1, 0, 2)$, $B(2, 1, 2)$ and $C(1, 1, 3)$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $\overrightarrow{AB} = (1, 1, 0)$, $\overrightarrow{AC} = (0, 1, 1)$ ✓
+> > - normal $(1, -1, 1)$ ✓
+> > - $x - y + z = d$ ✓
+> > - $d = 3$: $x - y + z = 3$ ✓
+>
+>
+> ### Question 31-2
+> Why is the angle between a line and a plane $90° - \phi$, where $\phi$ is the angle to the normal? [2]
+>
+> > [!mine]- Model answer
+> > The normal is perpendicular to the plane, so the line's angle to the plane and to the normal add to $90°$.
+>
+>
+> ### Question 31-3
+> Why does $\mathbf a\times\mathbf b$ give a normal to a plane containing $\mathbf a$ and $\mathbf b$? [2]
+>
+> > [!mine]- Model answer
+> > The cross product is perpendicular to both vectors, and hence to every combination of them, which is the whole plane's direction.
+>
+>
+> ### Question 31-4
+> True or false? $\mathbf a\times\mathbf b = \mathbf b\times\mathbf a$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\mathbf b\times\mathbf a = -\mathbf a\times\mathbf b$.
+>
+>
+> ### Question 31-5
+> True or false? $\mathbf a\cdot\mathbf a = |\mathbf a|^2$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Angle zero.
+>
+>
+> ### Question 31-6
+> True or false? Two non-parallel lines in 3D must meet. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** They may be skew.
+>
+>
+> ### Question 31-7
+> True or false? Parallel vectors have zero cross product. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $\sin0 = 0$.
+>
+>
+> ### Question 31-8
 > Find the angle between $\begin{pmatrix}-5 \\ 3 \\ -2\end{pmatrix}$ and $\begin{pmatrix}-1 \\ 5 \\ 1\end{pmatrix}$, in degrees to 1 d.p. [3]
 >
 > > [!mine]- Worked answer
@@ -40,7 +92,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $55.8°$**
 >
 >
-> ### Question 31-2
+> ### Question 31-9
 > Find $\begin{pmatrix}2 \\ 2 \\ 4\end{pmatrix} \times \begin{pmatrix}-4 \\ 0 \\ -2\end{pmatrix}$. (Type the three components.) [2]
 >
 > > [!mine]- Worked answer
@@ -49,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $\begin{pmatrix}-4 \\ -12 \\ 8\end{pmatrix}$**
 >
 >
-> ### Question 31-3
+> ### Question 31-10
 > Find the Cartesian equation of the plane through $(1, -3, 0)$ with normal $\begin{pmatrix}1 \\ 0 \\ -3\end{pmatrix}$. [2]
 >
 > > [!mine]- Worked answer
@@ -58,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $x - 3 z = 1$**
 >
 >
-> ### Question 31-4
+> ### Question 31-11
 > Find the distance from $(-5, 4, -3)$ to the plane $- 4 x - 4 y + z = -5$. [3]
 >
 > > [!mine]- Worked answer
@@ -67,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $\frac{2 \sqrt{33}}{11}$**
 >
 >
-> ### Question 31-5
+> ### Question 31-12
 > Find where the line $\mathbf r = \begin{pmatrix}-5 \\ -3 \\ -5\end{pmatrix} + \lambda\begin{pmatrix}-2 \\ 2 \\ 3\end{pmatrix}$ meets the plane $- 3 y - 3 z = 9$. [3]
 >
 > > [!mine]- Worked answer
@@ -77,7 +129,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $(-7, -1, -2)$**
 >
 >
-> ### Question 31-6
+> ### Question 31-13
 > Find the angle between $\begin{pmatrix}3 \\ 3 \\ 2\end{pmatrix}$ and $\begin{pmatrix}4 \\ 4 \\ -3\end{pmatrix}$, in degrees to 1 d.p. [3]
 >
 > > [!mine]- Worked answer
@@ -87,7 +139,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $53.2°$**
 >
 >
-> ### Question 31-7
+> ### Question 31-14
 > Find $\begin{pmatrix}-2 \\ 3 \\ -5\end{pmatrix} \times \begin{pmatrix}3 \\ -4 \\ 0\end{pmatrix}$. (Type the three components.) [2]
 >
 > > [!mine]- Worked answer
@@ -96,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $\begin{pmatrix}-20 \\ -15 \\ -1\end{pmatrix}$**
 >
 >
-> ### Question 31-8
+> ### Question 31-15
 > Find the Cartesian equation of the plane through $(1, -4, -1)$ with normal $\begin{pmatrix}-3 \\ -1 \\ 3\end{pmatrix}$. [2]
 >
 > > [!mine]- Worked answer
@@ -105,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $- 3 x - y + 3 z = -2$**
 >
 >
-> ### Question 31-9
+> ### Question 31-16
 > Find the distance from $(-5, -2, -1)$ to the plane $3 x + 4 y - 3 z = 10$. [3]
 >
 > > [!mine]- Worked answer
@@ -114,7 +166,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $\frac{15 \sqrt{34}}{17}$**
 >
 >
-> ### Question 31-10
+> ### Question 31-17
 > Find where the line $\mathbf r = \begin{pmatrix}-1 \\ 2 \\ 0\end{pmatrix} + \lambda\begin{pmatrix}2 \\ -1 \\ -3\end{pmatrix}$ meets the plane $3 x - y - z = 5$. [3]
 >
 > > [!mine]- Worked answer
@@ -124,7 +176,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $(1, 1, -3)$**
 >
 >
-> ### Question 31-11
+> ### Question 31-18
 > Find the angle between $\begin{pmatrix}3 \\ 1 \\ 0\end{pmatrix}$ and $\begin{pmatrix}-1 \\ 0 \\ -4\end{pmatrix}$, in degrees to 1 d.p. [3]
 >
 > > [!mine]- Worked answer
@@ -134,7 +186,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $103.3°$**
 >
 >
-> ### Question 31-12
+> ### Question 31-19
 > Find $\begin{pmatrix}5 \\ -2 \\ 1\end{pmatrix} \times \begin{pmatrix}5 \\ -1 \\ -3\end{pmatrix}$. (Type the three components.) [2]
 >
 > > [!mine]- Worked answer
@@ -143,7 +195,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $\begin{pmatrix}7 \\ 20 \\ 5\end{pmatrix}$**
 >
 >
-> ### Question 31-13
+> ### Question 31-20
 > Find the Cartesian equation of the plane through $(4, 5, -2)$ with normal $\begin{pmatrix}-2 \\ 4 \\ 2\end{pmatrix}$. [2]
 >
 > > [!mine]- Worked answer
@@ -152,7 +204,7 @@ await dv.view("_Scripts/qflip", {chapter: 31})
 > > **Answer: $- 2 x + 4 y + 2 z = 8$**
 >
 >
-> ### Question 31-14
+> ### Question 31-21
 > Find the distance from $(3, 5, 4)$ to the plane $x + 2 y + z = 0$. [3]
 >
 > > [!mine]- Worked answer

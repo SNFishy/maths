@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Hyperbolic sine
+$\sinh x = \frac12(e^x - e^{-x})$.
+
+### Hyperbolic cosine
+$\cosh x = \frac12(e^x + e^{-x})$.
+
+### Hyperbolic tangent
+$\tanh x = \frac{\sinh x}{\cosh x}$.
+
+### Osborn's rule
+Convert a trig identity to a hyperbolic one by changing sign on products of two sines.
+
+### Inverse hyperbolic function
+One of $\operatorname{arsinh}$, $\operatorname{arcosh}$, $\operatorname{artanh}$, expressible as logarithms.
+
+### Catenary
+The curve $y = a\cosh\frac xa$ formed by a hanging chain.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

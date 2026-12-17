@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Sequence
+An ordered list of numbers $u_1, u_2, u_3, \ldots$.
+
+### Recurrence relation
+A rule giving each term from the previous one(s), such as $u_{n+1} = 2u_n + 1$.
+
+### Arithmetic sequence
+A sequence with a constant difference $d$ between consecutive terms.
+
+### Geometric sequence
+A sequence with a constant ratio $r$ between consecutive terms.
+
+### Series
+The sum of the terms of a sequence.
+
+### Sum to infinity
+The limit of $S_n$ as $n \to \infty$, existing for a geometric series when $|r| < 1$.
+
+### Periodic sequence
+A sequence that repeats: $u_{n+k} = u_n$ for some period $k$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

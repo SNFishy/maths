@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Triangle inequality
+$$ d(x, z) \le d(x, y) + d(y, z) $$
+where $x, y, z \in X$.
+Use to bound distances.
+
+### Contraction estimate
+$$ d(x_n, x^*) \le \frac{k^n}{1 - k}d(x_1, x_0) $$
+where $T$ is a contraction with constant $k$.
+Use to bound fixed-point iteration error.
+
+### Sup metric
+$$ d_\infty(f, g) = \sup_{x\in[a, b]}|f(x) - g(x)| $$
+where $f, g \in C[a, b]$.
+Use for uniform convergence.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

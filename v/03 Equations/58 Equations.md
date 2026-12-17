@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Tower law
+$$ [M : K] = [M : L]\,[L : K] $$
+where $K \subseteq L \subseteq M$.
+Use to compute degrees.
+
+### Galois correspondence
+$$ [L : L^H] = |H|, \qquad \mathrm{Gal}(L/K)\ \text{has order}\ [L : K] $$
+where $L/K$ is finite Galois.
+Use to match subgroups and fields.
+
+### Cyclotomic Galois group
+$$ \mathrm{Gal}\big(\mathbb Q(\zeta_n)/\mathbb Q\big) \cong (\mathbb Z/n\mathbb Z)^\times, \qquad [\mathbb Q(\zeta_n) : \mathbb Q] = \varphi(n) $$
+where $\zeta_n$ is a primitive $n$th root of unity.
+Use for roots of unity.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 24})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Gradients turn displacement into velocity into acceleration; areas and integrals go back; suvat only when acceleration is constant.
+
+## Graphs (24.1–24.2)
+- $v$–$t$ gradient = acceleration, area = displacement.
+
+## suvat (24.3–24.4)
+- Five [[24 Definitions#suvat equations|suvat]] equations; pick the one missing the unwanted variable.
+- Gravity: $g = 9.8$ m s$^{-2}$ down.
+
+## Calculus (24.5)
+- Differentiate $s \to v \to a$; integrate back with constants.
+
+## Common mistakes
+- Using suvat with variable acceleration.
+- Mixing up signs for up and down.
+
+## Links to related chapters
+- [[26 Simple Notes|26 · Projectiles]]: suvat in two dimensions.
+- [[25 Simple Notes|25 · Forces and Newton's laws]]: where acceleration comes from.
 
 ## Teach it back
 ```dataviewjs

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 36, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[36 Equations|Equations]] tab.
+## Solving $\frac{dy}{dx} + y = e^x$
+
+> [!given] Start
+> $P = 1$ so the integrating factor is $e^x$.
+
+1. $e^xy' + e^xy = e^{2x}$, so $(e^xy)' = e^{2x}$.
+2. Integrate: $e^xy = \frac12e^{2x} + c$.
+3. Divide by $e^x$.
+
+> [!result] Result
+> $y = \frac12e^x + ce^{-x}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

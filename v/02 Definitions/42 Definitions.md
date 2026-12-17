@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Row echelon form
+A matrix where each leading entry is to the right of the one above and zero rows are at the bottom.
+
+### Reduced row echelon form
+Row echelon form with leading 1s and zeros above and below each pivot.
+
+### Vector space
+A set closed under addition and scalar multiplication satisfying the vector space axioms.
+
+### Subspace
+A non-empty subset of a vector space closed under addition and scalar multiplication.
+
+### Linearly independent
+Vectors where the only combination giving $\mathbf 0$ has all coefficients zero.
+
+### Span
+The set of all linear combinations of given vectors.
+
+### Basis
+A linearly independent spanning set.
+
+### Dimension
+The number of vectors in any basis.
+
+### Rank–nullity theorem
+$\dim V = \operatorname{rank}T + \dim\ker T$ for linear $T: V \to W$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

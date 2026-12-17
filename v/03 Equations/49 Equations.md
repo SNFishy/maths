@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Cauchy–Riemann equations
+$$ \frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \qquad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x} $$
+where $f = u + iv$.
+Use to test holomorphy.
+
+### Cauchy's integral formula
+$$ f^{(n)}(a) = \frac{n!}{2\pi i}\oint_\gamma\frac{f(z)}{(z - a)^{n+1}}dz $$
+where $f$ is holomorphic inside and on $\gamma$, $a$ inside.
+Use to evaluate integrals and prove smoothness.
+
+### Residue at a pole of order $m$
+$$ \operatorname{Res}_{z=a}f = \frac{1}{(m - 1)!}\lim_{z\to a}\frac{d^{m-1}}{dz^{m-1}}\big[(z - a)^mf(z)\big] $$
+where $a$ is a pole of order $m$.
+Use to compute residues.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

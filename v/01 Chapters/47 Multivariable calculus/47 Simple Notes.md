@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 47})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Differentiate one variable at a time, use $\nabla f$ for direction and steepness, classify stationary points with $D$, and integrate iteratively with a Jacobian when changing coordinates.
+
+## Derivatives (47.1–47.2)
+- [[47 Definitions#Gradient|$\nabla f$]] is steepest ascent and normal to level sets.
+- Tangent plane = linear approximation.
+
+## Optimisation (47.3–47.4)
+- [[47 Definitions#Hessian matrix|Hessian]] test via $D$.
+- [[47 Definitions#Lagrange multiplier|Lagrange]]: $\nabla f = \lambda\nabla g$.
+
+## Integration (47.5)
+- Fubini; polar $r\,dr\,d\theta$; [[47 Definitions#Jacobian|Jacobian]].
+
+## Common mistakes
+- Forgetting the $r$ in polar integrals.
+- Reading $D < 0$ as a maximum.
+
+## Links to related chapters
+- [[48 Simple Notes|48 · Vector calculus]]: line and surface integrals.
+- [[52 Simple Notes|52 · Joint distributions and limit theorems]]: joint densities need double integrals.
 
 ## Teach it back
 ```dataviewjs

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Fundamental theorem of calculus
+$$ \frac{d}{dx}\int_a^xf(t)\,dt = f(x) $$
+where $f$ is continuous.
+Use to differentiate integrals with variable limits.
+
+### Simpson's rule
+$$ \int_a^bf\,dx \approx \frac h3\Big[y_0 + 4(y_1 + y_3 + \cdots) + 2(y_2 + y_4 + \cdots) + y_n\Big] $$
+where $n$ is even and $h = \frac{b - a}{n}$.
+Use for accurate numerical integrals.
+
+### $p$-integrals
+$$ \int_1^\infty\frac{dx}{x^p} = \frac{1}{p - 1}\ (p > 1), \qquad \int_0^1\frac{dx}{x^p} = \frac{1}{1 - p}\ (p < 1) $$
+where otherwise the integrals diverge.
+Use as comparison benchmarks.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

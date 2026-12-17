@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Chain rule
+$$ \frac{dy}{dx} = \frac{dy}{du}\cdot\frac{du}{dx} $$
+where $y$ is a function of $u$ and $u$ of $x$.
+Use for composite functions.
+
+### Product rule
+$$ \frac{d}{dx}(uv) = \frac{du}{dx}v + u\frac{dv}{dx} $$
+where $u$, $v$ are functions of $x$.
+Use for products.
+
+### Quotient rule
+$$ \frac{d}{dx}\left(\frac uv\right) = \frac{v\frac{du}{dx} - u\frac{dv}{dx}}{v^2} $$
+where $v \ne 0$.
+Use for fractions.
+
+### Standard derivatives
+$$ \frac{d}{dx}e^{kx} = ke^{kx}, \quad \frac{d}{dx}\ln x = \frac1x, \quad \frac{d}{dx}\sin kx = k\cos kx, \quad \frac{d}{dx}\tan x = \sec^2 x $$
+where $x$ is in radians for trig.
+Use as building blocks.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

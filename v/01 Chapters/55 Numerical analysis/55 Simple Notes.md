@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 55})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Every numerical answer carries error: know where it comes from (rounding, truncation), how fast methods converge (order), and when problems are ill-conditioned.
+
+## Errors (55.1)
+- Avoid [[55 Definitions#Catastrophic cancellation|cancellation]]; ill-conditioning amplifies error.
+
+## Methods (55.2–55.4)
+- Bisection linear; Newton [[55 Definitions#Order of convergence|quadratic]].
+- Interpolation error; [[55 Definitions#Runge's phenomenon|Runge]].
+- Euler $O(h)$, RK4 $O(h^4)$.
+
+## Linear algebra (55.5)
+- LU with pivoting; [[55 Definitions#Condition number|condition number]].
+
+## Common mistakes
+- Assuming more interpolation points always helps.
+- Confusing local and global truncation error.
+
+## Links to related chapters
+- [[19 Simple Notes|19 · Parametric equations and numerical methods]]: A-level methods.
+- [[44 Simple Notes|44 · Ordinary differential equations]]: what the ODE solvers approximate.
 
 ## Teach it back
 ```dataviewjs

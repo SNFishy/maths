@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 56 · Flashcards
 
 > [!lede]
-> 0 flashcards for chapter 56. Rate each card and it comes back when it is due.
+> 48 flashcards for chapter 56. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -27,6 +27,84 @@ await dv.view("_Scripts/fcards")
 ```
 
 > [!cardsrc] Card text for the Spaced Repetition plugin (hidden in reading view)
+
+## Definitions
+#flashcards/oc/ch56/definitions
+Define: Metric::A distance function $d$ that is non-negative, zero only on equal points, symmetric and satisfies the triangle inequality.
+Define: Open set::A set containing an open ball around each of its points.
+Define: Closed set::A set whose complement is open; it contains all its limit points.
+Define: Cauchy sequence::A sequence with $d(x_m, x_n) \to 0$ as $m, n \to \infty$.
+Define: Complete metric space::A space in which every Cauchy sequence converges.
+Define: Contraction mapping::A map with $d(Tx, Ty) \le k\,d(x, y)$ for some $k < 1$.
+Define: Compact::Every sequence has a subsequence converging in the set (equivalently, every open cover has a finite subcover).
+Define: Connected::Not expressible as a union of two disjoint non-empty open sets.
+Define: Homeomorphism::A continuous bijection with continuous inverse.
+
+## Name the term
+#flashcards/oc/ch56/terms
+Which term means: A distance function $d$ that is non-negative, zero only on equal points, symmetric and satisfies the triangle inequality.::Metric
+Which term means: A set containing an open ball around each of its points.::Open set
+Which term means: A set whose complement is open; it contains all its limit points.::Closed set
+Which term means: A sequence with $d(x_m, x_n) \to 0$ as $m, n \to \infty$.::Cauchy sequence
+Which term means: A space in which every Cauchy sequence converges.::Complete metric space
+Which term means: A map with $d(Tx, Ty) \le k\,d(x, y)$ for some $k < 1$.::Contraction mapping
+Which term means: Every sequence has a subsequence converging in the set (equivalently, every open cover has a finite subcover).::Compact
+Which term means: Not expressible as a union of two disjoint non-empty open sets.::Connected
+Which term means: A continuous bijection with continuous inverse.::Homeomorphism
+
+## Equations
+#flashcards/oc/ch56/equations
+Write the equation for: Triangle inequality::$d(x, z) \le d(x, y) + d(y, z)$
+In $d(x, z) \le d(x, y) + d(y, z)$, what does each symbol mean?::$x, y, z \in X$.
+When do you use: Triangle inequality?::Use to bound distances.
+Write the equation for: Contraction estimate::$d(x_n, x^*) \le \frac{k^n}{1 - k}d(x_1, x_0)$
+In $d(x_n, x^*) \le \frac{k^n}{1 - k}d(x_1, x_0)$, what does each symbol mean?::$T$ is a contraction with constant $k$.
+When do you use: Contraction estimate?::Use to bound fixed-point iteration error.
+Write the equation for: Sup metric::$d_\infty(f, g) = \sup_{x\in[a, b]}|f(x) - g(x)|$
+In $d_\infty(f, g) = \sup_{x\in[a, b]}|f(x) - g(x)|$, what does each symbol mean?::$f, g \in C[a, b]$.
+When do you use: Sup metric?::Use for uniform convergence.
+
+## Key facts
+#flashcards/oc/ch56/facts
+Is $(0, 1)$ open in $\mathbb R$?::Yes.
+Is $[0, 1]$ compact?::Yes.
+Is $\mathbb Q$ complete?::No.
+Heine–Borel in $\mathbb R^n$?::Compact ⇔ closed and bounded.
+Does $x^n$ converge uniformly on $[0, 1]$?::No.
+In the discrete metric, which sets are open?::All of them.
+
+## Explain why
+#flashcards/oc/ch56/why
+Why is the limit of a uniformly convergent sequence of continuous functions continuous?::Choose $n$ with $\|f_n - f\|_\infty < \frac\varepsilon3$; then $|f(x) - f(y)| \le \frac\varepsilon3 + |f_n(x) - f_n(y)| + \frac\varepsilon3$, and continuity of $f_n$ handles the middle term.
+Why does a contraction on a complete space have a fixed point?::The iterates form a Cauchy sequence because distances shrink geometrically; completeness gives a limit, and continuity of $T$ makes it fixed.
+
+## True or false
+#flashcards/oc/ch56/truefalse
+True or false: A set can be both open and closed.::True. $\emptyset$ and $X$ always are.
+True or false: Every closed and bounded set in any metric space is compact.::False. True in $\mathbb R^n$ but not, e.g., in an infinite discrete space.
+True or false: Continuous images of connected sets are connected.::True. This generalises the IVT.
+True or false: Pointwise limits of continuous functions are continuous.::False. $x^n$ on $[0, 1]$.
+
+## Quick questions
+#flashcards/oc/ch56/mcq
+Which set is closed but not compact in $\mathbb R$?::$[0, \infty)$ (It is closed but unbounded.)
+Which is not a metric on $\mathbb R$?::$d(x, y) = (x - y)^2$ (It fails the triangle inequality: $d(0, 2) = 4 > d(0, 1) + d(1, 2) = 2$.)
+
+## Cause and effect
+#flashcards/oc/ch56/cause
+What does this lead to: Space is complete and $T$ a contraction?::Unique fixed point
+What does this lead to: $K \subset \mathbb R^n$ closed and bounded?::$K$ is compact
+What does this lead to: $f$ continuous on a compact set?::$f$ attains its max and min
+What does this lead to: Uniform convergence of continuous functions?::The limit is continuous
+
+## Common mistakes
+#flashcards/oc/ch56/mistakes
+What is wrong with: "A set that isn't open must be closed."::$[0, 1)$ is neither.
+What is wrong with: "$(0, 1)$ is compact because it is bounded."::It is not closed; $\frac1n$ has no limit in it.
+
+## Sequences
+#flashcards/oc/ch56/order
+Put in order: Applying the contraction mapping theorem::Identify a complete metric space $X$ → Check $T$ maps $X$ into itself → Show $d(Tx, Ty) \le kd(x, y)$ with $k < 1$ → Conclude there is a unique fixed point → Find it as the limit of iterates
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

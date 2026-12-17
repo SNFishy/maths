@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 46, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[46 Equations|Equations]] tab.
+## Lagrange's theorem
+
+> [!given] Start
+> Let $H \le G$ with $G$ finite.
+
+1. The left cosets $gH$ partition $G$ (they are equivalence classes of $a \sim b \iff a^{-1}b \in H$).
+2. Each coset has exactly $|H|$ elements.
+3. If there are $k$ cosets then $|G| = k|H|$.
+
+> [!result] Result
+> $|H|$ divides $|G|$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

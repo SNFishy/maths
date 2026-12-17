@@ -19,18 +19,92 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 3 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 3
+> 24 questions for chapter 3
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 10 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 3})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 24 questions as one long list (for searching or printing)
 > ### Question 3-1
+> Prove that $x^2 - 4x + 7 > 0$ for all real $x$. [3]
+>
+> > [!mine]- Mark scheme
+> > - $x^2 - 4x + 7 = (x - 2)^2 + 3$ ✓
+> > - $(x - 2)^2 \ge 0$ ✓
+> > - so the expression is at least 3, which is positive ✓
+>
+>
+> ### Question 3-2
+> Find the values of $k$ for which $kx^2 + 4x + k = 0$ has equal roots. [3]
+>
+> > [!mine]- Mark scheme
+> > - $\Delta = 16 - 4k^2$ ✓
+> > - Set $16 - 4k^2 = 0$ ✓
+> > - $k = \pm 2$ ✓
+>
+>
+> ### Question 3-3
+> Why does the sign of the discriminant decide the number of real roots? [4]
+>
+> > [!mine]- Model answer
+> > In the formula the discriminant sits under the square root. A positive number has two square roots giving two roots, zero gives one root, and a negative number has no real square root so there are no real roots.
+>
+>
+> ### Question 3-4
+> Why does completing the square show the minimum value of $x^2 + bx + c$? [3]
+>
+> > [!mine]- Model answer
+> > The square $(x + b/2)^2$ is never negative and equals 0 only at $x = -b/2$. So the expression is smallest there, and the minimum value is the constant left over.
+>
+>
+> ### Question 3-5
+> True or false? A quadratic with $\Delta = 0$ touches the $x$-axis. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** It has one repeated root.
+>
+>
+> ### Question 3-6
+> True or false? $x^2 + 1 = 0$ has two real roots. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\Delta = -4 < 0$: no real roots.
+>
+>
+> ### Question 3-7
+> True or false? The line of symmetry of $y = x^2 - 6x$ is $x = 3$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $(x - 3)^2 - 9$.
+>
+>
+> ### Question 3-8
+> True or false? If $a < 0$, the vertex of $y = ax^2 + bx + c$ is a minimum. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It is a maximum.
+>
+>
+> ### Question 3-9
+> True or false? The roots of $x^2 - 5x + 6 = 0$ add to 5. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Sum $= -b/a = 5$ (roots 2 and 3).
+>
+>
+> ### Question 3-10
+> True or false? $2^{2x} - 3 \cdot 2^x + 2 = 0$ is a quadratic in $2^x$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Let $u = 2^x$: $u^2 - 3u + 2 = 0$.
+>
+>
+> ### Question 3-11
 > Solve $x^{2} + 4 x + 3 = 0$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +113,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $x = -3 \text{ or } x = -1$**
 >
 >
-> ### Question 3-2
+> ### Question 3-12
 > Write $3 x^{2} + 18 x + 38$ in the form $a(x + p)^2 + q$. Hence state the coordinates of the turning point of $y = 3 x^{2} + 18 x + 38$. [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +123,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $3\left(x + 3\right)^{2} + 11;\ (-3, 11)$**
 >
 >
-> ### Question 3-3
+> ### Question 3-13
 > Find the set of values of $k$ for which $3x^2 + kx + 3 = 0$ has no real roots. (Use $x$ for $k$ when you type the answer, e.g. -2 < x < 2.) [3]
 >
 > > [!mine]- Worked answer
@@ -59,7 +133,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $-6 < k < 6$**
 >
 >
-> ### Question 3-4
+> ### Question 3-14
 > Solve $2 x^{2} + 4 x - 8 = 0$, giving your answers in exact (surd) form. [3]
 >
 > > [!mine]- Worked answer
@@ -69,7 +143,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $x = -1 + \sqrt{5} \text{ or } x = - \sqrt{5} - 1$**
 >
 >
-> ### Question 3-5
+> ### Question 3-15
 > Find the coordinates of the turning point of $y = x^{2} + 8 x + 8$ and say whether it is a maximum or a minimum. (Type the coordinates.) [3]
 >
 > > [!mine]- Worked answer
@@ -79,7 +153,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $(-4, -8)\text{, a minimum}$**
 >
 >
-> ### Question 3-6
+> ### Question 3-16
 > Solve $x^{4} - 40 x^{2} + 144 = 0$. [3]
 >
 > > [!mine]- Worked answer
@@ -89,7 +163,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $-6, -2, 2, 6$**
 >
 >
-> ### Question 3-7
+> ### Question 3-17
 > Solve $2 x^{2} + 7 x + 3 = 0$. [2]
 >
 > > [!mine]- Worked answer
@@ -98,7 +172,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $x = -3 \text{ or } x = - \frac{1}{2}$**
 >
 >
-> ### Question 3-8
+> ### Question 3-18
 > Write $- x^{2} - 8 x - 12$ in the form $a(x + p)^2 + q$. Hence state the coordinates of the turning point of $y = - x^{2} - 8 x - 12$. [3]
 >
 > > [!mine]- Worked answer
@@ -108,7 +182,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $-\left(x + 4\right)^{2} + 4;\ (-4, 4)$**
 >
 >
-> ### Question 3-9
+> ### Question 3-19
 > The equation $x^2 + kx + 2 = 0$ has equal roots. Find the possible values of $k$. [3]
 >
 > > [!mine]- Worked answer
@@ -118,7 +192,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $k = \pm 2 \sqrt{2}$**
 >
 >
-> ### Question 3-10
+> ### Question 3-20
 > Solve $3 x^{2} + 2 x - 7 = 0$, giving your answers in exact (surd) form. [3]
 >
 > > [!mine]- Worked answer
@@ -128,7 +202,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $x = - \frac{1}{3} + \frac{\sqrt{22}}{3} \text{ or } x = - \frac{\sqrt{22}}{3} - \frac{1}{3}$**
 >
 >
-> ### Question 3-11
+> ### Question 3-21
 > Find the coordinates of the turning point of $y = x^{2} - 16 x - 6$ and say whether it is a maximum or a minimum. (Type the coordinates.) [3]
 >
 > > [!mine]- Worked answer
@@ -138,7 +212,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $(8, -70)\text{, a minimum}$**
 >
 >
-> ### Question 3-12
+> ### Question 3-22
 > Solve $x^{4} - 52 x^{2} + 576 = 0$. [3]
 >
 > > [!mine]- Worked answer
@@ -148,7 +222,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $-6, -4, 4, 6$**
 >
 >
-> ### Question 3-13
+> ### Question 3-23
 > Solve $x^{2} + 11 x + 24 = 0$. [2]
 >
 > > [!mine]- Worked answer
@@ -157,7 +231,7 @@ await dv.view("_Scripts/qflip", {chapter: 3})
 > > **Answer: $x = -8 \text{ or } x = -3$**
 >
 >
-> ### Question 3-14
+> ### Question 3-24
 > Write $3 x^{2} - 36 x + 103$ in the form $a(x + p)^2 + q$. Hence state the coordinates of the turning point of $y = 3 x^{2} - 36 x + 103$. [3]
 >
 > > [!mine]- Worked answer

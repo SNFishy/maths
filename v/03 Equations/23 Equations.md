@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Standardising
+$$ Z = \frac{X - \mu}{\sigma} $$
+where $X \sim N(\mu, \sigma^2)$.
+Use to convert to the standard normal.
+
+### Normal approximation to the binomial
+$$ B(n, p) \approx N\big(np, np(1 - p)\big) $$
+where $n$ is large and $p$ is not extreme.
+Use with a continuity correction.
+
+### Test statistic for a mean
+$$ z = \frac{\bar x - \mu_0}{\sigma/\sqrt n} $$
+where $\sigma$ is known.
+Use to test a population mean.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

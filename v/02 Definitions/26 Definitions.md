@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Projectile
+A particle moving freely under gravity alone after being launched.
+
+### Time of flight
+The time a projectile is in the air.
+
+### Greatest height
+The maximum height, reached when the vertical velocity is zero.
+
+### Range
+The horizontal distance travelled before landing.
+
+### Trajectory
+The path of a projectile, a parabola.
+
+### Angle of projection
+The angle above the horizontal at which a projectile is launched.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

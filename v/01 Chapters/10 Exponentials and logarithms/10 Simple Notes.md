@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 10})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Logs are powers: use the three log laws to combine terms, take logs to bring a power down, and plot logs to turn curves into lines.
+
+## Exponentials (10.1)
+- $e^x$ is its own gradient; [[10 Definitions#Exponential decay|decay]] has $k < 0$.
+
+## Logarithms (10.2–10.3)
+- [[10 Definitions#Logarithm|$\log_a x$]]: the power of $a$ that gives $x$.
+- Add logs ⇔ multiply; $k\log x = \log x^k$.
+- Reject solutions that make a log's argument $\le 0$.
+
+## Lines from curves (10.4)
+- $y = ax^n$: $\log y$ vs $\log x$. $y = kb^x$: $\log y$ vs $x$.
+
+## Common mistakes
+- $\log(x + y) = \log x + \log y$ (false).
+- $\frac{\ln 8}{\ln 2} = \ln 4$ (it is 3).
+
+## Links to related chapters
+- [[17 Simple Notes|17 · Further differentiation]]: derivatives of $e^x$, $\ln x$, $a^x$.
+- [[36 Simple Notes|36 · Differential equations]]: why growth is exponential.
 
 ## Teach it back
 ```dataviewjs

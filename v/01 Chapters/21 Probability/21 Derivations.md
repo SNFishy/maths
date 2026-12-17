@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 21, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[21 Equations|Equations]] tab.
+## Bayes' theorem
+
+> [!given] Start
+> $P(A\cap B) = P(A\mid B)P(B)$ and $P(A\cap B) = P(B\mid A)P(A)$.
+
+1. Equate: $P(A\mid B)P(B) = P(B\mid A)P(A)$.
+2. Divide by $P(B)$.
+3. Expand $P(B)$ by total probability over $A$, $A'$.
+
+> [!result] Result
+> $P(A\mid B) = \frac{P(B\mid A)P(A)}{P(B\mid A)P(A) + P(B\mid A')P(A')}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

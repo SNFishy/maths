@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 15})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Arithmetic: $a + (n-1)d$ and $\frac n2(2a + (n-1)d)$; geometric: $ar^{n-1}$ and $\frac{a(1 - r^n)}{1 - r}$, with $\frac a{1-r}$ when $|r| < 1$.
+
+## Types (15.1)
+- Formula for $u_n$ or [[15 Definitions#Recurrence relation|recurrence]]; increasing, decreasing, periodic.
+
+## Arithmetic and geometric (15.2–15.3)
+- [[15 Definitions#Arithmetic sequence|AP]]: add $d$. [[15 Definitions#Geometric sequence|GP]]: multiply by $r$.
+- [[15 Definitions#Sum to infinity|Sum to infinity]] only if $|r| < 1$.
+
+## Sigma and models (15.4–15.5)
+- Count terms: $\sum_{r=a}^b$ has $b - a + 1$ terms.
+- "When does it first exceed" means logs and round up.
+
+## Common mistakes
+- Using $ar^n$ for the $n$th term.
+- Using $S_\infty$ when $|r| \ge 1$.
+
+## Links to related chapters
+- [[08 Simple Notes|08 · The binomial expansion]]: another series.
+- [[39 Simple Notes|39 · Series and convergence]]: convergence in general.
 
 ## Teach it back
 ```dataviewjs

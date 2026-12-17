@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Index
+The power to which a base is raised; in $a^n$, $n$ is the index.
+
+### Negative index
+$a^{-n} = \frac1{a^n}$, the reciprocal of the positive power.
+
+### Fractional index
+$a^{1/n}$ is the $n$th root of $a$, and $a^{m/n} = (\sqrt[n]a)^m$.
+
+### Surd
+An irrational root, such as $\sqrt2$, left in root form to keep an answer exact.
+
+### Exact value
+A value written without rounding, using fractions, surds, $\pi$ or logs.
+
+### Rationalising the denominator
+Rewriting a fraction so that its denominator has no surds.
+
+### Conjugate
+For $a + \sqrt b$, the conjugate is $a - \sqrt b$; their product $a^2 - b$ is rational.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

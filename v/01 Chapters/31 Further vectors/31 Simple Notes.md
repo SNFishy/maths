@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 31})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Dot products give angles and perpendicularity, cross products give normals and areas, and lines and planes are points plus directions or normals.
+
+## Products (31.1, 31.4)
+- [[31 Definitions#Scalar product|Dot]] $= |\mathbf a||\mathbf b|\cos\theta$; [[31 Definitions#Vector product|cross]] is perpendicular, size $|\mathbf a||\mathbf b|\sin\theta$.
+
+## Lines and planes (31.2–31.3)
+- $\mathbf r = \mathbf a + \lambda\mathbf d$; $\mathbf r\cdot\mathbf n = d$.
+- [[31 Definitions#Skew lines|Skew]]: not parallel, don't meet.
+
+## Distances (31.5)
+- Point–plane: $\frac{|\mathbf n\cdot\mathbf p - d|}{|\mathbf n|}$.
+
+## Common mistakes
+- Using the line–normal angle as the line–plane angle.
+- Order in the cross product (sign).
+
+## Links to related chapters
+- [[13 Simple Notes|13 · Vectors]]: basics.
+- [[48 Simple Notes|48 · Vector calculus]]: vectors with calculus.
 
 ## Teach it back
 ```dataviewjs

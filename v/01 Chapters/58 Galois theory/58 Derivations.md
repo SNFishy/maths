@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 58, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[58 Equations|Equations]] tab.
+## Tower law
+
+> [!given] Start
+> Let $\{a_i\}$ be a basis of $L$ over $K$ and $\{b_j\}$ a basis of $M$ over $L$.
+
+1. Every $m \in M$ is $\sum_j\ell_jb_j$ with $\ell_j \in L$, and each $\ell_j = \sum_ik_{ij}a_i$.
+2. So $\{a_ib_j\}$ spans $M$ over $K$.
+3. If $\sum k_{ij}a_ib_j = 0$, independence of the $b_j$ then of the $a_i$ forces all $k_{ij} = 0$.
+
+> [!result] Result
+> $\{a_ib_j\}$ is a basis, so $[M : K] = [M : L][L : K]$.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

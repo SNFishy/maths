@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 61, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[61 Equations|Equations]] tab.
+## The least squares estimator
+
+> [!given] Start
+> Minimise $S(\boldsymbol\beta) = (\mathbf y - X\boldsymbol\beta)^T(\mathbf y - X\boldsymbol\beta)$.
+
+1. Expand: $\mathbf y^T\mathbf y - 2\boldsymbol\beta^TX^T\mathbf y + \boldsymbol\beta^TX^TX\boldsymbol\beta$.
+2. Differentiate with respect to $\boldsymbol\beta$ and set to zero: $-2X^T\mathbf y + 2X^TX\boldsymbol\beta = \mathbf 0$.
+3. $X^TX$ is invertible when $X$ has full rank.
+
+> [!result] Result
+> $\hat{\boldsymbol\beta} = (X^TX)^{-1}X^T\mathbf y$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

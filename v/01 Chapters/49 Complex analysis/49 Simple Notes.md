@@ -31,9 +31,28 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 49})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Complex differentiability is very strong: it gives Cauchy–Riemann, Cauchy's theorem and residues, which turn contour integrals into sums of residues.
+
+## Differentiability (49.1–49.2)
+- [[49 Definitions#Cauchy–Riemann equations|Cauchy–Riemann]]: $u_x = v_y$, $u_y = -v_x$.
+- $\log$ needs a [[49 Definitions#Branch cut|branch]].
+
+## Integration (49.3, 49.5)
+- $\oint\frac{dz}{z} = 2\pi i$; Cauchy: holomorphic ⇒ zero.
+- [[49 Definitions#Residue theorem|Residue theorem]] for real integrals.
+
+## Singularities (49.4, 49.6)
+- [[49 Definitions#Laurent series|Laurent series]]; removable, pole, essential.
+- Liouville ⇒ fundamental theorem of algebra.
+
+## Common mistakes
+- Including poles outside the contour.
+- Wrong residue formula for higher-order poles.
+
+## Links to related chapters
+- [[28 Simple Notes|28 · Complex numbers]]: arithmetic and geometry.
+- [[48 Simple Notes|48 · Vector calculus]]: Green's theorem behind Cauchy's.
 
 ## Teach it back
 ```dataviewjs

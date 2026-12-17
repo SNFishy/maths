@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 37 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 37
+> 21 questions for chapter 37
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 37})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 37-1
+> Prove that $f: \mathbb R \to \mathbb R$, $f(x) = 3x - 7$ is a bijection. [4]
+>
+> > [!mine]- Mark scheme
+> > - injective: $3a - 7 = 3b - 7 \Rightarrow a = b$ ✓
+> > - surjective: for $y$, take $x = \frac{y + 7}{3}$ ✓
+> > - then $f(x) = y$ ✓
+> > - so bijective ✓
+>
+>
+> ### Question 37-2
+> Why is a statement equivalent to its contrapositive? [2]
+>
+> > [!mine]- Model answer
+> > Both are false in exactly the same case: $P$ true and $Q$ false.
+>
+>
+> ### Question 37-3
+> Why is $\mathbb R$ uncountable? [2]
+>
+> > [!mine]- Model answer
+> > Any list of reals in $(0, 1)$ misses the number whose $n$th decimal digit differs from the $n$th digit of the $n$th number (Cantor's diagonal argument).
+>
+>
+> ### Question 37-4
+> True or false? $P \Rightarrow Q$ is true whenever $P$ is false. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** A false hypothesis makes the implication vacuously true.
+>
+>
+> ### Question 37-5
+> True or false? $\forall x\,\exists y$ and $\exists y\,\forall x$ mean the same. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Order matters.
+>
+>
+> ### Question 37-6
+> True or false? A bijection has an inverse function. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Each output has exactly one input.
+>
+>
+> ### Question 37-7
+> True or false? $\emptyset \subseteq A$ for every set $A$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Vacuously.
+>
+>
+> ### Question 37-8
 > $|A| = 33$, $|B| = 74$ and $|A \cap B| = 7$. Find $|A \setminus B|$. [1]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $26$**
 >
 >
-> ### Question 37-2
+> ### Question 37-9
 > How many relations are there on a set of size $5$? [1]
 >
 > > [!mine]- Worked answer
@@ -48,7 +100,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $33554432$**
 >
 >
-> ### Question 37-3
+> ### Question 37-10
 > Use Euclid's algorithm to find $\gcd(161, 851)$. [2]
 >
 > > [!mine]- Worked answer
@@ -57,7 +109,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $23$**
 >
 >
-> ### Question 37-4
+> ### Question 37-11
 > Find the inverse of $7$ modulo $13$ (an integer from $1$ to $12$). [2]
 >
 > > [!mine]- Worked answer
@@ -66,7 +118,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $2$**
 >
 >
-> ### Question 37-5
+> ### Question 37-12
 > In how many of the four rows of its truth table is $P \Leftrightarrow Q$ true? [1]
 >
 > > [!mine]- Worked answer
@@ -75,7 +127,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $2$**
 >
 >
-> ### Question 37-6
+> ### Question 37-13
 > $|A| = 77$, $|B| = 59$ and $|A \cap B| = 11$. Find $|A \setminus B|$. [1]
 >
 > > [!mine]- Worked answer
@@ -84,7 +136,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $66$**
 >
 >
-> ### Question 37-7
+> ### Question 37-14
 > How many subsets does a set with $2$ elements have? [1]
 >
 > > [!mine]- Worked answer
@@ -93,7 +145,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $4$**
 >
 >
-> ### Question 37-8
+> ### Question 37-15
 > Use Euclid's algorithm to find $\gcd(240, 96)$. [2]
 >
 > > [!mine]- Worked answer
@@ -102,7 +154,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $48$**
 >
 >
-> ### Question 37-9
+> ### Question 37-16
 > Find the inverse of $3$ modulo $13$ (an integer from $1$ to $12$). [2]
 >
 > > [!mine]- Worked answer
@@ -111,7 +163,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $9$**
 >
 >
-> ### Question 37-10
+> ### Question 37-17
 > In how many of the four rows of its truth table is $\neg(P \vee Q)$ true? [1]
 >
 > > [!mine]- Worked answer
@@ -120,7 +172,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $1$**
 >
 >
-> ### Question 37-11
+> ### Question 37-18
 > $|A| = 73$, $|B| = 30$ and $|A \cap B| = 12$. Find $|A \setminus B|$. [1]
 >
 > > [!mine]- Worked answer
@@ -129,7 +181,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $61$**
 >
 >
-> ### Question 37-12
+> ### Question 37-19
 > How many subsets does a set with $4$ elements have? [1]
 >
 > > [!mine]- Worked answer
@@ -138,7 +190,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $16$**
 >
 >
-> ### Question 37-13
+> ### Question 37-20
 > Use Euclid's algorithm to find $\gcd(475, 570)$. [2]
 >
 > > [!mine]- Worked answer
@@ -147,7 +199,7 @@ await dv.view("_Scripts/qflip", {chapter: 37})
 > > **Answer: $95$**
 >
 >
-> ### Question 37-14
+> ### Question 37-21
 > Find the inverse of $12$ modulo $29$ (an integer from $1$ to $28$). [2]
 >
 > > [!mine]- Worked answer

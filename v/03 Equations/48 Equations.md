@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Green's theorem
+$$ \oint_C P\,dx + Q\,dy = \iint_D\left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right)dA $$
+where $C$ bounds $D$ anticlockwise.
+Use for plane line integrals and areas.
+
+### Stokes' theorem
+$$ \oint_{\partial S}\mathbf F\cdot d\mathbf r = \iint_S(\nabla\times\mathbf F)\cdot d\mathbf S $$
+where orientations agree by the right-hand rule.
+Use to swap circulation and curl flux.
+
+### Divergence theorem
+$$ \oiint_{\partial V}\mathbf F\cdot d\mathbf S = \iiint_V\nabla\cdot\mathbf F\,dV $$
+where $\partial V$ has outward normal.
+Use to compute flux through closed surfaces.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

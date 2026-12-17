@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Explain Why
 
 > [!lede]
-> Written explanations, auto-marked · 0 in the pool · Understanding
+> Written explanations, auto-marked · 126 in the pool · Understanding
 
 > [!about]- How this page works
 > Write the explanation. It is auto-marked against the model answer's key points; you can change the mark.

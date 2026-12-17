@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 7, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 7 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,45 @@ await dv.view("_Scripts/recall", {chapter: 7})
 ```
 
 ## Contents
-[[#7.1 Overview|7.1]]
+[[#7.1 Straight lines|7.1]] · [[#7.2 Circles|7.2]] · [[#7.3 Circle properties|7.3]]
 
-## 7.1 Overview
+## 7.1 Straight lines
 
 > [!sec]- Read 7.1
-> Stub.
+> The **gradient** between $(x_1, y_1)$ and $(x_2, y_2)$ is $m = \frac{y_2 - y_1}{x_2 - x_1}$. A line with gradient $m$ through $(x_1, y_1)$ is $y - y_1 = m(x - x_1)$, or $y = mx + c$, or $ax + by + c = 0$ with integers.
+>
+> Parallel lines have equal gradients. **Perpendicular** lines have $m_1m_2 = -1$: the gradient of a perpendicular is the negative reciprocal.
+>
+> The **midpoint** is $\left(\frac{x_1 + x_2}2, \frac{y_1 + y_2}2\right)$ and the distance is $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.
+
+
+## 7.2 Circles
+
+> [!sec]- Read 7.2
+> The circle with centre $(a, b)$ and radius $r$ is $(x - a)^2 + (y - b)^2 = r^2$. Given $x^2 + y^2 + 2gx + 2fy + c = 0$, **complete the square** in $x$ and in $y$ to find the centre $(-g, -f)$ and radius $\sqrt{g^2 + f^2 - c}$.
+>
+> > [!example] $x^2 + y^2 - 6x + 4y - 12 = 0$
+> > $(x - 3)^2 - 9 + (y + 2)^2 - 4 - 12 = 0$, so $(x - 3)^2 + (y + 2)^2 = 25$: centre $(3, -2)$, radius 5.
+
+
+## 7.3 Circle properties
+
+> [!sec]- Read 7.3
+> - The **tangent** at a point is perpendicular to the radius there.
+> - The **perpendicular bisector** of a chord passes through the centre.
+> - The angle in a semicircle is a right angle.
+>
+> To find the tangent at $P$: find the gradient of the radius $CP$, take the negative reciprocal, and use $y - y_1 = m(x - x_1)$.
+>
+> To find where a line meets a circle, substitute the line into the circle equation. Two roots: it cuts; one repeated root: tangent; none: misses.
 
 ## Key Terms
 
+[[07 Definitions#Gradient|gradient]], [[07 Definitions#Perpendicular|perpendicular]], [[07 Definitions#Midpoint|midpoint]], [[07 Definitions#Tangent to a circle|tangent to a circle]], [[07 Definitions#Chord|chord]], [[07 Definitions#Perpendicular bisector|perpendicular bisector]]
+
 ## Summary
 
-Straight lines and circles.
+Lines are $y - y_1 = m(x - x_1)$ with perpendicular gradients multiplying to $-1$; circles are $(x - a)^2 + (y - b)^2 = r^2$, and a tangent is perpendicular to the radius.
 
 ---
 Worked problems are in [[07 Practice Questions]] and the chapter paper is [[07 Exam Paper]].

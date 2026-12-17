@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Polynomial
+A finite sum of terms $a_kx^k$ with non-negative integer powers.
+
+### Degree
+The highest power of $x$ in a polynomial.
+
+### Quotient
+The result of dividing one polynomial by another, apart from the remainder.
+
+### Remainder theorem
+The remainder when $f(x)$ is divided by $(x - a)$ is $f(a)$.
+
+### Factor theorem
+$(x - a)$ is a factor of $f(x)$ if and only if $f(a) = 0$.
+
+### Repeated root
+A root $a$ where $(x - a)^2$ divides $f(x)$; the graph touches the axis there.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 27 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 27
+> 21 questions for chapter 27
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 27})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 27-1
+> A uniform beam $AB$ of length 6 m and weight 200 N rests on supports at $A$ and at $C$, 4 m from $A$. Find the reactions. [4]
+>
+> > [!mine]- Mark scheme
+> > - moments about $A$: $R_C\times4 = 200\times3$ ✓
+> > - $R_C = 150$ N ✓
+> > - resolve: $R_A + R_C = 200$ ✓
+> > - $R_A = 50$ N ✓
+>
+>
+> ### Question 27-2
+> Why do we take moments about a point where an unknown force acts? [2]
+>
+> > [!mine]- Model answer
+> > That force has zero moment about the point (zero distance), so it drops out of the equation, leaving fewer unknowns.
+>
+>
+> ### Question 27-3
+> Why is $\mu = \tan\alpha$ for a block about to slip? [3]
+>
+> > [!mine]- Model answer
+> > Resolving: $F = mg\sin\alpha$ and $R = mg\cos\alpha$. Limiting gives $mg\sin\alpha = \mu mg\cos\alpha$, so $\mu = \tan\alpha$.
+>
+>
+> ### Question 27-4
+> True or false? Friction always equals $\mu R$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It is at most $\mu R$; equal only when limiting or sliding.
+>
+>
+> ### Question 27-5
+> True or false? Moments can be taken about any point for a body in equilibrium. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** The total moment is zero about every point.
+>
+>
+> ### Question 27-6
+> True or false? A force through the pivot has no moment about it. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** The perpendicular distance is zero.
+>
+>
+> ### Question 27-7
+> True or false? Friction always acts down a slope. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It opposes the tendency to move, which may be up or down.
+>
+>
+> ### Question 27-8
 > A uniform beam of length $6$ m and weight $95$ N rests on supports at its ends $A$ and $B$. A load of $28$ N sits $3$ m from $A$. Find the reaction at $B$. [3]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $61.5$**
 >
 >
-> ### Question 27-2
+> ### Question 27-9
 > A $27$ kg block is pulled across rough horizontal ground ($\mu = 0.25$) by a horizontal force of $78.2$ N. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -48,7 +100,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $0.446$**
 >
 >
-> ### Question 27-3
+> ### Question 27-10
 > A particle slides down a rough slope inclined at $35°$ to the horizontal with $\mu = 0.1$. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -57,7 +109,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $4.82$**
 >
 >
-> ### Question 27-4
+> ### Question 27-11
 > A block is on the point of slipping down a rough slope inclined at $30°$. Find the coefficient of friction (3 s.f.). [2]
 >
 > > [!mine]- Worked answer
@@ -66,7 +118,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $0.577$**
 >
 >
-> ### Question 27-5
+> ### Question 27-12
 > Find the centre of mass of: 6 kg at $x = 8$, 8 kg at $x = 8$, 8 kg at $x = 7$. [2]
 >
 > > [!mine]- Worked answer
@@ -75,7 +127,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $\frac{84}{11}$**
 >
 >
-> ### Question 27-6
+> ### Question 27-13
 > A uniform beam of length $10$ m and weight $65$ N rests on supports at its ends $A$ and $B$. A load of $10$ N sits $9$ m from $A$. Find the reaction at $B$. [3]
 >
 > > [!mine]- Worked answer
@@ -84,7 +136,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $41.5$**
 >
 >
-> ### Question 27-7
+> ### Question 27-14
 > A $16$ kg block is pulled across rough horizontal ground ($\mu = 0.3$) by a horizontal force of $63.0$ N. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -93,7 +145,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $0.998$**
 >
 >
-> ### Question 27-8
+> ### Question 27-15
 > A particle slides down a rough slope inclined at $15°$ to the horizontal with $\mu = 0.1$. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -102,7 +154,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $1.59$**
 >
 >
-> ### Question 27-9
+> ### Question 27-16
 > A block is on the point of slipping down a rough slope inclined at $35°$. Find the coefficient of friction (3 s.f.). [2]
 >
 > > [!mine]- Worked answer
@@ -111,7 +163,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $0.700$**
 >
 >
-> ### Question 27-10
+> ### Question 27-17
 > Find the centre of mass of: 1 kg at $x = 2$, 4 kg at $x = -5$, 8 kg at $x = -5$. [2]
 >
 > > [!mine]- Worked answer
@@ -120,7 +172,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $- \frac{58}{13}$**
 >
 >
-> ### Question 27-11
+> ### Question 27-18
 > A uniform beam of length $10$ m and weight $133$ N rests on supports at its ends $A$ and $B$. A load of $75$ N sits $3$ m from $A$. Find the reaction at $B$. [3]
 >
 > > [!mine]- Worked answer
@@ -129,7 +181,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $89$**
 >
 >
-> ### Question 27-12
+> ### Question 27-19
 > A $28$ kg block is pulled across rough horizontal ground ($\mu = 0.4$) by a horizontal force of $113.8$ N. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -138,7 +190,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $0.144$**
 >
 >
-> ### Question 27-13
+> ### Question 27-20
 > A particle slides down a rough slope inclined at $35°$ to the horizontal with $\mu = 0.3$. Find its acceleration ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -147,7 +199,7 @@ await dv.view("_Scripts/qflip", {chapter: 27})
 > > **Answer: $3.21$**
 >
 >
-> ### Question 27-14
+> ### Question 27-21
 > A block is on the point of slipping down a rough slope inclined at $15°$. Find the coefficient of friction (3 s.f.). [2]
 >
 > > [!mine]- Worked answer

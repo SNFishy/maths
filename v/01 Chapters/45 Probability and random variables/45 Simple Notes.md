@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 45})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Random variables are functions with distributions; compute $E$ and Var by sums or integrals, know the standard families, and use MGFs for sums.
+
+## Foundations (45.1–45.2)
+- Three axioms; [[45 Definitions#Cumulative distribution function|CDF]], pmf, [[45 Definitions#Probability density function|pdf]].
+
+## Moments (45.3, 45.5)
+- $\mathrm{Var} = E[X^2] - E[X]^2$; [[45 Definitions#Moment generating function|MGF]] derivatives give moments.
+
+## Families (45.4, 45.6)
+- [[45 Definitions#Poisson distribution|Poisson]] mean = variance; exponential is memoryless.
+- Markov and Chebyshev bounds.
+
+## Common mistakes
+- Treating $f(x)$ as a probability (it can exceed 1).
+- $\mathrm{Var}(aX) = a\mathrm{Var}(X)$.
+
+## Links to related chapters
+- [[52 Simple Notes|52 · Joint distributions and limit theorems]]: several variables.
+- [[22 Simple Notes|22 · The binomial distribution and hypothesis testing]]: A-level discrete models.
 
 ## Teach it back
 ```dataviewjs

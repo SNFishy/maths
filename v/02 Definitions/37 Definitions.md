@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Proposition
+A statement that is either true or false.
+
+### Contrapositive
+The statement $\neg Q \Rightarrow \neg P$, logically equivalent to $P \Rightarrow Q$.
+
+### Converse
+The statement $Q \Rightarrow P$, not equivalent to $P \Rightarrow Q$.
+
+### Injective
+A function with $f(a) = f(a') \Rightarrow a = a'$.
+
+### Surjective
+A function $f: A \to B$ whose image is all of $B$.
+
+### Bijective
+Both injective and surjective.
+
+### Countable
+A set that is finite or in bijection with $\mathbb N$.
+
+### Equivalence relation
+A relation that is reflexive, symmetric and transitive.
+
+### Power set
+The set of all subsets of a set.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

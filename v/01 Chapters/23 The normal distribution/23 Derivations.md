@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 23, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[23 Equations|Equations]] tab.
+## Variance of a sample mean
+
+> [!given] Start
+> $\bar X = \frac1n(X_1 + \cdots + X_n)$ with independent $X_i$ of variance $\sigma^2$.
+
+1. $\mathrm{Var}(aY) = a^2\mathrm{Var}(Y)$.
+2. Variances of independent variables add: $\mathrm{Var}(\sum X_i) = n\sigma^2$.
+3. $\mathrm{Var}(\bar X) = \frac{1}{n^2}\cdot n\sigma^2$.
+
+> [!result] Result
+> $\mathrm{Var}(\bar X) = \frac{\sigma^2}{n}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

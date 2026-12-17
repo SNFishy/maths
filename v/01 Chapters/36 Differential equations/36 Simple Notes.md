@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 36})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> First-order linear: integrating factor; second-order constant coefficients: auxiliary equation for the CF, then guess a PI of the same form.
+
+## First order (36.1)
+- [[36 Definitions#Integrating factor|IF]] $e^{\int P}$; left side is a product derivative.
+
+## Second order (36.2–36.3)
+- Three cases of the [[36 Definitions#Auxiliary equation|auxiliary equation]].
+- GS = [[36 Definitions#Complementary function|CF]] + [[36 Definitions#Particular integral|PI]]; multiply by $t$ on overlap.
+
+## Models (36.4–36.5)
+- SHM, damping types, coupled systems by elimination.
+
+## Common mistakes
+- Using initial conditions on the CF before adding the PI.
+- Forgetting to multiply by $t$ when the PI overlaps.
+
+## Links to related chapters
+- [[18 Simple Notes|18 · Further integration]]: separable equations.
+- [[44 Simple Notes|44 · Ordinary differential equations]]: theory and systems at university.
 
 ## Teach it back
 ```dataviewjs

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 45, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[45 Equations|Equations]] tab.
+## Mean of the Poisson distribution
+
+> [!given] Start
+> $E[X] = \sum_{k=0}^\infty k\frac{e^{-\lambda}\lambda^k}{k!}$.
+
+1. The $k = 0$ term is 0; cancel $k$: $\sum_{k=1}^\infty\frac{e^{-\lambda}\lambda^k}{(k - 1)!}$.
+2. Factor out $\lambda$: $\lambda e^{-\lambda}\sum_{j=0}^\infty\frac{\lambda^j}{j!}$.
+3. The sum is $e^\lambda$.
+
+> [!result] Result
+> $E[X] = \lambda$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

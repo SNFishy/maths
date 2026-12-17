@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 53, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[53 Equations|Equations]] tab.
+## MSE = variance + bias²
+
+> [!given] Start
+> $\mathrm{MSE} = E[(\hat\theta - \theta)^2]$; let $m = E[\hat\theta]$.
+
+1. Write $\hat\theta - \theta = (\hat\theta - m) + (m - \theta)$.
+2. Square and take expectations; the cross term is $2(m - \theta)E[\hat\theta - m] = 0$.
+3. What remains is $E[(\hat\theta - m)^2] + (m - \theta)^2$.
+
+> [!result] Result
+> $\mathrm{MSE} = \mathrm{Var}(\hat\theta) + \mathrm{bias}^2$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

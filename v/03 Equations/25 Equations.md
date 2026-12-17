@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Newton's second law
+$$ \mathbf F = m\mathbf a $$
+where $\mathbf F$ is the resultant force.
+Use for any particle.
+
+### Weight
+$$ W = mg $$
+where $g = 9.8$ m s$^{-2}$.
+Use for gravitational force.
+
+### Resolving on a slope
+$$ \text{along: } mg\sin\alpha, \qquad \text{perpendicular: } mg\cos\alpha $$
+where $\alpha$ is the angle of the slope.
+Use on inclined planes.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

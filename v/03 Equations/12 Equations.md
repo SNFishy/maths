@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Integral of a power
+$$ \int x^n\,dx = \frac{x^{n+1}}{n+1} + c $$
+where $n \ne -1$.
+Use it on every power term.
+
+### Definite integral
+$$ \int_a^b f(x)\,dx = F(b) - F(a) $$
+where $F' = f$.
+Use it to evaluate integrals with limits.
+
+### Area between curves
+$$ A = \int_a^b \big(g(x) - f(x)\big)\,dx $$
+where $g \ge f$ on $[a, b]$.
+Use it for the region between two curves.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 6})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Outside the function acts on $y$ as you'd expect; inside the bracket acts on $x$ the opposite way.
+
+## Transformations (6.2–6.3)
+- $f(x) + a$ up; $f(x + a)$ left ([[06 Definitions#Translation|translation]]).
+- $af(x)$ stretch $\times a$ vertically; $f(ax)$ stretch $\times\frac1a$ horizontally ([[06 Definitions#Stretch|stretch]]).
+- $-f(x)$ reflect in $x$-axis; $f(-x)$ reflect in $y$-axis.
+
+## Standard graphs (6.1)
+- Reciprocal graphs have [[06 Definitions#Asymptote|asymptotes]].
+
+## Common mistakes
+- $f(x + 2)$ moves right (it moves left).
+- $f(2x)$ stretches by 2 (it's by $\frac12$).
+
+## Links to related chapters
+- [[14 Simple Notes|14 · Functions and modulus]]: composite and inverse functions, modulus graphs.
 
 ## Teach it back
 ```dataviewjs

@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 14})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> $fg$ means do $g$ first; invert by swapping $x$ and $y$; modulus equations split into two cases that must be checked.
+
+## Basics (14.1)
+- [[14 Definitions#Domain|Domain]] = allowed inputs; [[14 Definitions#Range|range]] = outputs.
+
+## Composite and inverse (14.2–14.3)
+- $fg(x) = f(g(x))$.
+- [[14 Definitions#Inverse function|Inverse]] exists only if one-to-one; reflect in $y = x$; domain and range swap.
+
+## Modulus (14.4)
+- $|f(x)|$: flip negative parts up. $f(|x|)$: mirror the right half.
+- Two cases, then check.
+
+## Common mistakes
+- Doing $fg$ in the wrong order.
+- Not checking modulus solutions.
+
+## Links to related chapters
+- [[06 Simple Notes|06 · Graphs and transformations]]: transforming graphs.
+- [[16 Simple Notes|16 · Radians and trigonometric identities]]: inverse trig functions.
 
 ## Teach it back
 ```dataviewjs

@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 56 · Practice Questions
 
 > [!lede]
-> 11 questions for chapter 56
+> 18 questions for chapter 56
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 11 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 11 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 56})
 ```
 
-> [!list]- Show all 11 questions as one long list (for searching or printing)
+> [!list]- Show all 18 questions as one long list (for searching or printing)
 > ### Question 56-1
+> Show that $T(x) = \frac{x}{2} + 1$ is a contraction on $\mathbb R$ and find its fixed point. [3]
+>
+> > [!mine]- Mark scheme
+> > - $|T(x) - T(y)| = \frac12|x - y|$ ✓
+> > - $k = \frac12 < 1$ and $\mathbb R$ complete ✓
+> > - fixed point $x = \frac x2 + 1 \Rightarrow x = 2$ ✓
+>
+>
+> ### Question 56-2
+> Why is the limit of a uniformly convergent sequence of continuous functions continuous? [2]
+>
+> > [!mine]- Model answer
+> > Choose $n$ with $\|f_n - f\|_\infty < \frac\varepsilon3$; then $|f(x) - f(y)| \le \frac\varepsilon3 + |f_n(x) - f_n(y)| + \frac\varepsilon3$, and continuity of $f_n$ handles the middle term.
+>
+>
+> ### Question 56-3
+> Why does a contraction on a complete space have a fixed point? [3]
+>
+> > [!mine]- Model answer
+> > The iterates form a Cauchy sequence because distances shrink geometrically; completeness gives a limit, and continuity of $T$ makes it fixed.
+>
+>
+> ### Question 56-4
+> True or false? A set can be both open and closed. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $\emptyset$ and $X$ always are.
+>
+>
+> ### Question 56-5
+> True or false? Every closed and bounded set in any metric space is compact. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** True in $\mathbb R^n$ but not, e.g., in an infinite discrete space.
+>
+>
+> ### Question 56-6
+> True or false? Continuous images of connected sets are connected. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** This generalises the IVT.
+>
+>
+> ### Question 56-7
+> True or false? Pointwise limits of continuous functions are continuous. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $x^n$ on $[0, 1]$.
+>
+>
+> ### Question 56-8
 > Find $d_1(\mathbf p, \mathbf q)$ (the taxicab metric) for $\mathbf p = (1, -1)$ and $\mathbf q = (-1, 1)$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $4$**
 >
 >
-> ### Question 56-2
+> ### Question 56-9
 > Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x$ and $g(x) = x^{2}$. [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +100,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $\frac{1}{4}$**
 >
 >
-> ### Question 56-3
+> ### Question 56-10
 > $T(x) = \frac{x}{2} - 2$ is a contraction on $\mathbb R$. Find its unique fixed point. [2]
 >
 > > [!mine]- Worked answer
@@ -59,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $-4$**
 >
 >
-> ### Question 56-4
+> ### Question 56-11
 > The interior of $S = (1, 3) \cup \{5\}$ is an open interval $(p, q)$. Find $p + q$. [2]
 >
 > > [!mine]- Worked answer
@@ -68,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $4$**
 >
 >
-> ### Question 56-5
+> ### Question 56-12
 > Find $d_1(\mathbf p, \mathbf q)$ (the taxicab metric) for $\mathbf p = (4, -1, 5)$ and $\mathbf q = (-5, 0, -2)$. [2]
 >
 > > [!mine]- Worked answer
@@ -77,7 +128,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $17$**
 >
 >
-> ### Question 56-6
+> ### Question 56-13
 > Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x^{2}$ and $g(x) = 2 x^{3}$. [3]
 >
 > > [!mine]- Worked answer
@@ -87,7 +138,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $1$**
 >
 >
-> ### Question 56-7
+> ### Question 56-14
 > $T(x) = \frac{x}{3} + 5$ is a contraction on $\mathbb R$. Find its unique fixed point. [2]
 >
 > > [!mine]- Worked answer
@@ -97,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $\frac{15}{2}$**
 >
 >
-> ### Question 56-8
+> ### Question 56-15
 > The interior of $S = (-2, -1]$ is an open interval $(p, q)$. Find $p + q$. [2]
 >
 > > [!mine]- Worked answer
@@ -106,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $-3$**
 >
 >
-> ### Question 56-9
+> ### Question 56-16
 > Find $d_2(\mathbf p, \mathbf q)$ (the Euclidean metric) for $\mathbf p = (1, -4, 3)$ and $\mathbf q = (1, -3, 5)$. [2]
 >
 > > [!mine]- Worked answer
@@ -115,7 +166,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $\sqrt{5}$**
 >
 >
-> ### Question 56-10
+> ### Question 56-17
 > Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x^{2}$ and $g(x) = x^{3}$. [3]
 >
 > > [!mine]- Worked answer
@@ -125,7 +176,7 @@ await dv.view("_Scripts/qflip", {chapter: 56})
 > > **Answer: $\frac{4}{27}$**
 >
 >
-> ### Question 56-11
+> ### Question 56-18
 > $T(x) = \frac{2 x}{3} + 5$ is a contraction on $\mathbb R$. Find its unique fixed point. [2]
 >
 > > [!mine]- Worked answer

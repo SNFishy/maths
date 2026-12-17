@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Antiderivative
+A function $F$ with $F'(x) = f(x)$.
+
+### Indefinite integral
+$\int f(x)\,dx = F(x) + c$, the family of all antiderivatives.
+
+### Constant of integration
+The arbitrary constant $c$ in an indefinite integral.
+
+### Definite integral
+$\int_a^b f(x)\,dx = F(b) - F(a)$.
+
+### Fundamental theorem of calculus
+Integration and differentiation are inverse processes; the definite integral of $f$ is the change in its antiderivative.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

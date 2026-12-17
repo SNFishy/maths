@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 30, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[30 Equations|Equations]] tab.
+## $\sum_{r=1}^n \frac{1}{r(r + 1)}$
+
+> [!given] Start
+> $\frac{1}{r(r + 1)} = \frac1r - \frac{1}{r + 1}$.
+
+1. Write out: $(1 - \frac12) + (\frac12 - \frac13) + \cdots + (\frac1n - \frac1{n + 1})$.
+2. All inner terms cancel.
+3. Only the first and last terms remain.
+
+> [!result] Result
+> $\sum_{r=1}^n\frac{1}{r(r + 1)} = \frac{n}{n + 1}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

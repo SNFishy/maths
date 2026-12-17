@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Binomial coefficient
+$$ \binom nr = \frac{n!}{r!\,(n - r)!} $$
+where $0 \le r \le n$.
+Use it for coefficients and for counting choices.
+
+### Binomial theorem
+$$ (a + b)^n = \sum_{r=0}^{n}\binom nr a^{n-r}b^r $$
+where $n$ is a positive integer.
+Use it to expand brackets or find a single coefficient.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

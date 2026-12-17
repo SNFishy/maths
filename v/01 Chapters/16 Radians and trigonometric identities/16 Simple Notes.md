@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 16})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Work in radians, swap between equivalent forms using the identities, and combine $a\sin x + b\cos x$ into $R\sin(x + \alpha)$.
+
+## Radians (16.1)
+- $s = r\theta$, $A = \frac12r^2\theta$; [[16 Definitions#Small angle approximation|small angles]].
+
+## Identities (16.2–16.4)
+- $1 + \tan^2 = \sec^2$; compound and [[16 Definitions#Double angle formula|double angle]] formulae.
+- Pick the $\cos2A$ form that gives a single trig function.
+
+## Harmonic form (16.5)
+- $R = \sqrt{a^2 + b^2}$; max $R$, min $-R$.
+
+## Common mistakes
+- Using degrees in $s = r\theta$.
+- $\sin(A + B) = \sin A + \sin B$.
+
+## Links to related chapters
+- [[09 Simple Notes|09 · Trigonometry]]: the basics.
+- [[17 Simple Notes|17 · Further differentiation]]: derivatives of trig functions need radians.
 
 ## Teach it back
 ```dataviewjs

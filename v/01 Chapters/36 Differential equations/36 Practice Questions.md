@@ -19,18 +19,71 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 36 · Practice Questions
 
 > [!lede]
-> 12 questions for chapter 36
+> 19 questions for chapter 36
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 12 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 12 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 36})
 ```
 
-> [!list]- Show all 12 questions as one long list (for searching or printing)
+> [!list]- Show all 19 questions as one long list (for searching or printing)
 > ### Question 36-1
+> Solve $y'' - 3y' + 2y = 4$ with $y(0) = 0$, $y'(0) = 1$. [5]
+>
+> > [!mine]- Mark scheme
+> > - $m^2 - 3m + 2 = 0$, $m = 1, 2$ ✓
+> > - CF $Ae^x + Be^{2x}$ ✓
+> > - PI $y = 2$ ✓
+> > - $A + B = -2$, $A + 2B = 1$ ✓
+> > - $y = -5e^x + 3e^{2x} + 2$ ✓
+>
+>
+> ### Question 36-2
+> Why does the integrating factor work? [2]
+>
+> > [!mine]- Model answer
+> > Multiplying by $I = e^{\int P}$ gives $Iy' + IPy$, and since $I' = PI$ this is exactly $(Iy)'$ by the product rule.
+>
+>
+> ### Question 36-3
+> Why multiply the trial PI by $t$ when it appears in the CF? [2]
+>
+> > [!mine]- Model answer
+> > The trial would make the left side zero, so it cannot equal the non-zero right side; multiplying by $t$ gives a new independent function.
+>
+>
+> ### Question 36-4
+> True or false? The general solution of a second-order ODE has two arbitrary constants. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** One per order.
+>
+>
+> ### Question 36-5
+> True or false? Light damping gives oscillations that decay. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Complex roots with negative real part.
+>
+>
+> ### Question 36-6
+> True or false? The integrating factor for $y' - 2y = 0$ is $e^{2x}$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It is $e^{-2x}$.
+>
+>
+> ### Question 36-7
+> True or false? The PI contains arbitrary constants. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** All constants are in the CF.
+>
+>
+> ### Question 36-8
 > Solve $\dfrac{dy}{dx} + 3 y = 2$ with $y = 0$ when $x = 0$. [5]
 >
 > > [!mine]- Worked answer
@@ -40,7 +93,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \frac{2}{3} - \frac{2 e^{- 3 x}}{3}$**
 >
 >
-> ### Question 36-2
+> ### Question 36-9
 > Solve $\dfrac{d^2y}{dx^2}  + 4\dfrac{dy}{dx}  + 4y = 0$ given $y(0) = 1$ and $y'(0) = 2$. [6]
 >
 > > [!mine]- Worked answer
@@ -50,7 +103,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \left(4 x + 1\right) e^{- 2 x}$**
 >
 >
-> ### Question 36-3
+> ### Question 36-10
 > A particle moves with $\ddot x = -0.25x$ and amplitude $5$ m. Find its period (3 s.f.). [2]
 >
 > > [!mine]- Worked answer
@@ -60,7 +113,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $12.6$**
 >
 >
-> ### Question 36-4
+> ### Question 36-11
 > Find a particular integral of $y'' + y' + y = e^{2 x}$. [4]
 >
 > > [!mine]- Worked answer
@@ -70,7 +123,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \frac{e^{2 x}}{7}$**
 >
 >
-> ### Question 36-5
+> ### Question 36-12
 > Solve $\dfrac{dy}{dx} + y = 2$ with $y = 1$ when $x = 0$. [5]
 >
 > > [!mine]- Worked answer
@@ -80,7 +133,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = 2 - e^{- x}$**
 >
 >
-> ### Question 36-6
+> ### Question 36-13
 > Solve $\dfrac{d^2y}{dx^2}  - 2\dfrac{dy}{dx}  + 1y = 0$ given $y(0) = -2$ and $y'(0) = 0$. [6]
 >
 > > [!mine]- Worked answer
@@ -90,7 +143,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \left(2 x - 2\right) e^{x}$**
 >
 >
-> ### Question 36-7
+> ### Question 36-14
 > A particle moves with $\ddot x = -16x$ and amplitude $8$ m. Find its period (3 s.f.). [2]
 >
 > > [!mine]- Worked answer
@@ -100,7 +153,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $1.57$**
 >
 >
-> ### Question 36-8
+> ### Question 36-15
 > Find a particular integral of $y'' + y' + 5 y = x + 2$. [4]
 >
 > > [!mine]- Worked answer
@@ -110,7 +163,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \frac{x}{5} + \frac{9}{25}$**
 >
 >
-> ### Question 36-9
+> ### Question 36-16
 > Solve $\dfrac{dy}{dx} + 4 y = 5$ with $y = 2$ when $x = 0$. [5]
 >
 > > [!mine]- Worked answer
@@ -120,7 +173,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = \frac{5}{4} + \frac{3 e^{- 4 x}}{4}$**
 >
 >
-> ### Question 36-10
+> ### Question 36-17
 > Solve $\dfrac{d^2y}{dx^2}  - 2\dfrac{dy}{dx}  + 1y = 0$ given $y(0) = 1$ and $y'(0) = 1$. [6]
 >
 > > [!mine]- Worked answer
@@ -130,7 +183,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $y = e^{x}$**
 >
 >
-> ### Question 36-11
+> ### Question 36-18
 > A particle moves with $\ddot x = -x$ and amplitude $1$ m. Find its period (3 s.f.). [2]
 >
 > > [!mine]- Worked answer
@@ -140,7 +193,7 @@ await dv.view("_Scripts/qflip", {chapter: 36})
 > > **Answer: $6.28$**
 >
 >
-> ### Question 36-12
+> ### Question 36-19
 > Find a particular integral of $y'' + y' + y = 3$. [4]
 >
 > > [!mine]- Worked answer

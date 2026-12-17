@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 51})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Rings add and multiply; fields also divide; quotient by a maximal ideal to build a field, like $\mathbb R[x]/(x^2 + 1) = \mathbb C$.
+
+## Types of ring (51.1–51.2)
+- [[51 Definitions#Integral domain|Integral domain]]: no zero divisors. [[51 Definitions#Field|Field]]: everything non-zero invertible.
+- $\mathbb Z_n$ field iff $n$ prime.
+
+## Ideals (51.3)
+- [[51 Definitions#Ideal|Ideal]] absorbs multiplication; maximal ⇔ quotient is a field.
+
+## Factorisation (51.4–51.5)
+- Euclidean ⇒ PID ⇒ UFD; Bézout.
+- Irreducible $p$ ⇒ $F[x]/(p)$ is a field.
+
+## Common mistakes
+- Thinking every subring is an ideal.
+- Testing irreducibility of quartics by roots alone.
+
+## Links to related chapters
+- [[46 Simple Notes|46 · Groups]]: the additive structure.
+- [[58 Simple Notes|58 · Galois theory]]: field extensions.
 
 ## Teach it back
 ```dataviewjs

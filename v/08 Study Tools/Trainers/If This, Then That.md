@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # If This, Then That
 
 > [!lede]
-> What follows from this? · 0 in the pool · Understanding
+> What follows from this? · 247 in the pool · Understanding
 
 > [!about]- How this page works
 > Match each condition to what follows from it. The wrong options are real consequences from the same chapter.

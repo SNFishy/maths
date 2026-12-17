@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 35, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 35 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,47 @@ await dv.view("_Scripts/recall", {chapter: 35})
 ```
 
 ## Contents
-[[#35.1 Overview|35.1]]
+[[#35.1 Inverse trig integrals|35.1]] · [[#35.2 Partial fractions with quadratic factors|35.2]] · [[#35.3 Volumes and mean value|35.3]] · [[#35.4 Arc length and surface area|35.4]] · [[#35.5 Reduction formulae|35.5]]
 
-## 35.1 Overview
+## 35.1 Inverse trig integrals
 
 > [!sec]- Read 35.1
-> Stub.
+> $\frac{d}{dx}\arcsin x = \frac{1}{\sqrt{1 - x^2}}$, $\frac{d}{dx}\arctan x = \frac{1}{1 + x^2}$. So $\int\frac{dx}{\sqrt{a^2 - x^2}} = \arcsin\frac xa + c$ and $\int\frac{dx}{a^2 + x^2} = \frac1a\arctan\frac xa + c$. Complete the square first for quadratics like $x^2 + 4x + 13 = (x + 2)^2 + 9$.
+
+
+## 35.2 Partial fractions with quadratic factors
+
+> [!sec]- Read 35.2
+> $\frac{px^2 + qx + r}{(x - a)(x^2 + b^2)} = \frac{A}{x - a} + \frac{Bx + C}{x^2 + b^2}$. The quadratic part integrates to a log plus an arctan.
+
+
+## 35.3 Volumes and mean value
+
+> [!sec]- Read 35.3
+> About the $x$-axis $V = \pi\int y^2dx$; about the $y$-axis $V = \pi\int x^2dy$; for parametric curves $V = \pi\int y^2\frac{dx}{dt}dt$. The **mean value** of $f$ on $[a, b]$ is $\frac{1}{b - a}\int_a^bf(x)\,dx$.
+>
+> > [!example] Mean of $\sin x$ on $[0, \pi]$
+> > $\frac1\pi\int_0^\pi\sin x\,dx = \frac2\pi$.
+
+
+## 35.4 Arc length and surface area
+
+> [!sec]- Read 35.4
+> Arc length $s = \int_a^b\sqrt{1 + \left(\frac{dy}{dx}\right)^2}dx$, or $\int\sqrt{\dot x^2 + \dot y^2}\,dt$ parametrically. Surface area of revolution about the $x$-axis: $S = 2\pi\int y\,ds$.
+
+
+## 35.5 Reduction formulae
+
+> [!sec]- Read 35.5
+> For integrals like $I_n = \int_0^{\pi/2}\sin^nx\,dx$, integration by parts gives $I_n = \frac{n - 1}{n}I_{n-2}$, letting you compute $I_n$ from $I_0$ or $I_1$.
 
 ## Key Terms
 
+[[35 Definitions#Mean value of a function|mean value of a function]], [[35 Definitions#Arc length|arc length]], [[35 Definitions#Surface of revolution|surface of revolution]], [[35 Definitions#Reduction formula|reduction formula]], [[35 Definitions#Completing the square|completing the square]]
+
 ## Summary
 
-Further calculus.
+Integrate with inverse trig and hyperbolic results, find volumes about either axis, mean values, arc lengths and surface areas.
 
 ---
 Worked problems are in [[35 Practice Questions]] and the chapter paper is [[35 Exam Paper]].

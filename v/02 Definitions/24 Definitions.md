@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Displacement
+Position relative to a fixed origin, a vector.
+
+### Velocity
+Rate of change of displacement, $v = \frac{ds}{dt}$.
+
+### Acceleration
+Rate of change of velocity, $a = \frac{dv}{dt}$.
+
+### Speed
+The magnitude of velocity.
+
+### suvat equations
+The five equations of motion with constant acceleration.
+
+### Particle
+A model of an object as a point mass with no size.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

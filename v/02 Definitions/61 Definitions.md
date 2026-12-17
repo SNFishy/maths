@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Design matrix
+The $n\times p$ matrix $X$ of predictor values, with a column of 1s for the intercept.
+
+### Normal equations
+$X^TX\hat{\boldsymbol\beta} = X^T\mathbf y$.
+
+### Hat matrix
+$H = X(X^TX)^{-1}X^T$, mapping $\mathbf y$ to fitted values.
+
+### Residual
+The difference $y_i - \hat y_i$.
+
+### Residual sum of squares
+$\text{RSS} = \sum(y_i - \hat y_i)^2$.
+
+### Coefficient of determination
+$R^2 = 1 - \frac{\text{RSS}}{\text{TSS}}$, the proportion of variation explained.
+
+### Leverage
+The diagonal entry $h_{ii}$ of the hat matrix, measuring how unusual $x_i$ is.
+
+### Gauss–Markov theorem
+OLS gives the minimum-variance linear unbiased estimator.
+
+### Generalised linear model
+A model $g(E[Y]) = X\boldsymbol\beta$ with a link function and an exponential-family response.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

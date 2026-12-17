@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Sample space
+The set of all possible outcomes of an experiment.
+
+### Event
+A set of outcomes.
+
+### Mutually exclusive
+Events that cannot occur together, $P(A\cap B) = 0$.
+
+### Independent events
+Events with $P(A\cap B) = P(A)P(B)$.
+
+### Conditional probability
+$P(A\mid B) = \frac{P(A\cap B)}{P(B)}$, the probability of $A$ given $B$.
+
+### Bayes' theorem
+$P(A\mid B) = \frac{P(B\mid A)P(A)}{P(B)}$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

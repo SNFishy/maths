@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Translations
+$$ y = f(x - a) + b $$
+where the graph of $y = f(x)$ moves by $\begin{pmatrix}a\\b\end{pmatrix}$.
+Use it to place a known graph, e.g. $(x - 2)^2 + 1$ is $x^2$ moved right 2, up 1.
+
+### Stretches
+$$ y = a f(x), \qquad y = f(bx) $$
+where $a$ stretches parallel to the $y$-axis and $\frac1b$ parallel to the $x$-axis.
+Use it to describe and sketch scaled graphs.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

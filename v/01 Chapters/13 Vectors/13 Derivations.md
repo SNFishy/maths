@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 13, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[13 Equations|Equations]] tab.
+## Diagonals of a parallelogram bisect each other
+
+> [!given] Start
+> Let $OABC$ be a parallelogram with $\overrightarrow{OA} = \mathbf a$, $\overrightarrow{OC} = \mathbf c$, so $\overrightarrow{OB} = \mathbf a + \mathbf c$.
+
+1. The midpoint of $OB$ is $\frac12(\mathbf a + \mathbf c)$.
+2. The midpoint of $AC$ is $\frac12(\mathbf a + \mathbf c)$.
+3. These are the same point.
+
+> [!result] Result
+> The diagonals bisect each other.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

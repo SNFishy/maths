@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Glossary Quiz
 
 > [!lede]
-> 0 definitions from all 62 chapters · read the definition, type the term
+> 460 definitions from all 62 chapters · read the definition, type the term
 
 > [!about]- How this page works
 > Spelling slips and British/US spellings still count. Close answers get half credit. Switch to *multiple choice* for a quicker round. Terms you miss come back more often.

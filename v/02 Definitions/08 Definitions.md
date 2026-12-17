@@ -33,5 +33,17 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Factorial
+$n! = n \times (n-1) \times \cdots \times 1$, with $0! = 1$.
+
+### Binomial coefficient
+$\binom nr = \frac{n!}{r!(n-r)!}$, the number of ways to choose $r$ from $n$ and the coefficient in $(a+b)^n$.
+
+### Pascal's triangle
+A triangle of numbers where each entry is the sum of the two above; row $n$ gives the coefficients of $(a + b)^n$.
+
+### General term
+The term $\binom nr a^{n-r}b^r$ of the expansion of $(a + b)^n$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

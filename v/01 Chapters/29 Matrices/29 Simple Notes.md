@@ -31,9 +31,28 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 29})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Multiply rows into columns, the determinant tells you the area scale and whether an inverse exists, and $A^{-1}\mathbf b$ solves linear systems.
+
+## Arithmetic (29.1)
+- Row × column; $AB \ne BA$ in general.
+
+## Inverses (29.2)
+- [[29 Definitions#Determinant|$\det$]] $= ad - bc$; [[29 Definitions#Singular matrix|singular]] if zero.
+- $(AB)^{-1} = B^{-1}A^{-1}$.
+
+## Transformations and systems (29.3–29.4)
+- Columns are images of $\mathbf i$, $\mathbf j$; $|\det|$ = area factor.
+- $BA$: $A$ first.
+- $\det = 0$ ⇒ no unique solution.
+
+## Common mistakes
+- $(AB)^{-1} = A^{-1}B^{-1}$.
+- Applying $AB$ as "$A$ then $B$".
+
+## Links to related chapters
+- [[42 Simple Notes|42 · Linear systems and vector spaces]]: the general theory.
+- [[43 Simple Notes|43 · Eigenvalues and diagonalisation]]: invariant directions.
 
 ## Teach it back
 ```dataviewjs

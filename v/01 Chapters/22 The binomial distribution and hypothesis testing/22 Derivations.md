@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 22, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[22 Equations|Equations]] tab.
+## Mean of $B(n, p)$
+
+> [!given] Start
+> Write $X = Y_1 + \cdots + Y_n$ where $Y_i = 1$ if trial $i$ succeeds, else 0.
+
+1. $E(Y_i) = 1\cdot p + 0\cdot(1 - p) = p$.
+2. Expectation is linear: $E(X) = \sum E(Y_i)$.
+3. There are $n$ terms each equal to $p$.
+
+> [!result] Result
+> $E(X) = np$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

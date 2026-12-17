@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 62, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 62 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from standard third-year probability courses and Wasserman's All of Statistics, with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,47 @@ await dv.view("_Scripts/recall", {chapter: 62})
 ```
 
 ## Contents
-[[#62.1 Overview|62.1]]
+[[#62.1 Markov chains|62.1]] · [[#62.2 Classification|62.2]] · [[#62.3 Hitting probabilities and times|62.3]] · [[#62.4 Stationary distributions and limits|62.4]] · [[#62.5 Continuous time|62.5]]
 
-## 62.1 Overview
+## 62.1 Markov chains
 
 > [!sec]- Read 62.1
-> Stub.
+> A **Markov chain** $(X_n)$ on states $S$ has $P(X_{n+1} = j \mid X_n = i, \text{past}) = p_{ij}$: the future depends only on the present. The **transition matrix** $P$ has rows summing to 1. $n$-step probabilities are $P^n$ (**Chapman–Kolmogorov**), and a distribution row vector evolves as $\boldsymbol\mu_{n+1} = \boldsymbol\mu_nP$.
+
+
+## 62.2 Classification
+
+> [!sec]- Read 62.2
+> $j$ is **accessible** from $i$ if $p_{ij}^{(n)} > 0$ for some $n$; states **communicate** if each is accessible from the other. Communicating classes partition $S$; the chain is **irreducible** if there is one class. State $i$ is **recurrent** if the chain returns with probability 1, **transient** otherwise; recurrent states are **positive** recurrent if the mean return time is finite. The **period** is $\gcd\{n : p_{ii}^{(n)} > 0\}$; **aperiodic** if 1.
+
+
+## 62.3 Hitting probabilities and times
+
+> [!sec]- Read 62.3
+> Let $h_i$ be the probability of ever hitting a set $A$ from $i$: $h_i = 1$ for $i \in A$, $h_i = \sum_jp_{ij}h_j$ otherwise (minimal non-negative solution). Mean hitting times: $k_i = 1 + \sum_jp_{ij}k_j$. **Gambler's ruin** with $p \ne q$: $P(\text{reach }N\text{ from }i) = \frac{1 - (q/p)^i}{1 - (q/p)^N}$; with $p = q$ it is $\frac iN$.
+
+
+## 62.4 Stationary distributions and limits
+
+> [!sec]- Read 62.4
+> $\boldsymbol\pi$ is **stationary** if $\boldsymbol\pi P = \boldsymbol\pi$, $\sum\pi_i = 1$. An irreducible chain has a unique stationary distribution iff positive recurrent, and then $\pi_i = \frac{1}{m_i}$ (mean return time). If also aperiodic, $p_{ij}^{(n)} \to \pi_j$ (**convergence theorem**), and the **ergodic theorem** says long-run time fractions equal $\pi$. **Detailed balance** $\pi_ip_{ij} = \pi_jp_{ji}$ implies stationarity (reversible chains; the basis of MCMC).
+>
+> > [!example] Two-state chain
+> > $P = \begin{pmatrix}1 - a & a\\b & 1 - b\end{pmatrix}$: $\boldsymbol\pi = \left(\frac{b}{a + b}, \frac{a}{a + b}\right)$.
+
+
+## 62.5 Continuous time
+
+> [!sec]- Read 62.5
+> A **Poisson process** of rate $\lambda$ has independent increments with $N(t) \sim$ Poisson($\lambda t$) and exponential($\lambda$) inter-arrival times; superposition adds rates, thinning with probability $p$ gives rate $p\lambda$. A continuous-time Markov chain has a **generator** $Q$ (rows sum to 0), holding times exponential with rate $-q_{ii}$, and stationary distribution solving $\boldsymbol\pi Q = \mathbf 0$. Birth–death chains and M/M/1 queues ($\rho = \frac\lambda\mu < 1$, $\pi_n = (1 - \rho)\rho^n$) are key examples.
 
 ## Key Terms
 
+[[62 Definitions#Markov property|markov property]], [[62 Definitions#Transition matrix|transition matrix]], [[62 Definitions#Communicating class|communicating class]], [[62 Definitions#Irreducible chain|irreducible chain]], [[62 Definitions#Recurrent state|recurrent state]], [[62 Definitions#Transient state|transient state]], [[62 Definitions#Period|period]], [[62 Definitions#Stationary distribution|stationary distribution]], [[62 Definitions#Poisson process|poisson process]]
+
 ## Summary
 
-Markov chains and stochastic processes.
+Markov chains move by a transition matrix; classify states, find stationary distributions, hitting probabilities and limits, then meet Poisson processes and continuous-time chains.
 
 ---
 Worked problems are in [[62 Practice Questions]] and the chapter paper is [[62 Exam Paper]].

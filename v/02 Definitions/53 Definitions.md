@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Estimator
+A statistic used to estimate a population parameter.
+
+### Unbiased estimator
+An estimator with $E[\hat\theta] = \theta$.
+
+### Mean squared error
+$E[(\hat\theta - \theta)^2] = \mathrm{Var}(\hat\theta) + \mathrm{bias}^2$.
+
+### Consistent estimator
+An estimator converging in probability to the parameter as $n \to \infty$.
+
+### Confidence interval
+A random interval that contains the parameter with a stated probability over repeated samples.
+
+### Type I error
+Rejecting $H_0$ when it is true.
+
+### Type II error
+Failing to reject $H_0$ when it is false.
+
+### Power
+The probability of rejecting $H_0$ when it is false, $1 - \beta$.
+
+### t-distribution
+The distribution of $\frac{\bar X - \mu}{S/\sqrt n}$ for normal samples, with $n - 1$ degrees of freedom.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

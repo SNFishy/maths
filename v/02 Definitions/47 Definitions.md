@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Partial derivative
+The derivative of a multivariable function with respect to one variable, others held constant.
+
+### Gradient
+The vector $\nabla f$ of first partial derivatives.
+
+### Directional derivative
+The rate of change of $f$ in a unit direction $\mathbf u$, $\nabla f\cdot\mathbf u$.
+
+### Hessian matrix
+The matrix of second partial derivatives.
+
+### Saddle point
+A critical point that is neither a local max nor min.
+
+### Lagrange multiplier
+The scalar $\lambda$ in $\nabla f = \lambda\nabla g$ for constrained optimisation.
+
+### Jacobian
+The determinant $\frac{\partial(x, y)}{\partial(u, v)}$ scaling area under a change of variables.
+
+### Fubini's theorem
+A double integral of a continuous function equals either iterated integral.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

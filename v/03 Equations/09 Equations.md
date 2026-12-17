@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Sine rule
+$$ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} $$
+where side $a$ is opposite angle $A$.
+Use it with a known side and its opposite angle.
+
+### Cosine rule
+$$ a^2 = b^2 + c^2 - 2bc\cos A $$
+where $A$ is the angle between sides $b$ and $c$.
+Use it with two sides and the included angle, or three sides.
+
+### Area of a triangle
+$$ \text{Area} = \tfrac12 ab\sin C $$
+where $C$ is the angle between sides $a$ and $b$.
+Use it for any triangle given two sides and the included angle.
+
+### Pythagorean identity
+$$ \sin^2\theta + \cos^2\theta = 1 $$
+where $\theta$ is any angle.
+Use it to write an equation in terms of one trig function.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

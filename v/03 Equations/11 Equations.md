@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Derivative from first principles
+$$ f'(x) = \lim_{h\to0}\frac{f(x+h)-f(x)}{h} $$
+where $h$ is a small change in $x$.
+Use it to prove derivatives of simple functions.
+
+### Power rule
+$$ \frac{d}{dx}x^n = nx^{n-1} $$
+where $n$ is any real constant.
+Use it on every power of $x$, including negative and fractional.
+
+### Equation of a tangent
+$$ y - f(a) = f'(a)(x - a) $$
+where $a$ is the $x$-coordinate of the point.
+Use it to find the tangent; replace $f'(a)$ by $-\frac{1}{f'(a)}$ for the normal.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

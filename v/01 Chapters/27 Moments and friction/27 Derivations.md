@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 27, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[27 Equations|Equations]] tab.
+## Acceleration down a rough slope
+
+> [!given] Start
+> A particle of mass $m$ slides down a slope of angle $\alpha$ with coefficient $\mu$.
+
+1. Perpendicular: $R = mg\cos\alpha$.
+2. Sliding: $F = \mu mg\cos\alpha$, acting up the slope.
+3. Along: $mg\sin\alpha - \mu mg\cos\alpha = ma$.
+
+> [!result] Result
+> $a = g(\sin\alpha - \mu\cos\alpha)$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

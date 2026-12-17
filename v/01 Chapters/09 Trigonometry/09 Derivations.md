@@ -21,8 +21,29 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 9, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[09 Equations|Equations]] tab.
+## $\sin^2\theta + \cos^2\theta = 1$
+
+> [!given] Start
+> A point on the unit circle at angle $\theta$.
+
+1. Its coordinates are $(\cos\theta, \sin\theta)$.
+2. Its distance from the origin is 1.
+3. By Pythagoras, $\cos^2\theta + \sin^2\theta = 1^2$.
+
+> [!result] Result
+> $\sin^2\theta + \cos^2\theta = 1$
+
+## Area $= \frac12ab\sin C$
+
+> [!given] Start
+> Triangle with sides $a$, $b$ and included angle $C$.
+
+1. Take side $a$ as the base.
+2. The perpendicular height from the opposite vertex is $b\sin C$.
+3. Area $= \frac12 \times$ base $\times$ height.
+
+> [!result] Result
+> Area $= \frac12ab\sin C$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

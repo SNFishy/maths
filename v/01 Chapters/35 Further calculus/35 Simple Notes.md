@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 35})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Spot $\frac{1}{a^2 + x^2}$ and $\frac{1}{\sqrt{a^2 - x^2}}$ forms, complete the square, and use the right formula for volume, mean value, arc length or surface area.
+
+## Inverse trig (35.1–35.2)
+- $\arctan$ and $\arcsin$ integrals; complete the square.
+- $\frac{Bx + C}{x^2 + b^2}$ for quadratic factors.
+
+## Applications (35.3–35.5)
+- [[35 Definitions#Mean value of a function|Mean value]] $\frac{1}{b - a}\int f$.
+- [[35 Definitions#Arc length|Arc length]] $\int\sqrt{1 + y'^2}dx$.
+- [[35 Definitions#Reduction formula|Reduction formulae]] by parts.
+
+## Common mistakes
+- Forgetting the $\frac1a$ in the arctan integral.
+- Using $\pi\int y^2dx$ for rotation about the $y$-axis.
+
+## Links to related chapters
+- [[34 Simple Notes|34 · Hyperbolic functions]]: the $\operatorname{arsinh}$ and $\operatorname{arcosh}$ integrals.
+- [[41 Simple Notes|41 · Integration techniques and applications]]: university-level techniques.
 
 ## Teach it back
 ```dataviewjs

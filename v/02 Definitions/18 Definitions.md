@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Reverse chain rule
+Recognising an integrand as $f'(x)g'(f(x))$ so that it integrates to $g(f(x))$.
+
+### Integration by substitution
+Changing the variable $u = g(x)$ to simplify an integral.
+
+### Integration by parts
+$\int u\,dv = uv - \int v\,du$, the reverse of the product rule.
+
+### Partial fractions
+Writing a rational function as a sum of simpler fractions.
+
+### Volume of revolution
+The volume swept out by rotating a region about an axis.
+
+### Separable differential equation
+An equation $\frac{dy}{dx} = f(x)g(y)$ that can be rearranged to integrate each variable separately.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

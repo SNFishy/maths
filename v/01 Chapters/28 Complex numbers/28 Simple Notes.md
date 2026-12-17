@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 28})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Use Cartesian form to add, modulus–argument form to multiply and take powers or roots, and think of every complex number as a point in the plane.
+
+## Arithmetic (28.1)
+- Divide by the [[28 Definitions#Complex conjugate|conjugate]]; real polynomials have conjugate pair roots.
+
+## Geometry (28.2–28.3)
+- [[28 Definitions#Modulus of a complex number|Modulus]] = distance; [[28 Definitions#Argument|argument]] = angle.
+- Multiply: multiply moduli, add arguments.
+
+## Powers and roots (28.4–28.5)
+- [[28 Definitions#De Moivre's theorem|De Moivre]] for powers.
+- $n$ roots on a circle, spaced $\frac{2\pi}{n}$.
+
+## Common mistakes
+- $\arg(-1 - i) = \frac\pi4$ (it is $-\frac{3\pi}4$).
+- Giving one root of $z^n = w$ instead of $n$.
+
+## Links to related chapters
+- [[34 Simple Notes|34 · Hyperbolic functions]]: links via $e^{ix}$.
+- [[49 Simple Notes|49 · Complex analysis]]: calculus of complex functions.
 
 ## Teach it back
 ```dataviewjs

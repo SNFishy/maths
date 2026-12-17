@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 5, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[05 Equations|Equations]] tab.
+## The factor theorem
+
+> [!given] Start
+> $f(x)$ is a polynomial and $a$ a number.
+
+1. Divide by $(x - a)$: $f(x) = (x - a)q(x) + r$ with $r$ a constant.
+2. Substitute $x = a$: $f(a) = r$.
+3. $(x - a)$ is a factor exactly when $r = 0$.
+
+> [!result] Result
+> $(x - a)$ is a factor of $f(x)$ if and only if $f(a) = 0$.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

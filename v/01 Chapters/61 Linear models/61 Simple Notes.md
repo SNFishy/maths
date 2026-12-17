@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 61})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> $\hat{\boldsymbol\beta} = (X^TX)^{-1}X^T\mathbf y$; use $t$ for single coefficients, $F$ for groups of terms, and residual plots to check the assumptions.
+
+## Fitting (61.1–61.2)
+- [[61 Definitions#Normal equations|Normal equations]]; [[61 Definitions#Hat matrix|hat matrix]] projects onto the column space.
+
+## Inference (61.3)
+- $s^2 = \frac{\text{RSS}}{n - p}$; $t$ tests; $F$ tests for nested models; [[61 Definitions#Coefficient of determination|$R^2$]].
+
+## Checking and extending (61.4–61.5)
+- Residual plots, [[61 Definitions#Leverage|leverage]], Cook's distance.
+- Dummy variables, interactions, [[61 Definitions#Generalised linear model|GLMs]].
+
+## Common mistakes
+- Judging a model by $R^2$ alone.
+- Interpreting a coefficient without holding the others fixed.
+
+## Links to related chapters
+- [[50 Simple Notes|50 · Inner product spaces]]: least squares as projection.
+- [[59 Simple Notes|59 · Likelihood theory]]: GLMs are fitted by maximum likelihood.
 
 ## Teach it back
 ```dataviewjs

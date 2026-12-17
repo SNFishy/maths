@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Radian
+The angle subtended at the centre of a circle by an arc equal in length to the radius.
+
+### Secant
+$\sec x = \frac{1}{\cos x}$.
+
+### Cosecant
+$\csc x = \frac{1}{\sin x}$.
+
+### Cotangent
+$\cot x = \frac{1}{\tan x}$.
+
+### Compound angle formula
+A formula for $\sin$, $\cos$ or $\tan$ of $A \pm B$.
+
+### Double angle formula
+A formula for $\sin 2A$, $\cos 2A$ or $\tan 2A$.
+
+### Harmonic form
+Writing $a\sin x + b\cos x$ as $R\sin(x + \alpha)$ or $R\cos(x - \alpha)$.
+
+### Small angle approximation
+For small $\theta$ in radians, $\sin\theta \approx \theta$, $\cos\theta \approx 1 - \frac12\theta^2$, $\tan\theta \approx \theta$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

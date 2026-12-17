@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 36, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 36 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,50 @@ await dv.view("_Scripts/recall", {chapter: 36})
 ```
 
 ## Contents
-[[#36.1 Overview|36.1]]
+[[#36.1 First-order linear equations|36.1]] · [[#36.2 Second-order homogeneous|36.2]] · [[#36.3 Non-homogeneous|36.3]] · [[#36.4 Oscillations|36.4]] · [[#36.5 Coupled systems|36.5]]
 
-## 36.1 Overview
+## 36.1 First-order linear equations
 
 > [!sec]- Read 36.1
-> Stub.
+> $\frac{dy}{dx} + P(x)y = Q(x)$. Multiply by the **integrating factor** $e^{\int P\,dx}$; the left side becomes $\frac{d}{dx}\left(ye^{\int P\,dx}\right)$. Integrate both sides.
+>
+> > [!example] $\frac{dy}{dx} + \frac{2}{x}y = 1$
+> > IF $= x^2$: $(x^2y)' = x^2 \Rightarrow x^2y = \frac{x^3}{3} + c \Rightarrow y = \frac x3 + \frac{c}{x^2}$.
+
+
+## 36.2 Second-order homogeneous
+
+> [!sec]- Read 36.2
+> $a\ddot y + b\dot y + cy = 0$. Try $y = e^{mt}$: **auxiliary equation** $am^2 + bm + c = 0$.
+> - Distinct real roots: $y = Ae^{m_1t} + Be^{m_2t}$.
+> - Repeated root: $y = (A + Bt)e^{mt}$.
+> - Complex roots $p \pm qi$: $y = e^{pt}(A\cos qt + B\sin qt)$.
+
+
+## 36.3 Non-homogeneous
+
+> [!sec]- Read 36.3
+> General solution = **complementary function** (homogeneous solution) + **particular integral**. Try a PI of the same form as the right side: polynomial → polynomial; $e^{kt}$ → $\lambda e^{kt}$; $\sin$ or $\cos$ → $\lambda\cos + \mu\sin$. If the trial is part of the CF, multiply by $t$.
+
+
+## 36.4 Oscillations
+
+> [!sec]- Read 36.4
+> Simple harmonic motion $\ddot x = -\omega^2x$ gives $x = A\cos\omega t + B\sin\omega t$, period $\frac{2\pi}{\omega}$. Adding resistance $\ddot x + 2k\dot x + \omega^2x = 0$ gives **damping**: heavy ($k > \omega$, real roots), critical ($k = \omega$), light ($k < \omega$, decaying oscillations). A forcing term gives forced oscillations.
+
+
+## 36.5 Coupled systems
+
+> [!sec]- Read 36.5
+> Two first-order linear equations $\dot x = ax + by$, $\dot y = cx + dy$: differentiate one and substitute to get a second-order equation in one variable (e.g. predator–prey linearisations).
 
 ## Key Terms
 
+[[36 Definitions#Differential equation|differential equation]], [[36 Definitions#Integrating factor|integrating factor]], [[36 Definitions#Auxiliary equation|auxiliary equation]], [[36 Definitions#Complementary function|complementary function]], [[36 Definitions#Particular integral|particular integral]], [[36 Definitions#Simple harmonic motion|simple harmonic motion]], [[36 Definitions#Critical damping|critical damping]]
+
 ## Summary
 
-Differential equations.
+Solve first-order equations with integrating factors and second-order linear equations with the auxiliary equation; model oscillations and coupled systems.
 
 ---
 Worked problems are in [[36 Practice Questions]] and the chapter paper is [[36 Exam Paper]].

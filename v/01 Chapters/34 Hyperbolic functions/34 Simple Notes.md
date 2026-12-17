@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 34})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Write hyperbolic functions in exponentials when stuck; their identities are trig identities with a sign change on $\sinh^2$, and their inverses are logs.
+
+## Definitions and identities (34.1–34.2)
+- [[34 Definitions#Hyperbolic cosine|$\cosh$]] even, min 1; $\cosh^2 - \sinh^2 = 1$.
+- [[34 Definitions#Osborn's rule|Osborn's rule]] converts trig identities.
+
+## Inverses and calculus (34.3–34.4)
+- Inverses are logs.
+- $\sinh' = \cosh$, $\cosh' = \sinh$.
+- $\int\frac{1}{\sqrt{x^2 + a^2}} = \operatorname{arsinh}\frac xa$.
+
+## Common mistakes
+- $\frac{d}{dx}\cosh x = -\sinh x$.
+- Missing the negative solution of $\cosh x = k$.
+
+## Links to related chapters
+- [[28 Simple Notes|28 · Complex numbers]]: $\cosh ix = \cos x$.
+- [[35 Simple Notes|35 · Further calculus]]: integrals giving inverse hyperbolics.
 
 ## Teach it back
 ```dataviewjs

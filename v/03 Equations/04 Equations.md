@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Reversing an inequality
+$$ a < b \Rightarrow -a > -b $$
+where $a, b$ are real.
+Use it whenever you multiply or divide an inequality by a negative number.
+
+### Tangency condition
+$$ b^2 - 4ac = 0 $$
+where $ax^2 + bx + c = 0$ comes from substituting a line into a curve.
+Use it to find when a line is a tangent to a curve.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 24, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[24 Equations|Equations]] tab.
+## $v^2 = u^2 + 2as$
+
+> [!given] Start
+> $v = u + at$ and $s = \frac12(u + v)t$.
+
+1. From the first, $t = \frac{v - u}{a}$.
+2. Substitute: $s = \frac12(u + v)\frac{v - u}{a}$.
+3. So $2as = v^2 - u^2$.
+
+> [!result] Result
+> $v^2 = u^2 + 2as$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

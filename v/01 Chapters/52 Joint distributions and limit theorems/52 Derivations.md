@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 52, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[52 Equations|Equations]] tab.
+## Variance of a sum
+
+> [!given] Start
+> $\mathrm{Var}(X + Y) = E[(X + Y - \mu_X - \mu_Y)^2]$.
+
+1. Expand: $E[(X - \mu_X)^2] + E[(Y - \mu_Y)^2] + 2E[(X - \mu_X)(Y - \mu_Y)]$.
+2. Recognise each term.
+3. The cross term is twice the covariance.
+
+> [!result] Result
+> $\mathrm{Var}(X + Y) = \mathrm{Var}X + \mathrm{Var}Y + 2\mathrm{Cov}(X, Y)$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

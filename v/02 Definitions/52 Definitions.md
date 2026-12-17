@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Joint distribution
+The distribution of a pair $(X, Y)$, given by a joint pmf or pdf.
+
+### Marginal distribution
+The distribution of one variable, found by summing or integrating out the others.
+
+### Conditional distribution
+The distribution of $Y$ given $X = x$, $f(x, y)/f_X(x)$.
+
+### Covariance
+$\mathrm{Cov}(X, Y) = E[(X - \mu_X)(Y - \mu_Y)]$.
+
+### Correlation coefficient
+$\rho = \frac{\mathrm{Cov}(X, Y)}{\sigma_X\sigma_Y}$.
+
+### Convolution
+The density of a sum of independent variables, $\int f_X(x)f_Y(z - x)\,dx$.
+
+### Law of large numbers
+The sample mean converges to the population mean.
+
+### Central limit theorem
+Standardised sample means converge in distribution to $N(0, 1)$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

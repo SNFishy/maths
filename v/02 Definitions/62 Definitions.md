@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Markov property
+The future is independent of the past given the present.
+
+### Transition matrix
+The matrix $P$ with $p_{ij} = P(X_{n+1} = j\mid X_n = i)$.
+
+### Communicating class
+A maximal set of states each accessible from the others.
+
+### Irreducible chain
+A chain with a single communicating class.
+
+### Recurrent state
+A state the chain returns to with probability 1.
+
+### Transient state
+A state with return probability less than 1.
+
+### Period
+$\gcd\{n \ge 1 : p_{ii}^{(n)} > 0\}$.
+
+### Stationary distribution
+A distribution $\boldsymbol\pi$ with $\boldsymbol\pi P = \boldsymbol\pi$.
+
+### Poisson process
+A counting process with independent Poisson increments and exponential gaps.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

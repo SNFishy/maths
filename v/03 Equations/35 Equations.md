@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Inverse trig integrals
+$$ \int\frac{dx}{a^2 + x^2} = \frac1a\arctan\frac xa + c, \quad \int\frac{dx}{\sqrt{a^2 - x^2}} = \arcsin\frac xa + c $$
+where $a > 0$.
+Use after completing the square.
+
+### Mean value
+$$ \bar f = \frac{1}{b - a}\int_a^b f(x)\,dx $$
+where $a < b$.
+Use for average values.
+
+### Arc length
+$$ s = \int_a^b\sqrt{1 + \left(\frac{dy}{dx}\right)^2}\,dx $$
+where $y = f(x)$.
+Use to find lengths of curves.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

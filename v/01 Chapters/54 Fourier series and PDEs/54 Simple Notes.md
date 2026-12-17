@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 54})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Project onto sines and cosines to get Fourier coefficients, then separate variables in a PDE so each Fourier mode evolves independently.
+
+## Fourier series (54.1–54.2)
+- [[54 Definitions#Fourier coefficients|Coefficients]] by orthogonality; even ⇒ cosines, odd ⇒ sines.
+- Jumps converge to the midpoint; [[54 Definitions#Gibbs phenomenon|Gibbs]] overshoot.
+
+## PDEs (54.3–54.5)
+- [[54 Definitions#Separation of variables|Separation of variables]] → eigenvalue problem.
+- Heat: modes decay like $e^{-kn^2t}$. Wave: modes oscillate. Laplace: sin × sinh.
+
+## Common mistakes
+- Forgetting $\frac{a_0}{2}$.
+- Using cosine modes with zero Dirichlet boundary conditions.
+
+## Links to related chapters
+- [[50 Simple Notes|50 · Inner product spaces]]: orthogonality behind Fourier.
+- [[48 Simple Notes|48 · Vector calculus]]: the Laplacian.
 
 ## Teach it back
 ```dataviewjs

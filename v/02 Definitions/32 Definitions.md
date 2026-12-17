@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Maclaurin series
+The expansion $f(x) = \sum_{r\ge0}\frac{f^{(r)}(0)}{r!}x^r$ about $x = 0$.
+
+### Interval of convergence
+The set of $x$ for which a power series converges.
+
+### Taylor series
+The expansion of $f$ about $x = a$: $\sum\frac{f^{(r)}(a)}{r!}(x - a)^r$.
+
+### Improper integral
+An integral with an infinite limit or an integrand unbounded on the interval, defined as a limit.
+
+### Limit
+The value a function approaches as its input approaches a point.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

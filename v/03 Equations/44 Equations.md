@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Exactness test
+$$ \frac{\partial M}{\partial y} = \frac{\partial N}{\partial x} $$
+where the equation is $M\,dx + N\,dy = 0$.
+Use to decide if a potential function exists.
+
+### Variation of parameters
+$$ y_p = -y_1\int\frac{y_2g}{W}dx + y_2\int\frac{y_1g}{W}dx $$
+where $W = y_1y_2' - y_1'y_2$.
+Use for any forcing $g(x)$.
+
+### Linear system solution
+$$ \mathbf x(t) = \sum_i c_ie^{\lambda_it}\mathbf v_i $$
+where $A\mathbf v_i = \lambda_i\mathbf v_i$ are independent.
+Use for $\dot{\mathbf x} = A\mathbf x$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

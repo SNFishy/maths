@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Weight
+The gravitational force on a mass, $W = mg$.
+
+### Normal reaction
+The contact force perpendicular to a surface.
+
+### Tension
+The pulling force in a string or rope.
+
+### Resultant force
+The vector sum of all forces acting on a body.
+
+### Equilibrium
+The state in which the resultant force is zero.
+
+### Newton's second law
+Resultant force equals mass times acceleration, $\mathbf F = m\mathbf a$.
+
+### Newton's third law
+Forces between two bodies are equal in magnitude and opposite in direction.
+
+### Light inextensible string
+A modelling assumption: the string has no mass and does not stretch.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

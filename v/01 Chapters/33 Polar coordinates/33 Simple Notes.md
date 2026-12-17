@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 33})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> $x = r\cos\theta$, $y = r\sin\theta$; sketch by tabulating; area is $\frac12\int r^2d\theta$.
+
+## Coordinates (33.1–33.2)
+- [[33 Definitions#Pole|Pole]] and [[33 Definitions#Initial line|initial line]]; convert with $r\cos\theta$, $r\sin\theta$.
+- Know circle, spiral, cardioid, rose.
+
+## Area and tangents (33.3–33.4)
+- Area $\frac12\int r^2d\theta$.
+- Parallel tangent: $\frac{d}{d\theta}(r\sin\theta) = 0$.
+
+## Common mistakes
+- Forgetting the $\frac12$ or the square.
+- Wrong limits for one loop.
+
+## Links to related chapters
+- [[28 Simple Notes|28 · Complex numbers]]: modulus–argument form is polar form.
+- [[47 Simple Notes|47 · Multivariable calculus]]: polar double integrals.
 
 ## Teach it back
 ```dataviewjs

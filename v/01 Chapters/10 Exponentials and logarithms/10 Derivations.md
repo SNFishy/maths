@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 10, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[10 Equations|Equations]] tab.
+## The product law of logs
+
+> [!given] Start
+> Let $\log_a x = p$ and $\log_a y = q$.
+
+1. Then $x = a^p$ and $y = a^q$.
+2. So $xy = a^pa^q = a^{p+q}$.
+3. Taking $\log_a$: $\log_a xy = p + q$.
+
+> [!result] Result
+> $\log_a xy = \log_a x + \log_a y$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Even and odd integers
+$$ \text{even} = 2n, \qquad \text{odd} = 2n + 1 $$
+where $n$ is an integer.
+Use these to write general numbers in proofs by deduction and exhaustion.
+
+### Difference of two squares
+$$ a^2 - b^2 = (a - b)(a + b) $$
+where $a, b$ are any numbers.
+Use it to factorise expressions such as $n^2 - 1 = (n-1)(n+1)$, a product of consecutive-but-one integers.
+
+### Completed square
+$$ x^2 + bx + c = \left(x + \tfrac b2\right)^2 + c - \tfrac{b^2}{4} $$
+where $b, c$ are constants.
+Use it to prove an expression is always positive or always negative.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

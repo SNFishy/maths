@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Integral of a simple function
+$$ \int\sum_{i=1}^na_i\mathbb 1_{A_i}\,d\mu = \sum_{i=1}^na_i\mu(A_i) $$
+where the $A_i$ are measurable.
+Use as the building block of the integral.
+
+### Dominated convergence
+$$ f_n \to f\ \text{a.e.},\ |f_n| \le g,\ \int g < \infty \Rightarrow \int f_n \to \int f $$
+where $g$ is integrable.
+Use to swap limits and integrals.
+
+### Hölder's inequality
+$$ \int|fg| \le \left(\int|f|^p\right)^{1/p}\left(\int|g|^q\right)^{1/q} $$
+where $\frac1p + \frac1q = 1$.
+Use to bound integrals of products.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

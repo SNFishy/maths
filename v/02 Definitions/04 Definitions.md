@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Simultaneous equations
+Two or more equations that must all be satisfied by the same values.
+
+### Elimination
+Removing a variable by adding or subtracting multiples of equations.
+
+### Substitution
+Replacing a variable using an expression from another equation.
+
+### Tangent
+A line that touches a curve at one point without crossing it there; substituting gives a repeated root.
+
+### Critical values
+The values where an inequality's expression equals zero; they split the number line into intervals.
+
+### Region
+The set of points in the plane satisfying one or more inequalities.
+
+### Set notation
+Writing a solution set, e.g. $\{x : x > 2\}$, with $\cup$ for "or" and $\cap$ for "and".
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

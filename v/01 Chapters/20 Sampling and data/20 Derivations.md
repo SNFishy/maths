@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 20, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[20 Equations|Equations]] tab.
+## Shortcut formula for variance
+
+> [!given] Start
+> Variance $= \frac1n\sum(x - \bar x)^2$.
+
+1. Expand: $\frac1n\sum(x^2 - 2x\bar x + \bar x^2)$.
+2. $= \frac1n\sum x^2 - 2\bar x\cdot\frac{\sum x}{n} + \bar x^2$.
+3. $= \frac{\sum x^2}{n} - 2\bar x^2 + \bar x^2$.
+
+> [!result] Result
+> Variance $= \frac{\sum x^2}{n} - \bar x^2$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Arithmetic sequence
+$$ u_n = a + (n-1)d, \qquad S_n = \frac n2\big(2a + (n-1)d\big) $$
+where $a$ is the first term and $d$ the common difference.
+Use for constant-difference sequences.
+
+### Geometric sequence
+$$ u_n = ar^{n-1}, \qquad S_n = \frac{a(1 - r^n)}{1 - r} $$
+where $r \ne 1$ is the common ratio.
+Use for constant-ratio sequences.
+
+### Sum to infinity
+$$ S_\infty = \frac{a}{1 - r} $$
+where $|r| < 1$.
+Use for convergent geometric series.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

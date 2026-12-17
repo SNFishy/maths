@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 50})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> An inner product gives lengths and angles; orthonormal bases make coordinates dot products, Gram–Schmidt builds them, and projections give best approximations.
+
+## Basics (50.1–50.2)
+- [[50 Definitions#Inner product|Inner product]] axioms; [[50 Definitions#Cauchy–Schwarz inequality|Cauchy–Schwarz]].
+
+## Orthogonality (50.3–50.4)
+- [[50 Definitions#Gram–Schmidt process|Gram–Schmidt]]; projection = closest point.
+- Least squares: $A^TA\mathbf x = A^T\mathbf b$.
+
+## Operators (50.5)
+- Self-adjoint ⇒ real eigenvalues, orthonormal eigenbasis.
+
+## Common mistakes
+- Forgetting to normalise in Gram–Schmidt.
+- Projecting onto a non-orthogonal basis with the simple formula.
+
+## Links to related chapters
+- [[61 Simple Notes|61 · Linear models]]: least squares in statistics.
+- [[54 Simple Notes|54 · Fourier series and PDEs]]: orthogonal functions.
 
 ## Teach it back
 ```dataviewjs

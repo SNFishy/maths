@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Bayes' theorem for parameters
+$$ \pi(\theta\mid x) = \frac{f(x\mid\theta)\pi(\theta)}{\int f(x\mid\theta')\pi(\theta')\,d\theta'} $$
+where $\pi$ is the prior.
+Use to update beliefs.
+
+### Beta–binomial update
+$$ \text{Beta}(a, b) + x\text{ successes in }n \to \text{Beta}(a + x,\ b + n - x) $$
+where the data are binomial.
+Use for proportions.
+
+### Gamma–Poisson update
+$$ \text{Gamma}(\alpha, \beta) + x_1, \ldots, x_n \to \text{Gamma}\Big(\alpha + \sum x_i,\ \beta + n\Big) $$
+where the data are Poisson (rate parametrisation).
+Use for rates.
+
+### Posterior odds
+$$ \frac{P(M_1\mid x)}{P(M_0\mid x)} = B_{10}\cdot\frac{P(M_1)}{P(M_0)} $$
+where $B_{10}$ is the Bayes factor.
+Use for model comparison.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

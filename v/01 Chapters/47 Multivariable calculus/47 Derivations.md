@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 47, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[47 Equations|Equations]] tab.
+## $\int_{-\infty}^\infty e^{-x^2}dx = \sqrt\pi$
+
+> [!given] Start
+> Let $I = \int e^{-x^2}dx$; then $I^2 = \iint e^{-(x^2 + y^2)}dx\,dy$ over $\mathbb R^2$.
+
+1. Change to polar: $I^2 = \int_0^{2\pi}\int_0^\infty e^{-r^2}r\,dr\,d\theta$.
+2. Inner integral: $[-\frac12e^{-r^2}]_0^\infty = \frac12$.
+3. So $I^2 = 2\pi\cdot\frac12 = \pi$.
+
+> [!result] Result
+> $I = \sqrt\pi$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

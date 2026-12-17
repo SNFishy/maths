@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Score and information
+$$ U(\theta) = \ell'(\theta), \qquad I(\theta) = -E\big[\ell''(\theta)\big] $$
+where $\ell$ is the log-likelihood.
+Use to find MLEs and their variances.
+
+### Cramér–Rao bound
+$$ \mathrm{Var}(\tilde\theta) \ge \frac{1}{nI_1(\theta)} $$
+where $\tilde\theta$ is unbiased.
+Use to judge efficiency.
+
+### Asymptotic normality of the MLE
+$$ \hat\theta \approx N\left(\theta, \frac{1}{I_n(\theta)}\right) $$
+where $n$ is large and regularity holds.
+Use for Wald intervals and tests.
+
+### Wilks' theorem
+$$ 2\big[\ell(\hat\theta) - \ell(\hat\theta_0)\big] \xrightarrow{d} \chi^2_r $$
+where $r$ is the number of constraints under $H_0$.
+Use for likelihood ratio tests.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

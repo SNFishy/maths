@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 39})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Check $a_n \to 0$ first, then choose a test: comparison or $p$-series for powers, ratio for factorials, alternating test for sign changes.
+
+## Basics (39.1–39.2)
+- [[39 Definitions#Convergent series|Converges]] means partial sums converge.
+- [[39 Definitions#p-series|$p$-series]] converges iff $p > 1$.
+
+## Tests (39.3–39.4)
+- [[39 Definitions#Ratio test|Ratio]] $< 1$ converges; $= 1$ says nothing.
+- [[39 Definitions#Absolute convergence|Absolute]] ⇒ convergent.
+
+## Power series (39.5)
+- [[39 Definitions#Radius of convergence|Radius]] from the ratio test; check endpoints.
+
+## Common mistakes
+- Concluding convergence from $a_n \to 0$.
+- Using the ratio test when $L = 1$.
+
+## Links to related chapters
+- [[32 Simple Notes|32 · Maclaurin series and limits]]: power series of functions.
+- [[54 Simple Notes|54 · Fourier series and PDEs]]: series of sines and cosines.
 
 ## Teach it back
 ```dataviewjs

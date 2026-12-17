@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Parametric equations
+Equations $x = f(t)$, $y = g(t)$ giving a curve in terms of a parameter $t$.
+
+### Change of sign
+If continuous $f$ changes sign on $[a, b]$, there is a root in between.
+
+### Fixed-point iteration
+Solving $x = g(x)$ by repeating $x_{n+1} = g(x_n)$.
+
+### Newton–Raphson method
+The iteration $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$.
+
+### Trapezium rule
+Approximating an integral by the sum of trapezium areas under the curve.
+
+### Cobweb diagram
+A diagram of an oscillating convergent or divergent iteration.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 55, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[55 Equations|Equations]] tab.
+## Newton's method converges quadratically
+
+> [!given] Start
+> Let $e_n = x_n - \alpha$ and expand $f(x_n) = f'(\alpha)e_n + \frac12f''(\alpha)e_n^2 + \cdots$.
+
+1. Also $f'(x_n) = f'(\alpha) + f''(\alpha)e_n + \cdots$.
+2. Then $e_{n+1} = e_n - \frac{f(x_n)}{f'(x_n)} = e_n - e_n\frac{1 + \frac{f''}{2f'}e_n}{1 + \frac{f''}{f'}e_n} + \cdots$.
+3. Expanding, the first-order terms cancel and $e_{n+1} \approx \frac{f''(\alpha)}{2f'(\alpha)}e_n^2$.
+
+> [!result] Result
+> Newton's method has order 2 at a simple root.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

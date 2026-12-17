@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 22 · Practice Questions
 
 > [!lede]
-> 12 questions for chapter 22
+> 19 questions for chapter 22
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 12 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 12 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 22})
 ```
 
-> [!list]- Show all 12 questions as one long list (for searching or printing)
+> [!list]- Show all 19 questions as one long list (for searching or printing)
 > ### Question 22-1
+> In a test of $H_0: p = 0.25$ against $H_1: p > 0.25$ with $n = 20$, 9 successes are observed. $P(X \ge 9) = 0.0409$. Test at 5%. [3]
+>
+> > [!mine]- Mark scheme
+> > - p-value $0.0409 < 0.05$ ✓
+> > - reject $H_0$ ✓
+> > - sufficient evidence that $p > 0.25$ ✓
+>
+>
+> ### Question 22-2
+> Why is the actual significance level usually below the nominal one for a binomial test? [3]
+>
+> > [!mine]- Model answer
+> > The distribution is discrete, so tail probabilities jump; the critical region is the largest whose probability is still at most $\alpha$.
+>
+>
+> ### Question 22-3
+> Why do we say "insufficient evidence to reject $H_0$" rather than "$H_0$ is true"? [2]
+>
+> > [!mine]- Model answer
+> > The test only measures how surprising the data are under $H_0$; failing to find surprise doesn't prove $H_0$.
+>
+>
+> ### Question 22-4
+> True or false? The number of sixes in 30 dice rolls is binomial. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Independent trials, constant $p = \frac16$.
+>
+>
+> ### Question 22-5
+> True or false? Drawing cards without replacement and counting aces is binomial. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $p$ changes; trials not independent.
+>
+>
+> ### Question 22-6
+> True or false? $H_1: p > 0.3$ is one-tailed. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Only one direction.
+>
+>
+> ### Question 22-7
+> True or false? A p-value is the probability $H_0$ is true. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It is $P(\text{data this extreme} \mid H_0)$.
+>
+>
+> ### Question 22-8
 > $X \sim B(6, 0.35)$. Find $P(X = 0)$, to 4 decimal places. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $0.0754$**
 >
 >
-> ### Question 22-2
+> ### Question 22-9
 > $X \sim B(43, 0.4)$. Find Var(X). [1]
 >
 > > [!mine]- Worked answer
@@ -47,7 +98,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $10.32$**
 >
 >
-> ### Question 22-3
+> ### Question 22-10
 > $X \sim B(30, p)$. Find the critical region for a test of $H_0: p = 0.4$ against $H_1: p < 0.4$ at the $1\%$ level. (Type it using x, e.g. x <= 3.) [3]
 >
 > > [!mine]- Worked answer
@@ -57,7 +108,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $X \le 5$**
 >
 >
-> ### Question 22-4
+> ### Question 22-11
 > A test of $H_0: p = 0.3$ against $H_1: p < 0.3$ uses $n = 20$ trials and $5\%$ significance. $0$ successes are seen. Find the $p$-value to 4 d.p. [3]
 >
 > > [!mine]- Worked answer
@@ -67,7 +118,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $0.0008$**
 >
 >
-> ### Question 22-5
+> ### Question 22-12
 > $X \sim B(7, 0.2)$. Find $P(X \ge 2)$, to 4 decimal places. [2]
 >
 > > [!mine]- Worked answer
@@ -76,7 +127,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $0.4233$**
 >
 >
-> ### Question 22-6
+> ### Question 22-13
 > $X \sim B(127, 0.3)$. Find Var(X). [1]
 >
 > > [!mine]- Worked answer
@@ -84,7 +135,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $26.67$**
 >
 >
-> ### Question 22-7
+> ### Question 22-14
 > $X \sim B(15, p)$. Find the critical region for a test of $H_0: p = 0.25$ against $H_1: p > 0.25$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) [3]
 >
 > > [!mine]- Worked answer
@@ -94,7 +145,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $X \ge 8$**
 >
 >
-> ### Question 22-8
+> ### Question 22-15
 > A test of $H_0: p = 0.3$ against $H_1: p < 0.3$ uses $n = 20$ trials and $5\%$ significance. $1$ successes are seen. Find the $p$-value to 4 d.p. [3]
 >
 > > [!mine]- Worked answer
@@ -104,7 +155,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $0.0076$**
 >
 >
-> ### Question 22-9
+> ### Question 22-16
 > $X \sim B(20, 0.35)$. Find $P(X \ge 2)$, to 4 decimal places. [2]
 >
 > > [!mine]- Worked answer
@@ -113,7 +164,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $0.9979$**
 >
 >
-> ### Question 22-10
+> ### Question 22-17
 > $X \sim B(186, 0.2)$. Find E(X). [1]
 >
 > > [!mine]- Worked answer
@@ -121,7 +172,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $37.2$**
 >
 >
-> ### Question 22-11
+> ### Question 22-18
 > $X \sim B(30, p)$. Find the critical region for a test of $H_0: p = 0.5$ against $H_1: p > 0.5$ at the $10\%$ level. (Type it using x, e.g. x <= 3.) [3]
 >
 > > [!mine]- Worked answer
@@ -131,7 +182,7 @@ await dv.view("_Scripts/qflip", {chapter: 22})
 > > **Answer: $X \ge 20$**
 >
 >
-> ### Question 22-12
+> ### Question 22-19
 > A test of $H_0: p = 0.4$ against $H_1: p < 0.4$ uses $n = 25$ trials and $5\%$ significance. $2$ successes are seen. Find the $p$-value to 4 d.p. [3]
 >
 > > [!mine]- Worked answer

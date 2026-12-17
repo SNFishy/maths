@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 25})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Draw every force, resolve along and perpendicular to the motion, then resultant = $ma$ (or zero in equilibrium).
+
+## Forces and laws (25.1–25.2)
+- [[25 Definitions#Weight|Weight]] $mg$; [[25 Definitions#Normal reaction|reaction]] perpendicular to surface.
+- $F = ma$; equilibrium means $F = 0$.
+
+## Resolving (25.3)
+- Slope angle $\alpha$: $mg\sin\alpha$ along, $mg\cos\alpha$ into.
+
+## Systems (25.4–25.5)
+- Same tension both sides of a smooth pulley; one equation per particle.
+
+## Common mistakes
+- Including $ma$ as a force on the diagram.
+- Taking $R = mg$ on a slope or when other forces act vertically.
+
+## Links to related chapters
+- [[27 Simple Notes|27 · Moments and friction]]: friction and rotation.
+- [[24 Simple Notes|24 · Kinematics]]: using the acceleration found.
 
 ## Teach it back
 ```dataviewjs

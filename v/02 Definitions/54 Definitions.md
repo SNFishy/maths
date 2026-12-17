@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Fourier series
+An expansion of a periodic function as a sum of sines and cosines.
+
+### Fourier coefficients
+The numbers $a_n$, $b_n$ found by integrating $f$ against $\cos$ and $\sin$.
+
+### Gibbs phenomenon
+The overshoot of about 9% of the jump near a discontinuity in partial Fourier sums.
+
+### Parseval's identity
+The mean square of $f$ equals the sum of squares of its Fourier coefficients (suitably scaled).
+
+### Separation of variables
+Seeking PDE solutions of the form $X(x)T(t)$.
+
+### Heat equation
+$u_t = ku_{xx}$, modelling diffusion.
+
+### Wave equation
+$u_{tt} = c^2u_{xx}$, modelling vibrations.
+
+### Laplace's equation
+$\nabla^2u = 0$, modelling steady states.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

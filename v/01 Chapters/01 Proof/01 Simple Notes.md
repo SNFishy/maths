@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 1})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Prove a general statement with algebra (deduction), by checking every case (exhaustion) or by assuming it is false and reaching a contradiction; disprove one with a single counter-example.
+
+## Logic (1.1)
+- $P \Rightarrow Q$: if $P$ then $Q$. $\Leftrightarrow$: both ways ([[01 Definitions#If and only if|if and only if]]).
+- The [[01 Definitions#Converse|converse]] of a true statement can be false.
+
+## Methods of proof (1.2–1.5)
+- [[01 Definitions#Proof by deduction|Deduction]]: write numbers algebraically ($2n$, $2n+1$) and simplify.
+- [[01 Definitions#Proof by exhaustion|Exhaustion]]: cover all cases (odd/even, remainders mod 3).
+- [[01 Definitions#Counter-example|Counter-example]]: one case kills a general claim.
+- [[01 Definitions#Proof by contradiction|Contradiction]]: assume the opposite, reach something impossible.
+
+## Common mistakes
+- Using examples as a "proof" of a general statement.
+- Forgetting the concluding sentence.
+- Writing $\Leftrightarrow$ when only $\Rightarrow$ is true.
+
+## Links to related chapters
+- [[30 Simple Notes|30 · Induction, series and roots of polynomials]]: proof by induction, the fifth method.
+- [[37 Simple Notes|37 · Logic, sets and proof]]: the university version, with quantifiers.
 
 ## Teach it back
 ```dataviewjs

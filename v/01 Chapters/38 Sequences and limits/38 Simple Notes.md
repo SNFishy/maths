@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 38})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Converge means "for any tolerance, eventually within it"; bound sequences by simpler ones, and use monotone + bounded ⇒ convergent.
+
+## Definition (38.1–38.2)
+- [[38 Definitions#Convergent sequence|$\varepsilon$–$N$ definition]]; algebra of limits.
+
+## Tools (38.3–38.5)
+- [[38 Definitions#Squeeze theorem|Squeeze]]; monotone convergence from [[38 Definitions#Completeness axiom|completeness]].
+- [[38 Definitions#Bolzano–Weierstrass theorem|Bolzano–Weierstrass]]; Cauchy ⇔ convergent in $\mathbb R$.
+
+## Common mistakes
+- Letting $N$ depend on $n$ (it may depend only on $\varepsilon$).
+- Thinking bounded implies convergent ($(-1)^n$).
+
+## Links to related chapters
+- [[39 Simple Notes|39 · Series and convergence]]: sums of sequences.
+- [[56 Simple Notes|56 · Metric spaces and topology]]: limits in general spaces.
 
 ## Teach it back
 ```dataviewjs

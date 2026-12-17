@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Addition rule
+$$ P(A\cup B) = P(A) + P(B) - P(A\cap B) $$
+where $A$, $B$ are any events.
+Use for "A or B".
+
+### Conditional probability
+$$ P(A\mid B) = \frac{P(A\cap B)}{P(B)} $$
+where $P(B) > 0$.
+Use for "given".
+
+### Bayes' theorem
+$$ P(A\mid B) = \frac{P(B\mid A)P(A)}{P(B\mid A)P(A) + P(B\mid A')P(A')} $$
+where $A$, $A'$ partition the space.
+Use to reverse a conditional.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 15, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[15 Equations|Equations]] tab.
+## Sum of a geometric series
+
+> [!given] Start
+> $S_n = a + ar + \cdots + ar^{n-1}$.
+
+1. $rS_n = ar + ar^2 + \cdots + ar^n$.
+2. Subtract: $S_n - rS_n = a - ar^n$.
+3. So $S_n(1 - r) = a(1 - r^n)$.
+
+> [!result] Result
+> $S_n = \frac{a(1 - r^n)}{1 - r}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Holomorphic
+Complex differentiable at every point of an open set.
+
+### Cauchy–Riemann equations
+$u_x = v_y$ and $u_y = -v_x$ for $f = u + iv$.
+
+### Harmonic function
+A function satisfying Laplace's equation $u_{xx} + u_{yy} = 0$.
+
+### Branch cut
+A curve removed from the plane to make a multivalued function single-valued.
+
+### Laurent series
+A series $\sum_{n=-\infty}^\infty a_n(z - a)^n$ valid in an annulus.
+
+### Pole
+An isolated singularity with finitely many negative powers in the Laurent series.
+
+### Residue
+The coefficient $a_{-1}$ of $(z - a)^{-1}$ in the Laurent series.
+
+### Residue theorem
+$\oint_\gamma f = 2\pi i\sum\operatorname{Res}$ over singularities inside $\gamma$.
+
+### Entire function
+A function holomorphic on all of $\mathbb C$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

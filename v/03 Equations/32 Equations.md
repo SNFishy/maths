@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Maclaurin series
+$$ f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \cdots + \frac{f^{(r)}(0)}{r!}x^r + \cdots $$
+where $f$ is infinitely differentiable at 0.
+Use to approximate functions near 0.
+
+### Exponential and trig series
+$$ e^x = \sum_{r=0}^\infty\frac{x^r}{r!}, \quad \sin x = \sum_{r=0}^\infty\frac{(-1)^rx^{2r+1}}{(2r+1)!}, \quad \cos x = \sum_{r=0}^\infty\frac{(-1)^rx^{2r}}{(2r)!} $$
+where $x$ is any real number.
+Use as building blocks.
+
+### Logarithmic series
+$$ \ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots $$
+where $-1 < x \le 1$.
+Use for logs near 1.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

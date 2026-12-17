@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Eigen equation
+$$ A\mathbf v = \lambda\mathbf v, \qquad \det(A - \lambda I) = 0 $$
+where $\mathbf v \ne \mathbf 0$.
+Use to find eigenvalues and eigenvectors.
+
+### $2\times2$ characteristic polynomial
+$$ \lambda^2 - (\operatorname{tr}A)\lambda + \det A = 0 $$
+where $A$ is $2\times2$.
+Use as a quick check.
+
+### Diagonalisation
+$$ A = PDP^{-1}, \qquad A^k = PD^kP^{-1} $$
+where $P$ has eigenvectors as columns.
+Use for powers of matrices.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

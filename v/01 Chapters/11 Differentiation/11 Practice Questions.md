@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 11 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 11
+> 21 questions for chapter 11
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 11})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 11-1
+> Find the equation of the tangent to $y = x^3 - 2x$ at $x = 2$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $\frac{dy}{dx} = 3x^2 - 2$ ✓
+> > - gradient at $x = 2$ is 10 ✓
+> > - point $(2, 4)$ ✓
+> > - $y = 10x - 16$ ✓
+>
+>
+> ### Question 11-2
+> Why does $\frac{f(x+h) - f(x)}{h}$ give the gradient of the tangent in the limit? [3]
+>
+> > [!mine]- Model answer
+> > It is the gradient of a chord between two points on the curve. As $h \to 0$ the second point slides to the first and the chord tends to the tangent.
+>
+>
+> ### Question 11-3
+> Why does $f'' > 0$ indicate a minimum? [3]
+>
+> > [!mine]- Model answer
+> > If $f'' > 0$ then $f'$ is increasing through zero, so the gradient goes from negative to positive: the curve goes down then up.
+>
+>
+> ### Question 11-4
+> True or false? If $f'(a) = 0$ then $f$ has a maximum or minimum at $a$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It may be a stationary point of inflection, e.g. $x^3$ at 0.
+>
+>
+> ### Question 11-5
+> True or false? $\frac{d}{dx}(5) = 0$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** A constant has zero gradient.
+>
+>
+> ### Question 11-6
+> True or false? The normal at a point is perpendicular to the tangent. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** By definition.
+>
+>
+> ### Question 11-7
+> True or false? $\frac{d}{dx}x^{-1} = -x^{-2}$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Power rule with $n = -1$.
+>
+>
+> ### Question 11-8
 > Find $\dfrac{dy}{dx}$ when $y = 4 x^{4} + \frac{5}{x}$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $16 x^{3} - \frac{5}{x^{2}}$**
 >
 >
-> ### Question 11-2
+> ### Question 11-9
 > Find the gradient of $y = 2 x^{3} + 2 x^{2} + 9 x + 9$ at the point where $x = -1$. [2]
 >
 > > [!mine]- Worked answer
@@ -48,7 +100,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $11$**
 >
 >
-> ### Question 11-3
+> ### Question 11-10
 > Find the equation of the normal to $y = x^{3} + 2 x^{2} - 6 x + 2$ at the point where $x = 3$. [4]
 >
 > > [!mine]- Worked answer
@@ -59,7 +111,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $y = \frac{320}{11} - \frac{x}{33}$**
 >
 >
-> ### Question 11-4
+> ### Question 11-11
 > Find the coordinates of the stationary points on $y = 2 x^{3} - 3 x^{2} - 72 x + 1$. [4]
 >
 > > [!mine]- Worked answer
@@ -69,7 +121,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $(-3, 136) \text{ and } (4, -207)$**
 >
 >
-> ### Question 11-5
+> ### Question 11-12
 > The curve $y = - x^{3} + 6 x^{2}$ has a stationary point at $x = 4$. Is it a maximum or a minimum? [3]
 >
 > > [!mine]- Worked answer
@@ -79,7 +131,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $\text{maximum}$**
 >
 >
-> ### Question 11-6
+> ### Question 11-13
 > Find the set of values of $x$ for which $f(x) = x^{3} - \frac{15 x^{2}}{2} + 18 x$ is increasing. [3]
 >
 > > [!mine]- Worked answer
@@ -89,7 +141,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $x < 2 \text{ or } x > 3$**
 >
 >
-> ### Question 11-7
+> ### Question 11-14
 > Use differentiation from first principles to find the derivative of $f(x) = 5 x^{2} - 2 x$. Give $f'(x)$. [4]
 >
 > > [!mine]- Worked answer
@@ -100,7 +152,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $10 x - 2$**
 >
 >
-> ### Question 11-8
+> ### Question 11-15
 > Squares of side $x$ cm are cut from the corners of a $30$ cm square sheet, which is folded into an open box. Find the maximum volume. [5]
 >
 > > [!mine]- Worked answer
@@ -110,7 +162,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $2000$**
 >
 >
-> ### Question 11-9
+> ### Question 11-16
 > Find $\dfrac{dy}{dx}$ when $y = - 3 x^{\frac{3}{2}} - 3 \sqrt{x} + \frac{3}{x}$. [2]
 >
 > > [!mine]- Worked answer
@@ -119,7 +171,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $- \frac{9 \sqrt{x}}{2} - \frac{3}{x^{2}} - \frac{3}{2 \sqrt{x}}$**
 >
 >
-> ### Question 11-10
+> ### Question 11-17
 > Find the gradient of $y = - x^{3} - 4 x^{2} + 3 x + 9$ at the point where $x = 3$. [2]
 >
 > > [!mine]- Worked answer
@@ -128,7 +180,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $-48$**
 >
 >
-> ### Question 11-11
+> ### Question 11-18
 > Find the equation of the normal to $y = x^{2} - x - 8$ at the point where $x = 1$. [4]
 >
 > > [!mine]- Worked answer
@@ -139,7 +191,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $y = - x - 7$**
 >
 >
-> ### Question 11-12
+> ### Question 11-19
 > Find the coordinates of the stationary points on $y = - x^{3} - \frac{9 x^{2}}{2} - 6 x - 5$. [4]
 >
 > > [!mine]- Worked answer
@@ -149,7 +201,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $(-2, -3) \text{ and } (-1, - \frac{5}{2})$**
 >
 >
-> ### Question 11-13
+> ### Question 11-20
 > The curve $y = x^{3} - \frac{15 x^{2}}{2} + 12 x$ has a stationary point at $x = 4$. Is it a maximum or a minimum? [3]
 >
 > > [!mine]- Worked answer
@@ -159,7 +211,7 @@ await dv.view("_Scripts/qflip", {chapter: 11})
 > > **Answer: $\text{minimum}$**
 >
 >
-> ### Question 11-14
+> ### Question 11-21
 > Find the set of values of $x$ for which $f(x) = x^{3} + \frac{3 x^{2}}{2} - 6 x$ is decreasing. [3]
 >
 > > [!mine]- Worked answer

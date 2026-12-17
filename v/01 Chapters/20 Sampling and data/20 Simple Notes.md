@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 20})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Sample randomly to avoid bias, summarise with mean/median and SD/IQR, plot frequency density in histograms, and never read causation into correlation.
+
+## Sampling (20.1)
+- [[20 Definitions#Stratified sampling|Stratified]] is proportional; [[20 Definitions#Opportunity sampling|opportunity]] is quick but biased.
+
+## Summaries (20.2–20.3)
+- [[20 Definitions#Variance|Variance]] from $S_{xx}$; coding scales SD by $\frac1b$.
+
+## Diagrams (20.4–20.5)
+- Histogram area ∝ frequency.
+- Outliers: beyond $1.5\times$IQR or $2$SD.
+- Interpolate within the data only.
+
+## Common mistakes
+- Plotting frequency (not density) on a histogram with unequal widths.
+- Saying correlation proves cause.
+
+## Links to related chapters
+- [[21 Simple Notes|21 · Probability]]: the theory under the data.
+- [[61 Simple Notes|61 · Linear models]]: regression properly.
 
 ## Teach it back
 ```dataviewjs

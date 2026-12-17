@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 32, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[32 Equations|Equations]] tab.
+## Maclaurin series for $\cos x$
+
+> [!given] Start
+> $f(x) = \cos x$.
+
+1. $f(0) = 1$, $f'(0) = -\sin0 = 0$, $f''(0) = -\cos0 = -1$.
+2. $f'''(0) = \sin0 = 0$, $f^{(4)}(0) = \cos0 = 1$, and the pattern repeats.
+3. Substitute into $\sum\frac{f^{(r)}(0)}{r!}x^r$.
+
+> [!result] Result
+> $\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

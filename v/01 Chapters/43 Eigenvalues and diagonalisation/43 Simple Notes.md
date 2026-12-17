@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 43})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Solve $\det(A - \lambda I) = 0$ for eigenvalues, solve $(A - \lambda I)\mathbf v = \mathbf 0$ for eigenvectors, then $A = PDP^{-1}$ makes powers easy.
+
+## Finding them (43.1–43.2)
+- [[43 Definitions#Characteristic equation|Characteristic equation]]; trace = sum, det = product.
+
+## Diagonalising (43.3–43.4)
+- [[43 Definitions#Diagonalisable|Diagonalisable]] iff $n$ independent eigenvectors.
+- Symmetric ⇒ orthogonal diagonalisation.
+
+## Uses (43.5)
+- [[43 Definitions#Cayley–Hamilton theorem|Cayley–Hamilton]]; $A^k = PD^kP^{-1}$.
+
+## Common mistakes
+- Allowing $\mathbf v = \mathbf 0$ as an eigenvector.
+- Putting eigenvectors in $P$ in a different order from eigenvalues in $D$.
+
+## Links to related chapters
+- [[29 Simple Notes|29 · Matrices]]: determinants and inverses.
+- [[62 Simple Notes|62 · Markov chains and stochastic processes]]: stationary distributions as eigenvectors.
 
 ## Teach it back
 ```dataviewjs

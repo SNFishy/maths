@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Likelihood
+$L(\theta) = \prod f(x_i; \theta)$, the probability of the data as a function of the parameter.
+
+### Log-likelihood
+$\ell(\theta) = \log L(\theta)$.
+
+### Maximum likelihood estimator
+The parameter value maximising the likelihood.
+
+### Score function
+$U(\theta) = \frac{\partial\ell}{\partial\theta}$.
+
+### Fisher information
+$I(\theta) = \mathrm{Var}(U) = -E[\ell''(\theta)]$.
+
+### Cramér–Rao lower bound
+$\mathrm{Var}(\tilde\theta) \ge 1/I_n(\theta)$ for unbiased $\tilde\theta$.
+
+### Sufficient statistic
+A statistic containing all the information in the data about $\theta$.
+
+### Likelihood ratio test
+A test based on $2[\ell(\hat\theta) - \ell(\hat\theta_0)]$.
+
+### Wilks' theorem
+The likelihood ratio statistic is approximately $\chi^2_r$ under $H_0$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

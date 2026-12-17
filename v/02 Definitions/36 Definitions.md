@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Differential equation
+An equation involving derivatives of an unknown function.
+
+### Integrating factor
+The function $e^{\int P\,dx}$ that makes $y' + Py$ an exact derivative.
+
+### Auxiliary equation
+$am^2 + bm + c = 0$, from trying $y = e^{mt}$ in $ay'' + by' + cy = 0$.
+
+### Complementary function
+The general solution of the homogeneous equation.
+
+### Particular integral
+Any one solution of the full non-homogeneous equation.
+
+### Simple harmonic motion
+Motion with $\ddot x = -\omega^2x$.
+
+### Critical damping
+Damping where the auxiliary equation has a repeated root, returning to equilibrium fastest without oscillating.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

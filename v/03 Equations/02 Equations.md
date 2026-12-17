@@ -33,5 +33,30 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Multiplying and dividing powers
+$$ a^m \times a^n = a^{m+n}, \qquad a^m \div a^n = a^{m-n} $$
+where $a$ is the base and $m, n$ are any indices.
+Use it only when the bases are the same.
+
+### Power of a power
+$$ (a^m)^n = a^{mn} $$
+where $a$ is the base.
+Use it to simplify expressions like $(x^3)^4 = x^{12}$.
+
+### Fractional and negative indices
+$$ a^{-n} = \frac1{a^n}, \qquad a^{m/n} = \left(\sqrt[n]{a}\right)^m $$
+where $n \ne 0$.
+Use it to evaluate powers like $8^{-2/3} = \frac14$.
+
+### Multiplying surds
+$$ \sqrt{ab} = \sqrt a\,\sqrt b $$
+where $a, b \ge 0$.
+Use it to simplify surds by taking out square factors.
+
+### Conjugate product
+$$ (a + \sqrt b)(a - \sqrt b) = a^2 - b $$
+where $a$ and $b$ are rational.
+Use it to rationalise a denominator of the form $a \pm \sqrt b$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Derivative
+The gradient function $f'(x) = \lim_{h\to0}\frac{f(x+h)-f(x)}{h}$.
+
+### Tangent
+The straight line touching a curve at a point with the same gradient as the curve there.
+
+### Normal
+The line through a point on a curve perpendicular to the tangent.
+
+### Stationary point
+A point where $f'(x) = 0$.
+
+### Point of inflection
+A point where the curve changes concavity, so $f''$ changes sign.
+
+### Increasing function
+A function with $f'(x) > 0$ on an interval.
+
+### Second derivative
+$f''(x)$, the rate of change of the gradient.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

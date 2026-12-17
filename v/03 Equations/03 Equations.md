@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Quadratic formula
+$$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} $$
+where $a, b, c$ are the coefficients of $ax^2 + bx + c = 0$.
+Use it when the quadratic does not factorise.
+
+### Discriminant
+$$ \Delta = b^2 - 4ac $$
+where $a, b, c$ are the coefficients.
+Use it to find how many real roots there are, or the values of $k$ giving equal, real or no roots.
+
+### Completed square form
+$$ ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 + c - \frac{b^2}{4a} $$
+where $a \ne 0$.
+Use it to find the vertex and line of symmetry, and to prove a quadratic is always positive.
+
+### Sum and product of roots
+$$ \alpha + \beta = -\frac ba, \qquad \alpha\beta = \frac ca $$
+where $\alpha, \beta$ are the roots.
+Use it to check roots or build a quadratic with given roots.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Continuous function
+$f$ is continuous at $a$ if $\lim_{x\to a}f(x) = f(a)$.
+
+### Intermediate value theorem
+A continuous function on $[a, b]$ takes every value between $f(a)$ and $f(b)$.
+
+### Extreme value theorem
+A continuous function on a closed bounded interval attains a maximum and minimum.
+
+### Differentiable
+$f$ is differentiable at $a$ if $\lim_{h\to0}\frac{f(a + h) - f(a)}{h}$ exists.
+
+### Rolle's theorem
+If $f(a) = f(b)$ (with continuity and differentiability) then $f'(c) = 0$ for some $c \in (a, b)$.
+
+### Mean value theorem
+There is $c \in (a, b)$ with $f'(c) = \frac{f(b) - f(a)}{b - a}$.
+
+### L'Hôpital's rule
+For $\frac00$ or $\frac\infty\infty$ forms, $\lim\frac fg = \lim\frac{f'}{g'}$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

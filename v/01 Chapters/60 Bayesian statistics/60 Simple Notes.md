@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 60})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Posterior ∝ likelihood × prior; with conjugate priors just update the parameters, otherwise sample with MCMC.
+
+## Updating (60.1–60.2)
+- [[60 Definitions#Posterior distribution|Posterior]] ∝ likelihood × [[60 Definitions#Prior distribution|prior]].
+- [[60 Definitions#Conjugate prior|Conjugate]]: Beta–binomial, Gamma–Poisson, Normal–normal.
+
+## Using it (60.3–60.5)
+- [[60 Definitions#Credible interval|Credible interval]] is a probability statement about $\theta$.
+- Bayes factors compare models; MCMC computes posteriors.
+
+## Common mistakes
+- Forgetting the normalising constant is unnecessary for proportionality.
+- Interpreting a credible interval as a confidence interval or vice versa.
+
+## Links to related chapters
+- [[21 Simple Notes|21 · Probability]]: Bayes' theorem for events.
+- [[62 Simple Notes|62 · Markov chains and stochastic processes]]: the theory behind MCMC.
 
 ## Teach it back
 ```dataviewjs

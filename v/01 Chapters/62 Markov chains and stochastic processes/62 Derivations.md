@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 62, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[62 Equations|Equations]] tab.
+## Stationary distribution of a two-state chain
+
+> [!given] Start
+> $P = \begin{pmatrix}1 - a & a\\b & 1 - b\end{pmatrix}$ and $\boldsymbol\pi = (\pi_1, \pi_2)$.
+
+1. The first column of $\boldsymbol\pi P = \boldsymbol\pi$ gives $\pi_1(1 - a) + \pi_2b = \pi_1$, so $a\pi_1 = b\pi_2$.
+2. With $\pi_1 + \pi_2 = 1$: $\pi_1 = \frac{b}{a + b}$.
+3. Then $\pi_2 = 1 - \pi_1$.
+
+> [!result] Result
+> $\boldsymbol\pi = \left(\frac{b}{a + b}, \frac{a}{a + b}\right)$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

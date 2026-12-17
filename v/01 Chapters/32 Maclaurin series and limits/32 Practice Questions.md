@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 32 · Practice Questions
 
 > [!lede]
-> 9 questions for chapter 32
+> 16 questions for chapter 32
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 9 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 9 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 32})
 ```
 
-> [!list]- Show all 9 questions as one long list (for searching or printing)
+> [!list]- Show all 16 questions as one long list (for searching or printing)
 > ### Question 32-1
+> Find the Maclaurin series of $\ln(1 + 2x)$ up to $x^3$ and state its validity. [3]
+>
+> > [!mine]- Mark scheme
+> > - $2x - \frac{(2x)^2}{2} + \frac{(2x)^3}{3}$ ✓
+> > - $2x - 2x^2 + \frac83x^3$ ✓
+> > - $-\frac12 < x \le \frac12$ ✓
+>
+>
+> ### Question 32-2
+> Why does $\sin x$ have only odd powers in its series? [2]
+>
+> > [!mine]- Model answer
+> > $\sin$ is an odd function, $\sin(-x) = -\sin x$, so even-power terms (which are unchanged by $x \to -x$) must vanish.
+>
+>
+> ### Question 32-3
+> Why does the series for $\ln(1 + x)$ stop working at $x = 2$? [3]
+>
+> > [!mine]- Model answer
+> > The terms $\frac{x^r}{r}$ grow without bound when $|x| > 1$, so the series diverges outside its interval of convergence.
+>
+>
+> ### Question 32-4
+> True or false? Every function has a Maclaurin series. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** E.g. $\ln x$ is undefined at 0.
+>
+>
+> ### Question 32-5
+> True or false? The Maclaurin series for $e^x$ converges for all real $x$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** The factorial dominates.
+>
+>
+> ### Question 32-6
+> True or false? $\cos x \approx 1 - \frac{x^2}{2}$ for small $x$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** First two terms.
+>
+>
+> ### Question 32-7
+> True or false? $\int_0^1\frac{dx}{x}$ converges. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\ln x \to -\infty$ as $x \to 0^+$.
+>
+>
+> ### Question 32-8
 > Find the Maclaurin series of $\ln{\left(1 - x \right)}$ up to and including the $x^3$ term. [4]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $- x - \frac{x^{2}}{2} - \frac{x^{3}}{3}$**
 >
 >
-> ### Question 32-2
+> ### Question 32-9
 > Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{\ln{\left(x + 1 \right)}}{x}$. [3]
 >
 > > [!mine]- Worked answer
@@ -48,7 +99,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $1$**
 >
 >
-> ### Question 32-3
+> ### Question 32-10
 > For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 5x}$ valid? Type the inequality. [2]
 >
 > > [!mine]- Worked answer
@@ -57,7 +108,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $|x| < \frac{1}{5}$**
 >
 >
-> ### Question 32-4
+> ### Question 32-11
 > Find the Maclaurin series of $e^{x} \sin{\left(x \right)}$ up to and including the $x^3$ term. [4]
 >
 > > [!mine]- Worked answer
@@ -66,7 +117,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $x + x^{2} + \frac{x^{3}}{3}$**
 >
 >
-> ### Question 32-5
+> ### Question 32-12
 > Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{1 - \cos{\left(2 x \right)}}{x^{2}}$. [3]
 >
 > > [!mine]- Worked answer
@@ -75,7 +126,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $2$**
 >
 >
-> ### Question 32-6
+> ### Question 32-13
 > For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 3x}$ valid? Type the inequality. [2]
 >
 > > [!mine]- Worked answer
@@ -84,7 +135,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $|x| < \frac{1}{3}$**
 >
 >
-> ### Question 32-7
+> ### Question 32-14
 > Find the Maclaurin series of $\cos{\left(x \right)}$ up to and including the $x^3$ term. [4]
 >
 > > [!mine]- Worked answer
@@ -93,7 +144,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $1 - \frac{x^{2}}{2}$**
 >
 >
-> ### Question 32-8
+> ### Question 32-15
 > Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{e^{x} - 1}{\sin{\left(3 x \right)}}$. [3]
 >
 > > [!mine]- Worked answer
@@ -102,7 +153,7 @@ await dv.view("_Scripts/qflip", {chapter: 32})
 > > **Answer: $\frac{1}{3}$**
 >
 >
-> ### Question 32-9
+> ### Question 32-16
 > For which values of $x$ is the Maclaurin series of $\ln(1 + 5x)$ valid? Type the inequality. [2]
 >
 > > [!mine]- Worked answer

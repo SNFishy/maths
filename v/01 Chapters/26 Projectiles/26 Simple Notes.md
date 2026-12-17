@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 26})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Split into horizontal (constant speed) and vertical (suvat with $g$), and use time to link them.
+
+## Components (26.1–26.2)
+- $U\cos\theta$ across, $U\sin\theta$ up; [[26 Definitions#Projectile|projectile]] model ignores air resistance.
+
+## Key results (26.3–26.5)
+- Top: vertical velocity 0. Land: $y = 0$.
+- [[26 Definitions#Range|Range]] $\frac{U^2\sin2\theta}{g}$, max at 45°.
+- [[26 Definitions#Trajectory|Trajectory]] is a parabola.
+
+## Common mistakes
+- Putting $g$ in the horizontal equation.
+- Using total speed in the vertical suvat.
+
+## Links to related chapters
+- [[24 Simple Notes|24 · Kinematics]]: suvat.
+- [[16 Simple Notes|16 · Radians and trigonometric identities]]: $\sin2\theta$ and $\sec^2\theta$.
 
 ## Teach it back
 ```dataviewjs

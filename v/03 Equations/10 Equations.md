@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Definition of a logarithm
+$$ \log_a x = y \iff a^y = x $$
+where $a > 0$, $a \ne 1$, $x > 0$.
+Use it to switch between log and index form.
+
+### Laws of logarithms
+$$ \log_a xy = \log_a x + \log_a y, \quad \log_a\frac xy = \log_a x - \log_a y, \quad \log_a x^k = k\log_a x $$
+where $x, y > 0$.
+Use them to combine or split logs and to bring powers down.
+
+### Exponential model
+$$ y = Ae^{kt} $$
+where $A$ is the initial value and $k$ the growth rate constant.
+Use it for growth ($k > 0$) and decay ($k < 0$).
+
+### Log-linear forms
+$$ y = ax^n \Rightarrow \log y = \log a + n\log x; \qquad y = kb^x \Rightarrow \log y = \log k + x\log b $$
+where $a, n, k, b$ are constants.
+Use them to find constants from a straight-line graph.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

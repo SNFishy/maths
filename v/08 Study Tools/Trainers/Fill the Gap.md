@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Fill the Gap
 
 > [!lede]
-> Type the missing word · 0 in the pool · Recall
+> Type the missing word · 234 in the pool · Recall
 
 > [!about]- How this page works
 > A sentence from the notes with the key word missing. Type it: spelling slips are forgiven.

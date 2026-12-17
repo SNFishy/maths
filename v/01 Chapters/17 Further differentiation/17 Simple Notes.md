@@ -31,9 +31,28 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 17})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Spot the structure: composite uses the chain rule, a product the product rule, a fraction the quotient rule, and implicit equations differentiate every term.
+
+## Standard results (17.1)
+- $e^{kx} \to ke^{kx}$, $\ln x \to \frac1x$, $\sin kx \to k\cos kx$.
+
+## Rules (17.2–17.3)
+- [[17 Definitions#Chain rule|Chain]]: outside derivative × inside derivative.
+- [[17 Definitions#Product rule|Product]]: $u'v + uv'$. [[17 Definitions#Quotient rule|Quotient]]: $\frac{u'v - uv'}{v^2}$.
+
+## Implicit and rates (17.4–17.5)
+- $\frac{d}{dx}y^n = ny^{n-1}\frac{dy}{dx}$.
+- Connected rates multiply.
+- [[17 Definitions#Convex|Convex]] $f'' > 0$.
+
+## Common mistakes
+- Forgetting the inner derivative.
+- Getting the quotient rule numerator in the wrong order.
+
+## Links to related chapters
+- [[11 Simple Notes|11 · Differentiation]]: the power rule.
+- [[19 Simple Notes|19 · Parametric equations and numerical methods]]: parametric derivatives.
 
 ## Teach it back
 ```dataviewjs

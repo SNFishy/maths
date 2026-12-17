@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 12})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Raise the power, divide by the new power, add $+c$; for a definite integral subtract top limit minus bottom limit.
+
+## Indefinite (12.1–12.2)
+- $x^n \to \frac{x^{n+1}}{n+1}$, $n \ne -1$; always $+c$.
+- Use a known point to find [[12 Definitions#Constant of integration|$c$]].
+
+## Definite and area (12.3–12.4)
+- $[F]_a^b = F(b) - F(a)$.
+- Area under the axis is negative; split at roots.
+- Between curves: top minus bottom.
+
+## Common mistakes
+- Forgetting $+c$.
+- Adding signed areas so they cancel.
+
+## Links to related chapters
+- [[11 Simple Notes|11 · Differentiation]]: the reverse process.
+- [[18 Simple Notes|18 · Further integration]]: substitution, parts, partial fractions.
 
 ## Teach it back
 ```dataviewjs

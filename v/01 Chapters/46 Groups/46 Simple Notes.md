@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 46})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Check closure, associativity, identity and inverses; then Lagrange says subgroup sizes and element orders divide the group's order.
+
+## Groups (46.1–46.2)
+- Four axioms; [[46 Definitions#Abelian group|abelian]] if commutative.
+- [[46 Definitions#Order of an element|Element order]]; [[46 Definitions#Cyclic group|cyclic]] groups.
+
+## Structure (46.3–46.5)
+- [[46 Definitions#Lagrange's theorem|Lagrange]]: $|H|$ divides $|G|$.
+- Homomorphisms, kernels, isomorphisms.
+- Permutation order = lcm of cycle lengths.
+
+## Common mistakes
+- Forgetting closure.
+- Thinking Lagrange's converse holds ($A_4$ has no subgroup of order 6).
+
+## Links to related chapters
+- [[51 Simple Notes|51 · Rings and fields]]: two operations.
+- [[58 Simple Notes|58 · Galois theory]]: groups of field symmetries.
 
 ## Teach it back
 ```dataviewjs

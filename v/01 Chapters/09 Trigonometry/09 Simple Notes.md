@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 9})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Sine rule for side–angle pairs, cosine rule for SAS or SSS, and trig equations solved with a principal value plus the symmetry of the graph.
+
+## Triangles (9.1)
+- [[09 Definitions#Sine rule|Sine rule]], [[09 Definitions#Cosine rule|cosine rule]], area $\frac12ab\sin C$.
+- Watch the [[09 Definitions#Ambiguous case|ambiguous case]].
+
+## Equations (9.2–9.4)
+- $\sin^2 + \cos^2 = 1$, $\tan = \sin/\cos$.
+- [[09 Definitions#Principal value|Principal value]] then use symmetry; widen the range for $\sin 2x$.
+
+## Common mistakes
+- Dividing by $\sin x$ and losing $\sin x = 0$ solutions.
+- Calculator in radians when the question is in degrees.
+
+## Links to related chapters
+- [[16 Simple Notes|16 · Radians and trigonometric identities]]: compound angles, $R\sin(x + \alpha)$.
 
 ## Teach it back
 ```dataviewjs

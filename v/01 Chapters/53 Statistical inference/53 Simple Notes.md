@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 53})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Judge estimators by bias and variance, use $z$ when $\sigma$ is known and $t$ when it isn't, and remember that tests and confidence intervals are two views of the same thing.
+
+## Estimation (53.1–53.3)
+- [[53 Definitions#Unbiased estimator|Unbiased]]; MSE = variance + bias².
+- [[53 Definitions#Confidence interval|CI]] $\bar x \pm t\frac{s}{\sqrt n}$.
+
+## Testing (53.4–53.5)
+- [[53 Definitions#Type I error|Type I]] = false alarm, [[53 Definitions#Type II error|Type II]] = miss; [[53 Definitions#Power|power]] $1 - \beta$.
+- $\chi^2$ df: categories minus 1 minus estimated parameters.
+
+## Common mistakes
+- "95% probability $\mu$ is in this interval" (after observing data, it either is or isn't).
+- Using $z$ with small samples and unknown $\sigma$.
+
+## Links to related chapters
+- [[59 Simple Notes|59 · Likelihood theory]]: maximum likelihood estimation.
+- [[60 Simple Notes|60 · Bayesian statistics]]: a different view of inference.
 
 ## Teach it back
 ```dataviewjs

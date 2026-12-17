@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 22})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> $B(n, p)$ needs fixed $n$, independence and constant $p$; a test rejects $H_0$ when the p-value is below the significance level.
+
+## The binomial (22.1–22.2)
+- [[22 Definitions#Binomial distribution|$B(n, p)$]]: $\binom nr p^r q^{n-r}$, mean $np$.
+- $P(X \ge r) = 1 - P(X \le r - 1)$.
+
+## Testing (22.3–22.5)
+- [[22 Definitions#Null hypothesis|$H_0$]] has "="; $H_1$ has $<$, $>$ or $\ne$.
+- [[22 Definitions#p-value|p-value]] $< \alpha$ ⇒ reject.
+- Two tails: halve $\alpha$.
+- Conclude in context, without certainty.
+
+## Common mistakes
+- $P(X > 5) = 1 - P(X \le 4)$ (should be $\le 5$).
+- Writing hypotheses with $\hat p$ or numbers of successes.
+
+## Links to related chapters
+- [[23 Simple Notes|23 · The normal distribution]]: continuous tests and approximations.
+- [[53 Simple Notes|53 · Statistical inference]]: the general theory.
 
 ## Teach it back
 ```dataviewjs

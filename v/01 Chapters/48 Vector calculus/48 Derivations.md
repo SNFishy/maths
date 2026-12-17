@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 48, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[48 Equations|Equations]] tab.
+## curl grad $f = \mathbf 0$
+
+> [!given] Start
+> $\nabla f = (f_x, f_y, f_z)$.
+
+1. The $x$-component of $\nabla\times\nabla f$ is $\partial_y f_z - \partial_z f_y = f_{zy} - f_{yz}$.
+2. By Clairaut, mixed partials are equal, so this is 0.
+3. The other components vanish in the same way.
+
+> [!result] Result
+> $\nabla\times(\nabla f) = \mathbf 0$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### $\varepsilon$–$\delta$ continuity
+$$ \forall\varepsilon > 0\ \exists\delta > 0:\ |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon $$
+where $\delta$ may depend on $\varepsilon$ and $a$.
+Use to prove continuity from scratch.
+
+### Mean value theorem
+$$ f'(c) = \frac{f(b) - f(a)}{b - a} $$
+where $c \in (a, b)$.
+Use to bound differences and prove monotonicity.
+
+### Taylor's theorem (Lagrange remainder)
+$$ f(x) = \sum_{k=0}^{n}\frac{f^{(k)}(a)}{k!}(x - a)^k + \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x - a)^{n+1} $$
+where $\xi$ lies between $a$ and $x$.
+Use to bound approximation errors.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Build the Proof
 
 > [!lede]
-> Put each proof's steps in order · 0 in the pool · Understanding
+> Put each proof's steps in order · 62 in the pool · Understanding
 
 > [!about]- How this page works
 > Click the steps of each proof or derivation in order. Start and result are shown.

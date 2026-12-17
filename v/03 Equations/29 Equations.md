@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### $2\times2$ inverse
+$$ \begin{pmatrix}a & b\\c & d\end{pmatrix}^{-1} = \frac{1}{ad - bc}\begin{pmatrix}d & -b\\-c & a\end{pmatrix} $$
+where $ad - bc \ne 0$.
+Use to invert $2\times2$ matrices.
+
+### Inverse of a product
+$$ (AB)^{-1} = B^{-1}A^{-1} $$
+where $A$, $B$ are non-singular.
+Use to undo composite transformations.
+
+### Rotation matrix
+$$ R_\theta = \begin{pmatrix}\cos\theta & -\sin\theta\\\sin\theta & \cos\theta\end{pmatrix} $$
+where $\theta$ is anticlockwise about the origin.
+Use for rotations.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

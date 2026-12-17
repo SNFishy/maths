@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Standard sums
+$$ \sum_{r=1}^n r = \tfrac12n(n+1), \quad \sum_{r=1}^n r^2 = \tfrac16n(n+1)(2n+1), \quad \sum_{r=1}^n r^3 = \tfrac14n^2(n+1)^2 $$
+where $n$ is a positive integer.
+Use to sum polynomial series.
+
+### Roots of a cubic
+$$ \alpha + \beta + \gamma = -\frac ba, \quad \alpha\beta + \beta\gamma + \gamma\alpha = \frac ca, \quad \alpha\beta\gamma = -\frac da $$
+where $ax^3 + bx^2 + cx + d = 0$.
+Use to find symmetric functions of roots.
+
+### Method of differences
+$$ \sum_{r=1}^n\big(f(r) - f(r + 1)\big) = f(1) - f(n + 1) $$
+where $f$ is any function.
+Use for telescoping sums.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

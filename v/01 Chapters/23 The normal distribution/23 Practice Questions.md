@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 23 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 23
+> 21 questions for chapter 23
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 23})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 23-1
+> $X \sim N(\mu, 25)$ and $P(X > 60) = 0.1$. Find $\mu$. [3]
+>
+> > [!mine]- Mark scheme
+> > - $z = 1.2816$ ✓
+> > - $\frac{60 - \mu}{5} = 1.2816$ ✓
+> > - $\mu = 53.6$ ✓
+>
+>
+> ### Question 23-2
+> Why do we use a continuity correction? [3]
+>
+> > [!mine]- Model answer
+> > A discrete value like 7 corresponds to the interval $6.5$ to $7.5$ on the continuous scale, so the boundaries must move by $\frac12$.
+>
+>
+> ### Question 23-3
+> Why does the sample mean have a smaller variance than one observation? [2]
+>
+> > [!mine]- Model answer
+> > Averaging cancels out some random variation; the variance is divided by $n$.
+>
+>
+> ### Question 23-4
+> True or false? $P(X = 3) = 0$ for a normal variable. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Continuous: single points have zero probability.
+>
+>
+> ### Question 23-5
+> True or false? The normal distribution is symmetric about its mean. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** So mean = median = mode.
+>
+>
+> ### Question 23-6
+> True or false? The standard normal has variance $\sigma^2$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It has variance 1.
+>
+>
+> ### Question 23-7
+> True or false? Heights of adults might be modelled as normal. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Symmetric and clustered.
+>
+>
+> ### Question 23-8
 > $X \sim N(159, 28^2)$. Find $P(X < 131)$ to 4 d.p. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $0.1587$**
 >
 >
-> ### Question 23-2
+> ### Question 23-9
 > $X \sim N(88, 12^2)$. Find $a$ such that $P(X < a) = 0.2$. Give 3 s.f. [2]
 >
 > > [!mine]- Worked answer
@@ -48,7 +99,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $77.9$**
 >
 >
-> ### Question 23-3
+> ### Question 23-10
 > $X \sim N(43, \sigma^2)$ and $P(X > 58) = 0.2$. Find $\sigma$ to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -57,7 +108,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $17.8$**
 >
 >
-> ### Question 23-4
+> ### Question 23-11
 > $X \sim B(80, 0.4)$. Use a normal approximation with a continuity correction to estimate $P(X \le 36)$, to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -67,7 +118,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $0.848$**
 >
 >
-> ### Question 23-5
+> ### Question 23-12
 > $H_0: \mu = 47$, $\sigma = 15$. A sample of $25$ has mean $42.14$. Find the test statistic $z$ to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -76,7 +127,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $-1.62$**
 >
 >
-> ### Question 23-6
+> ### Question 23-13
 > $X \sim N(25, 12^2)$. Find $P(X > 34.6)$ to 4 d.p. [2]
 >
 > > [!mine]- Worked answer
@@ -85,7 +136,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $0.2119$**
 >
 >
-> ### Question 23-7
+> ### Question 23-14
 > $X \sim N(111, 27^2)$. Find $a$ such that $P(X < a) = 0.2$. Give 3 s.f. [2]
 >
 > > [!mine]- Worked answer
@@ -94,7 +145,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $88.3$**
 >
 >
-> ### Question 23-8
+> ### Question 23-15
 > $X \sim N(21, \sigma^2)$ and $P(X > 37) = 0.05$. Find $\sigma$ to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -103,7 +154,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $9.73$**
 >
 >
-> ### Question 23-9
+> ### Question 23-16
 > $X \sim B(120, 0.3)$. Use a normal approximation with a continuity correction to estimate $P(X \le 41)$, to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -113,7 +164,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $0.863$**
 >
 >
-> ### Question 23-10
+> ### Question 23-17
 > $H_0: \mu = 78$, $\sigma = 8$. A sample of $50$ has mean $80.01$. Find the test statistic $z$ to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -122,7 +173,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $1.78$**
 >
 >
-> ### Question 23-11
+> ### Question 23-18
 > $X \sim N(168, 12^2)$. Find $P(177.6 < X < 189.6)$ to 4 d.p. [2]
 >
 > > [!mine]- Worked answer
@@ -131,7 +182,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $0.1759$**
 >
 >
-> ### Question 23-12
+> ### Question 23-19
 > $X \sim N(160, 6^2)$. Find $a$ such that $P(X < a) = 0.05$. Give 3 s.f. [2]
 >
 > > [!mine]- Worked answer
@@ -140,7 +191,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $150$**
 >
 >
-> ### Question 23-13
+> ### Question 23-20
 > $X \sim N(24, \sigma^2)$ and $P(X > 40) = 0.025$. Find $\sigma$ to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -149,7 +200,7 @@ await dv.view("_Scripts/qflip", {chapter: 23})
 > > **Answer: $8.16$**
 >
 >
-> ### Question 23-14
+> ### Question 23-21
 > $X \sim B(80, 0.5)$. Use a normal approximation with a continuity correction to estimate $P(X \le 35)$, to 3 s.f. [3]
 >
 > > [!mine]- Worked answer

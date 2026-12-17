@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 16, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[16 Equations|Equations]] tab.
+## $1 + \tan^2\theta = \sec^2\theta$
+
+> [!given] Start
+> $\sin^2\theta + \cos^2\theta = 1$.
+
+1. Divide every term by $\cos^2\theta$.
+2. $\frac{\sin^2\theta}{\cos^2\theta} + 1 = \frac{1}{\cos^2\theta}$.
+3. Use $\tan = \frac{\sin}{\cos}$ and $\sec = \frac1{\cos}$.
+
+> [!result] Result
+> $\tan^2\theta + 1 = \sec^2\theta$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

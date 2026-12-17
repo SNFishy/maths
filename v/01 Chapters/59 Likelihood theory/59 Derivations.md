@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 59, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[59 Equations|Equations]] tab.
+## The score has mean zero
+
+> [!given] Start
+> $\int f(x; \theta)\,dx = 1$ for all $\theta$.
+
+1. Differentiate: $\int\frac{\partial f}{\partial\theta}dx = 0$.
+2. Write $\frac{\partial f}{\partial\theta} = f\frac{\partial\log f}{\partial\theta}$.
+3. So $\int\frac{\partial\log f}{\partial\theta}f\,dx = E[U] = 0$.
+
+> [!result] Result
+> $E[U(\theta)] = 0$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

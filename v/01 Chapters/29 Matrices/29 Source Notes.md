@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 29, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 29 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from the OCR A-level Further Mathematics specification (H245), with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,41 @@ await dv.view("_Scripts/recall", {chapter: 29})
 ```
 
 ## Contents
-[[#29.1 Overview|29.1]]
+[[#29.1 Matrix arithmetic|29.1]] · [[#29.2 Determinants and inverses|29.2]] · [[#29.3 Transformations|29.3]] · [[#29.4 Simultaneous equations|29.4]]
 
-## 29.1 Overview
+## 29.1 Matrix arithmetic
 
 > [!sec]- Read 29.1
-> Stub.
+> An $m \times n$ matrix has $m$ rows and $n$ columns. Add entrywise (same size). The product $AB$ exists if $A$ is $m \times n$ and $B$ is $n \times p$; entry $(i, j)$ is row $i$ of $A$ dotted with column $j$ of $B$. Matrix multiplication is **associative** but **not commutative**: usually $AB \ne BA$. The **identity** $I$ has $AI = IA = A$.
+
+
+## 29.2 Determinants and inverses
+
+> [!sec]- Read 29.2
+> For $\begin{pmatrix}a & b\\c & d\end{pmatrix}$, $\det = ad - bc$ and the **inverse** is $\frac{1}{ad - bc}\begin{pmatrix}d & -b\\-c & a\end{pmatrix}$. A matrix with $\det = 0$ is **singular** (no inverse). For $3\times3$ expand along a row using cofactors. $(AB)^{-1} = B^{-1}A^{-1}$ and $\det(AB) = \det A\det B$.
+
+
+## 29.3 Transformations
+
+> [!sec]- Read 29.3
+> A $2\times2$ matrix maps $\begin{pmatrix}x\\y\end{pmatrix}$ to a new point; its columns are the images of $\mathbf i$ and $\mathbf j$. Rotation by $\theta$: $\begin{pmatrix}\cos\theta & -\sin\theta\\\sin\theta & \cos\theta\end{pmatrix}$. Reflection in $y = x$: $\begin{pmatrix}0 & 1\\1 & 0\end{pmatrix}$. $|\det|$ is the **area scale factor**; a negative determinant reverses orientation. $BA$ means apply $A$ first. **Invariant points** satisfy $M\mathbf x = \mathbf x$; **invariant lines** map to themselves.
+
+
+## 29.4 Simultaneous equations
+
+> [!sec]- Read 29.4
+> $A\mathbf x = \mathbf b$ has the unique solution $\mathbf x = A^{-1}\mathbf b$ when $\det A \ne 0$. If $\det A = 0$ there are no solutions or infinitely many. Geometrically three planes may meet at a point, along a line (sheaf), or not at all (prism, parallel planes).
+>
+> > [!example] $\begin{pmatrix}2 & 1\\5 & 3\end{pmatrix}\mathbf x = \begin{pmatrix}4\\11\end{pmatrix}$
+> > $\det = 1$, inverse $\begin{pmatrix}3 & -1\\-5 & 2\end{pmatrix}$, $\mathbf x = \begin{pmatrix}1\\2\end{pmatrix}$.
 
 ## Key Terms
 
+[[29 Definitions#Matrix|matrix]], [[29 Definitions#Identity matrix|identity matrix]], [[29 Definitions#Determinant|determinant]], [[29 Definitions#Inverse matrix|inverse matrix]], [[29 Definitions#Singular matrix|singular matrix]], [[29 Definitions#Invariant point|invariant point]], [[29 Definitions#Invariant line|invariant line]]
+
 ## Summary
 
-Matrices.
+Matrices store linear maps; multiply, find determinants and inverses, and use them for transformations and simultaneous equations.
 
 ---
 Worked problems are in [[29 Practice Questions]] and the chapter paper is [[29 Exam Paper]].

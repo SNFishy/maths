@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Conversion
+$$ x = r\cos\theta, \quad y = r\sin\theta, \quad r^2 = x^2 + y^2 $$
+where $\tan\theta = \frac yx$ with the quadrant checked.
+Use to change between forms.
+
+### Polar area
+$$ A = \frac12\int_\alpha^\beta r^2\,d\theta $$
+where $r = f(\theta)$.
+Use to find areas of sectors of polar curves.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Vector
+A quantity with both magnitude and direction.
+
+### Scalar
+A quantity with magnitude only.
+
+### Magnitude
+The length of a vector, $|\mathbf a| = \sqrt{x^2 + y^2 + z^2}$.
+
+### Unit vector
+A vector of magnitude 1, $\hat{\mathbf a} = \mathbf a/|\mathbf a|$.
+
+### Position vector
+The vector $\overrightarrow{OA}$ from the origin to a point $A$.
+
+### Collinear
+Lying on one straight line.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

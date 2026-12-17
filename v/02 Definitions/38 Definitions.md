@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Convergent sequence
+$(a_n)$ with $a_n \to L$: $\forall\varepsilon > 0\ \exists N\ \forall n > N$, $|a_n - L| < \varepsilon$.
+
+### Bounded sequence
+A sequence with $|a_n| \le M$ for some $M$ and all $n$.
+
+### Monotone sequence
+A sequence that is either increasing or decreasing.
+
+### Supremum
+The least upper bound of a set.
+
+### Completeness axiom
+Every non-empty set of reals that is bounded above has a supremum.
+
+### Squeeze theorem
+If $a_n \le b_n \le c_n$ and $a_n, c_n \to L$ then $b_n \to L$.
+
+### Bolzano–Weierstrass theorem
+Every bounded real sequence has a convergent subsequence.
+
+### Cauchy sequence
+A sequence whose terms become arbitrarily close to each other.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

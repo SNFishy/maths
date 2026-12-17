@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 49, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[49 Equations|Equations]] tab.
+## $\oint_{|z|=r}\frac{dz}{z} = 2\pi i$
+
+> [!given] Start
+> Parametrise $z = re^{it}$, $0 \le t \le 2\pi$.
+
+1. Then $dz = ire^{it}dt$.
+2. The integrand becomes $\frac{ire^{it}}{re^{it}} = i$.
+3. Integrate: $\int_0^{2\pi}i\,dt$.
+
+> [!result] Result
+> $\oint\frac{dz}{z} = 2\pi i$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

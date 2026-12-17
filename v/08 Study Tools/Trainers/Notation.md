@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Notation
 
 > [!lede]
-> What each symbol means · 0 in the pool · Recall
+> What each symbol means · 108 in the pool · Recall
 
 > [!about]- How this page works
 > Every symbol in every formula: what it means.

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 42, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[42 Equations|Equations]] tab.
+## The kernel of a linear map is a subspace
+
+> [!given] Start
+> Let $T: V \to W$ be linear.
+
+1. $T(\mathbf 0) = \mathbf 0$, so $\mathbf 0 \in \ker T$.
+2. If $\mathbf u, \mathbf v \in \ker T$ then $T(\mathbf u + \mathbf v) = T\mathbf u + T\mathbf v = \mathbf 0$.
+3. And $T(\lambda\mathbf u) = \lambda T\mathbf u = \mathbf 0$.
+
+> [!result] Result
+> $\ker T$ is a subspace of $V$.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

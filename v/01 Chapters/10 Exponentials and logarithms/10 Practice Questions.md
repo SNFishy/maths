@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 10 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 10
+> 21 questions for chapter 10
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 10})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 10-1
+> The mass of a substance is $m = 80e^{-0.03t}$. Find when it has fallen to 20. [3]
+>
+> > [!mine]- Mark scheme
+> > - $20 = 80e^{-0.03t}$ so $e^{-0.03t} = \frac14$ ✓
+> > - $-0.03t = \ln\frac14$ ✓
+> > - $t = 46.2$ ✓
+>
+>
+> ### Question 10-2
+> Why must you check solutions of log equations? [3]
+>
+> > [!mine]- Model answer
+> > Combining logs can introduce solutions that make an original log's argument zero or negative, where the log is undefined. Those must be rejected.
+>
+>
+> ### Question 10-3
+> Why does plotting $\log y$ against $\log x$ give a line for $y = ax^n$? [4]
+>
+> > [!mine]- Model answer
+> > Taking logs gives $\log y = n\log x + \log a$, which has the form $Y = mX + c$ with $Y = \log y$ and $X = \log x$. So the gradient is $n$ and the intercept $\log a$.
+>
+>
+> ### Question 10-4
+> True or false? $\ln 0 = 1$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\ln 0$ is undefined; $\ln 1 = 0$.
+>
+>
+> ### Question 10-5
+> True or false? $e^{\ln 7} = 7$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $e^x$ and $\ln x$ are inverses.
+>
+>
+> ### Question 10-6
+> True or false? $\log(2x) = 2\log x$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\log 2x = \log 2 + \log x$; $2\log x = \log x^2$.
+>
+>
+> ### Question 10-7
+> True or false? The graph of $y = 2^x$ never reaches the $x$-axis. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $2^x > 0$ for all $x$.
+>
+>
+> ### Question 10-8
 > Solve $2^x = 141$, giving $x$ to 3 significant figures. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $7.14$**
 >
 >
-> ### Question 10-2
+> ### Question 10-9
 > Evaluate $\log_{5} 10 - \log_{5} 2 + 3\log_{5} 5$. [2]
 >
 > > [!mine]- Worked answer
@@ -48,7 +99,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $4$**
 >
 >
-> ### Question 10-3
+> ### Question 10-10
 > Solve $\log_{2}(x + 2) - \log_{2} x = \log_{2} 3$. [3]
 >
 > > [!mine]- Worked answer
@@ -58,7 +109,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $1$**
 >
 >
-> ### Question 10-4
+> ### Question 10-11
 > A quantity is modelled by $P = 120e^{-0.07t}$. Find the value of $t$ when $P = 60$. Give 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -68,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $9.90$**
 >
 >
-> ### Question 10-5
+> ### Question 10-12
 > $N = 80e^{kt}$. When $t = 5$, $N = 240$. Find $k$ to 3 significant figures. [2]
 >
 > > [!mine]- Worked answer
@@ -77,7 +128,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $0.220$**
 >
 >
-> ### Question 10-6
+> ### Question 10-13
 > Data are modelled by $y = ab^x$. A graph of $\log_{10} y$ against $x$ is a straight line with gradient $0.0792$ and intercept $-0.3010$. Find $b$ to 3 s.f. [2]
 >
 > > [!mine]- Worked answer
@@ -87,7 +138,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $1.2$**
 >
 >
-> ### Question 10-7
+> ### Question 10-14
 > Solve $\ln(4x + 8) = 4$, giving the exact answer. [2]
 >
 > > [!mine]- Worked answer
@@ -96,7 +147,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $-2 + \frac{e^{4}}{4}$**
 >
 >
-> ### Question 10-8
+> ### Question 10-15
 > Solve $2^x = 115$, giving $x$ to 3 significant figures. [2]
 >
 > > [!mine]- Worked answer
@@ -105,7 +156,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $6.85$**
 >
 >
-> ### Question 10-9
+> ### Question 10-16
 > Evaluate $\log_{2} 64 - \log_{2} 4 + 2\log_{2} 2$. [2]
 >
 > > [!mine]- Worked answer
@@ -114,7 +165,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $6$**
 >
 >
-> ### Question 10-10
+> ### Question 10-17
 > Solve $\log_{10}(x + 1) - \log_{10} x = \log_{10} 6$. [3]
 >
 > > [!mine]- Worked answer
@@ -124,7 +175,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $\frac{1}{5}$**
 >
 >
-> ### Question 10-11
+> ### Question 10-18
 > A quantity is modelled by $P = 2500e^{0.05t}$. Find the value of $t$ when $P = 5000$. Give 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -134,7 +185,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $13.9$**
 >
 >
-> ### Question 10-12
+> ### Question 10-19
 > $N = 20e^{kt}$. When $t = 4$, $N = 40$. Find $k$ to 3 significant figures. [2]
 >
 > > [!mine]- Worked answer
@@ -143,7 +194,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $0.173$**
 >
 >
-> ### Question 10-13
+> ### Question 10-20
 > Data are modelled by $y = ab^x$. A graph of $\log_{10} y$ against $x$ is a straight line with gradient $-0.0969$ and intercept $0.1761$. Find $b$ to 3 s.f. [2]
 >
 > > [!mine]- Worked answer
@@ -153,7 +204,7 @@ await dv.view("_Scripts/qflip", {chapter: 10})
 > > **Answer: $0.8$**
 >
 >
-> ### Question 10-14
+> ### Question 10-21
 > Solve $\ln(2x + 8) = 3$, giving the exact answer. [2]
 >
 > > [!mine]- Worked answer

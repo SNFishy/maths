@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Population
+The whole set of items of interest.
+
+### Sample
+A subset of the population used to gather data.
+
+### Sampling frame
+A list of the members of the population that can be sampled.
+
+### Simple random sampling
+A method where every sample of the chosen size is equally likely.
+
+### Stratified sampling
+Sampling from each subgroup in proportion to its size.
+
+### Opportunity sampling
+Taking whoever is available at the time.
+
+### Variance
+The mean squared deviation from the mean, $s^2 = \frac{S_{xx}}{n-1}$ for a sample.
+
+### Outlier
+A value far from the rest, e.g. beyond $1.5\times$IQR from the quartiles.
+
+### Correlation
+A measure of linear association between two variables.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

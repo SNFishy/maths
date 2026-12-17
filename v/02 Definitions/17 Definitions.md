@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Chain rule
+$\frac{dy}{dx} = \frac{dy}{du}\frac{du}{dx}$, for differentiating composite functions.
+
+### Product rule
+$\frac{d}{dx}(uv) = u'v + uv'$.
+
+### Quotient rule
+$\frac{d}{dx}\frac uv = \frac{u'v - uv'}{v^2}$.
+
+### Implicit differentiation
+Differentiating an equation in $x$ and $y$ term by term, treating $y$ as a function of $x$.
+
+### Convex
+A curve with $f''(x) > 0$, bending upwards.
+
+### Concave
+A curve with $f''(x) < 0$, bending downwards.
+
+### Connected rates of change
+Rates linked by the chain rule, such as $\frac{dV}{dt} = \frac{dV}{dr}\frac{dr}{dt}$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

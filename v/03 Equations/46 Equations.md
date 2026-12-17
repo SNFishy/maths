@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Lagrange's theorem
+$$ |G| = [G : H]\,|H| $$
+where $[G : H]$ is the number of cosets.
+Use to restrict possible subgroup orders.
+
+### Inverse of a product
+$$ (ab)^{-1} = b^{-1}a^{-1} $$
+where $a, b \in G$.
+Use in group calculations.
+
+### Order of a permutation
+$$ \operatorname{ord}(\sigma) = \operatorname{lcm}(\text{cycle lengths}) $$
+where $\sigma$ is written as disjoint cycles.
+Use for permutation orders.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

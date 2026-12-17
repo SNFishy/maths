@@ -19,18 +19,71 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 30 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 30
+> 21 questions for chapter 30
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 30})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 30-1
+> Prove by induction that $\sum_{r=1}^n r = \frac12n(n + 1)$. [5]
+>
+> > [!mine]- Mark scheme
+> > - basis $n = 1$: both sides 1 ✓
+> > - assume true for $n = k$ ✓
+> > - $\sum_{r=1}^{k+1} r = \frac12k(k + 1) + (k + 1)$ ✓
+> > - $= \frac12(k + 1)(k + 2)$ ✓
+> > - conclusion: true for all $n \ge 1$ ✓
+>
+>
+> ### Question 30-2
+> Why does induction prove the statement for every $n$? [3]
+>
+> > [!mine]- Model answer
+> > The basis gives $P(1)$; the step turns $P(1)$ into $P(2)$, $P(2)$ into $P(3)$, and so on, reaching any $n$ in finitely many steps.
+>
+>
+> ### Question 30-3
+> Why does $\alpha + \beta + \gamma = -\frac ba$? [2]
+>
+> > [!mine]- Model answer
+> > $a(x - \alpha)(x - \beta)(x - \gamma)$ expands to $ax^3 - a(\alpha + \beta + \gamma)x^2 + \cdots$; comparing $x^2$ coefficients gives it.
+>
+>
+> ### Question 30-4
+> True or false? Checking the first 100 cases proves a statement for all $n$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** You need the inductive step.
+>
+>
+> ### Question 30-5
+> True or false? $\sum_{r=1}^n r^3 = \left(\frac{n(n + 1)}{2}\right)^2$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Standard result.
+>
+>
+> ### Question 30-6
+> True or false? For $ax^2 + bx + c$, $\alpha\beta = -\frac ca$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $\alpha\beta = \frac ca$.
+>
+>
+> ### Question 30-7
+> True or false? The method of differences leaves only a few terms. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Middle terms cancel.
+>
+>
+> ### Question 30-8
 > Evaluate $\displaystyle\sum_{r=1}^{28} 2r^2  - 2r$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +92,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $14616$**
 >
 >
-> ### Question 30-2
+> ### Question 30-9
 > Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{49} \dfrac{1}{r(r+1)}$. [3]
 >
 > > [!mine]- Worked answer
@@ -48,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $\frac{49}{50}$**
 >
 >
-> ### Question 30-3
+> ### Question 30-10
 > The roots of $2 x^{3} + 4 x^{2} - 6 x - 4 = 0$ are $\alpha, \beta, \gamma$. Find $\alpha\beta + \beta\gamma + \gamma\alpha$. [2]
 >
 > > [!mine]- Worked answer
@@ -57,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $-3$**
 >
 >
-> ### Question 30-4
+> ### Question 30-11
 > The roots of $x^{3} + 3 x^{2} - 5 x + 5 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $3\alpha, 3\beta, 3\gamma$. [3]
 >
 > > [!mine]- Worked answer
@@ -66,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $x^{3} + 9 x^{2} - 45 x + 135 = 0$**
 >
 >
-> ### Question 30-5
+> ### Question 30-12
 > Prove by induction that $11^n - 1$ is divisible by $10$ for all positive integers $n$. As a check, find $(11^{3} - 1) \div 10$. [5]
 >
 > > [!mine]- Worked answer
@@ -77,7 +130,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $133$**
 >
 >
-> ### Question 30-6
+> ### Question 30-13
 > Evaluate $\displaystyle\sum_{r=1}^{25} 1r^2  - 2r$. [2]
 >
 > > [!mine]- Worked answer
@@ -86,7 +139,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $4875$**
 >
 >
-> ### Question 30-7
+> ### Question 30-14
 > Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{8} \dfrac{1}{r(r+1)}$. [3]
 >
 > > [!mine]- Worked answer
@@ -95,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $\frac{8}{9}$**
 >
 >
-> ### Question 30-8
+> ### Question 30-15
 > The roots of $x^{3} + 6 x^{2} + 4 = 0$ are $\alpha, \beta, \gamma$. Find $\alpha\beta\gamma$. [2]
 >
 > > [!mine]- Worked answer
@@ -104,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $-4$**
 >
 >
-> ### Question 30-9
+> ### Question 30-16
 > The roots of $x^{3} - 5 x^{2} - 5 x - 6 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $-1\alpha, -1\beta, -1\gamma$. [3]
 >
 > > [!mine]- Worked answer
@@ -113,7 +166,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $x^{3} + 5 x^{2} - 5 x + 6 = 0$**
 >
 >
-> ### Question 30-10
+> ### Question 30-17
 > Prove by induction that $4^n - 1$ is divisible by $3$ for all positive integers $n$. As a check, find $(4^{5} - 1) \div 3$. [5]
 >
 > > [!mine]- Worked answer
@@ -124,7 +177,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $341$**
 >
 >
-> ### Question 30-11
+> ### Question 30-18
 > Evaluate $\displaystyle\sum_{r=1}^{36} r^2$. [2]
 >
 > > [!mine]- Worked answer
@@ -133,7 +186,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $16206$**
 >
 >
-> ### Question 30-12
+> ### Question 30-19
 > Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{38} \dfrac{1}{r(r+1)}$. [3]
 >
 > > [!mine]- Worked answer
@@ -142,7 +195,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $\frac{38}{39}$**
 >
 >
-> ### Question 30-13
+> ### Question 30-20
 > The roots of $x^{3} - 5 x^{2} - 2 x - 6 = 0$ are $\alpha, \beta, \gamma$. Find $\alpha^2 + \beta^2 + \gamma^2$. [3]
 >
 > > [!mine]- Worked answer
@@ -152,7 +205,7 @@ await dv.view("_Scripts/qflip", {chapter: 30})
 > > **Answer: $29$**
 >
 >
-> ### Question 30-14
+> ### Question 30-21
 > The roots of $x^{3} - x^{2} - 5 x + 2 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $3\alpha, 3\beta, 3\gamma$. [3]
 >
 > > [!mine]- Worked answer

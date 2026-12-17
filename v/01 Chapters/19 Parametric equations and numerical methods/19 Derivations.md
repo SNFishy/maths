@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 19, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[19 Equations|Equations]] tab.
+## Newton–Raphson formula
+
+> [!given] Start
+> The tangent at $(x_n, f(x_n))$ is $y - f(x_n) = f'(x_n)(x - x_n)$.
+
+1. It meets the axis where $y = 0$.
+2. So $-f(x_n) = f'(x_n)(x - x_n)$.
+3. Solve for $x$ and call it $x_{n+1}$.
+
+> [!result] Result
+> $x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

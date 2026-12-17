@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 17 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 17
+> 21 questions for chapter 17
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 17})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 17-1
+> Find $\frac{dy}{dx}$ for $x^2 + xy + y^2 = 7$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $2x$ ✓
+> > - $y + x\frac{dy}{dx}$ ✓
+> > - $2y\frac{dy}{dx}$ ✓
+> > - $\frac{dy}{dx} = -\frac{2x + y}{x + 2y}$ ✓
+>
+>
+> ### Question 17-2
+> Why does $\ln(3x)$ have the same derivative as $\ln x$? [2]
+>
+> > [!mine]- Model answer
+> > $\ln 3x = \ln3 + \ln x$, and $\ln 3$ is a constant whose derivative is zero.
+>
+>
+> ### Question 17-3
+> Why does $\frac{d}{dx}y^2 = 2y\frac{dy}{dx}$? [2]
+>
+> > [!mine]- Model answer
+> > $y$ depends on $x$, so $y^2$ is a composite; the chain rule gives $2y \times \frac{dy}{dx}$.
+>
+>
+> ### Question 17-4
+> True or false? $\frac{d}{dx}e^{x^2} = e^{x^2}$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Chain rule: $2xe^{x^2}$.
+>
+>
+> ### Question 17-5
+> True or false? $\frac{d}{dx}\cos x = -\sin x$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Standard result.
+>
+>
+> ### Question 17-6
+> True or false? The quotient rule numerator is $uv' - u'v$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It is $u'v - uv'$.
+>
+>
+> ### Question 17-7
+> True or false? $\frac{dx}{dy} = 1\big/\frac{dy}{dx}$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** When $\frac{dy}{dx} \ne 0$.
+>
+>
+> ### Question 17-8
 > Differentiate $y = e^{x^{2} + 4}$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $2 x e^{x^{2} + 4}$**
 >
 >
-> ### Question 17-2
+> ### Question 17-9
 > Differentiate $y = x^{3} e^{- 2 x}$. [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $- 2 x^{3} e^{- 2 x} + 3 x^{2} e^{- 2 x}$**
 >
 >
-> ### Question 17-3
+> ### Question 17-10
 > Differentiate $y = \frac{e^{x}}{x^{2} + 1}$. [3]
 >
 > > [!mine]- Worked answer
@@ -58,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $\frac{\left(x - 1\right)^{2} e^{x}}{\left(x^{2} + 1\right)^{2}}$**
 >
 >
-> ### Question 17-4
+> ### Question 17-11
 > Find the gradient of $y = \left(x + 3\right)^{3}$ when $x = 0$. [3]
 >
 > > [!mine]- Worked answer
@@ -67,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $27$**
 >
 >
-> ### Question 17-5
+> ### Question 17-12
 > The curve $2 x^{2} + x y + 2 y^{2} = 5$ passes through $(1, 1)$. Find $\dfrac{dy}{dx}$ at this point. [4]
 >
 > > [!mine]- Worked answer
@@ -77,7 +129,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $-1$**
 >
 >
-> ### Question 17-6
+> ### Question 17-13
 > A curve has parametric equations $x = t^{2}$, $y = \frac{1}{t}$. Find $\dfrac{dy}{dx}$ when $t = 1$. [3]
 >
 > > [!mine]- Worked answer
@@ -86,7 +138,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $- \frac{1}{2}$**
 >
 >
-> ### Question 17-7
+> ### Question 17-14
 > A spherical balloon is inflated at $4$ cm³ s⁻¹. Find the rate at which the radius increases when the radius is $14$ cm (3 s.f.). [4]
 >
 > > [!mine]- Worked answer
@@ -96,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $0.00162$**
 >
 >
-> ### Question 17-8
+> ### Question 17-15
 > Differentiate $y = \sec{\left(x \right)}$. [2]
 >
 > > [!mine]- Worked answer
@@ -105,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $\tan{\left(x \right)} \sec{\left(x \right)}$**
 >
 >
-> ### Question 17-9
+> ### Question 17-16
 > Differentiate $y = \ln{\left(- 3 x - 1 \right)}$. [2]
 >
 > > [!mine]- Worked answer
@@ -114,7 +166,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $\frac{3}{3 x + 1}$**
 >
 >
-> ### Question 17-10
+> ### Question 17-17
 > Differentiate $y = x^{3} \cos{\left(2 x \right)}$. [3]
 >
 > > [!mine]- Worked answer
@@ -124,7 +176,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $- 2 x^{3} \sin{\left(2 x \right)} + 3 x^{2} \cos{\left(2 x \right)}$**
 >
 >
-> ### Question 17-11
+> ### Question 17-18
 > Differentiate $y = \frac{x - 1}{\ln{\left(x \right)}}$. [3]
 >
 > > [!mine]- Worked answer
@@ -133,7 +185,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $\frac{x \ln{\left(x \right)} - x + 1}{x \ln{\left(x \right)}^{2}}$**
 >
 >
-> ### Question 17-12
+> ### Question 17-19
 > Find the gradient of $y = \left(x + 5\right)^{2}$ when $x = 3$. [3]
 >
 > > [!mine]- Worked answer
@@ -142,7 +194,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $16$**
 >
 >
-> ### Question 17-13
+> ### Question 17-20
 > The curve $3 x^{2} - 3 x y + y^{2} = 13$ passes through $(-3, -2)$. Find $\dfrac{dy}{dx}$ at this point. [4]
 >
 > > [!mine]- Worked answer
@@ -152,7 +204,7 @@ await dv.view("_Scripts/qflip", {chapter: 17})
 > > **Answer: $\frac{12}{5}$**
 >
 >
-> ### Question 17-14
+> ### Question 17-21
 > A curve has parametric equations $x = 2 t$, $y = \frac{1}{t}$. Find $\dfrac{dy}{dx}$ when $t = 1$. [3]
 >
 > > [!mine]- Worked answer

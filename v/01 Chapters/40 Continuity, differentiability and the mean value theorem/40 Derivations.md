@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 40, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[40 Equations|Equations]] tab.
+## The MVT from Rolle's theorem
+
+> [!given] Start
+> Let $m = \frac{f(b) - f(a)}{b - a}$ and $g(x) = f(x) - m(x - a)$.
+
+1. $g$ is continuous on $[a, b]$ and differentiable on $(a, b)$.
+2. $g(a) = f(a)$ and $g(b) = f(b) - (f(b) - f(a)) = f(a)$.
+3. By Rolle, $g'(c) = 0$ for some $c$, i.e. $f'(c) - m = 0$.
+
+> [!result] Result
+> $f'(c) = \frac{f(b) - f(a)}{b - a}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -19,18 +19,69 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 24 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 24
+> 21 questions for chapter 24
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 24})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 24-1
+> A stone is dropped from rest from a cliff and hits the sea after 3 s. Find the height of the cliff and its speed on impact. [3]
+>
+> > [!mine]- Mark scheme
+> > - $s = \frac12(9.8)(9)$ ✓
+> > - $s = 44.1$ m ✓
+> > - $v = 29.4$ m s$^{-1}$ ✓
+>
+>
+> ### Question 24-2
+> Why is the area under a velocity–time graph the displacement? [2]
+>
+> > [!mine]- Model answer
+> > Displacement is the integral of velocity with respect to time, and an integral is an area.
+>
+>
+> ### Question 24-3
+> Why can't suvat be used for $a = 6t$? [2]
+>
+> > [!mine]- Model answer
+> > suvat is derived assuming constant acceleration; when $a$ depends on $t$ you must integrate.
+>
+>
+> ### Question 24-4
+> True or false? Speed can be negative. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Speed is a magnitude.
+>
+>
+> ### Question 24-5
+> True or false? Taking up as positive, gravity gives $a = -9.8$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Gravity acts downwards.
+>
+>
+> ### Question 24-6
+> True or false? A horizontal line on a displacement–time graph means constant velocity. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** It means at rest.
+>
+>
+> ### Question 24-7
+> True or false? For variable acceleration, $v = \int a\,dt$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Integrate with a constant.
+>
+>
+> ### Question 24-8
 > A particle has initial speed $9$ m s⁻¹ and constant acceleration $3$ m s⁻². Find its displacement after $8$ s. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +90,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $168$**
 >
 >
-> ### Question 24-2
+> ### Question 24-9
 > A stone is thrown vertically downwards at $0$ m s⁻¹ from a height of $80$ m. Find its speed when it hits the ground ($g = 9.8$ m s⁻²). [2]
 >
 > > [!mine]- Worked answer
@@ -48,7 +99,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $39.6$**
 >
 >
-> ### Question 24-3
+> ### Question 24-10
 > A particle's displacement is $s = 3 t^{3} + 2 t$ m. Find its acceleration when $t = 3$ s. [2]
 >
 > > [!mine]- Worked answer
@@ -57,7 +108,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $54$**
 >
 >
-> ### Question 24-4
+> ### Question 24-11
 > A particle moves with velocity $v = 2 t^{2} + 3$ m s⁻¹. Find its displacement from $t = 0$ to $t = 3$. [3]
 >
 > > [!mine]- Worked answer
@@ -66,7 +117,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $27$**
 >
 >
-> ### Question 24-5
+> ### Question 24-12
 > A train accelerates uniformly from rest to $30$ m s⁻¹ in $3$ s, travels at that speed for $11$ s, then decelerates uniformly to rest in $8$ s. Find the total distance. [2]
 >
 > > [!mine]- Worked answer
@@ -75,7 +126,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $495$**
 >
 >
-> ### Question 24-6
+> ### Question 24-13
 > A car accelerates uniformly from $14$ m s⁻¹ to $20$ m s⁻¹ in $4$ s. Find its acceleration. [2]
 >
 > > [!mine]- Worked answer
@@ -83,7 +134,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $1.5$**
 >
 >
-> ### Question 24-7
+> ### Question 24-14
 > A stone is thrown vertically downwards at $5$ m s⁻¹ from a height of $20$ m. Find its speed when it hits the ground ($g = 9.8$ m s⁻²). [2]
 >
 > > [!mine]- Worked answer
@@ -92,7 +143,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $20.4$**
 >
 >
-> ### Question 24-8
+> ### Question 24-15
 > A particle's displacement is $s = 3 t^{3} + 3 t^{2} - 5 t$ m at time $t$ s. Find its velocity when $t = 4$. [2]
 >
 > > [!mine]- Worked answer
@@ -101,7 +152,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $163$**
 >
 >
-> ### Question 24-9
+> ### Question 24-16
 > A particle moves with velocity $v = 2 t^{2} - 2 t + 1$ m s⁻¹. Find its displacement from $t = 0$ to $t = 1$. [3]
 >
 > > [!mine]- Worked answer
@@ -110,7 +161,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $\frac{2}{3}$**
 >
 >
-> ### Question 24-10
+> ### Question 24-17
 > A train accelerates uniformly from rest to $21$ m s⁻¹ in $3$ s, travels at that speed for $19$ s, then decelerates uniformly to rest in $5$ s. Find the total distance. [2]
 >
 > > [!mine]- Worked answer
@@ -119,7 +170,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $483$**
 >
 >
-> ### Question 24-11
+> ### Question 24-18
 > A particle accelerates uniformly at $4$ m s⁻² from $20$ m s⁻¹ to $68$ m s⁻¹. Find the distance travelled. [2]
 >
 > > [!mine]- Worked answer
@@ -128,7 +179,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $528$**
 >
 >
-> ### Question 24-12
+> ### Question 24-19
 > A stone is thrown vertically downwards at $5$ m s⁻¹ from a height of $10$ m. Find its speed when it hits the ground ($g = 9.8$ m s⁻²). [2]
 >
 > > [!mine]- Worked answer
@@ -137,7 +188,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $14.9$**
 >
 >
-> ### Question 24-13
+> ### Question 24-20
 > A particle's displacement is $s = 3 t^{3} + 5 t^{2} + t$ m. Find its acceleration when $t = 2$ s. [2]
 >
 > > [!mine]- Worked answer
@@ -146,7 +197,7 @@ await dv.view("_Scripts/qflip", {chapter: 24})
 > > **Answer: $46$**
 >
 >
-> ### Question 24-14
+> ### Question 24-21
 > A particle moves with velocity $v = 3 t^{2} + 4 t + 1$ m s⁻¹. Find its displacement from $t = 0$ to $t = 1$. [3]
 >
 > > [!mine]- Worked answer

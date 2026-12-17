@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Asymptote
+A line that a curve approaches more and more closely but never meets.
+
+### Translation
+A transformation that slides a graph without changing its shape, described by a column vector.
+
+### Stretch
+A transformation that scales a graph in one direction by a scale factor.
+
+### Reflection
+A transformation that flips a graph in a line such as an axis.
+
+### Proportional
+$y \propto x$ means $y = kx$ for a constant $k$.
+
+### Inversely proportional
+$y \propto \frac1x$ means $y = \frac kx$ for a constant $k$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

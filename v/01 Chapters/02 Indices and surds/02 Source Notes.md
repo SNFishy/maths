@@ -22,7 +22,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > The full notes for chapter 2, section by section. Open a section to read it, then tick it off.
 
 > [!hero] Chapter 2 · Source Notes
-> Written for this site from stub, with worked examples and exam links.
+> Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -35,18 +35,64 @@ await dv.view("_Scripts/recall", {chapter: 2})
 ```
 
 ## Contents
-[[#2.1 Overview|2.1]]
+[[#2.1 The laws of indices|2.1]] · [[#2.2 Zero, negative and fractional indices|2.2]] · [[#2.3 Surds|2.3]] · [[#2.4 Rationalising the denominator|2.4]]
 
-## 2.1 Overview
+## 2.1 The laws of indices
 
 > [!sec]- Read 2.1
-> Stub.
+> For any base $a \ne 0$ and any powers $m, n$:
+> - $a^m \times a^n = a^{m+n}$ (multiply: **add the powers**);
+> - $a^m \div a^n = a^{m-n}$ (divide: subtract the powers);
+> - $(a^m)^n = a^{mn}$ (power of a power: multiply);
+> - $(ab)^n = a^nb^n$ and $\left(\frac ab\right)^n = \frac{a^n}{b^n}$.
+>
+> The laws only combine powers of the **same base**: $2^3 \times 3^2$ cannot be simplified to a single power.
+
+
+## 2.2 Zero, negative and fractional indices
+
+> [!sec]- Read 2.2
+> The laws force these meanings:
+> - $a^0 = 1$, because $a^n \div a^n = a^0$ and also equals 1;
+> - $a^{-n} = \dfrac1{a^n}$, a **negative index** means "one over";
+> - $a^{1/n} = \sqrt[n]{a}$, a **fractional index** means a root;
+> - $a^{m/n} = \left(\sqrt[n]a\right)^m = \sqrt[n]{a^m}$. Take the root first when working by hand: $27^{2/3} = 3^2 = 9$.
+>
+> > [!example] Evaluate $\left(\frac{16}{81}\right)^{-3/4}$
+> > Flip for the minus sign: $\left(\frac{81}{16}\right)^{3/4}$. Fourth root: $\frac32$. Cube: $\frac{27}{8}$.
+>
+> To solve equations like $4^x = 8^{x-1}$, write both sides as powers of the same base: $2^{2x} = 2^{3x-3}$, so $2x = 3x - 3$ and $x = 3$.
+
+
+## 2.3 Surds
+
+> [!sec]- Read 2.3
+> A **surd** is an irrational root such as $\sqrt 2$ or $\sqrt[3]5$. Keeping surds gives **exact** answers. The key rules are
+> $$\sqrt{ab} = \sqrt a\sqrt b, \qquad \sqrt{\frac ab} = \frac{\sqrt a}{\sqrt b}.$$
+> To **simplify** a surd, take out the largest square factor: $\sqrt{72} = \sqrt{36 \times 2} = 6\sqrt2$.
+>
+> Like surds add like algebra: $3\sqrt5 + 2\sqrt5 = 5\sqrt5$, but $\sqrt2 + \sqrt3$ does not simplify. Note $\sqrt{a + b} \ne \sqrt a + \sqrt b$.
+>
+> Expanding brackets works as usual: $(2 + \sqrt3)(1 - \sqrt3) = 2 - 2\sqrt3 + \sqrt3 - 3 = -1 - \sqrt3$.
+
+
+## 2.4 Rationalising the denominator
+
+> [!sec]- Read 2.4
+> To **rationalise the denominator** means to remove surds from the bottom of a fraction.
+> - For $\frac{a}{\sqrt b}$, multiply top and bottom by $\sqrt b$: $\frac{6}{\sqrt3} = \frac{6\sqrt3}{3} = 2\sqrt3$.
+> - For $\frac{a}{b + \sqrt c}$, multiply by the **conjugate** $b - \sqrt c$, using $(b + \sqrt c)(b - \sqrt c) = b^2 - c$.
+>
+> > [!example] Rationalise $\dfrac{4}{3 - \sqrt5}$
+> > Multiply by $\frac{3 + \sqrt5}{3 + \sqrt5}$: $\dfrac{4(3 + \sqrt5)}{9 - 5} = 3 + \sqrt5$.
 
 ## Key Terms
 
+[[02 Definitions#Index|index]], [[02 Definitions#Negative index|negative index]], [[02 Definitions#Fractional index|fractional index]], [[02 Definitions#Surd|surd]], [[02 Definitions#Exact value|exact value]], [[02 Definitions#Rationalising the denominator|rationalising the denominator]], [[02 Definitions#Conjugate|conjugate]]
+
 ## Summary
 
-Indices and surds.
+The laws of indices let you simplify powers, including negative and fractional ones, and surds are exact square roots that you simplify and rationalise.
 
 ---
 Worked problems are in [[02 Practice Questions]] and the chapter paper is [[02 Exam Paper]].

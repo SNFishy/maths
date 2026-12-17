@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Proof by induction
+Proving $P(n)$ for all $n \ge n_0$ by showing $P(n_0)$ and $P(k) \Rightarrow P(k + 1)$.
+
+### Basis case
+The first value for which the statement is checked directly.
+
+### Inductive step
+The proof that $P(k)$ implies $P(k + 1)$.
+
+### Method of differences
+Summing $f(r) - f(r + 1)$ so that terms cancel in pairs.
+
+### Telescoping sum
+A sum in which consecutive terms cancel, leaving only the first and last.
+
+### Symmetric function of roots
+An expression in the roots unchanged by permuting them, like $\alpha + \beta + \gamma$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

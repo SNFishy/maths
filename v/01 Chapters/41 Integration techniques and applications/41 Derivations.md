@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 41, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[41 Equations|Equations]] tab.
+## $\int\sec x\,dx$
+
+> [!given] Start
+> Multiply top and bottom by $\sec x + \tan x$.
+
+1. $\int\frac{\sec^2x + \sec x\tan x}{\sec x + \tan x}dx$.
+2. The numerator is the derivative of the denominator.
+3. So the integral is a log of the denominator.
+
+> [!result] Result
+> $\int\sec x\,dx = \ln|\sec x + \tan x| + c$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

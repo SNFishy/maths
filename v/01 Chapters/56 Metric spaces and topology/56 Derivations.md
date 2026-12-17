@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 56, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[56 Equations|Equations]] tab.
+## A convergent sequence in a metric space has a unique limit
+
+> [!given] Start
+> Suppose $x_n \to x$ and $x_n \to y$.
+
+1. By the triangle inequality, $d(x, y) \le d(x, x_n) + d(x_n, y)$.
+2. Both terms tend to 0.
+3. So $d(x, y) = 0$.
+
+> [!result] Result
+> $x = y$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

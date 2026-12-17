@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Parametric derivative
+$$ \frac{dy}{dx} = \frac{dy/dt}{dx/dt} $$
+where $\frac{dx}{dt} \ne 0$.
+Use to find gradients of parametric curves.
+
+### Newton–Raphson
+$$ x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} $$
+where $f'(x_n) \ne 0$.
+Use to approximate a root quickly.
+
+### Trapezium rule
+$$ \int_a^b y\,dx \approx \frac h2\Big[y_0 + 2(y_1 + \cdots + y_{n-1}) + y_n\Big] $$
+where $h = \frac{b - a}{n}$.
+Use to estimate integrals.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

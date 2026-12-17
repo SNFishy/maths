@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 26 · Practice Questions
 
 > [!lede]
-> 9 questions for chapter 26
+> 16 questions for chapter 26
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 9 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 9 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 26})
 ```
 
-> [!list]- Show all 9 questions as one long list (for searching or printing)
+> [!list]- Show all 16 questions as one long list (for searching or printing)
 > ### Question 26-1
+> A particle is projected at 25 m s$^{-1}$ at $\tan^{-1}\frac34$ above horizontal ground. Find the time of flight and range. [4]
+>
+> > [!mine]- Mark scheme
+> > - components $20$ horizontal and $15$ vertical ✓
+> > - $0 = 15t - 4.9t^2$ ✓
+> > - $t = 3.06$ s ✓
+> > - range $61.2$ m ✓
+>
+>
+> ### Question 26-2
+> Why can horizontal and vertical motion be treated separately? [3]
+>
+> > [!mine]- Model answer
+> > Gravity acts only vertically, so it changes only the vertical component; the horizontal component stays constant. Time is common to both.
+>
+>
+> ### Question 26-3
+> Why does $45°$ give the maximum range? [2]
+>
+> > [!mine]- Model answer
+> > $R = \frac{U^2\sin2\theta}{g}$ and $\sin2\theta$ is largest (1) when $2\theta = 90°$.
+>
+>
+> ### Question 26-4
+> True or false? A projectile's speed is least at the top of its path. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Only the horizontal component remains there.
+>
+>
+> ### Question 26-5
+> True or false? A heavier projectile falls faster in this model. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Mass does not appear; acceleration is $g$.
+>
+>
+> ### Question 26-6
+> True or false? Two angles of projection can give the same range. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $\theta$ and $90° - \theta$.
+>
+>
+> ### Question 26-7
+> True or false? At the top of the path the velocity is zero. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** The horizontal component is still $U\cos\theta$.
+>
+>
+> ### Question 26-8
 > A ball is projected from ground level at $18$ m s⁻¹ at $15°$ above the horizontal. Find the greatest height ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -40,7 +92,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $1.11$**
 >
 >
-> ### Question 26-2
+> ### Question 26-9
 > A stone is thrown horizontally at $21$ m s⁻¹ from a cliff $80$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $84.9$**
 >
 >
-> ### Question 26-3
+> ### Question 26-10
 > A projectile is launched at $15$ m s⁻¹ at $40°$ above the horizontal. Find its speed after $2$ s ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -58,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $15.2$**
 >
 >
-> ### Question 26-4
+> ### Question 26-11
 > A ball is projected from ground level at $23$ m s⁻¹ at $40°$ above the horizontal. Find the range on horizontal ground ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -68,7 +120,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $53.2$**
 >
 >
-> ### Question 26-5
+> ### Question 26-12
 > A stone is thrown horizontally at $19$ m s⁻¹ from a cliff $45$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -77,7 +129,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $57.6$**
 >
 >
-> ### Question 26-6
+> ### Question 26-13
 > A projectile is launched at $22$ m s⁻¹ at $30°$ above the horizontal. Find its speed after $2$ s ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -86,7 +138,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $20.9$**
 >
 >
-> ### Question 26-7
+> ### Question 26-14
 > A ball is projected from ground level at $22$ m s⁻¹ at $30°$ above the horizontal. Find the time of flight ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -96,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $2.24$**
 >
 >
-> ### Question 26-8
+> ### Question 26-15
 > A stone is thrown horizontally at $9$ m s⁻¹ from a cliff $30$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. [3]
 >
 > > [!mine]- Worked answer
@@ -105,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 26})
 > > **Answer: $22.3$**
 >
 >
-> ### Question 26-9
+> ### Question 26-16
 > A projectile is launched at $22$ m s⁻¹ at $45°$ above the horizontal. Find its speed after $2$ s ($g = 9.8$), to 3 s.f. [3]
 >
 > > [!mine]- Worked answer

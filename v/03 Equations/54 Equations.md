@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Fourier coefficients
+$$ a_n = \frac1L\int_{-L}^Lf(x)\cos\frac{n\pi x}{L}dx, \qquad b_n = \frac1L\int_{-L}^Lf(x)\sin\frac{n\pi x}{L}dx $$
+where $f$ has period $2L$.
+Use to compute Fourier series.
+
+### Heat equation solution
+$$ u(x, t) = \sum_{n=1}^\infty b_ne^{-k(n\pi/L)^2t}\sin\frac{n\pi x}{L} $$
+where $u = 0$ at $x = 0, L$ and $b_n$ are sine coefficients of $u(x, 0)$.
+Use for diffusion in a rod.
+
+### d'Alembert's formula
+$$ u(x, t) = \tfrac12\big[f(x - ct) + f(x + ct)\big] + \frac{1}{2c}\int_{x-ct}^{x+ct}g(s)\,ds $$
+where $u(x, 0) = f$ and $u_t(x, 0) = g$.
+Use for waves on an infinite string.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 12, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[12 Equations|Equations]] tab.
+## Area between $y = 4 - x^2$ and the $x$-axis
+
+> [!given] Start
+> The curve meets the axis where $4 - x^2 = 0$.
+
+1. So $x = \pm 2$.
+2. Area $= \int_{-2}^2 (4 - x^2)\,dx$.
+3. $= [4x - \frac{x^3}{3}]_{-2}^{2} = (8 - \frac83) - (-8 + \frac83)$.
+
+> [!result] Result
+> Area $= \frac{32}{3}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

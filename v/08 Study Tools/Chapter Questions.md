@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Chapter Questions
 
 > [!lede]
-> 828 practice questions from every chapter, auto-marked
+> 1,280 practice questions from every chapter, auto-marked
 
 > [!about]- How this page works
 > Every chapter's Practice Questions in one place: written questions and worked questions with full solutions. Pick a chapter, type an answer and it is marked against the mark scheme.

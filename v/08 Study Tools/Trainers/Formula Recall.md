@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Formula Recall
 
 > [!lede]
-> Name → pick the formula · 0 in the pool · Recall
+> Name → pick the formula · 193 in the pool · Recall
 
 > [!about]- How this page works
 > Pick the right formula from four. The wrong options are real formulae from nearby chapters.

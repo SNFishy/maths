@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Log integral
+$$ \int\frac{f'(x)}{f(x)}dx = \ln|f(x)| + c $$
+where $f(x) \ne 0$.
+Use when the numerator is the derivative of the denominator.
+
+### Integration by parts
+$$ \int u\frac{dv}{dx}dx = uv - \int v\frac{du}{dx}dx $$
+where $u$ is chosen to simplify on differentiating.
+Use for products like $x\sin x$, $x^2e^x$, $\ln x$.
+
+### Volume of revolution
+$$ V = \pi\int_a^b y^2\,dx $$
+where the region is rotated $2\pi$ about the $x$-axis.
+Use for solids of revolution.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

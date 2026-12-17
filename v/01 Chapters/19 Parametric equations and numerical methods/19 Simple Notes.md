@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 19})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Divide $\frac{dy}{dt}$ by $\frac{dx}{dt}$; trap roots by sign change and close in with iteration or Newton–Raphson; estimate areas with trapezia.
+
+## Parametrics (19.1–19.2)
+- Eliminate $t$ for the Cartesian equation.
+- [[19 Definitions#Parametric equations|Parametric]] gradient $\frac{\dot y}{\dot x}$.
+
+## Numerical methods (19.3–19.6)
+- [[19 Definitions#Change of sign|Sign change]] needs continuity.
+- Iteration converges if $|g'(\alpha)| < 1$.
+- [[19 Definitions#Newton–Raphson method|Newton–Raphson]] fails if $f' \approx 0$.
+- Trapezium rule: convex ⇒ overestimate.
+
+## Common mistakes
+- Using degrees in iterations with trig.
+- Forgetting to change limits to $t$.
+
+## Links to related chapters
+- [[55 Simple Notes|55 · Numerical analysis]]: error analysis and more methods.
+- [[33 Simple Notes|33 · Polar coordinates]]: another way to describe curves.
 
 ## Teach it back
 ```dataviewjs

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Friction law
+$$ F \le \mu R $$
+where $R$ is the normal reaction.
+Use with equality when limiting or sliding.
+
+### Moment of a force
+$$ M = Fd $$
+where $d$ is the perpendicular distance to the line of action.
+Use to find turning effects.
+
+### Rigid body equilibrium
+$$ \sum F_x = 0, \quad \sum F_y = 0, \quad \sum M_P = 0 $$
+where $P$ is any point.
+Use for beams, ladders and rods.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Sigma-algebra
+A collection of subsets containing the whole set and closed under complements and countable unions.
+
+### Measure
+A countably additive function from a σ-algebra to $[0, \infty]$ with $\mu(\emptyset) = 0$.
+
+### Lebesgue measure
+The measure on $\mathbb R$ extending interval length.
+
+### Null set
+A set of measure zero.
+
+### Almost everywhere
+Except on a null set.
+
+### Measurable function
+A function with $\{f > c\}$ measurable for every $c$.
+
+### Simple function
+A finite linear combination of indicator functions of measurable sets.
+
+### Monotone convergence theorem
+If $0 \le f_n \uparrow f$ then $\int f_n \to \int f$.
+
+### Dominated convergence theorem
+If $f_n \to f$ a.e. and $|f_n| \le g$ integrable then $\int f_n \to \int f$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

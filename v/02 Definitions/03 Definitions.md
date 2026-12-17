@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Quadratic
+An expression $ax^2 + bx + c$ with $a \ne 0$.
+
+### Root
+A value of $x$ that makes an expression equal to zero.
+
+### Completing the square
+Writing a quadratic as $a(x - p)^2 + q$.
+
+### Vertex
+The turning point of a parabola, at $(p, q)$ when $y = a(x - p)^2 + q$.
+
+### Line of symmetry
+The vertical line $x = p$ through the vertex of a parabola.
+
+### Discriminant
+$b^2 - 4ac$, whose sign gives the number of real roots of $ax^2 + bx + c = 0$.
+
+### Quadratic formula
+$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$, the roots of $ax^2 + bx + c = 0$.
+
+### Repeated root
+A root that occurs twice, when the discriminant is zero; the graph touches the $x$-axis.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

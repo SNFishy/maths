@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Equation of a line
+$$ y - y_1 = m(x - x_1) $$
+where $m$ is the gradient and $(x_1, y_1)$ a point on the line.
+Use it whenever you know a gradient and a point.
+
+### Perpendicular gradients
+$$ m_1 m_2 = -1 $$
+where $m_1, m_2$ are the gradients.
+Use it for normals, tangents to circles and perpendicular bisectors.
+
+### Distance between two points
+$$ d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} $$
+where the points are $(x_1, y_1)$ and $(x_2, y_2)$.
+Use it for lengths and radii.
+
+### Circle
+$$ (x - a)^2 + (y - b)^2 = r^2 $$
+where $(a, b)$ is the centre and $r$ the radius.
+Use it to write down or interpret any circle.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 31, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[31 Equations|Equations]] tab.
+## Point to plane distance
+
+> [!given] Start
+> Let $P$ be a point and $A$ a point on the plane with unit normal $\hat{\mathbf n}$.
+
+1. The distance is the length of the projection of $\overrightarrow{AP}$ onto the normal.
+2. That is $|(\mathbf p - \mathbf a)\cdot\hat{\mathbf n}|$.
+3. With $\mathbf a\cdot\mathbf n = d$, this is $\frac{|\mathbf p\cdot\mathbf n - d|}{|\mathbf n|}$.
+
+> [!result] Result
+> $D = \frac{|\mathbf p\cdot\mathbf n - d|}{|\mathbf n|}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Variance
+$$ \mathrm{Var}(X) = E[X^2] - \big(E[X]\big)^2 $$
+where the moments exist.
+Use to compute variances.
+
+### Poisson pmf
+$$ P(X = k) = \frac{e^{-\lambda}\lambda^k}{k!} $$
+where $k = 0, 1, 2, \ldots$.
+Use for counts of rare events.
+
+### Change of variables
+$$ f_Y(y) = f_X\big(g^{-1}(y)\big)\left|\frac{d}{dy}g^{-1}(y)\right| $$
+where $Y = g(X)$ with $g$ monotone.
+Use to find the density of a transformed variable.
+
+### Chebyshev's inequality
+$$ P(|X - \mu| \ge k\sigma) \le \frac{1}{k^2} $$
+where $k > 0$.
+Use to bound tail probabilities without knowing the distribution.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

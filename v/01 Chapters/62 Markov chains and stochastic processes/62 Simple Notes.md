@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 62})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> The future depends only on the present: multiply by $P$ to step forward, solve $\boldsymbol\pi P = \boldsymbol\pi$ for the long run, and set up linear equations for hitting probabilities.
+
+## Basics (62.1–62.2)
+- [[62 Definitions#Transition matrix|Transition matrix]] rows sum to 1; $n$ steps = $P^n$.
+- [[62 Definitions#Irreducible chain|Irreducible]], [[62 Definitions#Recurrent state|recurrent]], periodic.
+
+## Long run (62.3–62.4)
+- Hitting equations; gambler's ruin.
+- [[62 Definitions#Stationary distribution|Stationary]] $\boldsymbol\pi P = \boldsymbol\pi$; $\pi_i = 1/m_i$.
+
+## Continuous time (62.5)
+- [[62 Definitions#Poisson process|Poisson process]]; generator $Q$; queues.
+
+## Common mistakes
+- Using columns instead of rows of $P$.
+- Assuming convergence for periodic chains.
+
+## Links to related chapters
+- [[43 Simple Notes|43 · Eigenvalues and diagonalisation]]: $\boldsymbol\pi$ is a left eigenvector with eigenvalue 1.
+- [[60 Simple Notes|60 · Bayesian statistics]]: MCMC uses Markov chains.
 
 ## Teach it back
 ```dataviewjs

@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Prior distribution
+The distribution expressing beliefs about $\theta$ before seeing the data.
+
+### Posterior distribution
+The distribution of $\theta$ given the data, $\propto$ likelihood × prior.
+
+### Marginal likelihood
+$f(x) = \int f(x\mid\theta)\pi(\theta)\,d\theta$, the normalising constant.
+
+### Conjugate prior
+A prior for which the posterior is in the same family.
+
+### Credible interval
+An interval with a stated posterior probability of containing $\theta$.
+
+### MAP estimate
+The posterior mode.
+
+### Posterior predictive distribution
+The distribution of a new observation given the data.
+
+### Bayes factor
+The ratio of marginal likelihoods of two models.
+
+### Jeffreys prior
+The prior $\pi(\theta) \propto\sqrt{I(\theta)}$, invariant under reparametrisation.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

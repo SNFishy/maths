@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Put It in Order
 
 > [!lede]
-> Methods and processes in order · 0 in the pool · Understanding
+> Methods and processes in order · 62 in the pool · Understanding
 
 > [!about]- How this page works
 > Click the steps in the right order.

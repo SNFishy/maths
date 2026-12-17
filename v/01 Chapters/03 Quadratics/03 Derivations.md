@@ -21,8 +21,18 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 3, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[03 Equations|Equations]] tab.
+## The quadratic formula
+
+> [!given] Start
+> $ax^2 + bx + c = 0$ with $a \ne 0$.
+
+1. Divide by $a$: $x^2 + \frac ba x + \frac ca = 0$.
+2. Complete the square: $\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a^2} + \frac ca = 0$.
+3. Rearrange: $\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}$.
+4. Square root both sides: $x + \frac b{2a} = \pm\frac{\sqrt{b^2 - 4ac}}{2a}$.
+
+> [!result] Result
+> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

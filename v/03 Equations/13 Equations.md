@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Magnitude
+$$ |x\mathbf i + y\mathbf j + z\mathbf k| = \sqrt{x^2 + y^2 + z^2} $$
+where $x, y, z$ are components.
+Use it for lengths and distances.
+
+### Vector between points
+$$ \overrightarrow{AB} = \mathbf b - \mathbf a $$
+where $\mathbf a, \mathbf b$ are position vectors.
+Use it to find displacements, then distances.
+
+### Midpoint
+$$ \mathbf m = \tfrac12(\mathbf a + \mathbf b) $$
+where $M$ is the midpoint of $AB$.
+Use it in geometry problems.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

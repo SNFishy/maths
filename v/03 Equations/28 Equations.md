@@ -33,5 +33,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Conjugate product
+$$ zz^* = |z|^2 $$
+where $z = x + iy$.
+Use to divide complex numbers.
+
+### Exponential form
+$$ z = re^{i\theta} = r(\cos\theta + i\sin\theta) $$
+where $r = |z|$, $\theta = \arg z$.
+Use for multiplication, powers and roots.
+
+### De Moivre's theorem
+$$ (\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta $$
+where $n$ is an integer.
+Use for powers and multiple angle identities.
+
+### $n$th roots
+$$ z^n = re^{i\theta} \Rightarrow z = r^{1/n}e^{i(\theta + 2\pi k)/n} $$
+where $k = 0, 1, \ldots, n - 1$.
+Use to find all $n$ roots.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

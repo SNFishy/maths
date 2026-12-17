@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Cauchy–Schwarz
+$$ |\langle\mathbf u, \mathbf v\rangle| \le \|\mathbf u\|\,\|\mathbf v\| $$
+where equality holds iff $\mathbf u$, $\mathbf v$ are parallel.
+Use to bound inner products.
+
+### Gram–Schmidt step
+$$ \mathbf w_k = \mathbf v_k - \sum_{i<k}\langle\mathbf v_k, \mathbf e_i\rangle\mathbf e_i, \qquad \mathbf e_k = \frac{\mathbf w_k}{\|\mathbf w_k\|} $$
+where $\mathbf e_1, \ldots, \mathbf e_{k-1}$ are already orthonormal.
+Use to orthonormalise.
+
+### Normal equations
+$$ A^TA\hat{\mathbf x} = A^T\mathbf b $$
+where $\hat{\mathbf x}$ minimises $\|A\mathbf x - \mathbf b\|$.
+Use for least squares fitting.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

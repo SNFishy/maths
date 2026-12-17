@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Ratio test
+$$ L = \lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|:\quad L < 1 \Rightarrow \text{converges},\ L > 1 \Rightarrow \text{diverges} $$
+where $L = 1$ is inconclusive.
+Use for factorials and exponentials.
+
+### $p$-series
+$$ \sum_{n=1}^\infty\frac{1}{n^p}\ \text{converges} \iff p > 1 $$
+where $p$ is real.
+Use as a comparison benchmark.
+
+### Radius of convergence
+$$ R = \lim_{n\to\infty}\left|\frac{c_n}{c_{n+1}}\right| $$
+where the limit exists.
+Use for power series.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

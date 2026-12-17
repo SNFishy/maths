@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 7})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Perpendicular gradients multiply to $-1$; complete the square to find a circle's centre and radius; a tangent is perpendicular to the radius.
+
+## Lines (7.1)
+- $y - y_1 = m(x - x_1)$; [[07 Definitions#Perpendicular|perpendicular]]: $m_1m_2 = -1$.
+
+## Circles (7.2–7.3)
+- $(x - a)^2 + (y - b)^2 = r^2$.
+- [[07 Definitions#Tangent to a circle|Tangent]] ⟂ radius; [[07 Definitions#Perpendicular bisector|perpendicular bisector]] of a chord through the centre.
+
+## Common mistakes
+- Radius from $(x - 3)^2 + (y + 1)^2 = 16$ is 4, not 16.
+- Sign of centre: $(x + 2)^2$ means $a = -2$.
+
+## Links to related chapters
+- [[13 Simple Notes|13 · Vectors]]: lines in vector form.
+- [[33 Simple Notes|33 · Polar coordinates]]: circles as $r = 2a\cos\theta$.
 
 ## Teach it back
 ```dataviewjs

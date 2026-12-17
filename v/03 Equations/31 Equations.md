@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Scalar product
+$$ \mathbf a\cdot\mathbf b = |\mathbf a||\mathbf b|\cos\theta $$
+where $\theta$ is the angle between them.
+Use to find angles.
+
+### Vector equation of a plane
+$$ \mathbf r\cdot\mathbf n = \mathbf a\cdot\mathbf n $$
+where $\mathbf n$ is normal and $A$ lies in the plane.
+Use to write planes.
+
+### Point to plane distance
+$$ D = \frac{|n_1x_0 + n_2y_0 + n_3z_0 - d|}{\sqrt{n_1^2 + n_2^2 + n_3^2}} $$
+where the plane is $n_1x + n_2y + n_3z = d$.
+Use for shortest distances.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

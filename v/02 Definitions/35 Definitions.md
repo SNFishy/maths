@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Mean value of a function
+$\frac{1}{b - a}\int_a^bf(x)\,dx$, the height of the rectangle with the same area.
+
+### Arc length
+The length of a curve, $\int\sqrt{1 + (y')^2}\,dx$.
+
+### Surface of revolution
+The surface swept out by rotating a curve about an axis.
+
+### Reduction formula
+A relation expressing $I_n$ in terms of $I_{n-1}$ or $I_{n-2}$.
+
+### Completing the square
+Writing $x^2 + bx + c$ as $(x + \frac b2)^2 + k$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

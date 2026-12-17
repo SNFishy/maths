@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 39, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[39 Equations|Equations]] tab.
+## The $p$-series with $p = 2$ converges
+
+> [!given] Start
+> For $n \ge 2$, $\frac{1}{n^2} \le \frac{1}{n(n - 1)} = \frac{1}{n - 1} - \frac1n$.
+
+1. $\sum_{n=2}^N\left(\frac{1}{n - 1} - \frac1n\right) = 1 - \frac1N < 1$ by telescoping.
+2. So the partial sums of $\sum\frac1{n^2}$ are increasing and bounded by 2.
+3. By monotone convergence they converge.
+
+> [!result] Result
+> $\sum\frac1{n^2}$ converges.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Mean and variance
+$$ \bar x = \frac{\sum x}{n}, \qquad s^2 = \frac{1}{n - 1}\Big(\sum x^2 - \frac{(\sum x)^2}{n}\Big) $$
+where $n$ is the sample size.
+Use for summary statistics.
+
+### Coding
+$$ y = \frac{x - a}{b} \Rightarrow \bar y = \frac{\bar x - a}{b}, \quad s_y = \frac{s_x}{|b|} $$
+where $a$, $b$ are constants.
+Use to simplify calculations.
+
+### Frequency density
+$$ \text{frequency density} = \frac{\text{frequency}}{\text{class width}} $$
+where classes may have unequal width.
+Use for histogram bar heights.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

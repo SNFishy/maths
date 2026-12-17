@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 57})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Measure size first, then integrate by slicing the range not the domain; the payoff is that limits and integrals swap under monotone or dominated convergence.
+
+## Measure (57.1–57.2)
+- [[57 Definitions#Sigma-algebra|σ-algebra]] and countable additivity.
+- [[57 Definitions#Null set|Null sets]]: countable sets, the Cantor set.
+
+## Integral (57.3–57.4)
+- Simple functions, then sup.
+- [[57 Definitions#Monotone convergence theorem|MCT]] and [[57 Definitions#Dominated convergence theorem|DCT]] swap limit and integral.
+
+## Spaces (57.5)
+- $L^p$ norms, Hölder, Minkowski, completeness, Fubini–Tonelli.
+
+## Common mistakes
+- Swapping limit and integral without a dominating function.
+- Thinking uncountable means positive measure.
+
+## Links to related chapters
+- [[41 Simple Notes|41 · Integration techniques and applications]]: the Riemann integral.
+- [[45 Simple Notes|45 · Probability and random variables]]: probability as a measure.
 
 ## Teach it back
 ```dataviewjs

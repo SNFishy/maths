@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Scalar product
+$\mathbf a\cdot\mathbf b = |\mathbf a||\mathbf b|\cos\theta = \sum a_ib_i$.
+
+### Vector product
+$\mathbf a\times\mathbf b$, a vector perpendicular to both with magnitude $|\mathbf a||\mathbf b|\sin\theta$.
+
+### Direction vector
+A vector parallel to a line.
+
+### Normal vector
+A vector perpendicular to a plane.
+
+### Skew lines
+Lines in 3D that are not parallel and do not intersect.
+
+### Scalar triple product
+$\mathbf a\cdot(\mathbf b\times\mathbf c)$, the signed volume of a parallelepiped.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

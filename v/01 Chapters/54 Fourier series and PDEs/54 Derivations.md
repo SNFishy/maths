@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 54, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[54 Equations|Equations]] tab.
+## Separating the heat equation
+
+> [!given] Start
+> Substitute $u = X(x)T(t)$ into $u_t = ku_{xx}$.
+
+1. $XT' = kX''T$, so $\frac{T'}{kT} = \frac{X''}{X}$.
+2. The left depends only on $t$ and the right only on $x$, so both equal a constant $-\lambda$.
+3. With $X(0) = X(L) = 0$, non-zero solutions need $\lambda = (\frac{n\pi}{L})^2$, $X = \sin\frac{n\pi x}{L}$, and then $T = e^{-k\lambda t}$.
+
+> [!result] Result
+> $u_n = e^{-k(n\pi/L)^2t}\sin\frac{n\pi x}{L}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 28, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[28 Equations|Equations]] tab.
+## $\cos2\theta$ by de Moivre
+
+> [!given] Start
+> $(\cos\theta + i\sin\theta)^2 = \cos2\theta + i\sin2\theta$.
+
+1. Expand the left: $\cos^2\theta + 2i\sin\theta\cos\theta - \sin^2\theta$.
+2. Equate real parts.
+3. Equate imaginary parts as well.
+
+> [!result] Result
+> $\cos2\theta = \cos^2\theta - \sin^2\theta$ and $\sin2\theta = 2\sin\theta\cos\theta$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

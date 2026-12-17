@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 11})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Bring the power down and drop it by one, then set the derivative to zero for turning points and use it as a gradient for tangents.
+
+## The idea (11.1)
+- [[11 Definitions#Derivative|Derivative]] = gradient of the tangent = limit of chord gradients.
+
+## Rules (11.2)
+- $x^n \to nx^{n-1}$; constants vanish; write roots and fractions as powers first.
+
+## Using it (11.3–11.5)
+- Tangent gradient $f'(a)$; [[11 Definitions#Normal|normal]] gradient $-1/f'(a)$.
+- [[11 Definitions#Stationary point|Stationary]] where $f' = 0$; $f'' > 0$ min, $f'' < 0$ max.
+- Optimisation: one variable, differentiate, set to zero, justify.
+
+## Common mistakes
+- Differentiating $\frac{1}{x}$ as $\ln x$ (that's integrating).
+- Forgetting to justify max/min.
+
+## Links to related chapters
+- [[12 Simple Notes|12 · Integration]]: the reverse process.
+- [[17 Simple Notes|17 · Further differentiation]]: chain, product and quotient rules.
 
 ## Teach it back
 ```dataviewjs

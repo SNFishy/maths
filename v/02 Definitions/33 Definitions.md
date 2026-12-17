@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Polar coordinates
+Coordinates $(r, \theta)$ giving distance from the pole and angle from the initial line.
+
+### Pole
+The origin of polar coordinates.
+
+### Initial line
+The half-line from the pole from which $\theta$ is measured, the positive $x$-axis.
+
+### Cardioid
+The heart-shaped curve $r = a(1 + \cos\theta)$.
+
+### Polar curve
+A curve given by an equation $r = f(\theta)$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

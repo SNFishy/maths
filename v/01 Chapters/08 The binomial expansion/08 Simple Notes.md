@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 8})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> The $r$th term of $(a + b)^n$ is $\binom nr a^{n-r}b^r$: pick $r$ for the power you want and keep signs inside the bracket.
+
+## Coefficients (8.1)
+- [[08 Definitions#Binomial coefficient|$\binom nr$]] $= \frac{n!}{r!(n-r)!}$ = Pascal's triangle.
+
+## The theorem (8.2–8.3)
+- [[08 Definitions#General term|General term]] $\binom nr a^{n-r}b^r$.
+- Approximate with the first few terms when $x$ is small.
+
+## Common mistakes
+- Forgetting to raise the coefficient: $(2x)^3 = 8x^3$.
+- Dropping negative signs.
+
+## Links to related chapters
+- [[15 Simple Notes|15 · Sequences and series]]: the expansion for any rational $n$.
+- [[22 Simple Notes|22 · The binomial distribution and hypothesis testing]]: $\binom nr$ in probability.
 
 ## Teach it back
 ```dataviewjs

@@ -31,9 +31,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 30})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Induction: base case, assume $k$, prove $k + 1$, conclude; sums: standard formulae or telescoping; roots: read sums and products off the coefficients.
+
+## Induction (30.1)
+- Four parts: basis, assumption, [[30 Definitions#Inductive step|step]], conclusion.
+
+## Sums (30.2–30.3)
+- $\sum r$, $\sum r^2$, $\sum r^3$; [[30 Definitions#Method of differences|differences]] telescope.
+
+## Roots (30.4–30.5)
+- $\sum\alpha = -\frac ba$, $\alpha\beta\gamma = -\frac da$.
+- Substitute to transform roots.
+
+## Common mistakes
+- Not writing the conclusion of an induction proof.
+- Sign of $\alpha\beta\gamma$ for a cubic.
+
+## Links to related chapters
+- [[01 Simple Notes|01 · Proof]]: other proof methods.
+- [[39 Simple Notes|39 · Series and convergence]]: infinite sums.
 
 ## Teach it back
 ```dataviewjs

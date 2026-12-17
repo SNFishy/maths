@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 11, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[11 Equations|Equations]] tab.
+## Derivative of $x^3$ from first principles
+
+> [!given] Start
+> $f(x) = x^3$.
+
+1. $f(x + h) = x^3 + 3x^2h + 3xh^2 + h^3$.
+2. $\frac{f(x + h) - f(x)}{h} = 3x^2 + 3xh + h^2$.
+3. As $h \to 0$ this tends to $3x^2$.
+
+> [!result] Result
+> $f'(x) = 3x^2$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

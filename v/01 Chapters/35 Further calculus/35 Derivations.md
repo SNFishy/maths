@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 35, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[35 Equations|Equations]] tab.
+## Reduction formula for $\int_0^{\pi/2}\sin^nx\,dx$
+
+> [!given] Start
+> $I_n = \int_0^{\pi/2}\sin^{n-1}x\sin x\,dx$.
+
+1. By parts: $I_n = [-\sin^{n-1}x\cos x]_0^{\pi/2} + (n - 1)\int_0^{\pi/2}\sin^{n-2}x\cos^2x\,dx$.
+2. The bracket is 0; use $\cos^2 = 1 - \sin^2$: $I_n = (n - 1)(I_{n-2} - I_n)$.
+3. Rearrange: $nI_n = (n - 1)I_{n-2}$.
+
+> [!result] Result
+> $I_n = \frac{n - 1}{n}I_{n-2}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 42})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Row reduce to find pivots; pivots give rank, free variables give the null space, and rank + nullity = number of columns.
+
+## Systems (42.1, 42.5)
+- [[42 Definitions#Reduced row echelon form|RREF]]; inconsistent row means no solution.
+- Solutions = particular + kernel.
+
+## Spaces (42.2–42.3)
+- [[42 Definitions#Subspace|Subspace]] test: contains $\mathbf 0$, closed under combinations.
+- [[42 Definitions#Basis|Basis]] = independent + spanning; size = dimension.
+
+## Maps (42.4)
+- [[42 Definitions#Rank–nullity theorem|Rank–nullity]].
+
+## Common mistakes
+- Forgetting that a subspace must contain $\mathbf 0$.
+- Counting rank as the number of non-zero entries rather than pivots.
+
+## Links to related chapters
+- [[43 Simple Notes|43 · Eigenvalues and diagonalisation]]: special bases.
+- [[50 Simple Notes|50 · Inner product spaces]]: adding lengths and angles.
 
 ## Teach it back
 ```dataviewjs

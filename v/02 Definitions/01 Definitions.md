@@ -33,5 +33,41 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Statement
+A sentence that is either true or false.
+
+### Proof
+A logical argument that shows a statement is true in every case it covers.
+
+### Implication
+$P \Rightarrow Q$ means that whenever $P$ is true, $Q$ is true.
+
+### If and only if
+$P \Leftrightarrow Q$: each statement implies the other, so they are equivalent.
+
+### Converse
+The converse of $P \Rightarrow Q$ is $Q \Rightarrow P$; it need not be true.
+
+### Proof by deduction
+Starting from known facts and definitions and reasoning step by step to the result.
+
+### Proof by exhaustion
+Splitting into a finite set of cases that cover every possibility and proving each one.
+
+### Counter-example
+A single case that satisfies the conditions of a statement but not its conclusion, showing the statement is false.
+
+### Proof by contradiction
+Assuming the statement is false and deducing something impossible, so the statement must be true.
+
+### Rational number
+A number that can be written as $\frac ab$ with integers $a$ and $b$, $b \ne 0$.
+
+### Irrational number
+A real number that cannot be written as a fraction of two integers, such as $\sqrt 2$ or $\pi$.
+
+### Prime number
+An integer greater than 1 whose only positive factors are 1 and itself.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

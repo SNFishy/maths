@@ -33,5 +33,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Sine rule
+$\frac a{\sin A} = \frac b{\sin B} = \frac c{\sin C}$ in any triangle.
+
+### Cosine rule
+$a^2 = b^2 + c^2 - 2bc\cos A$ in any triangle.
+
+### Ambiguous case
+When the sine rule gives two possible angles, acute and obtuse, both fitting the data.
+
+### Principal value
+The value an inverse trig function gives, from which the other solutions are found.
+
+### Period
+The length of the interval after which a graph repeats.
+
+### Exact value
+A trig value written with surds and fractions, such as $\sin 60° = \frac{\sqrt3}{2}$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

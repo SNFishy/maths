@@ -27,7 +27,7 @@ await dv.view("_Scripts/chapters", {"parts": [["A-level Pure Mathematics", 1, 19
 ## Across all chapters
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "0 definitions"], ["All Equations", "🧮", "0 formulae"], ["Proof Index", "✍️", "0 proofs and derivations"], ["Formula Book", "📒", "Every formula you're given"]]})
+await dv.view("_Scripts/cards", {"items": [["All Definitions", "📖", "460 definitions"], ["All Equations", "🧮", "193 formulae"], ["Proof Index", "✍️", "62 proofs and derivations"], ["Formula Book", "📒", "Every formula you're given"]]})
 ```
 
 > [!pagefoot]

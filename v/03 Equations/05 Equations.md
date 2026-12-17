@@ -33,5 +33,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Division identity
+$$ f(x) = (x - a)\,q(x) + r $$
+where $q(x)$ is the quotient and $r$ the remainder.
+Use it with $x = a$ to get the remainder theorem.
+
+### Factor theorem
+$$ f(a) = 0 \iff (x - a) \text{ is a factor of } f(x) $$
+where $f$ is a polynomial.
+Use it to find factors by trying divisors of the constant term.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

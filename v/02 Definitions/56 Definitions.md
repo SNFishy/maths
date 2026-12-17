@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Metric
+A distance function $d$ that is non-negative, zero only on equal points, symmetric and satisfies the triangle inequality.
+
+### Open set
+A set containing an open ball around each of its points.
+
+### Closed set
+A set whose complement is open; it contains all its limit points.
+
+### Cauchy sequence
+A sequence with $d(x_m, x_n) \to 0$ as $m, n \to \infty$.
+
+### Complete metric space
+A space in which every Cauchy sequence converges.
+
+### Contraction mapping
+A map with $d(Tx, Ty) \le k\,d(x, y)$ for some $k < 1$.
+
+### Compact
+Every sequence has a subsequence converging in the set (equivalently, every open cover has a finite subcover).
+
+### Connected
+Not expressible as a union of two disjoint non-empty open sets.
+
+### Homeomorphism
+A continuous bijection with continuous inverse.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

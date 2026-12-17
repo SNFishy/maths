@@ -33,5 +33,32 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Vector field
+A function assigning a vector to each point of space.
+
+### Divergence
+$\nabla\cdot\mathbf F$, the net outflow per unit volume.
+
+### Curl
+$\nabla\times\mathbf F$, the local rotation of a vector field.
+
+### Laplacian
+$\nabla^2f = f_{xx} + f_{yy} + f_{zz}$.
+
+### Line integral
+$\int_C\mathbf F\cdot d\mathbf r$, the integral of a field along a curve.
+
+### Conservative field
+A field $\mathbf F = \nabla\phi$ for some potential $\phi$.
+
+### Flux
+$\iint_S\mathbf F\cdot d\mathbf S$, the flow of a field through a surface.
+
+### Divergence theorem
+The flux out of a closed surface equals the integral of the divergence over the enclosed volume.
+
+### Stokes' theorem
+The circulation around a closed curve equals the flux of the curl through a surface it bounds.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

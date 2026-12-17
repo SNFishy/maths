@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Odd One Out
 
 > [!lede]
-> Which doesn't belong, and why · 0 in the pool · Understanding
+> Which doesn't belong, and why · 67 in the pool · Understanding
 
 > [!about]- How this page works
 > Which one doesn't belong? Read the reason after you choose.

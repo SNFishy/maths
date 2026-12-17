@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 21})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Add for "or" (minus the overlap), multiply for "and" (using conditional probabilities), and divide by the given event for "given".
+
+## Rules (21.1–21.2)
+- [[21 Definitions#Mutually exclusive|Mutually exclusive]]: no overlap. [[21 Definitions#Independent events|Independent]]: $P(A\cap B) = P(A)P(B)$.
+
+## Conditional (21.3–21.5)
+- [[21 Definitions#Conditional probability|$P(A\mid B)$]] $= \frac{P(A\cap B)}{P(B)}$.
+- Trees: multiply along, add across.
+- Bayes reverses the condition.
+
+## Common mistakes
+- Confusing independent with mutually exclusive.
+- Mixing up $P(A\mid B)$ and $P(B\mid A)$.
+
+## Links to related chapters
+- [[22 Simple Notes|22 · The binomial distribution and hypothesis testing]]: repeated independent trials.
+- [[45 Simple Notes|45 · Probability and random variables]]: axioms and random variables.
 
 ## Teach it back
 ```dataviewjs

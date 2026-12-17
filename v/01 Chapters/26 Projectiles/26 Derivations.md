@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 26, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[26 Equations|Equations]] tab.
+## The range formula
+
+> [!given] Start
+> $y = Ut\sin\theta - \frac12gt^2 = 0$ on landing.
+
+1. So $t = \frac{2U\sin\theta}{g}$.
+2. Range $R = U\cos\theta\cdot t = \frac{2U^2\sin\theta\cos\theta}{g}$.
+3. Use $2\sin\theta\cos\theta = \sin2\theta$.
+
+> [!result] Result
+> $R = \frac{U^2\sin2\theta}{g}$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

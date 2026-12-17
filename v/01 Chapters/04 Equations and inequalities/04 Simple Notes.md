@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 4})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Substitute a linear equation into a quadratic one; for inequalities sketch the graph, read off the region, and flip the sign when multiplying by a negative.
+
+## Simultaneous equations (4.1)
+- Linear with quadratic: always [[04 Definitions#Substitution|substitute]].
+- Discriminant of the result: $\Delta = 0$ means a [[04 Definitions#Tangent|tangent]].
+
+## Inequalities (4.2–4.4)
+- Multiply by a negative: reverse the sign.
+- Quadratic: [[04 Definitions#Critical values|critical values]] + sketch.
+- Regions: dashed line for strict, test a point.
+
+## Common mistakes
+- Writing $-2 > x > 3$ instead of $x < -2$ or $x > 3$.
+- Dividing by $x$ in an inequality.
+
+## Links to related chapters
+- [[03 Simple Notes|03 · Quadratics]]: the discriminant.
+- [[14 Simple Notes|14 · Functions and modulus]]: modulus inequalities.
 
 ## Teach it back
 ```dataviewjs

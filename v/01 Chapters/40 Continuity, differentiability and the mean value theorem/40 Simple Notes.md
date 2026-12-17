@@ -31,9 +31,25 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 40})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Continuity gives IVT and extreme values; differentiability gives Rolle and the MVT, which turn derivative facts into facts about functions.
+
+## Continuity (40.1–40.2)
+- [[40 Definitions#Continuous function|Continuous]]: limit equals value.
+- [[40 Definitions#Intermediate value theorem|IVT]] finds roots; extreme value theorem on closed intervals.
+
+## Derivatives (40.3–40.5)
+- Differentiable ⇒ continuous, not conversely.
+- [[40 Definitions#Mean value theorem|MVT]]: some tangent is parallel to the chord.
+- L'Hôpital for $\frac00$; Taylor with remainder.
+
+## Common mistakes
+- Using L'Hôpital when the form isn't $\frac00$ or $\frac\infty\infty$.
+- Applying IVT to discontinuous functions.
+
+## Links to related chapters
+- [[19 Simple Notes|19 · Parametric equations and numerical methods]]: the sign-change method is IVT.
+- [[56 Simple Notes|56 · Metric spaces and topology]]: continuity in general.
 
 ## Teach it back
 ```dataviewjs

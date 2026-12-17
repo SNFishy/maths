@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 33, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[33 Equations|Equations]] tab.
+## $r = 2a\cos\theta$ is a circle
+
+> [!given] Start
+> Multiply by $r$: $r^2 = 2ar\cos\theta$.
+
+1. Substitute $r^2 = x^2 + y^2$ and $r\cos\theta = x$.
+2. $x^2 - 2ax + y^2 = 0$.
+3. Complete the square: $(x - a)^2 + y^2 = a^2$.
+
+> [!result] Result
+> A circle centre $(a, 0)$ radius $a$.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

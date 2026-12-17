@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Convergent series
+A series whose sequence of partial sums converges.
+
+### Harmonic series
+$\sum\frac1n$, which diverges.
+
+### p-series
+$\sum\frac{1}{n^p}$, convergent iff $p > 1$.
+
+### Ratio test
+If $|a_{n+1}/a_n| \to L < 1$ the series converges absolutely; if $L > 1$ it diverges.
+
+### Absolute convergence
+Convergence of $\sum|a_n|$.
+
+### Conditional convergence
+Convergence of $\sum a_n$ without convergence of $\sum|a_n|$.
+
+### Radius of convergence
+The $R$ such that a power series converges for $|x - a| < R$ and diverges for $|x - a| > R$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

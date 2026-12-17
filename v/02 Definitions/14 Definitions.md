@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Function
+A rule assigning exactly one output to each input in its domain.
+
+### Domain
+The set of allowed inputs of a function.
+
+### Range
+The set of outputs of a function.
+
+### One-to-one function
+A function where different inputs give different outputs.
+
+### Composite function
+$fg(x) = f(g(x))$.
+
+### Inverse function
+The function $f^{-1}$ that undoes $f$, so $f^{-1}(f(x)) = x$.
+
+### Modulus
+$|x|$, the non-negative size of $x$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

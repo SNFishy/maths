@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 60 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 60
+> 21 questions for chapter 60
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 60})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 60-1
+> A Normal($\mu$, 4) sample of size 4 has $\bar x = 10$. With prior $\mu \sim N(6, 1)$, find the posterior distribution of $\mu$. [4]
+>
+> > [!mine]- Mark scheme
+> > - prior precision 1, data precision $\frac{4}{4} = 1$ ✓
+> > - posterior precision 2, variance $\frac12$ ✓
+> > - mean $\frac{1\cdot6 + 1\cdot10}{2} = 8$ ✓
+> > - $\mu\mid x \sim N(8, \frac12)$ ✓
+>
+>
+> ### Question 60-2
+> Why is the posterior mean a compromise between prior mean and MLE? [2]
+>
+> > [!mine]- Model answer
+> > In conjugate models it is a weighted average, with weight on the data growing as $n$ grows, e.g. $\frac{a + x}{a + b + n}$ blends $\frac{a}{a + b}$ and $\frac xn$.
+>
+>
+> ### Question 60-3
+> Why doesn't Metropolis–Hastings need the marginal likelihood? [2]
+>
+> > [!mine]- Model answer
+> > It uses only the ratio of posterior densities, in which the normalising constant cancels.
+>
+>
+> ### Question 60-4
+> True or false? A 95% credible interval contains $\theta$ with posterior probability 0.95. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** That is its definition.
+>
+>
+> ### Question 60-5
+> True or false? With lots of data, the prior usually matters less. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** The likelihood dominates.
+>
+>
+> ### Question 60-6
+> True or false? The posterior must be in the same family as the prior. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Only for conjugate priors.
+>
+>
+> ### Question 60-7
+> True or false? An improper prior always gives an improper posterior. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Often the posterior is proper.
+>
+>
+> ### Question 60-8
 > Prior $p \sim \mathrm{Beta}(5, 4)$, data $3$ successes in $14$ trials. Find the posterior predictive probability that the next trial is a success. [3]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{8}{23}$**
 >
 >
-> ### Question 60-2
+> ### Question 60-9
 > Prior $\mu \sim N(15, 9)$; data: $n = 25$ observations from $N(\mu, 1)$ with $\bar x = 12$. Find the posterior variance of $\mu$. [2]
 >
 > > [!mine]- Worked answer
@@ -48,7 +100,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{9}{226}$**
 >
 >
-> ### Question 60-3
+> ### Question 60-10
 > Prior $\lambda \sim \mathrm{Gamma}(5, 4)$ (shape, rate). Poisson data: $n = 8$, $\sum x_i = 15$. Find the posterior mean of $\lambda$. [3]
 >
 > > [!mine]- Worked answer
@@ -57,7 +109,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{5}{3}$**
 >
 >
-> ### Question 60-4
+> ### Question 60-11
 > Data: $2$ successes in $7$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{1}{3}$ against $H_0: p = \frac{3}{4}$ (3 s.f.). [3]
 >
 > > [!mine]- Worked answer
@@ -67,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $26.6$**
 >
 >
-> ### Question 60-5
+> ### Question 60-12
 > A condition has prevalence $\frac{1}{10}$. A test has sensitivity $\frac{99}{100}$ and specificity $\frac{49}{50}$. Find $P(\text{condition} \mid +)$ (3 s.f.). [3]
 >
 > > [!mine]- Worked answer
@@ -77,7 +129,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $0.846$**
 >
 >
-> ### Question 60-6
+> ### Question 60-13
 > Prior $p \sim \mathrm{Beta}(5, 1)$, data $3$ successes in $18$ trials. Find the posterior mode (MAP estimate) of $p$. [3]
 >
 > > [!mine]- Worked answer
@@ -86,7 +138,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{7}{22}$**
 >
 >
-> ### Question 60-7
+> ### Question 60-14
 > Prior $\mu \sim N(5, 4)$; data: $n = 10$ observations from $N(\mu, 9)$ with $\bar x = 0$. Find the posterior mean of $\mu$. [3]
 >
 > > [!mine]- Worked answer
@@ -96,7 +148,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{45}{49}$**
 >
 >
-> ### Question 60-8
+> ### Question 60-15
 > Prior $\lambda \sim \mathrm{Gamma}(6, 4)$ (shape, rate). Poisson data: $n = 5$, $\sum x_i = 23$. Find the posterior mean of $\lambda$. [3]
 >
 > > [!mine]- Worked answer
@@ -105,7 +157,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{29}{9}$**
 >
 >
-> ### Question 60-9
+> ### Question 60-16
 > Data: $5$ successes in $11$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{3}{4}$ against $H_0: p = \frac{1}{2}$ (3 s.f.). [3]
 >
 > > [!mine]- Worked answer
@@ -115,7 +167,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $0.119$**
 >
 >
-> ### Question 60-10
+> ### Question 60-17
 > A condition has prevalence $\frac{1}{1000}$. A test has sensitivity $\frac{19}{20}$ and specificity $\frac{9}{10}$. Find $P(\text{condition} \mid +)$ (3 s.f.). [3]
 >
 > > [!mine]- Worked answer
@@ -125,7 +177,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $0.00942$**
 >
 >
-> ### Question 60-11
+> ### Question 60-18
 > Prior $p \sim \mathrm{Beta}(3, 1)$, data $2$ successes in $12$ trials. Find the posterior mode (MAP estimate) of $p$. [3]
 >
 > > [!mine]- Worked answer
@@ -134,7 +186,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{2}{7}$**
 >
 >
-> ### Question 60-12
+> ### Question 60-19
 > Prior $\mu \sim N(3, 4)$; data: $n = 1$ observations from $N(\mu, 4)$ with $\bar x = 5$. Find the posterior variance of $\mu$. [2]
 >
 > > [!mine]- Worked answer
@@ -143,7 +195,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $2$**
 >
 >
-> ### Question 60-13
+> ### Question 60-20
 > Prior $\lambda \sim \mathrm{Gamma}(2, 2)$ (shape, rate). Poisson data: $n = 9$, $\sum x_i = 32$. Find the posterior mean of $\lambda$. [3]
 >
 > > [!mine]- Worked answer
@@ -152,7 +204,7 @@ await dv.view("_Scripts/qflip", {chapter: 60})
 > > **Answer: $\frac{34}{11}$**
 >
 >
-> ### Question 60-14
+> ### Question 60-21
 > Data: $6$ successes in $6$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{2}{3}$ against $H_0: p = \frac{1}{3}$ (3 s.f.). [3]
 >
 > > [!mine]- Worked answer

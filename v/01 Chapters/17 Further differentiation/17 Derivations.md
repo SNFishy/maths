@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 17, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[17 Equations|Equations]] tab.
+## Derivative of $\ln x$
+
+> [!given] Start
+> Let $y = \ln x$, so $x = e^y$.
+
+1. Differentiate with respect to $y$: $\frac{dx}{dy} = e^y$.
+2. So $\frac{dx}{dy} = x$.
+3. Invert: $\frac{dy}{dx} = \frac1x$.
+
+> [!result] Result
+> $\frac{d}{dx}\ln x = \frac1x$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

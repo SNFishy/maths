@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 43, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[43 Equations|Equations]] tab.
+## Eigenvalues of a real symmetric matrix are real
+
+> [!given] Start
+> Let $A\mathbf v = \lambda\mathbf v$ with $\mathbf v \ne \mathbf 0$, possibly complex, and $A = A^T$ real.
+
+1. $\bar{\mathbf v}^TA\mathbf v = \lambda\bar{\mathbf v}^T\mathbf v = \lambda|\mathbf v|^2$.
+2. Taking conjugate transpose: $\bar{\mathbf v}^TA\mathbf v = \overline{(\bar{\mathbf v}^TA\mathbf v)}$ since $A$ is real symmetric, so it is real.
+3. Also it equals $\bar\lambda|\mathbf v|^2$, so $\lambda = \bar\lambda$.
+
+> [!result] Result
+> $\lambda$ is real.
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

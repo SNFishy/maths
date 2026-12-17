@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 28 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 28
+> 21 questions for chapter 28
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 28})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 28-1
+> Find the square roots of $-5 + 12i$ in the form $a + bi$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $(a + bi)^2 = a^2 - b^2 + 2abi$ ✓
+> > - $a^2 - b^2 = -5$, $ab = 6$ ✓
+> > - $a = 2$, $b = 3$ ✓
+> > - $\pm(2 + 3i)$ ✓
+>
+>
+> ### Question 28-2
+> Why do non-real roots of real polynomials come in conjugate pairs? [3]
+>
+> > [!mine]- Model answer
+> > Taking the conjugate of $p(z) = 0$ gives $p(z^*) = 0$ because the coefficients are real, so $z^*$ is also a root.
+>
+>
+> ### Question 28-3
+> Why does multiplying complex numbers add arguments? [2]
+>
+> > [!mine]- Model answer
+> > $r_1e^{i\theta_1}r_2e^{i\theta_2} = r_1r_2e^{i(\theta_1 + \theta_2)}$ by the laws of indices.
+>
+>
+> ### Question 28-4
+> True or false? $|z_1z_2| = |z_1||z_2|$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Moduli multiply.
+>
+>
+> ### Question 28-5
+> True or false? $\arg(z_1 + z_2) = \arg z_1 + \arg z_2$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Arguments add for products, not sums.
+>
+>
+> ### Question 28-6
+> True or false? $z^4 = 1$ has four distinct roots. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** $\pm1$, $\pm i$.
+>
+>
+> ### Question 28-7
+> True or false? $i^{2}$ is imaginary. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** $i^2 = -1$ is real.
+>
+>
+> ### Question 28-8
 > Write $(6 - 2 i)\overline{(2 - i)}$ in the form $a + bi$. [2]
 >
 > > [!mine]- Worked answer
@@ -39,7 +91,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $14 + 2 i$**
 >
 >
-> ### Question 28-2
+> ### Question 28-9
 > Find the modulus and argument of $z = -6 - 8 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
 >
 > > [!mine]- Worked answer
@@ -49,7 +101,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $|z| = 10,\ \arg z = -2.21$**
 >
 >
-> ### Question 28-3
+> ### Question 28-10
 > Solve $x^{2} - 6 x + 25 = 0$. [2]
 >
 > > [!mine]- Worked answer
@@ -58,7 +110,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $x = 3 + 4 i, 3 - 4 i$**
 >
 >
-> ### Question 28-4
+> ### Question 28-11
 > Find the square roots of $21 - 20 i$. [4]
 >
 > > [!mine]- Worked answer
@@ -67,7 +119,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $\pm(5 - 2 i)$**
 >
 >
-> ### Question 28-5
+> ### Question 28-12
 > Use de Moivre's theorem to write $\left[2\left(\cos\frac{2 \pi}{3} + i\sin\frac{2 \pi}{3}\right)\right]^{3}$ in the form $a + bi$. [3]
 >
 > > [!mine]- Worked answer
@@ -76,7 +128,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $8$**
 >
 >
-> ### Question 28-6
+> ### Question 28-13
 > Find the Cartesian equation of the locus $|z - 5 - 1i| = 6$, with $z = x + iy$. [2]
 >
 > > [!mine]- Worked answer
@@ -85,7 +137,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $(x  - 5)^2 + (y  - 1)^2 = 36$**
 >
 >
-> ### Question 28-7
+> ### Question 28-14
 > Write $2(-3 - 5 i) - (-6 - 4 i)$ in the form $a + bi$. [2]
 >
 > > [!mine]- Worked answer
@@ -94,7 +146,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $- 6 i$**
 >
 >
-> ### Question 28-8
+> ### Question 28-15
 > Find the modulus and argument of $z = 6 - 8 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
 >
 > > [!mine]- Worked answer
@@ -104,7 +156,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $|z| = 10,\ \arg z = -0.927$**
 >
 >
-> ### Question 28-9
+> ### Question 28-16
 > Solve $x^{2} + 8 x + 41 = 0$. [2]
 >
 > > [!mine]- Worked answer
@@ -113,7 +165,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $x = -4 + 5 i, -4 - 5 i$**
 >
 >
-> ### Question 28-10
+> ### Question 28-17
 > Find the square roots of $-8 + 6 i$. [4]
 >
 > > [!mine]- Worked answer
@@ -122,7 +174,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $\pm(-1 - 3 i)$**
 >
 >
-> ### Question 28-11
+> ### Question 28-18
 > Use de Moivre's theorem to write $\left[3\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)\right]^{6}$ in the form $a + bi$. [3]
 >
 > > [!mine]- Worked answer
@@ -131,7 +183,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $-729$**
 >
 >
-> ### Question 28-12
+> ### Question 28-19
 > Find the Cartesian equation of the locus $|z - 5 - 5i| = 2$, with $z = x + iy$. [2]
 >
 > > [!mine]- Worked answer
@@ -140,7 +192,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $(x  - 5)^2 + (y  - 5)^2 = 4$**
 >
 >
-> ### Question 28-13
+> ### Question 28-20
 > Write $\dfrac{4 + 4 i}{5 + 2 i}$ in the form $a + bi$. [2]
 >
 > > [!mine]- Worked answer
@@ -149,7 +201,7 @@ await dv.view("_Scripts/qflip", {chapter: 28})
 > > **Answer: $\frac{28}{29} + \frac{12 i}{29}$**
 >
 >
-> ### Question 28-14
+> ### Question 28-21
 > Find the modulus and argument of $z = 7 + i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) [3]
 >
 > > [!mine]- Worked answer

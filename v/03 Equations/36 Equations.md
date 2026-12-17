@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Integrating factor
+$$ \frac{dy}{dx} + Py = Q \Rightarrow \frac{d}{dx}\left(ye^{\int P\,dx}\right) = Qe^{\int P\,dx} $$
+where $P$, $Q$ are functions of $x$.
+Use for first-order linear equations.
+
+### Complex roots solution
+$$ m = p \pm qi \Rightarrow y = e^{pt}(A\cos qt + B\sin qt) $$
+where $p$, $q$ are real.
+Use for oscillatory solutions.
+
+### Simple harmonic motion
+$$ \ddot x = -\omega^2x \Rightarrow x = A\cos\omega t + B\sin\omega t, \quad T = \frac{2\pi}{\omega} $$
+where $\omega > 0$.
+Use for undamped oscillations.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Bézout's identity
+$$ \gcd(a, b) = ax + by $$
+where $x, y$ are integers found by the extended Euclidean algorithm.
+Use to find inverses mod $n$.
+
+### Quotient by a maximal ideal
+$$ I\ \text{maximal} \iff R/I\ \text{is a field} $$
+where $R$ is commutative with 1.
+Use to build fields.
+
+### Size of a finite field from a quotient
+$$ |\mathbb Z_p[x]/(f)| = p^{\deg f} $$
+where $f$ is irreducible over $\mathbb Z_p$.
+Use to construct finite fields.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

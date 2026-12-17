@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Eigenvector
+A non-zero vector $\mathbf v$ with $A\mathbf v = \lambda\mathbf v$.
+
+### Eigenvalue
+A scalar $\lambda$ for which $A\mathbf v = \lambda\mathbf v$ has a non-zero solution.
+
+### Characteristic equation
+$\det(A - \lambda I) = 0$.
+
+### Trace
+The sum of the diagonal entries of a square matrix.
+
+### Eigenspace
+The subspace of all eigenvectors for $\lambda$, together with $\mathbf 0$.
+
+### Diagonalisable
+A matrix similar to a diagonal matrix, $P^{-1}AP = D$.
+
+### Cayley–Hamilton theorem
+Every square matrix satisfies its own characteristic equation.
+
+### Orthogonal matrix
+A square matrix with $Q^TQ = I$.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

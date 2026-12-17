@@ -31,9 +31,23 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 5})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> $f(a) = 0$ means $(x - a)$ is a factor; divide it out to leave a quadratic, then factorise that.
+
+## Division and theorems (5.2–5.3)
+- $f(x) = (x - a)q(x) + r$ and $r = f(a)$ ([[05 Definitions#Remainder theorem|remainder theorem]]).
+- [[05 Definitions#Factor theorem|Factor theorem]]: $f(a) = 0 \Leftrightarrow (x - a)$ is a factor.
+
+## Sketches (5.4)
+- Single root: crosses. [[05 Definitions#Repeated root|Repeated]]: touches.
+
+## Common mistakes
+- Testing $f(-a)$ for the factor $(x - a)$.
+- Missing out zero terms (e.g. $x^3 + 0x^2$) in long division.
+
+## Links to related chapters
+- [[06 Simple Notes|06 · Graphs and transformations]]: sketching cubics and quartics.
+- [[30 Simple Notes|30 · Induction, series and roots of polynomials]]: sums and products of roots.
 
 ## Teach it back
 ```dataviewjs

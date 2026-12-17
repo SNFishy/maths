@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 50, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[50 Equations|Equations]] tab.
+## Cauchy–Schwarz inequality
+
+> [!given] Start
+> For any real $t$, $0 \le \|\mathbf u + t\mathbf v\|^2 = \|\mathbf u\|^2 + 2t\langle\mathbf u, \mathbf v\rangle + t^2\|\mathbf v\|^2$.
+
+1. This quadratic in $t$ is never negative.
+2. So its discriminant is at most 0: $4\langle\mathbf u, \mathbf v\rangle^2 - 4\|\mathbf u\|^2\|\mathbf v\|^2 \le 0$.
+3. Rearrange and take square roots.
+
+> [!result] Result
+> $|\langle\mathbf u, \mathbf v\rangle| \le \|\mathbf u\|\|\mathbf v\|$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Rank–nullity theorem
+$$ \dim V = \operatorname{rank}(T) + \operatorname{nullity}(T) $$
+where $T: V \to W$ is linear and $V$ finite-dimensional.
+Use to find dimensions of kernels and images.
+
+### Linear map conditions
+$$ T(\lambda\mathbf u + \mu\mathbf v) = \lambda T(\mathbf u) + \mu T(\mathbf v) $$
+where $\lambda, \mu$ are scalars.
+Use to check linearity.
+
+### General solution
+$$ \mathbf x = \mathbf x_p + \mathbf n, \quad \mathbf n \in \ker A $$
+where $A\mathbf x_p = \mathbf b$.
+Use to describe all solutions of a linear system.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

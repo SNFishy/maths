@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Definition of convergence
+$$ a_n \to L \iff \forall\varepsilon > 0\ \exists N\ \forall n > N:\ |a_n - L| < \varepsilon $$
+where $N$ may depend on $\varepsilon$.
+Use to prove limits from scratch.
+
+### Squeeze theorem
+$$ a_n \le b_n \le c_n,\ a_n \to L,\ c_n \to L \Rightarrow b_n \to L $$
+where the inequalities hold eventually.
+Use for oscillating terms.
+
+### Monotone convergence
+$$ a_n \uparrow,\ a_n \le M \Rightarrow a_n \to \sup_n a_n $$
+where $M$ is an upper bound.
+Use when you can't find the limit directly.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

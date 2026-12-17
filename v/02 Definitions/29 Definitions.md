@@ -33,5 +33,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Matrix
+A rectangular array of numbers.
+
+### Identity matrix
+The square matrix $I$ with 1s on the diagonal and 0s elsewhere.
+
+### Determinant
+A number $\det A$ measuring the scale factor of the transformation $A$; for $2\times2$, $ad - bc$.
+
+### Inverse matrix
+$A^{-1}$ with $AA^{-1} = A^{-1}A = I$.
+
+### Singular matrix
+A square matrix with determinant 0, which has no inverse.
+
+### Invariant point
+A point mapped to itself by a transformation.
+
+### Invariant line
+A line mapped onto itself by a transformation.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

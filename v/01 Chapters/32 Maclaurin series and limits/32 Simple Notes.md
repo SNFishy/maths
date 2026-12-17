@@ -31,9 +31,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 32})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Build $f(x) \approx \sum\frac{f^{(r)}(0)}{r!}x^r$, reuse the standard series by substitution and multiplication, and expand to evaluate limits.
+
+## Series (32.1–32.3)
+- [[32 Definitions#Maclaurin series|Maclaurin]] coefficient $\frac{f^{(r)}(0)}{r!}$.
+- Learn $e^x$, $\sin$, $\cos$, $\ln(1 + x)$, $(1 + x)^n$ and their validity.
+
+## Limits (32.4–32.5)
+- Expand and cancel; exponentials beat powers beat logs.
+- [[32 Definitions#Improper integral|Improper integrals]] as limits.
+
+## Common mistakes
+- Forgetting the factorial.
+- Ignoring the range of validity after substitution.
+
+## Links to related chapters
+- [[39 Simple Notes|39 · Series and convergence]]: why series converge.
+- [[34 Simple Notes|34 · Hyperbolic functions]]: $\sinh$ and $\cosh$ series.
 
 ## Teach it back
 ```dataviewjs

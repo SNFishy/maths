@@ -31,9 +31,27 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/recall", {chapter: 58})
 ```
 
-## Key ideas
-- Stub one
-- Stub two
+> [!oneline] In one sentence
+> Degrees multiply in towers, the Galois group permutes roots, and subgroups match intermediate fields; solvable group ⇔ solvable by radicals.
+
+## Extensions (58.1–58.2)
+- [[58 Definitions#Degree of an extension|Degree]]; [[58 Definitions#Tower law|tower law]]; [[58 Definitions#Minimal polynomial|minimal polynomial]].
+- Eisenstein for irreducibility.
+
+## Galois groups (58.3–58.4)
+- [[58 Definitions#Galois group|Galois group]] size = degree for Galois extensions.
+- Fundamental theorem: subgroups ↔ intermediate fields.
+
+## Applications (58.5)
+- Finite fields, cyclotomic fields, quintic, constructions.
+
+## Common mistakes
+- Forgetting to check irreducibility before reading off a degree.
+- Reversing the inclusion in the correspondence.
+
+## Links to related chapters
+- [[51 Simple Notes|51 · Rings and fields]]: quotient rings make fields.
+- [[46 Simple Notes|46 · Groups]]: subgroups, normality and $S_n$.
 
 ## Teach it back
 ```dataviewjs

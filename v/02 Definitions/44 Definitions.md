@@ -33,5 +33,29 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Definitions", chapter: true})
 ```
 
+### Order of an ODE
+The order of the highest derivative appearing.
+
+### Linear ODE
+An ODE in which the unknown and its derivatives appear only to the first power and not multiplied together.
+
+### Exact equation
+$M\,dx + N\,dy = 0$ with $\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}$.
+
+### Bernoulli equation
+$y' + P(x)y = Q(x)y^n$.
+
+### Wronskian
+$W(y_1, y_2) = y_1y_2' - y_1'y_2$, non-zero for independent solutions.
+
+### Equilibrium point
+A point where all derivatives of a system vanish.
+
+### Saddle point
+An equilibrium with real eigenvalues of opposite sign, unstable.
+
+### Jacobian matrix
+The matrix of partial derivatives used to linearise a system.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

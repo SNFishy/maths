@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Newton's method error
+$$ e_{n+1} \approx \frac{f''(\alpha)}{2f'(\alpha)}e_n^2 $$
+where $\alpha$ is a simple root.
+Use to explain quadratic convergence.
+
+### Interpolation error
+$$ f(x) - p_n(x) = \frac{f^{(n+1)}(\xi)}{(n + 1)!}\prod_{i=0}^n(x - x_i) $$
+where $\xi$ lies in the interval spanned by $x$ and the nodes.
+Use to bound interpolation error.
+
+### Euler's method
+$$ y_{n+1} = y_n + hf(t_n, y_n) $$
+where $h$ is the step size.
+Use as the simplest ODE solver.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

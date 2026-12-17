@@ -21,8 +21,17 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 29, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-> [!note] No proofs in this chapter yet
-> Its formulae are on the [[29 Equations|Equations]] tab.
+## Area scale factor of a $2\times2$ matrix
+
+> [!given] Start
+> The unit square has vertices $0$, $\mathbf i$, $\mathbf j$, $\mathbf i + \mathbf j$.
+
+1. It maps to the parallelogram spanned by $\begin{pmatrix}a\\c\end{pmatrix}$ and $\begin{pmatrix}b\\d\end{pmatrix}$.
+2. The area of a parallelogram with sides $(a, c)$, $(b, d)$ is $|ad - bc|$.
+3. The unit square had area 1.
+
+> [!result] Result
+> Area scale factor $= |\det M|$
 
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

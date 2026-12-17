@@ -19,18 +19,70 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 4 · Practice Questions
 
 > [!lede]
-> 14 questions for chapter 4
+> 21 questions for chapter 4
 
 > [!about]- How this page works
-> 0 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
+> 7 written questions (short answers, proofs, explain-why, true or false) and 14 worked questions with full solutions. Type an answer and it is auto-marked against the mark scheme; you can always change the mark.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/qflip", {chapter: 4})
 ```
 
-> [!list]- Show all 14 questions as one long list (for searching or printing)
+> [!list]- Show all 21 questions as one long list (for searching or printing)
 > ### Question 4-1
+> Find the set of values of $x$ for which $3x - 1 > x + 5$ and $x^2 - 7x + 10 < 0$. [4]
+>
+> > [!mine]- Mark scheme
+> > - $2x > 6$, so $x > 3$ ✓
+> > - Roots of $x^2 - 7x + 10$ are 2 and 5 ✓
+> > - $2 < x < 5$ ✓
+> > - Combined: $3 < x < 5$ ✓
+>
+>
+> ### Question 4-2
+> Why must the inequality sign reverse when multiplying by a negative number? [3]
+>
+> > [!mine]- Model answer
+> > Multiplying by a negative reflects numbers through zero, so their order reverses. For example $2 < 5$ but $-2 > -5$.
+>
+>
+> ### Question 4-3
+> Why is sketching the graph the safest way to solve a quadratic inequality? [3]
+>
+> > [!mine]- Model answer
+> > The sketch shows where the curve is above or below the axis. This avoids sign errors and shows whether the answer is between the roots or outside them.
+>
+>
+> ### Question 4-4
+> True or false? $-2x > 6$ means $x > -3$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Divide by $-2$ and reverse: $x < -3$.
+>
+>
+> ### Question 4-5
+> True or false? The solution of $(x - 1)(x - 4) < 0$ is $1 < x < 4$. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** The ∪ parabola is below the axis between the roots.
+>
+>
+> ### Question 4-6
+> True or false? A solid boundary line means the line is included. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **True.** Solid for $\le$ and $\ge$.
+>
+>
+> ### Question 4-7
+> True or false? A line and a circle can meet in three points. Give a reason. [2]
+>
+> > [!mine]- Answer
+> > **False.** Substitution gives a quadratic: at most two.
+>
+>
+> ### Question 4-8
 > Solve the simultaneous equations $3 x - 4 y = -19$ and $- 2 x + 5 y = 22$. Give $(x, y)$. [3]
 >
 > > [!mine]- Worked answer
@@ -40,7 +92,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x = -1,\ y = 4$**
 >
 >
-> ### Question 4-2
+> ### Question 4-9
 > Find the points where the line $y = - 3 x - 2$ meets the curve $y = x^{2} + 2 x + 2$. [4]
 >
 > > [!mine]- Worked answer
@@ -51,7 +103,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $(-4, 10) \text{ and } (-1, 1)$**
 >
 >
-> ### Question 4-3
+> ### Question 4-10
 > Solve $- x - 8 < 4 x + 1$. [2]
 >
 > > [!mine]- Worked answer
@@ -61,7 +113,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x > - \frac{9}{5}$**
 >
 >
-> ### Question 4-4
+> ### Question 4-11
 > Solve $x^{2} + 4 x - 5 \ge 0$. [3]
 >
 > > [!mine]- Worked answer
@@ -71,7 +123,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x \le -5 \text{ or } x \ge 1$**
 >
 >
-> ### Question 4-5
+> ### Question 4-12
 > Solve $\dfrac{5}{x} > 2$. [3]
 >
 > > [!mine]- Worked answer
@@ -81,7 +133,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $0 < x < \frac{5}{2}$**
 >
 >
-> ### Question 4-6
+> ### Question 4-13
 > Solve the simultaneous equations $- x + 4 y = 3$ and $5 x - 4 y = 1$. Give $(x, y)$. [3]
 >
 > > [!mine]- Worked answer
@@ -91,7 +143,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x = 1,\ y = 1$**
 >
 >
-> ### Question 4-7
+> ### Question 4-14
 > Find the points where the line $y = 3 x + 1$ meets the curve $y = x^{2} + 1$. [4]
 >
 > > [!mine]- Worked answer
@@ -102,7 +154,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $(0, 1) \text{ and } (3, 10)$**
 >
 >
-> ### Question 4-8
+> ### Question 4-15
 > Solve $6 x - 1 < 3 x + 4$. [2]
 >
 > > [!mine]- Worked answer
@@ -111,7 +163,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x < \frac{5}{3}$**
 >
 >
-> ### Question 4-9
+> ### Question 4-16
 > Solve $x^{2} - 8 x + 12 \ge 0$. [3]
 >
 > > [!mine]- Worked answer
@@ -121,7 +173,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x \le 2 \text{ or } x \ge 6$**
 >
 >
-> ### Question 4-10
+> ### Question 4-17
 > Solve $\dfrac{1}{x} > 3$. [3]
 >
 > > [!mine]- Worked answer
@@ -131,7 +183,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $0 < x < \frac{1}{3}$**
 >
 >
-> ### Question 4-11
+> ### Question 4-18
 > Solve the simultaneous equations $3 x + 2 y = 5$ and $- 2 x - 5 y = 15$. Give $(x, y)$. [3]
 >
 > > [!mine]- Worked answer
@@ -141,7 +193,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x = 5,\ y = -5$**
 >
 >
-> ### Question 4-12
+> ### Question 4-19
 > Find the points where the line $y = 3 x$ meets the curve $y = x^{2} + x - 3$. [4]
 >
 > > [!mine]- Worked answer
@@ -152,7 +204,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $(-1, -3) \text{ and } (3, 9)$**
 >
 >
-> ### Question 4-13
+> ### Question 4-20
 > Solve $2 - 2 x < x + 2$. [2]
 >
 > > [!mine]- Worked answer
@@ -162,7 +214,7 @@ await dv.view("_Scripts/qflip", {chapter: 4})
 > > **Answer: $x > 0$**
 >
 >
-> ### Question 4-14
+> ### Question 4-21
 > Solve $x^{2} - 8 x + 15 > 0$. [3]
 >
 > > [!mine]- Worked answer

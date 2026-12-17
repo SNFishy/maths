@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Composite function
+$$ fg(x) = f\big(g(x)\big) $$
+where $g$ is applied first.
+Use it to build functions from simpler ones.
+
+### Inverse property
+$$ f^{-1}\big(f(x)\big) = x, \quad f\big(f^{-1}(x)\big) = x $$
+where $f$ is one-to-one.
+Use it to check an inverse.
+
+### Modulus inequality
+$$ |x - a| < b \iff a - b < x < a + b $$
+where $b > 0$.
+Use it to solve modulus inequalities quickly.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]

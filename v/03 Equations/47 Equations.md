@@ -33,5 +33,20 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/reference", {kind: "Equations", chapter: true})
 ```
 
+### Multivariable chain rule
+$$ \frac{df}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt} $$
+where $x$, $y$ depend on $t$.
+Use for rates along paths.
+
+### Second derivative test
+$$ D = f_{xx}f_{yy} - f_{xy}^2 $$
+where evaluated at a critical point.
+Use to classify critical points.
+
+### Polar area element
+$$ dA = r\,dr\,d\theta $$
+where $x = r\cos\theta$, $y = r\sin\theta$.
+Use for discs and sectors.
+
 > [!pagefoot]
 > [[Chapters|← Back to Chapters]] [[00 Home|⌂ Home]]
