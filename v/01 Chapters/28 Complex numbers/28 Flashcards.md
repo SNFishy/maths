@@ -88,7 +88,7 @@ True or false: $i^{2}$ is imaginary.::False. $i^2 = -1$ is real.
 
 ## Quick questions
 #flashcards/oc/ch28/mcq
-$\frac{3 + i}{1 - i} = $::$1 + 2i$ (Multiply by $\frac{1 + i}{1 + i}$: $\frac{2 + 4i}{2}$.)
+$\frac{3 + i}{1 - i} =$::$1 + 2i$ (Multiply by $\frac{1 + i}{1 + i}$: $\frac{2 + 4i}{2}$.)
 The locus $|z - 2i| = 3$ is::a circle centre $(0, 2)$ radius 3 (Distance from $2i$ is 3.)
 
 ## Cause and effect

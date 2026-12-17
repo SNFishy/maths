@@ -87,7 +87,7 @@ True or false: There is a field with 6 elements.::False. Finite fields have prim
 
 ## Quick questions
 #flashcards/oc/ch58/mcq
-$[\mathbb Q(\sqrt[4]{2}) : \mathbb Q(\sqrt2)] = $::$2$ (Tower law: $4 = [\ \cdot\ ]\times2$.)
+$[\mathbb Q(\sqrt[4]{2}) : \mathbb Q(\sqrt2)] =$::$2$ (Tower law: $4 = [\ \cdot\ ]\times2$.)
 Eisenstein with $p = 3$ shows which is irreducible over $\mathbb Q$?::$x^4 + 6x^2 + 3$ (3 divides 6 and 3; 9 doesn't divide 3.)
 
 ## Cause and effect

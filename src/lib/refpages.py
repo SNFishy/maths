@@ -1,6 +1,7 @@
 """Reference pages: All Definitions, All Equations (formulae), Proof Index, the Formula Book and the Statistical Tables;
 plus _Data/explore.json (chapter mind maps built from the Simple Notes)."""
 import re
+import texfix
 from statistics import NormalDist
 from pagekit import fm, site, dv, back, subnav, lede, about, pagefoot, join, cards
 from hubs import SUB
@@ -122,7 +123,7 @@ def explore_json(CHS):
                     links.append({"n": int(m.group(1)), "t": m.group(2).strip(), "why": m.group(3).strip()})
                 continue
             pts = [strip(re.sub(r"^- ", "", x)).strip() for x in body.split("\n") if x.startswith("- ")]
-            leaves = [m.group(1) for m in re.finditer(r"\[\[[^|\]]*\|([^\]]+)\]\]", body)][:3] or [p[:30] + "…" for p in pts[:2]]
+            leaves = [m.group(1) for m in re.finditer(r"\[\[[^|\]]*\|([^\]]+)\]\]", body)][:3] or [texfix.trunc(p, 30) for p in pts[:2]]
             t = re.sub(r"\s*\(\d+\.\d+\)\s*$", "", h)
             br.append({"t": t, "h": h, "leaves": leaves, "pts": pts})
         mind[str(n)] = {"title": C["title"], "page": f"{n:02d} Simple Notes", "branches": br, "links": links}

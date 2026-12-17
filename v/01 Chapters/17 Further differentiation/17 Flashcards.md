@@ -86,8 +86,8 @@ True or false: $\frac{dx}{dy} = 1\big/\frac{dy}{dx}$.::True. When $\frac{dy}{dx}
 
 ## Quick questions
 #flashcards/oc/ch17/mcq
-$\frac{d}{dx}\sqrt{4x + 1} = $::$\frac{2}{\sqrt{4x + 1}}$ ($\frac12(4x + 1)^{-1/2}\times4$.)
-$\frac{d}{dx}\frac{x}{x + 1} = $::$\frac{1}{(x + 1)^2}$ ($\frac{(x + 1) - x}{(x + 1)^2}$.)
+$\frac{d}{dx}\sqrt{4x + 1} =$::$\frac{2}{\sqrt{4x + 1}}$ ($\frac12(4x + 1)^{-1/2}\times4$.)
+$\frac{d}{dx}\frac{x}{x + 1} =$::$\frac{1}{(x + 1)^2}$ ($\frac{(x + 1) - x}{(x + 1)^2}$.)
 
 ## Cause and effect
 #flashcards/oc/ch17/cause

@@ -43,7 +43,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-02 
 |---|---|---|---|---|
 | 3 (a) | Coordinate differences: 2, 2, 8 ✓ <br> Answer: $6 \sqrt{2}$ ✓ | 2 | M1 A1 | Final answer $6 \sqrt{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 3 (b) | Solve $x = \frac{x}{5} - 4$ ✓ <br> Answer: $-5$ ✓ | 2 | M1 A1 | Final answer $-5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | $\vert f - g\vert  = \left\vert {x^{2} - x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{1}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (c) | $\vert f - g\vert  = \left\vert {x^{2} - x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{1}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |

@@ -81,7 +81,7 @@ True or false: $\int_0^\infty e^{-x}dx = 1$.::True. $\lim(1 - e^{-t}) = 1$.
 
 ## Quick questions
 #flashcards/oc/ch41/mcq
-$\int_0^{\pi/2}\sin^3x\,dx = $::$\frac23$ ($\int(1 - \cos^2x)\sin x\,dx = [-\cos x + \frac{\cos^3x}{3}]$.)
+$\int_0^{\pi/2}\sin^3x\,dx =$::$\frac23$ ($\int(1 - \cos^2x)\sin x\,dx = [-\cos x + \frac{\cos^3x}{3}]$.)
 $\int_1^\infty\frac{dx}{x}$::diverges ($\ln t \to \infty$.)
 
 ## Cause and effect

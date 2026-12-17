@@ -79,7 +79,7 @@ True or false: $\frac{d}{dx}\arcsin x = \frac{1}{\sqrt{1 + x^2}}$.::False. It is
 
 ## Quick questions
 #flashcards/oc/ch35/mcq
-$\int_0^1\frac{dx}{1 + x^2} = $::$\frac\pi4$ ($\arctan1$.)
+$\int_0^1\frac{dx}{1 + x^2} =$::$\frac\pi4$ ($\arctan1$.)
 The mean value of $e^x$ on $[0, 1]$ is::$e - 1$ ($\frac11(e - 1)$.)
 
 ## Cause and effect

@@ -56,7 +56,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-14 
 ### Question 5
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 5 (a) | $\vert f - g\vert  = \left\vert {x^{2} - 3 x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (a) | $\vert f - g\vert  = \left\vert {x^{2} - 3 x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | Solve $x = \frac{x}{5} - 5$ ✓ <br> Answer: $- \frac{25}{4}$ ✓ | 2 | M1 A1 | Final answer $- \frac{25}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Coordinate differences: 3, 5, 3 ✓ <br> Answer: $11$ ✓ | 2 | M1 A1 | Final answer $11$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $S^\circ = (0, 5)$ ✓ <br> Answer: $5$ ✓ | 2 | M1 A1 | Final answer $5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |

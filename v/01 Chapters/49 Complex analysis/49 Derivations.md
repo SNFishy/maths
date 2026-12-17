@@ -21,7 +21,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!lede]
 > Every proof and derivation in chapter 49, step by step. Practise putting the steps in order in [[Build the Proof]].
 
-## $\oint_{|z|=r}\frac{dz}{z} = 2\pi i$
+## $\oint_{\lvert z\rvert=r}\frac{dz}{z} = 2\pi i$
 
 > [!given] Start
 > Parametrise $z = re^{it}$, $0 \le t \le 2\pi$.

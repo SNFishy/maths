@@ -88,11 +88,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-01 
 ### Question 9
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 9 (a) | $\vert f - g\vert  = \left\vert {x^{2} - 4 x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 9 (a) | $\vert f - g\vert  = \left\vert {x^{2} - 4 x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (b) | Coordinate differences: 6, 8, 6 ✓ <br> Answer: $8$ ✓ | 2 | M1 A1 | Final answer $8$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (c) | Solve $x = \frac{x}{3} + 3$ ✓ <br> Answer: $\frac{9}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{9}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (d) | $S^\circ = (-3, -1)$ ✓ <br> Answer: $-4$ ✓ | 2 | M1 A1 | Final answer $-4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 9 (e) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 9 (e) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

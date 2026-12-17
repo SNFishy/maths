@@ -83,7 +83,7 @@ True or false: L'Hôpital applies to $\lim_{x\to0}\frac{\cos x}{x}$.::False. The
 
 ## Quick questions
 #flashcards/oc/ch40/mcq
-$\lim_{x\to0}\frac{e^x - 1 - x}{x^2} = $::$\frac12$ (L'Hôpital twice: $\frac{e^x}{2}$.)
+$\lim_{x\to0}\frac{e^x - 1 - x}{x^2} =$::$\frac12$ (L'Hôpital twice: $\frac{e^x}{2}$.)
 Which function satisfies the hypotheses of Rolle's theorem on $[-1, 1]$?::$x^2$ ($|x|$ is not differentiable at 0; $x^3$ has unequal end values.)
 
 ## Cause and effect

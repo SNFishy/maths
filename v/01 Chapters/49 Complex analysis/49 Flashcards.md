@@ -87,7 +87,7 @@ True or false: Differentiable in the real sense implies holomorphic.::False. Cau
 
 ## Quick questions
 #flashcards/oc/ch49/mcq
-$\oint_{|z|=2}\frac{e^z}{z - 1}dz = $::$2\pi ie$ (Cauchy's integral formula with $f = e^z$, $a = 1$.)
+$\oint_{|z|=2}\frac{e^z}{z - 1}dz =$::$2\pi ie$ (Cauchy's integral formula with $f = e^z$, $a = 1$.)
 Which is holomorphic on $\mathbb C$?::$z^2 + e^z$ (The others fail Cauchy–Riemann.)
 
 ## Cause and effect

@@ -69,8 +69,8 @@ When do you use: Harmonic form?::Use to find maxima and solve equations.
 #flashcards/oc/ch16/facts
 $\frac{\pi}{3}$ in degrees?::60°.
 Arc length, $r = 5$, $\theta = 0.8$?::4.
-$1 + \tan^2 x = $?::$\sec^2 x$.
-$\sin 2A = $?::$2\sin A\cos A$.
+$1 + \tan^2 x =$?::$\sec^2 x$.
+$\sin 2A =$?::$2\sin A\cos A$.
 Max of $3\sin x + 4\cos x$?::5.
 $\cos\theta$ for small $\theta$?::$1 - \frac{\theta^2}{2}$.
 
@@ -88,7 +88,7 @@ True or false: $\tan(A + B) = \tan A + \tan B$.::False. Divide by $1 - \tan A\ta
 
 ## Quick questions
 #flashcards/oc/ch16/mcq
-$\sin 75° = $::$\frac{\sqrt6 + \sqrt2}{4}$ ($\sin(45° + 30°)$.)
+$\sin 75° =$::$\frac{\sqrt6 + \sqrt2}{4}$ ($\sin(45° + 30°)$.)
 Area of a sector with $r = 6$ and $\theta = \frac\pi3$:::$6\pi$ ($\frac12 \times 36 \times \frac\pi3$.)
 
 ## Cause and effect

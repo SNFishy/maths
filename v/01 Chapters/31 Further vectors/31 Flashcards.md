@@ -82,7 +82,7 @@ True or false: Parallel vectors have zero cross product.::True. $\sin0 = 0$.
 ## Quick questions
 #flashcards/oc/ch31/mcq
 The angle between $(1, 0, 0)$ and $(1, 1, 0)$ is::$45°$ ($\cos\theta = \frac{1}{\sqrt2}$.)
-$(1, 0, 0)\times(0, 0, 1) = $::$(0, -1, 0)$ ($\mathbf i\times\mathbf k = -\mathbf j$.)
+$(1, 0, 0)\times(0, 0, 1) =$::$(0, -1, 0)$ ($\mathbf i\times\mathbf k = -\mathbf j$.)
 
 ## Cause and effect
 #flashcards/oc/ch31/cause

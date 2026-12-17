@@ -63,9 +63,9 @@ When do you use: Log-linear forms?::Use them to find constants from a straight-l
 
 ## Key facts
 #flashcards/oc/ch10/facts
-$\log_3 81 = $?::4.
-$\ln e^5 = $?::5.
-$\log 20 + \log 5 = $? (base 10)::$\log 100 = 2$.
+$\log_3 81 =$?::4.
+$\ln e^5 =$?::5.
+$\log 20 + \log 5 =$? (base 10)::$\log 100 = 2$.
 Solve $5^x = 12$.::$x = \frac{\ln 12}{\ln 5} \approx 1.54$.
 What graph is straight for $y = ax^n$?::$\log y$ against $\log x$.
 Half-life when $N = N_0e^{-0.1t}$?::$\frac{\ln2}{0.1} \approx 6.93$.
@@ -85,7 +85,7 @@ True or false: The graph of $y = 2^x$ never reaches the $x$-axis.::True. $2^x > 
 ## Quick questions
 #flashcards/oc/ch10/mcq
 Solve $e^{2x} = 9$.::$\ln 3$ ($2x = \ln 9 = 2\ln 3$.)
-$\log_a 8 - \log_a 2 + \log_a 4 = $::$4\log_a 2$ ($\log_a 16 = 4\log_a 2$.)
+$\log_a 8 - \log_a 2 + \log_a 4 =$::$4\log_a 2$ ($\log_a 16 = 4\log_a 2$.)
 
 ## Cause and effect
 #flashcards/oc/ch10/cause

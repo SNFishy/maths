@@ -110,7 +110,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Look Up", 
 | Ratio test | $\lim\left\vert \frac{a_{n+1}}{a_n}\right\vert  < 1 \Rightarrow \sum a_n \text{ converges}$ | [[39 Equations\|39]] |
 | Characteristic polynomial | $\det(A - \lambda I) = 0$ | [[43 Equations\|43]] |
 | Diagonalisation | $A = PDP^{-1},\ A^n = PD^nP^{-1}$ | [[43 Equations\|43]] |
-| Lagrange's theorem | $\vert H\vert  \text{ divides } \vert G\vert $ | [[46 Equations\|46]] |
+| Lagrange's theorem | $\vert H\vert  \text{ divides } \vert G\vert$ | [[46 Equations\|46]] |
 | Projection | $\mathrm{proj}_{\mathbf u}\mathbf v = \frac{\langle\mathbf v, \mathbf u\rangle}{\langle\mathbf u, \mathbf u\rangle}\mathbf u$ | [[50 Equations\|50]] |
 | Least squares | $X^TX\hat{\boldsymbol\beta} = X^T\mathbf y$ | [[61 Equations\|61]] |
 

@@ -80,7 +80,7 @@ True or false: $\int_0^1\frac{dx}{x}$ converges.::False. $\ln x \to -\infty$ as 
 ## Quick questions
 #flashcards/oc/ch32/mcq
 The coefficient of $x^2$ in the Maclaurin series of $e^{3x}$ is::$\frac92$ ($\frac{(3x)^2}{2!}$.)
-$\lim_{x\to0}\frac{1 - \cos2x}{x^2} = $::$2$ ($1 - \cos 2x \approx 2x^2$.)
+$\lim_{x\to0}\frac{1 - \cos2x}{x^2} =$::$2$ ($1 - \cos 2x \approx 2x^2$.)
 
 ## Cause and effect
 #flashcards/oc/ch32/cause

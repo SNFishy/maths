@@ -42,7 +42,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-10 
 |---|---|---|---|---|
 | 3 (a) | $\overline S = [-3, 0]$ ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 3 (b) | Coordinate differences: 1, 2, 3 ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (c) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |

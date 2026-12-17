@@ -63,8 +63,8 @@ When do you use: Pythagorean identity?::Use it to write an equation in terms of 
 
 ## Key facts
 #flashcards/oc/ch09/facts
-$\cos 60° = $?::$\frac12$.
-$\tan 30° = $?::$\frac{1}{\sqrt3} = \frac{\sqrt3}3$.
+$\cos 60° =$?::$\frac12$.
+$\tan 30° =$?::$\frac{1}{\sqrt3} = \frac{\sqrt3}3$.
 Second solution of $\sin\theta = 0.5$ in $[0°, 360°)$?::$150°$.
 Period of $\tan x$?::$180°$.
 When do you use the cosine rule?::Two sides and the included angle, or all three sides.

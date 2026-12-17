@@ -69,7 +69,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-13 
 ### Question 7
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 7 (a) | $\vert f - g\vert  = \left\vert {4 x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 7 (a) | $\vert f - g\vert  = \left\vert {4 x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (b) | $S^\circ = (-6, -3)$ ✓ <br> Answer: $-9$ ✓ | 2 | M1 A1 | Final answer $-9$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (c) | Coordinate differences: 9, 9 ✓ <br> Answer: $9 \sqrt{2}$ ✓ | 2 | M1 A1 | Final answer $9 \sqrt{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (d) | Solve $x = \frac{x}{4} - 1$ ✓ <br> Answer: $- \frac{4}{3}$ ✓ | 2 | M1 A1 | Final answer $- \frac{4}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |

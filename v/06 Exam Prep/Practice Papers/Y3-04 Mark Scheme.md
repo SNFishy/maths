@@ -72,7 +72,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-04 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 7 (a) | $\overline S = [0, 3]$ ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 7 (b) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 7 (b) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (c) | Coordinate differences: 2, 0, 1 ✓ <br> Answer: $2$ ✓ | 2 | M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (d) | Solve $x = \frac{x}{5} - 6$ ✓ <br> Answer: $- \frac{15}{2}$ ✓ | 2 | M1 A1 | Final answer $- \frac{15}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (e) | Coordinate differences: 7, 7 ✓ <br> Answer: $7 \sqrt{2}$ ✓ | 2 | M1 A1 | Final answer $7 \sqrt{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |

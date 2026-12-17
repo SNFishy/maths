@@ -41,7 +41,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-07 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 3 (a) | Coordinate differences: 0, 6 ✓ <br> Answer: $6$ ✓ | 2 | M1 A1 | Final answer $6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (b) | $\vert f - g\vert  = \left\vert {2 x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (b) | $\vert f - g\vert  = \left\vert {2 x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 3 (c) | Solve $x = \frac{x}{3} - 2$ ✓ <br> Answer: $-3$ ✓ | 2 | M1 A1 | Final answer $-3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4

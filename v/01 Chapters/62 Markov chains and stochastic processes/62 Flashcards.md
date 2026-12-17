@@ -91,7 +91,7 @@ True or false: In a transient state the chain visits infinitely often.::False. O
 ## Quick questions
 #flashcards/oc/ch62/mcq
 $P = \begin{pmatrix}0.5 & 0.5\\0.2 & 0.8\end{pmatrix}$. The stationary distribution is::$\left(\frac27, \frac57\right)$ ($\frac{b}{a + b} = \frac{0.2}{0.7}$.)
-In a Poisson process of rate 3 per hour, $P(\text{no arrivals in 20 minutes}) = $::$e^{-1}$ ($\lambda t = 3\times\frac13$.)
+In a Poisson process of rate 3 per hour, $P(\text{no arrivals in 20 minutes}) =$::$e^{-1}$ ($\lambda t = 3\times\frac13$.)
 
 ## Cause and effect
 #flashcards/oc/ch62/cause

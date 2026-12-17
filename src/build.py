@@ -5,7 +5,7 @@ Shell: shell-app/ + shell-root/. Output: a static site (index.html, app/, v/ vau
 import sys, os, json, hashlib, shutil, re, time, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "lib"))
-import content, chapters as CH, engine, hubs, trdata, papers, refpages, drills
+import content, chapters as CH, engine, hubs, trdata, papers, refpages, drills, texfix
 import mgen
 from mgen.core import make_from
 from registry import TRAINERS
@@ -24,11 +24,13 @@ FILES = {}
 
 
 def put(rel, text):
+    if isinstance(text, str) and rel.endswith(".md"):
+        text = texfix.fix_md(text)
     FILES[rel] = text if isinstance(text, (bytes, bytearray)) else text.encode("utf-8")
 
 
 def putj(rel, obj):
-    put(rel, json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    put(rel, json.dumps(texfix.fix_obj(obj), ensure_ascii=False, separators=(",", ":")))
 
 
 # ------------------------------------------------------------------ chapters
@@ -84,7 +86,7 @@ for n, C in sorted(CHS.items()):
         pts = [re.sub(r"\*\*", "", re.sub(r"^\s*[-*]\s+", "", x)).strip() for x in body.split("\n") if re.match(r"^\s*[-*]\s+", x)]
         if not pts:
             pts = [x.strip() for x in re.split(r"(?<=\.)\s+", re.sub(r"\s+", " ", re.sub(r"^>.*$", "", body, flags=re.M))) if len(x.strip()) > 30][:4]
-        secs.append({"id": sid, "t": st, "items": [{"t": (x[:60] + "…") if len(x) > 60 else x, "d": x, "id": f"{sid}.{i+1}"} for i, x in enumerate(pts[:8])]})
+        secs.append({"id": sid, "t": st, "items": [{"t": texfix.trunc(x, 60), "d": x, "id": f"{sid}.{i+1}"} for i, x in enumerate(pts[:8])]})
     book_spec.append({"n": n, "t": C["title"], "secs": secs, "src": f"{nn} Source Notes", "simple": f"{nn} Simple Notes"})
     for gi, (g, pts) in enumerate(C["spec"]):
         spec_modules.append({"id": f"{n}.{gi+1}", "title": f"Chapter {n} · {g}", "points": [{"id": f"{n}.{gi+1}.{k+1}", "text": p, "chapters": [n], "links": [{"ch": n, "t": C["title"]}]} for k, p in enumerate(pts)]})

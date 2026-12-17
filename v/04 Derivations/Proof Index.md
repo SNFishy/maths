@@ -51,7 +51,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 - [[13 Derivations#Diagonals of a parallelogram bisect each other|Diagonals of a parallelogram bisect each other]] → The diagonals bisect each other.
 
 ## Chapter 14 · Functions and modulus
-- [[14 Derivations#Solving $|x - 1| > 2x$|Solving $|x - 1| > 2x$]] → $x < \frac13$
+- [[14 Derivations#Solving $\lvert x - 1\rvert > 2x$|Solving $\lvert x - 1\rvert > 2x$]] → $x < \frac13$
 
 ## Chapter 15 · Sequences and series
 - [[15 Derivations#Sum of a geometric series|Sum of a geometric series]] → $S_n = \frac{a(1 - r^n)}{1 - r}$
@@ -156,7 +156,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 - [[48 Derivations#curl grad $f = \mathbf 0$|curl grad $f = \mathbf 0$]] → $\nabla\times(\nabla f) = \mathbf 0$
 
 ## Chapter 49 · Complex analysis
-- [[49 Derivations#$\oint_{|z|=r}\frac{dz}{z} = 2\pi i$|$\oint_{|z|=r}\frac{dz}{z} = 2\pi i$]] → $\oint\frac{dz}{z} = 2\pi i$
+- [[49 Derivations#$\oint_{\lvert z\rvert=r}\frac{dz}{z} = 2\pi i$|$\oint_{\lvert z\rvert=r}\frac{dz}{z} = 2\pi i$]] → $\oint\frac{dz}{z} = 2\pi i$
 
 ## Chapter 50 · Inner product spaces
 - [[50 Derivations#Cauchy–Schwarz inequality|Cauchy–Schwarz inequality]] → $|\langle\mathbf u, \mathbf v\rangle| \le \|\mathbf u\|\|\mathbf v\|$

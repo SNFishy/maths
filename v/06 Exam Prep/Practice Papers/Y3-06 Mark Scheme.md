@@ -27,7 +27,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-06 
 ### Question 1
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | $\vert f - g\vert  = \left\vert {x^{2} - x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{1}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (a) | $\vert f - g\vert  = \left\vert {x^{2} - x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{1}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 1 (b) | Solve $x = \frac{3 x}{5} + 2$ ✓ <br> Answer: $5$ ✓ | 2 | M1 A1 | Final answer $5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 1 (c) | $S^\circ = (-4, 0)$ ✓ <br> Answer: $-4$ ✓ | 2 | M1 A1 | Final answer $-4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
@@ -77,9 +77,9 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-06 
 |---|---|---|---|---|
 | 7 (a) | Coordinate differences: 7, 5 ✓ <br> Answer: $7$ ✓ | 2 | M1 A1 | Final answer $7$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (b) | $\overline S = [1, 5]$ ✓ <br> Answer: $4$ ✓ | 2 | M1 A1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 7 (c) | $\vert f - g\vert  = \left\vert {4 x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 7 (c) | $\vert f - g\vert  = \left\vert {4 x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (d) | Solve $x = \frac{x}{4} + 1$ ✓ <br> Answer: $\frac{4}{3}$ ✓ | 2 | M1 A1 | Final answer $\frac{4}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 7 (e) | $\vert f - g\vert  = \left\vert {x^{2} - 3 x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 7 (e) | $\vert f - g\vert  = \left\vert {x^{2} - 3 x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 8
 | Question | Answer | Marks | AO | Guidance |

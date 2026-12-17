@@ -86,7 +86,7 @@ True or false: A sum of independent normals is normal.::True. By MGFs.
 ## Quick questions
 #flashcards/oc/ch52/mcq
 $f(x, y) = 4xy$ on $[0, 1]^2$. The marginal $f_X(x)$ is::$2x$ ($\int_0^14xy\,dy = 2x$.)
-$\mathrm{Var}(X) = 4$, $\mathrm{Var}(Y) = 9$, $\rho = 0.5$. $\mathrm{Var}(X + Y) = $::$19$ ($4 + 9 + 2(0.5)(2)(3)$.)
+$\mathrm{Var}(X) = 4$, $\mathrm{Var}(Y) = 9$, $\rho = 0.5$. $\mathrm{Var}(X + Y) =$::$19$ ($4 + 9 + 2(0.5)(2)(3)$.)
 
 ## Cause and effect
 #flashcards/oc/ch52/cause

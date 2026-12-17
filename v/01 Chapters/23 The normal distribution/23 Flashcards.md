@@ -81,7 +81,7 @@ True or false: Heights of adults might be modelled as normal.::True. Symmetric a
 
 ## Quick questions
 #flashcards/oc/ch23/mcq
-$X \sim N(20, 9)$. $P(X < 23) = $::$0.8413$ ($z = \frac{3}{3} = 1$.)
+$X \sim N(20, 9)$. $P(X < 23) =$::$0.8413$ ($z = \frac{3}{3} = 1$.)
 For $X \sim B(100, 0.4)$, the approximating normal is::$N(40, 24)$ ($np = 40$, $npq = 24$.)
 
 ## Cause and effect

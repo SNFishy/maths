@@ -81,8 +81,8 @@ True or false: $\operatorname{artanh}1$ is defined.::False. Needs $|x| < 1$.
 
 ## Quick questions
 #flashcards/oc/ch34/mcq
-$\cosh(\ln 3) = $::$\frac53$ ($\frac{3 + \frac13}{2}$.)
-$\frac{d}{dx}\sinh 3x = $::$3\cosh3x$ (Chain rule.)
+$\cosh(\ln 3) =$::$\frac53$ ($\frac{3 + \frac13}{2}$.)
+$\frac{d}{dx}\sinh 3x =$::$3\cosh3x$ (Chain rule.)
 
 ## Cause and effect
 #flashcards/oc/ch34/cause

@@ -53,7 +53,7 @@ When do you use: Binomial theorem?::Use it to expand brackets or find a single c
 
 ## Key facts
 #flashcards/oc/ch08/facts
-$\binom62 = $?::15.
+$\binom62 =$?::15.
 How many terms are in $(a + b)^9$?::10.
 Coefficient of $x^2$ in $(1 + x)^7$?::$\binom72 = 21$.
 First three terms of $(1 - 2x)^5$?::$1 - 10x + 40x^2$.

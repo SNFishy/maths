@@ -82,7 +82,7 @@ True or false: A p-value is the probability $H_0$ is true.::False. It is $P(\tex
 
 ## Quick questions
 #flashcards/oc/ch22/mcq
-$X \sim B(5, 0.2)$. $P(X = 0) = $::$0.32768$ ($0.8^5$.)
+$X \sim B(5, 0.2)$. $P(X = 0) =$::$0.32768$ ($0.8^5$.)
 A one-tailed test at 5% gives p-value $0.031$. The conclusion is::Reject $H_0$ ($0.031 < 0.05$.)
 
 ## Cause and effect

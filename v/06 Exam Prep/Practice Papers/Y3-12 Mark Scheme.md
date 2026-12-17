@@ -80,7 +80,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-12 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 8 (a) | Coordinate differences: 0, 3 ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 8 (b) | $\vert f - g\vert  = \left\vert {x^{2} - 4 x}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 8 (b) | $\vert f - g\vert  = \left\vert {x^{2} - 4 x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 8 (c) | Solve $x = \frac{x}{2} - 5$ ✓ <br> Answer: $-10$ ✓ | 2 | M1 A1 | Final answer $-10$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 8 (d) | $\overline S = [2, 3]$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 8 (e) | Coordinate differences: 0, 3 ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |

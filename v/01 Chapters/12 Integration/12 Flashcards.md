@@ -79,8 +79,8 @@ True or false: $\int x^{-1}\,dx = \frac{x^0}{0}$.::False. It is $\ln|x| + c$.
 
 ## Quick questions
 #flashcards/oc/ch12/mcq
-$\int (4x^3 - 2x)\,dx = $::$x^4 - x^2 + c$ (Raise powers and divide; include $c$.)
-$\int_1^2 2x\,dx = $::$3$ ($[x^2]_1^2 = 4 - 1$.)
+$\int (4x^3 - 2x)\,dx =$::$x^4 - x^2 + c$ (Raise powers and divide; include $c$.)
+$\int_1^2 2x\,dx =$::$3$ ($[x^2]_1^2 = 4 - 1$.)
 
 ## Cause and effect
 #flashcards/oc/ch12/cause

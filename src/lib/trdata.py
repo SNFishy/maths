@@ -2,6 +2,7 @@
 The calculation drills are lazy: the trainer file only lists how many questions each chapter has, and the questions
 themselves are read from _Data/drill/NN.json when they are needed."""
 import random, re
+import texfix
 import sympy as sp
 from registry import DRILL_SETS
 
@@ -85,10 +86,10 @@ STD = [
 def _std_results():
     """(question latex, right answer latex, wrong answers, chapter)."""
     out = []
-    lead = {"d": "\\dfrac{d}{dx}\\left({}\\right)", "i": "\\displaystyle\\int {}\\,dx", "s": "{} \\text{{ as a series}}", "r": "{}"}
+    lead = {"d": "\\dfrac{d}{dx}\\left(@\\right)", "i": "\\displaystyle\\int @\\,dx", "r": "@"}
     for g, q, a, ch in STD:
         wr = [b for g2, _, b, _ in STD if g2 == g and b != a]
-        out.append((lead[g].replace("{}", q, 1).replace("{{", "{").replace("}}", "}") if g != "s" else q + " \\text{ as a series}", a, wr, ch))
+        out.append((lead[g].replace("@", q, 1) if g != "s" else q + " \\text{ as a series}", a, wr, ch))
     return out
 
 
@@ -150,7 +151,7 @@ def build(chapters, cards_by_ch, drills):
     put("t-flip", "Flashcard Flip", "flip", "Every flashcard in the course. Think of the answer, flip, then rate yourself.",
         [{"c": n, "q": q, "a": a, "tag": deck} for n in allc for deck, q, a in cards_by_ch[n]])
     put("t-define", "Define It", "type", "You get the term; write the definition. It is auto-marked against the key words and you can change the mark.",
-        [{"c": n, "q": f"Define: **{t}**", "a": d, "pts": [x.strip() for x in re.split(r"(?<=[.;])\s+", d) if len(x.strip()) > 8][:3] or [d], "rows": 3} for n in allc for t, d in chapters[n]["defs"]])
+        [{"c": n, "q": f"Define: **{t}**", "a": d, "pts": texfix.split_sentences(d, ".;", 8)[:3] or [d], "rows": 3} for n in allc for t, d in chapters[n]["defs"]])
     eqs = [(n, e) for n in allc for e in chapters[n]["eqns"] if e["latex"]]
     items = []
     for n, e in eqs:
@@ -201,7 +202,7 @@ def build(chapters, cards_by_ch, drills):
     put("t-speed", "Speed Round", "speed", "60 seconds. Answer as many multiple-choice questions as you can.", [dict(x) for x in mcqs + gen_mcq])
     # ---- Understanding
     put("t-why", "Explain Why", "type", "Write the explanation. It is auto-marked against the model answer's key points; you can change the mark.",
-        [{"c": n, "q": w["q"], "a": w["a"], "pts": [x.strip() for x in re.split(r"(?<=[.])\s+", w["a"]) if len(x.strip()) > 10], "rows": 5} for n in allc for w in chapters[n]["why"]])
+        [{"c": n, "q": w["q"], "a": w["a"], "pts": texfix.split_sentences(w["a"], ".", 10), "rows": 5} for n in allc for w in chapters[n]["why"]])
     put("t-concept", "Concept Check", "mcq", "Multiple choice on the ideas in every chapter, with the reason for the right answer.", [dict(x) for x in mcqs + gen_mcq])
     put("t-oddone", "Odd One Out", "mcq", "Which one doesn't belong? Read the reason after you choose.",
         [{"c": n, "q": "Which is the odd one out?", "opts": [o["odd"]] + [x for x in o["items"] if x != o["odd"]], "ans": 0, "ex": o["why"]} for n in allc for o in chapters[n]["oddone"]])
@@ -269,7 +270,7 @@ def build(chapters, cards_by_ch, drills):
             for got in sorted({0 if of > 1 else 1, max(0, of - 1), of}):
                 keep = sorted(R.sample(range(of), got)) if got else []
                 if got == 0:
-                    ans = "It is to do with " + re.sub(r"\[\d+\]", "", s["q"]).split(" ", 3)[-1].lower().rstrip(". ") + ", which is just what the question says."
+                    ans = "This is a " + chapters[n]["title"].lower() + " question, so you use the usual method from that chapter to get the answer."
                     why = "No mark point is made: the answer repeats the question without the required steps."
                 else:
                     ans = " ".join(ms[i][0].upper() + ms[i][1:] + ("" if ms[i].endswith(".") else ".") for i in keep)

@@ -83,7 +83,7 @@ True or false: If $\det A = 0$ then $A\mathbf x = \mathbf b$ has no solutions.::
 
 ## Quick questions
 #flashcards/oc/ch29/mcq
-$\begin{pmatrix}1 & 2\\3 & 4\end{pmatrix}\begin{pmatrix}0 & 1\\1 & 0\end{pmatrix} = $::$\begin{pmatrix}2 & 1\\4 & 3\end{pmatrix}$ (Right-multiplying by this swaps columns.)
+$\begin{pmatrix}1 & 2\\3 & 4\end{pmatrix}\begin{pmatrix}0 & 1\\1 & 0\end{pmatrix} =$::$\begin{pmatrix}2 & 1\\4 & 3\end{pmatrix}$ (Right-multiplying by this swaps columns.)
 For which $k$ is $\begin{pmatrix}k & 2\\3 & 6\end{pmatrix}$ singular?::$1$ ($6k - 6 = 0$.)
 
 ## Cause and effect

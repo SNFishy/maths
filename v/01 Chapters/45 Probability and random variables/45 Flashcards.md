@@ -90,8 +90,8 @@ True or false: The geometric distribution is memoryless.::True. The discrete ana
 
 ## Quick questions
 #flashcards/oc/ch45/mcq
-$X$ has pdf $f(x) = 2x$ on $[0, 1]$. $E[X] = $::$\frac23$ ($\int_0^12x^2dx$.)
-$X \sim$ Poisson(2). $P(X = 2) = $::$2e^{-2}$ ($\frac{e^{-2}2^2}{2!}$.)
+$X$ has pdf $f(x) = 2x$ on $[0, 1]$. $E[X] =$::$\frac23$ ($\int_0^12x^2dx$.)
+$X \sim$ Poisson(2). $P(X = 2) =$::$2e^{-2}$ ($\frac{e^{-2}2^2}{2!}$.)
 
 ## Cause and effect
 #flashcards/oc/ch45/cause

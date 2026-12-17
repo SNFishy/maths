@@ -81,8 +81,8 @@ True or false: Every rational function integrates to a log.::False. E.g. $\frac{
 
 ## Quick questions
 #flashcards/oc/ch18/mcq
-$\int x\cos x\,dx = $::$x\sin x + \cos x + c$ (Parts with $u = x$.)
-$\int\frac{3}{3x + 2}dx = $::$\ln|3x + 2| + c$ (Numerator is the derivative of the denominator.)
+$\int x\cos x\,dx =$::$x\sin x + \cos x + c$ (Parts with $u = x$.)
+$\int\frac{3}{3x + 2}dx =$::$\ln|3x + 2| + c$ (Numerator is the derivative of the denominator.)
 
 ## Cause and effect
 #flashcards/oc/ch18/cause

@@ -1295,3 +1295,6 @@ html { scrollbar-color: #2b313d transparent; }
   .rt-row .rt-bar { grid-row: 2; grid-column: 2 / -1; }
 }
 
+
+/* footer primary button: keep its label readable on the gold fill */
+body .markdown-rendered .callout[data-callout="pagefoot"] .callout-content a.internal-link:last-child, body .markdown-rendered .callout[data-callout="pagefoot"] .callout-content a.internal-link:last-child:hover { color: #1b1405 !important; }

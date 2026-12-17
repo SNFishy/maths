@@ -72,7 +72,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-03 
 |---|---|---|---|---|
 | 7 (a) | $S^\circ = (4, 6)$ ✓ <br> Answer: $10$ ✓ | 2 | M1 A1 | Final answer $10$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (b) | Solve $x = \frac{x}{2} + 5$ ✓ <br> Answer: $10$ ✓ | 2 | M1 A1 | Final answer $10$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 7 (c) | $\vert f - g\vert  = \left\vert {3 x^{3} - x^{2}}\right\vert $ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 7 (c) | $\vert f - g\vert  = \left\vert {3 x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $2$ ✓ | 3 | M1 M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (d) | Coordinate differences: 0, 5, 1 ✓ <br> Answer: $\sqrt{26}$ ✓ | 2 | M1 A1 | Final answer $\sqrt{26}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (e) | $\overline S = [-5, -2]$ ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 

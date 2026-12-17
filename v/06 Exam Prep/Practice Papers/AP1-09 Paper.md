@@ -120,7 +120,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-09 P
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Write down the equations of the asymptotes of $y = \dfrac{5}{x - 6} $. Type them as a point (x-asymptote, y-asymptote). <span class="xm">[2]</span>
+<span class="xp">(c)</span> Write down the equations of the asymptotes of $y = \dfrac{5}{x - 6}$. Type them as a point (x-asymptote, y-asymptote). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >

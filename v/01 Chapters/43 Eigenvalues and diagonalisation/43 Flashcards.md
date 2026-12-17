@@ -86,7 +86,7 @@ True or false: If $\lambda$ is an eigenvalue of $A$ then $\lambda^2$ is one of $
 ## Quick questions
 #flashcards/oc/ch43/mcq
 The eigenvalues of $\begin{pmatrix}3 & 1\\0 & -2\end{pmatrix}$ are::$3$ and $-2$ (Triangular: diagonal entries.)
-$A$ is $3\times3$ with eigenvalues $1, 2, 3$. $\det A = $::$6$ (Product of eigenvalues.)
+$A$ is $3\times3$ with eigenvalues $1, 2, 3$. $\det A =$::$6$ (Product of eigenvalues.)
 
 ## Cause and effect
 #flashcards/oc/ch43/cause

@@ -81,8 +81,8 @@ True or false: The method of differences leaves only a few terms.::True. Middle 
 
 ## Quick questions
 #flashcards/oc/ch30/mcq
-$\sum_{r=1}^{n}(2r - 1) = $::$n^2$ ($n(n + 1) - n$.)
-The roots of $x^3 - 2x^2 + 3x - 5 = 0$ are $\alpha, \beta, \gamma$. $\alpha^2 + \beta^2 + \gamma^2 = $::$-2$ ($2^2 - 2\times3$.)
+$\sum_{r=1}^{n}(2r - 1) =$::$n^2$ ($n(n + 1) - n$.)
+The roots of $x^3 - 2x^2 + 3x - 5 = 0$ are $\alpha, \beta, \gamma$. $\alpha^2 + \beta^2 + \gamma^2 =$::$-2$ ($2^2 - 2\times3$.)
 
 ## Cause and effect
 #flashcards/oc/ch30/cause

@@ -86,7 +86,7 @@ True or false: The order of integration never matters for the answer.::True. For
 ## Quick questions
 #flashcards/oc/ch47/mcq
 The critical point of $f = x^2 - y^2$ at the origin is::a saddle ($D = (2)(-2) - 0 < 0$.)
-$\int_0^1\int_0^2 xy\,dy\,dx = $::$1$ ($\int_0^1 2x\,dx = 1$.)
+$\int_0^1\int_0^2 xy\,dy\,dx =$::$1$ ($\int_0^1 2x\,dx = 1$.)
 
 ## Cause and effect
 #flashcards/oc/ch47/cause
