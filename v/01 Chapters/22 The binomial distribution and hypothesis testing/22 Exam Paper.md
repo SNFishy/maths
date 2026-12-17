@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 22
 page: "paper"
 paper: "CH22"
-marks: 57
+marks: 61
 type: "paper"
 markscheme: "22 Mark Scheme"
 chapters: [22]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distrib
 
 > [!paper] CH22 · Chapter paper
 > **Chapter 22: The binomial distribution and hypothesis testing**
-> Time allowed: **1 hour** · Total: **57 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distrib
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "code": "CH22", "mins": 60, "qs": [[1, 12], [2, 10], [3, 12], [4, 11], [5, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "code": "CH22", "mins": 60, "qs": [[1, 12], [2, 10], [3, 12], [4, 11], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "ms": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md", "code": "CH22", "marks": 57})
+await dv.view("_Scripts/grades", {"code": "CH22", "paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 22})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH22", "where": "paper", "marks": 61, "ms": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "ms": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md", "code": "CH22", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **binomial hypothesis test**.
@@ -180,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/22 The binomial distribut
 >
 
 <span class="xp">(e)</span> $X \sim B(30, p)$. Find the critical region for a test of $H_0: p = 0.5$ against $H_1: p > 0.5$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A test at the 5% level does not reject $H_0$. A student writes "so $H_0$ is true". Explain why this is wrong, and what a Type I error means in this test. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

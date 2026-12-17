@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 55
 page: "paper"
 paper: "CH55"
-marks: 55
+marks: 59
 type: "paper"
 markscheme: "55 Mark Scheme"
 chapters: [55]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/55 Numerical analysis/5
 
 > [!paper] CH55 · Chapter paper
 > **Chapter 55: Numerical analysis**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/55 Numerical analysis/5
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/55 Numerical analysis/55 Exam Paper.md", "code": "CH55", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/55 Numerical analysis/55 Exam Paper.md", "code": "CH55", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/55 Numerical analysis/55 Exam Paper.md", "ms": "01 Chapters/55 Numerical analysis/55 Mark Scheme.md", "code": "CH55", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH55", "paper": "01 Chapters/55 Numerical analysis/55 Exam Paper.md", "marks": 59, "mins": 60, "chapter": 55})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH55", "where": "paper", "marks": 59, "ms": "01 Chapters/55 Numerical analysis/55 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/55 Numerical analysis/55 Exam Paper.md", "ms": "01 Chapters/55 Numerical analysis/55 Mark Scheme.md", "code": "CH55", "marks": 59})
 ```
 
 <span class="xq">1</span> This question is about **order of convergence and error**.
@@ -180,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/55 Numerical analysis/55 
 >
 
 <span class="xp">(e)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = y$, $y(0) = 2$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the difference between truncation error and rounding error in a numerical method, and why making $h$ extremely small can make results worse. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

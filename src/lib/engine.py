@@ -58,11 +58,21 @@ def build(dst, counts):
     P.rep("home/view.js", '"Mechs"', '"Derivs"', count=0)
     P.rep("home/view.js", "${ch.mechanisms} mechanisms", "${ch.mechanisms} proofs")
     P.rep("home/view.js", '[["Chapters", chs.length], ["Mechanisms", hs.mechs || 0], ["3D molecules", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Data Book tables", `${tablesOk}/${tables}`],',
-          '[["Chapters", chs.length], ["Proofs", hs.mechs || 0], ["Drill questions", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Trainers", 40],')
+          '[["Chapters", chs.length], ["Proofs", hs.mechs || 0], ["Drill questions", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Trainers", 43],')
     P.rep("home/view.js", "// Home dashboard for the Organic Chemistry vault.", "// Home dashboard for the Maths vault.")
     P.rep("readtrack/view.js", '["Mechs", "Mechanisms", "⚗️"]', '["Derivs", "Proofs", "✍️"]')
     P.rep("plan/view.js", '["Mechs", "Mechanisms", 2]', '["Derivs", "Proofs", 2]')
     P.rep("planner/view.js", '["Mechanisms", "Mechanisms", "🎯", 25]', '["Proofs", "Derivations", "✍️", 25]')
+    # planner: choose which levels your exam covers, so the plan only uses those chapters
+    P.rep("planner/view.js", 'const S = Object.assign({ goal: "", mins: 60, days: [1, 2, 3, 4, 5, 6], done: {} }, await rj(PN_FILE, {}));',
+          'const S = Object.assign({ goal: "", mins: 60, days: [1, 2, 3, 4, 5, 6], done: {}, scope: ["ap", "as"] }, await rj(PN_FILE, {}));\n    const PN_SC = [["ap", "A-level Pure", 1, 19], ["as", "Stats + Mechanics", 20, 27], ["fm", "Further Maths", 28, 36], ["y1", "Uni Year 1", 37, 46], ["y2", "Uni Year 2", 47, 55], ["y3", "Uni Year 3", 56, 62]];')
+    P.rep("planner/view.js", 'const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b);',
+          'const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b).filter(c => PN_SC.some(([k, , a, b]) => S.scope.includes(k) && c >= a && c <= b));')
+    P.rep("planner/view.js", '<span class="pn-days">', '<span class="pn-scope"><span class="ot-k">My exam covers</span>${PN_SC.map(([k, t]) => `<button class="pn-d pn-sc ${S.scope.includes(k) ? "is-on" : ""}" data-s="${k}">${t}</button>`).join("")}</span><span class="pn-days">')
+    P.rep("planner/view.js", 'box.querySelector(".pn-mins").onchange = e => { S.mins = Number(e.target.value); save(); };',
+          'box.querySelector(".pn-mins").onchange = e => { S.mins = Number(e.target.value); save(); };\n    box.querySelectorAll(".pn-sc").forEach(b => b.onclick = () => { const k = b.dataset.s; S.scope = S.scope.includes(k) ? S.scope.filter(x => x !== k) : [...S.scope, k]; if (!S.scope.length) S.scope = [k]; save(); });')
+    P.rep("planner/view.js", 'items.push({ t: "Mini-paper", ch: 0, l: "Mini Papers", i: "⏱️", m: 30, note: "30 marks across all chapters" });',
+          'items.push(di % 2 ? { t: "Mini-paper", ch: 0, l: "Mini Papers", i: "⏱️", m: 30, note: "30 marks, pick your level" } : { t: "Full paper, exam conditions", ch: 0, l: "Practice Papers", i: "📝", m: 120, note: "timed, with grade boundaries" });')
     # ---------- search: chapters, definitions, equations, trainers (no reagents/mechanisms/molecules)
     P.rep("search/view.js", 'rj("_Data/reagents.json", [])', 'Promise.resolve([])')
     P.rep("search/view.js", 'rj("_Data/mechanisms.json", [])', 'rj("_Data/equations.json", [])')
@@ -245,5 +255,6 @@ const GM_QUESTS = [
     P.rep("qflip/view.js", 'key: "oc-qf-a-" + q.id,', 'key: "oc-qf-a-" + q.id, chk: q.chk,')
     P.rep("xmark/view.js", "return (cache[path] = { code, rows: parse(txt) });",
           'const rows = parse(txt); try { if (!window.__pchk) window.__pchk = JSON.parse(await ad.read("_Data/pchk.json")); const CK = window.__pchk[code] || {}; for (const r of rows) if (CK[r.key]) r.chk = CK[r.key]; } catch (e) {}\n      return (cache[path] = { code, rows });')
+    P.rep("xmark/view.js", "auto: T2.auto, parts:", "auto: T2.auto, secs: (() => { try { const s = JSON.parse(localStorage.getItem(\"oc-tm-\" + code) || \"{}\"); return Math.round(((s.acc || 0) + (s.run ? Date.now() - s.t0 : 0)) / 1000) || null; } catch (e) { return null; } })(), exam: localStorage.getItem(\"oc-exdone-\" + code) ? 1 : 0, parts:")
     P.rep("xmark/view.js", "window.ocMark.mark(t, row.points.map(p => ({ t: p.t, m: p.m })))", "window.ocMark.mark(t, row.points.map(p => ({ t: p.t, m: p.m })), { chk: row.chk })")
     return P

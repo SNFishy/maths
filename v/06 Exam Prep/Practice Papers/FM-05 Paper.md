@@ -5,7 +5,7 @@ paper: "FM-05"
 marks: 75
 type: "paper"
 markscheme: "FM-05 Mark Scheme"
-chapters: [28, 29, 31, 32, 33, 35, 36]
+chapters: [28, 29, 30, 31, 32, 33, 35, 36]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-05 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-05 Paper.md", "code": "FM-05", "mins": 90, "qs": [[1, 6], [2, 6], [3, 11], [4, 12], [5, 13], [6, 13], [7, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-05 Paper.md", "code": "FM-05", "mins": 90, "qs": [[1, 2], [2, 6], [3, 7], [4, 7], [5, 11], [6, 12], [7, 13], [8, 13], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-05", "paper": "06 Exam Prep/Practice Papers/FM-05 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-05", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-05 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,16 +55,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-05 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-05 Mark Scheme.md", "code": "FM-05", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **further calculus**.
+<span class="xq">1</span> This question is about **induction, series and roots of polynomials**.
 
-<span class="xp">(a)</span> Find the mean value of $x^{3} + 1$ over $[0, 3]$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Evaluate $\displaystyle\sum_{r=1}^{27} r^3$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\int_{0}^{\infty} \frac{1}{\left(x + 4\right)^{2}}\,dx$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
 <span class="xq">2</span> This question is about **complex numbers**.
@@ -69,7 +74,36 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **matrices**.
+<span class="xq">3</span> This question is about **polar coordinates**.
+
+<span class="xp">(a)</span> Find the Cartesian equation of $r\sin\theta = 3$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the area enclosed by the curve $r = 5 \cos{\left(\theta \right)} + 5$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Convert the polar point $\left(1, \frac{\pi}{4}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **differential equations**.
+
+<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + 4 y = 1$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> A particle moves with $\ddot x = -9x$ and amplitude $7$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **matrices**.
 
 <span class="xp">(a)</span> Find $k$ such that $\begin{pmatrix} 3 & 2 \\ -5 & k \end{pmatrix}$ is singular. <span class="xm">[2]</span>
 
@@ -96,34 +130,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **further vectors**.
+<span class="xq">6</span> This question is about **further calculus**.
 
-<span class="xp">(a)</span> Find the Cartesian equation of the plane through $(-3, 4, -3)$ with normal $\begin{pmatrix}-5 \\ 1 \\ -4\end{pmatrix}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the distance from $(3, 5, -5)$ to the plane $3 x + 4 y + 4 z = 5$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find the mean value of $x^{3} + 1$ over $[0, 3]$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find $\begin{pmatrix}4 \\ 5 \\ -3\end{pmatrix} \times \begin{pmatrix}-3 \\ 5 \\ -2\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find the angle between $\begin{pmatrix}-4 \\ -4 \\ 0\end{pmatrix}$ and $\begin{pmatrix}3 \\ -3 \\ -3\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Evaluate $\displaystyle\int_{0}^{\infty} \frac{1}{\left(x + 4\right)^{2}}\,dx$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Find $\begin{pmatrix}-3 \\ 2 \\ 1\end{pmatrix} \times \begin{pmatrix}-5 \\ -5 \\ -4\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
+<span class="xp">(c)</span> The region under $y = x^{3}$ from $x = 0$ to $x = 1$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find $\displaystyle\int \frac{1}{x^{2} + 25}\,dx$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **maclaurin series and limits**.
+<span class="xq">7</span> This question is about **maclaurin series and limits**.
 
 <span class="xp">(a)</span> Find the Maclaurin series of $\frac{1}{3 x + 1}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
 
@@ -145,41 +174,36 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **differential equations**.
+<span class="xq">8</span> This question is about **further vectors**.
 
-<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + 4 y = 1$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> Solve $\dfrac{d^2y}{dx^2}  - \dfrac{dy}{dx}  + 0y = 0$ given $y(0) = -2$ and $y'(0) = 1$. <span class="xm">[6]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(c)</span> A particle moves with $\ddot x = -x$ and amplitude $3$ m. Find its maximum speed (3 s.f.). <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find the Cartesian equation of the plane through $(-3, 4, -3)$ with normal $\begin{pmatrix}-5 \\ 1 \\ -4\end{pmatrix}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **polar coordinates**.
-
-<span class="xp">(a)</span> Find the area enclosed by the curve $r = 5 \cos{\left(\theta \right)} + 5$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
+<span class="xp">(b)</span> Find the distance from $(3, 5, -5)$ to the plane $3 x + 4 y + 4 z = 5$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Convert the polar point $\left(1, \frac{\pi}{4}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find $\begin{pmatrix}4 \\ 5 \\ -3\end{pmatrix} \times \begin{pmatrix}-3 \\ 5 \\ -2\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the area enclosed by the curve $r = 4 \cos{\left(\theta \right)} + 4$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
+<span class="xp">(d)</span> Find the angle between $\begin{pmatrix}-4 \\ -4 \\ 0\end{pmatrix}$ and $\begin{pmatrix}3 \\ -3 \\ -3\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find the area enclosed by the curve $r = 4 \theta$ for $0 \le \theta \le \pi$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Find where the line $\mathbf r = \begin{pmatrix}2 \\ 3 \\ 3\end{pmatrix} + \lambda\begin{pmatrix}3 \\ -3 \\ 0\end{pmatrix}$ meets the plane $- 2 y - 2 z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the area of a polar region is $\tfrac12\int r^2\,d\theta$ rather than $\int r\,d\theta$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

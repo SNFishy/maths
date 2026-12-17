@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Markov chains and stochastic processes/62 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH62", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH62 Mark Scheme · Chapter 62: Markov chains and stochastic processes
-> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/62 Markov chains and st
 | 5 (b) | Compute $P^{2}$ ✓ <br> Correct method ✓ <br> Answer: $\frac{11}{20}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{11}{20}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Balance: $\frac{7}{10}\pi_1 = \frac{2}{5}\pi_2$ ✓ <br> $\pi_1 + \pi_2 = 1$ ✓ <br> Answer: $\left(\frac{4}{11}, \frac{7}{11}\right)$ ✓ | 3 | M1 M1 A1 | Final answer $\left(\frac{4}{11}, \frac{7}{11}\right)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\rho = q/p = 4$ ✓ <br> $P = \frac{1 - \rho^k}{1 - \rho^N}$ ✓ <br> Answer: $0.00391$ ✓ | 3 | M1 M1 A1 | Final answer $0.00391$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\pi_i$ is the long-run proportion of time spent on page $i$ ✓ <br> It is also the limiting probability of being on page $i$ ✓ <br> $1/\pi_i$ is the mean return time ✓ <br> Irreducible: every page can be reached, so $\boldsymbol\pi$ is unique ✓ <br> Aperiodic: the chain does not cycle, so the distribution actually converges ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

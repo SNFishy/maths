@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 41
 page: "paper"
 paper: "CH41"
-marks: 56
+marks: 60
 type: "paper"
 markscheme: "41 Mark Scheme"
 chapters: [41]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Integration techniqu
 
 > [!paper] CH41 · Chapter paper
 > **Chapter 41: Integration techniques and applications**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Integration techniqu
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "code": "CH41", "mins": 60, "qs": [[1, 11], [2, 13], [3, 11], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "code": "CH41", "mins": 60, "qs": [[1, 11], [2, 13], [3, 11], [4, 11], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "ms": "01 Chapters/41 Integration techniques and applications/41 Mark Scheme.md", "code": "CH41", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH41", "paper": "01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 41})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH41", "where": "paper", "marks": 60, "ms": "01 Chapters/41 Integration techniques and applications/41 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "ms": "01 Chapters/41 Integration techniques and applications/41 Mark Scheme.md", "code": "CH41", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **arc length**.
@@ -137,6 +147,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/41 Integration techniques
 <span class="xp">(c)</span> Does $\displaystyle\int_1^\infty \frac{dx}{x^{\frac{3}{2}}}$ converge? If so give its value; otherwise type diverges. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the substitution $x = \sin\theta$ is natural for $\displaystyle\int\sqrt{1 - x^2}\,dx$, and how the answer relates to the area of a circle. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

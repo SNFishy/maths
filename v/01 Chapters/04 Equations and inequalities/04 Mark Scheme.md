@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH04", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH04 Mark Scheme · Chapter 4: Equations and inequalities
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -66,6 +71,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Equations and inequa
 | 5 (b) | Critical values: $\left(x - 5\right) \left(x - 3\right) = 0$ gives $x = 3$ and $x = 5$. ✓ <br> Correct method ✓ <br> Answer: $3 \le x \le 5$ ✓ | 3 | M1 M1 A1 | Final answer $3 \le x \le 5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $- 10 x < 4$ ✓ <br> Answer: $x > - \frac{2}{5}$ ✓ | 2 | M1 A1 | Final answer $x > - \frac{2}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $x < 2$ ✓ <br> Answer: $x < 2$ ✓ | 2 | M1 A1 | Final answer $x < 2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Multiplying by $x$ is only valid if $x > 0$; a negative $x$ reverses the inequality ✓ <br> Multiply by $x^2$ (always positive) instead: $3x < x^2$ ✓ <br> $x(x - 3) > 0$ ✓ <br> So $x < 0$ or $x > 3$ ✓ <br> The student lost the negative solutions ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

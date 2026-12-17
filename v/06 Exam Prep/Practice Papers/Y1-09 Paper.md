@@ -5,7 +5,7 @@ paper: "Y1-09"
 marks: 80
 type: "paper"
 markscheme: "Y1-09 Mark Scheme"
-chapters: [37, 38, 39, 41, 42, 43, 44, 45, 46]
+chapters: [37, 38, 39, 41, 42, 43, 44, 45]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-09 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Paper.md", "code": "Y1-09", "mins": 120, "qs": [[1, 4], [2, 6], [3, 7], [4, 7], [5, 10], [6, 11], [7, 11], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Paper.md", "code": "Y1-09", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 9], [5, 10], [6, 11], [7, 13], [8, 13], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-09", "paper": "06 Exam Prep/Practice Papers/Y1-09 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-09", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-09 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,92 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-09 Mark Scheme.md", "code": "Y1-09", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **groups**.
-
-<span class="xp">(a)</span> Find the order of $20$ in the group $(\mathbb Z_{28}, +)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the sign ($+1$ or $-1$) of the permutation sending $1, \ldots, 7$ to $3, 5, 1, 4, 2, 6, 7$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **logic, sets and proof**.
-
-<span class="xp">(a)</span> Use Euclid's algorithm to find $\gcd(182, 364)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the inverse of $18$ modulo $29$ (an integer from $1$ to $28$). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> In how many of the four rows of its truth table is $P \wedge \neg Q$ true? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> How many relations are there on a set of size $3$? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **eigenvalues and diagonalisation**.
-
-<span class="xp">(a)</span> A $3\times3$ matrix has eigenvalues $5, -1, 4$. Find its determinant. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}4 & 4\\3 & 2\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $\mathbf A = \left(\begin{matrix}5 & 8\\0 & 1\end{matrix}\right)$. Use diagonalisation to find the $(1, 2)$ entry of $\mathbf A^{5}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **integration techniques and applications**.
-
-<span class="xp">(a)</span> Use Simpson's rule with $4$ strips to estimate $\displaystyle\int_0^{2} e^{- x^{2}}\,dx$, to 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Express $\dfrac{- 3 x^{2} + 5 x - 4}{(x - 1)(x^2 + 1)}$ in partial fractions. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">5</span> This question is about **probability and random variables**.
-
-<span class="xp">(a)</span> $X \sim \mathrm{Po}(0.5)$. Find $P(X \le 5)$ to 4 d.p. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> From $13$ students, $7$ of whom are in year 1, a committee of $2$ is chosen at random. Find the probability that exactly $1$ are in year 1. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> $X$ has pdf $f(x) = 1 - \frac{x}{2}$ for $0 \le x \le 2$. Find the median. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> $T \sim \mathrm{Exp}(1)$. Find $P(T < 2)$ to 4 d.p. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **linear systems and vector spaces**.
+<span class="xq">1</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find the dimension of the null space of $\left(\begin{matrix}-1 & -2 & 1 & -1\\3 & 6 & -3 & 3\\2 & 4 & -2 & 2\end{matrix}\right)$. <span class="xm">[2]</span>
 
@@ -147,17 +72,51 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find $\det \left(\begin{matrix}-4 & 4 & 3\\-2 & 3 & -4\\0 & -2 & 3\end{matrix}\right)$. <span class="xm">[3]</span>
+<span class="xq">2</span> This question is about **series and convergence**.
 
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Find the coordinates of $\begin{pmatrix}-15 \\ -7\end{pmatrix}$ with respect to the basis $\left\{\begin{pmatrix}-3 \\ -1\end{pmatrix}, \begin{pmatrix}3 \\ 2\end{pmatrix}\right\}$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find the partial sum $S_{4} = \displaystyle\sum_{n=1}^{4} \frac{1}{n!}$ as a fraction. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **sequences and limits**.
+<span class="xp">(b)</span> Find $\displaystyle\sum_{n=0}^{\infty} \left(\frac{2}{3}\right)^n$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Does $\sum \frac{1}{n(\ln n)^2}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **logic, sets and proof**.
+
+<span class="xp">(a)</span> Use Euclid's algorithm to find $\gcd(182, 364)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the inverse of $18$ modulo $29$ (an integer from $1$ to $28$). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $|A| = 25$, $|B| = 71$ and $|A \cap B| = 21$. Find $|A \setminus B|$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> In how many of the four rows of its truth table is $P \wedge \neg Q$ true? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> How many relations are there on a set of size $3$? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> Find $\displaystyle\lim_{n\to\infty} \left(2 n\right)^{\frac{1}{n}}$. <span class="xm">[2]</span>
 
@@ -179,12 +138,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Find $\displaystyle\lim_{n\to\infty} \frac{7 - 3 n^{2}}{- n^{2} - 9 n}$. <span class="xm">[2]</span>
+<span class="xq">5</span> This question is about **eigenvalues and diagonalisation**.
+
+<span class="xp">(a)</span> A $3\times3$ matrix has eigenvalues $5, -1, 4$. Find its determinant. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **ordinary differential equations**.
+<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}4 & 4\\3 & 2\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $\mathbf A = \left(\begin{matrix}5 & 8\\0 & 1\end{matrix}\right)$. Use diagonalisation to find the $(1, 2)$ entry of $\mathbf A^{5}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}2 & 0\\0 & -1\end{matrix}\right)$ for the eigenvalue $\lambda = -1$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **ordinary differential equations**.
 
 <span class="xp">(a)</span> Use Euler's method with step $h = 0.2$ to estimate $y(0.6)$ for $y' = - x + y$, $y(0) = 3$. Give 4 d.p. <span class="xm">[3]</span>
 
@@ -196,36 +172,70 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Solve $y'  + y = 2x$ with $y(0) = 0$. <span class="xm">[5]</span>
+<span class="xp">(c)</span> Find the particular solution of $y''  - y'  - 2y = 6$ that is constant. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the particular solution of $y''   - 4y = 2$ that is constant. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **probability and random variables**.
+
+<span class="xp">(a)</span> $X \sim \mathrm{Po}(0.5)$. Find $P(X \le 5)$ to 4 d.p. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> From $13$ students, $7$ of whom are in year 1, a committee of $2$ is chosen at random. Find the probability that exactly $1$ are in year 1. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> $X$ has pdf $f(x) = 1 - \frac{x}{2}$ for $0 \le x \le 2$. Find the median. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> $T \sim \mathrm{Exp}(1)$. Find $P(T < 2)$ to 4 d.p. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> $P(X = 4) = \frac{1}{5}$, $P(X = 5) = \frac{1}{4}$, $P(X = 6) = \frac{1}{4}$, $P(X = 7) = \frac{3}{10}$. Find $\mathrm{Var}(X)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **integration techniques and applications**.
+
+<span class="xp">(a)</span> Use Simpson's rule with $4$ strips to estimate $\displaystyle\int_0^{2} e^{- x^{2}}\,dx$, to 4 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Express $\dfrac{- 3 x^{2} + 5 x - 4}{(x - 1)(x^2 + 1)}$ in partial fractions. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Does $\displaystyle\int_1^\infty \frac{dx}{x^{4}}$ converge? If so give its value; otherwise type diverges. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Use $x = 2\sin\theta$ to evaluate $\displaystyle\int_0^{2} \sqrt{4 - x^2}\,dx$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how diagonalisation makes it easy to compute $A^{100}$, and what the eigenvalues tell you about the long-term behaviour of $A^n\mathbf x$. <span class="xm">[5]</span>
 
 > [!answerlines|6]
->
-
-<span class="xq">9</span> This question is about **series and convergence**.
-
-<span class="xp">(a)</span> Find the partial sum $S_{4} = \displaystyle\sum_{n=1}^{4} \frac{1}{n!}$ as a fraction. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find $\displaystyle\sum_{n=0}^{\infty} \left(\frac{2}{3}\right)^n$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Does $\sum \frac{1}{n(\ln n)^2}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find the radius of convergence of $\displaystyle\sum_{n\ge1} \dfrac{x^n}{5^n}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Find the radius of convergence of $\displaystyle\sum_{n\ge1} \dfrac{2^n x^n}{n^2}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
 >
 
 > [!pagefoot]

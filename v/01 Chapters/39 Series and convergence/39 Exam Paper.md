@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 39
 page: "paper"
 paper: "CH39"
-marks: 55
+marks: 60
 type: "paper"
 markscheme: "39 Mark Scheme"
 chapters: [39]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/39 Series and convergen
 
 > [!paper] CH39 · Chapter paper
 > **Chapter 39: Series and convergence**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/39 Series and convergen
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/39 Series and convergence/39 Exam Paper.md", "code": "CH39", "mins": 60, "qs": [[1, 12], [2, 12], [3, 10], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/39 Series and convergence/39 Exam Paper.md", "code": "CH39", "mins": 60, "qs": [[1, 12], [2, 12], [3, 10], [4, 11], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/39 Series and convergence/39 Exam Paper.md", "ms": "01 Chapters/39 Series and convergence/39 Mark Scheme.md", "code": "CH39", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH39", "paper": "01 Chapters/39 Series and convergence/39 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 39})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH39", "where": "paper", "marks": 60, "ms": "01 Chapters/39 Series and convergence/39 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/39 Series and convergence/39 Exam Paper.md", "ms": "01 Chapters/39 Series and convergence/39 Mark Scheme.md", "code": "CH39", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **radius of convergence**.
@@ -177,6 +187,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/39 Series and convergence
 <span class="xp">(e)</span> Does $\sum \sin\frac{1}{n}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the harmonic series $\sum\frac1n$ diverges even though its terms tend to zero, and contrast it with $\sum\frac{(-1)^{n+1}}{n}$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

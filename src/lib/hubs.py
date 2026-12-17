@@ -57,7 +57,7 @@ def pages(S):
         site(None),
         dv("countdown"), dv("continue"), dv("decks", raw="{silent: true}"), dv("landing"),
         "## Today\n" + dv("home", {"target": 40}),
-        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"40 trainers · {S['drill']:,} drill questions"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
+        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers · {S['drill']:,} drill questions"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
                                 ["Look Up", "🔎", "Formula book, tables, spec"], ["Explore", "🧭", "Mind maps and the course map"], ["Progress", "🏆", "Level, badges, quests"]]))
     out["Chapters.md"] = hub_page("Chapters", f"All {nch} chapters, from A-level Pure Mathematics through Statistics, Mechanics and Further Maths to the first, second and third years of a university maths degree. Open one to read its notes, work through its proofs and test yourself.", [
         dv("chapters", {"parts": S["parts"]}),
@@ -74,6 +74,7 @@ def pages(S):
                ["Command Words", "🗝️", "What each exam word asks"], ["Search", "🔎", "Search the whole site"]])])
     out["Explore.md"] = hub_page("Explore", "The course as a whole: how the chapters connect, and somewhere calm to work.", [
         "## Big picture\n" + cards([["Chapter Mind Maps", "🕸️", "Each chapter on one page"], ["Course Map", "🗺️", "How the 62 chapters build on each other"]]),
+        "## Play with it\n" + cards([["Graph Lab", "📈", "Transformations, polar curves, phase portraits, distributions"]]),
         "## Your space\n" + cards([["Study Ambience", "🌙", "Calm full-screen focus mode"], ["Look and Feel", "🎨", "Accent colour, text size, width"]])],
         css=("oc-hub", "oc-explore"))
     out["Progress.md"] = hub_page("Progress", "Your level, quests, badges and the numbers behind them.", [
@@ -109,7 +110,7 @@ def pages(S):
     out[T + "Quests and Records.md"] = tool_page("Quests and Records", "Progress", "Weekly quests, personal bests and records", [dv("decks", raw="{silent: true}"), dv("game", raw='{panel: "quests"}')])
     out[T + "Badges.md"] = tool_page("Badges", "Progress", "Bronze, silver, gold, platinum and diamond, then prestige", [dv("decks", {"silent": True}), dv("badges")])
     out[T + "Weak Spots.md"] = tool_page("Weak Spots", "Progress", "Where you lose marks, from your papers, trainers, recall checks and mistake log", [dv("heatmap")],
-                                         "Red cells are your weakest areas, and grey cells have no data yet. Click a chapter to open it. The *Focus next* list at the top combines every measure.")
+                                         "Red is weakest, grey has no data yet. *Focus next* combines every measure, with buttons to practise that chapter or open its level drill. *Weakest question types* comes from the drills, so you can see exactly which kind of question costs you marks. Click any chapter to open its notes.")
     out[T + "Focus Timer.md"] = tool_page("Focus Timer", "Progress", "Timed focus sessions that count towards your level", [dv("focus")])
     out[T + "Study Plan.md"] = tool_page("Study Plan", "Exam Prep", "What to do next, chapter by chapter", [dv("plan")])
     out[T + "Search.md"] = tool_page("Search", "Look Up", "Search chapters, definitions, formulae, trainers and papers", [dv("search")])
@@ -124,7 +125,7 @@ def pages(S):
         dv("decks", raw="{silent: true}"), dv("xmark", raw="{summary: true}"), dv("exam-prep", {"papers": "all"}),
         "## Decks\n- [[Missed Topics Deck]] – from your mistakes\n- [[Weekly Interleaved Deck]] – a new mix of chapters every week\n- [[Trainer Mistakes Deck]] – from the trainers",
         pagefoot([("00 Home", "⌂ Home")]))
-    out[E + "Practice Papers.md"] = tool_page("Practice Papers", "Exam Prep", f"{S['papers']} papers written for this course, each with a full mark scheme", [S["paper_list"]],
+    out[E + "Practice Papers.md"] = tool_page("Practice Papers", "Exam Prep", f"{S['papers']} papers written for this course, each with a full mark scheme", [dv("grades", raw="{summary: true}"), S["paper_list"]],
                                           "A-level papers follow the OCR pattern: Paper 1 pure (100 marks, 2 hours), Paper 2 pure and statistics, Paper 3 pure and mechanics. Further Maths papers are Core Pure (75 marks). University papers are 80 marks, 2 hours. Chapter papers (CH01–CH62) test one chapter each. Type your working into the answer boxes: each part is auto-marked against the M/A/B mark scheme, the final answer is checked properly, and you can change any mark.", extra_css=(), tags=("oc/exam-prep",))
     out[E + "Mistake Log.md"] = tool_page("Mistake Log", "Exam Prep", "After marking a paper, add one line per dropped mark. Each mistake becomes a flashcard in the [[Missed Topics Deck]], together with related cards from that chapter.", [dv("mistakes")], extra_css=(), tags=("oc/exam-prep",))
     out[E + "Missed Topics Deck.md"] = tool_page("Missed Topics Deck", "Exam Prep", "Flashcards built from your Mistake Log", [dv("decks", {"make": "missed"})], extra_css=(), tags=("oc/exam-prep",))
@@ -132,6 +133,8 @@ def pages(S):
     out[E + "Trainer Mistakes Deck.md"] = tool_page("Trainer Mistakes Deck", "Exam Prep", "Flashcards from everything you got wrong in the trainers", [dv("decks", raw='{make: "trainer"}')], extra_css=(), tags=("oc/exam-prep",))
     X = "09 Explore/"
     ex = dict(extra_css=("oc-tool", "oc-explore"), tags=("oc/explore",))
+    out[X + "Graph Lab.md"] = tool_page("Graph Lab", "Explore", "Interactive graphs: move the sliders and watch the maths change", [dv("graph")],
+                                    "Four labs. **Transformations**: y = a f(b(x − c)) + d with sliders, and the transformations listed in order. **Polar curves**: trace r = f(θ) and see the area swept. **Phase portraits**: a linear system with its eigenvalues and type of fixed point, or a nonlinear one; tap to start a trajectory. **Distributions**: binomial, Poisson, geometric, normal, exponential and uniform, with any probability shaded. Type your own functions the same way you type answers. Drag to move, scroll or use ＋ / － to zoom.", **ex)
     out[X + "Chapter Mind Maps.md"] = tool_page("Chapter Mind Maps", "Explore", "Each chapter as a mind map built from its Simple Notes, with links to the chapters it connects to.", [dv("mindmap")], **ex)
     out[X + "Study Ambience.md"] = tool_page("Study Ambience", "Explore", "A calm full-screen focus mode", [dv("ambience")], **ex)
     out[X + "Look and Feel.md"] = tool_page("Look and Feel", "Explore", "Accent colour, text size and page width", [dv("looks")], **ex)
@@ -143,4 +146,6 @@ def pages(S):
             continue
         n = S["tr_counts"].get(k, 0)
         out[TR + page + ".md"] = tool_page(page, "Trainers", f"{desc} · {n:,} in the pool · {grp}", [dv("trainer", {"id": k}), keys], S["tr_about"].get(k, ""))
+    out[TR + "Step-by-Step Walkthroughs.md"] = tool_page("Step-by-Step Walkthroughs", "Trainers", f"One worked example for each of the {nch} chapters, revealed a step at a time · Understanding", [dv("walk")],
+        "Read the question, then think about each prompt before you reveal the step. Try the whole question yourself first if you can: press *Show the answer only* to check. Mark each walkthrough as *Got it* or *Again* and the ones you found hard come back first.")
     return out

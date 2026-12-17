@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 60
 page: "paper"
 paper: "CH60"
-marks: 57
+marks: 61
 type: "paper"
 markscheme: "60 Mark Scheme"
 chapters: [60]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 Bayesian statistics/
 
 > [!paper] CH60 · Chapter paper
 > **Chapter 60: Bayesian statistics**
-> Time allowed: **1 hour** · Total: **57 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 Bayesian statistics/
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "code": "CH60", "mins": 60, "qs": [[1, 11], [2, 11], [3, 12], [4, 11], [5, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "code": "CH60", "mins": 60, "qs": [[1, 11], [2, 11], [3, 12], [4, 11], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "ms": "01 Chapters/60 Bayesian statistics/60 Mark Scheme.md", "code": "CH60", "marks": 57})
+await dv.view("_Scripts/grades", {"code": "CH60", "paper": "01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 60})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH60", "where": "paper", "marks": 61, "ms": "01 Chapters/60 Bayesian statistics/60 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "ms": "01 Chapters/60 Bayesian statistics/60 Mark Scheme.md", "code": "CH60", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **beta-binomial updating**.
@@ -155,6 +165,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/60 Bayesian statistics/60
 >
 
 <span class="xp">(d)</span> Data: $8$ successes in $9$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{2}{3}$ against $H_0: p = \frac{1}{4}$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how the posterior mean $\frac{9}{14}$ compromises between the prior mean and the data, and what happens as the number of trials grows. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

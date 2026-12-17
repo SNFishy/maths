@@ -5,7 +5,7 @@ paper: "Y2-13"
 marks: 80
 type: "paper"
 markscheme: "Y2-13 Mark Scheme"
-chapters: [47, 48, 49, 50, 51, 52, 53, 54]
+chapters: [47, 49, 50, 51, 52, 53, 54]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-13 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Paper.md", "code": "Y2-13", "mins": 120, "qs": [[1, 6], [2, 8], [3, 9], [4, 10], [5, 10], [6, 12], [7, 12], [8, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Paper.md", "code": "Y2-13", "mins": 120, "qs": [[1, 7], [2, 10], [3, 10], [4, 11], [5, 12], [6, 13], [7, 13], [8, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-13", "paper": "06 Exam Prep/Practice Papers/Y2-13 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-13", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-13 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,75 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-13 Mark Scheme.md", "code": "Y2-13", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> Find $\nabla\times\mathbf F$ at $(-1, 1, 2)$ for $\mathbf F = (x + y, y - z, z)$. (Type three components.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\oint_C 3 y\,dx + x\,dy$ anticlockwise round the circle $x^2 + y^2 = 9$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **complex analysis**.
-
-<span class="xp">(a)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{6}}$ about $z = 0$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Write $e^{2 + i\frac{\pi}{3}}$ in the form $a + bi$ (exact). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Evaluate $\displaystyle\oint_{|z| = 3.5} \frac{dz}{(z - 3)(z - 4)}$ (anticlockwise). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **inner product spaces**.
-
-<span class="xp">(a)</span> Find the gradient of the least-squares line through the points $(1, 1)$, $(3, -3)$, $(4, -4)$, $(5, -5)$, $(7, -6)$, $(8, -7)$. Give 3 s.f. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle x + 1, x\rangle$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the orthogonal projection of $\begin{pmatrix}3 \\ -2 \\ 3\end{pmatrix}$ onto $\begin{pmatrix}1 \\ 3 \\ -3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **statistical inference**.
-
-<span class="xp">(a)</span> A sample of $15$ has $\bar x = 25.78$ and $s = 3.27$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> How large a sample is needed so that a $95\%$ confidence interval for $\mu$ has half-width at most $0.25$, when $\sigma = 13$? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> A sample of $25$ from $N(\mu, 18^2)$ has mean $39.0$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> An estimator has bias $0$ and variance $4$. Find its mean squared error. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **rings and fields**.
+<span class="xq">1</span> This question is about **rings and fields**.
 
 <span class="xp">(a)</span> Solve $3x \equiv 10 \pmod{17}$, giving $x$ with $0 \le x < 17$. <span class="xm">[2]</span>
 
@@ -130,34 +72,46 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find the smallest non-negative $x$ with $x \equiv 3 \pmod{5}$ and $x \equiv 2 \pmod{7}$. <span class="xm">[3]</span>
+<span class="xq">2</span> This question is about **complex analysis**.
+
+<span class="xp">(a)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{6}}$ about $z = 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **fourier series and pdes**.
+<span class="xp">(b)</span> Write $e^{2 + i\frac{\pi}{3}}$ in the form $a + bi$ (exact). <span class="xm">[2]</span>
 
-<span class="xp">(a)</span> Use d'Alembert's formula for $u_{tt} = 16u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(0, 2)$ (4 s.f.). <span class="xm">[3]</span>
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 25)^2}$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">3</span> This question is about **inner product spaces**.
+
+<span class="xp">(a)</span> $W$ is a subspace of $\mathbb R^{6}$ with $\dim W = 5$. Find $\dim W^\perp$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the gradient of the least-squares line through the points $(1, 1)$, $(3, -3)$, $(4, -4)$, $(5, -5)$, $(7, -6)$, $(8, -7)$. Give 3 s.f. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle x + 1, x\rangle$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the orthogonal projection of $\begin{pmatrix}3 \\ -2 \\ 3\end{pmatrix}$ onto $\begin{pmatrix}1 \\ 3 \\ -3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> For $f(x) = x$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{1}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> For $f(x) = \operatorname{sgn}(x)$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{5}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **joint distributions and limit theorems**.
+<span class="xq">4</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $X$ has MGF $M(t) = e^{2 e^{t} - 2}$. Find $E(X^2)$. <span class="xm">[3]</span>
 
@@ -179,12 +133,61 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> $X_1, \ldots, X_{36}$ are iid with mean $46$ and SD $5$. Use the CLT to estimate $P(\bar X < 44.75)$, to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(e)</span> The joint pmf of $X \in \{0, 1\}$ and $Y \in \{0, 1, 2\}$ is $P(X = i, Y = j) = w_{ij}/22$ with weights row $X=0$: [5, 6, 3], row $X=1$: [1, 5, 2]. Find $P(Y = 0)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> Use d'Alembert's formula for $u_{tt} = 16u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(0, 2)$ (4 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **multivariable calculus**.
+<span class="xp">(b)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> For $f(x) = x$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{1}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> For $f(x) = \operatorname{sgn}(x)$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{5}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **statistical inference**.
+
+<span class="xp">(a)</span> A sample of $15$ has $\bar x = 25.78$ and $s = 3.27$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> How large a sample is needed so that a $95\%$ confidence interval for $\mu$ has half-width at most $0.25$, when $\sigma = 13$? <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> A sample of $25$ from $N(\mu, 18^2)$ has mean $39.0$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> An estimator has bias $0$ and variance $4$. Find its mean squared error. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Find the maximum likelihood estimate of the Bernoulli parameter $p$ from the data 1, 0, 0, 0, 1, 0, 0, 1, 0. (3 s.f.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">7</span> This question is about **multivariable calculus**.
 
 <span class="xp">(a)</span> Find the maximum of $f = xy$ subject to $x + y = 5$. <span class="xm">[4]</span>
 
@@ -204,6 +207,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-13 Pa
 <span class="xp">(d)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = u - 2 v$, $y = 2 u + 4 v$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the arc integral vanishes in the residue calculation of $\int_{-\infty}^\infty\frac{dx}{x^2 + 4}$, and why the method would need changing for $\int\frac{\cos x}{x^2 + 4}\,dx$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

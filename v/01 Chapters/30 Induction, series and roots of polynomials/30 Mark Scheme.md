@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH30", "where": "ms", "marks": 55})
+```
+
 > [!ms] CH30 Mark Scheme · Chapter 30: Induction, series and roots of polynomials
-> Maximum mark **51**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -65,6 +70,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/30 Induction, series an
 | 5 (a) | Use $\sum r = \tfrac12 n(n+1)$, $\sum r^2 = \tfrac16 n(n+1)(2n+1)$, $\sum r^3 = \tfrac14 n^2(n+1)^2$. ✓ <br> Answer: $4356$ ✓ | 2 | M1 A1 | Final answer $4356$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $\sum\alpha = -\dfrac{b}{a} = \frac{5}{2}$, $\sum\alpha\beta = \dfrac{c}{a} = -2$, $\alpha\beta\gamma = -\dfrac{d}{a} = -2$ ✓ <br> $\sum\alpha^2 = (\sum\alpha)^2 - 2\sum\alpha\beta$ ✓ <br> Answer: $\frac{41}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{41}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Base case shown ✓ <br> Assumption stated for $n = k$ ✓ <br> $5^{k+1} - 1$ written in terms of $5^k - 1$ ✓ <br> Shown to be a multiple of $4$ ✓ <br> Answer: $156$ ✓ | 5 | M1 M1 M1 M1 A1 | Final answer $156$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | The inductive step shows truth passes from $k$ to $k + 1$ ✓ <br> Without the base case nothing starts the chain ✓ <br> Example: "$n = n + 1$" — if true for $k$ then true for $k + 1$, but it is never true ✓ <br> Without the step, checking a few cases proves nothing ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

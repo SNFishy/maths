@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 54
 page: "paper"
 paper: "CH54"
-marks: 50
+marks: 54
 type: "paper"
 markscheme: "54 Mark Scheme"
 chapters: [54]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Fourier series and P
 
 > [!paper] CH54 · Chapter paper
 > **Chapter 54: Fourier series and PDEs**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Fourier series and P
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "code": "CH54", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "code": "CH54", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "ms": "01 Chapters/54 Fourier series and PDEs/54 Mark Scheme.md", "code": "CH54", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH54", "paper": "01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "marks": 54, "mins": 60, "chapter": 54})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH54", "where": "paper", "marks": 54, "ms": "01 Chapters/54 Fourier series and PDEs/54 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "ms": "01 Chapters/54 Fourier series and PDEs/54 Mark Scheme.md", "code": "CH54", "marks": 54})
 ```
 
 <span class="xq">1</span> This question is about **parseval and series sums**.
@@ -130,6 +140,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/54 Fourier series and PDE
 >
 
 <span class="xp">(c)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain what the Fourier series of the square wave converges to at $x = 0$, and describe the Gibbs phenomenon. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH22", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH22 Mark Scheme · Chapter 22: The binomial distribution and hypothesis testing
-> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distrib
 | 5 (c) | $1 - P(X \le 8)$ ✓ <br> Answer: $0.6098$ ✓ | 2 | M1 A1 | Final answer $0.6098$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $P(X \ge 7) = 0.0181$ ✓ <br> $< 0.05$: reject $H_0$ ✓ <br> Answer: $0.0181$ ✓ | 3 | M1 M1 A1 | Final answer $0.0181$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Under $H_0$, $X \sim B(30, 0.5)$ ✓ <br> $P(X \ge 20) = 0.0494 \le 0.05$, and the next value exceeds it ✓ <br> Answer: $X \ge 20$ ✓ | 3 | M1 M1 A1 | Final answer $X \ge 20$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Not rejecting means there is not enough evidence against $H_0$ ✓ <br> It does not prove $H_0$ is true ✓ <br> A Type I error is rejecting $H_0$ when it is true ✓ <br> Its probability is at most the significance level, 5% ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

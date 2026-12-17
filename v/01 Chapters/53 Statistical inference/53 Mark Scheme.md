@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/53 Statistical inference/53 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH53", "where": "ms", "marks": 54})
+```
+
 > [!ms] CH53 Mark Scheme · Chapter 53: Statistical inference
-> Maximum mark **50**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/53 Statistical inferenc
 | 5 (b) | $z\dfrac{\sigma}{\sqrt n} \le 2$ ✓ <br> $n \ge \left(\dfrac{1.960\times19}{2}\right)^2 = 346.69$ ✓ <br> Answer: $347$ ✓ | 3 | M1 M1 A1 | Final answer $347$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Expected count $19$ each ✓ <br> $\chi^2 = \sum\dfrac{(O - E)^2}{E}$ ✓ <br> Answer: $7.37$ ✓ | 3 | M1 M1 A1 | Final answer $7.37$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Answer: $4.5$ ✓ | 1 | B1 | Final answer $4.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\mu$ is fixed, not random, so it is either in this interval or not ✓ <br> The 95% refers to the procedure ✓ <br> If repeated many times, 95% of such intervals would contain $\mu$ ✓ <br> (A Bayesian credible interval does allow the probability statement) ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

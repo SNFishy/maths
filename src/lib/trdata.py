@@ -203,6 +203,26 @@ def build(chapters, cards_by_ch, drills):
     # ---- Understanding
     put("t-why", "Explain Why", "type", "Write the explanation. It is auto-marked against the model answer's key points; you can change the mark.",
         [{"c": n, "q": w["q"], "a": w["a"], "pts": texfix.split_sentences(w["a"], ".", 10), "rows": 5} for n in allc for w in chapters[n]["why"]])
+    # Proof Gaps: each proof with one step blanked; the other choices are steps from other proofs nearby
+    gaps = []
+    for n in allc:
+        for d in chapters[n]["derivs"]:
+            st = d["steps"]
+            if len(st) < 3:
+                continue
+            near = [x for m in (n, n - 1, n + 1, n - 2, n + 2) if m in chapters for dd in chapters[m]["derivs"] if dd is not d for x in dd["steps"]]
+            for i, s0 in enumerate(st):
+                rr = random.Random(f"gap{n}-{d['name']}-{i}")
+                pool = [x for x in dict.fromkeys(near) if x != s0 and x not in st]
+                pool.sort(key=lambda x: abs(len(x) - len(s0)) + rr.random() * 25)
+                if len(pool) < 3:
+                    continue
+                shown = "\n".join(f"{j + 1}. " + ("▢ ______" if j == i else x) for j, x in enumerate(st))
+                gaps.append({"c": n, "q": f"**{d['name']}**" + (f"\nStart: {d['start']}" if d.get("start") else "") + "\n" + shown + "\nWhich step fills the gap?",
+                             "opts": [s0] + pool[:3], "ans": 0, "ex": "The full proof: " + " → ".join(st)})
+    put("t-gaps", "Proof Gaps", "mcq", "Each proof is shown with one step missing. Pick the step that fills the gap; the other choices are steps from nearby proofs. Then read the full proof.", gaps)
+    put("t-explain", "Explain and Interpret", "type", "Long exam-style questions that ask you to explain, interpret or criticise. Write in full sentences: each mark point is auto-marked and you can change the mark.",
+        [{"c": n, "q": e["q"], "a": " ".join(m.replace("✓", "").strip() for m in e["ms"]), "pts": [m.replace("✓", "").strip() for m in e["ms"]], "rows": 8} for n in allc for e in chapters[n].get("explain", [])])
     put("t-concept", "Concept Check", "mcq", "Multiple choice on the ideas in every chapter, with the reason for the right answer.", [dict(x) for x in mcqs + gen_mcq])
     put("t-oddone", "Odd One Out", "mcq", "Which one doesn't belong? Read the reason after you choose.",
         [{"c": n, "q": "Which is the odd one out?", "opts": [o["odd"]] + [x for x in o["items"] if x != o["odd"]], "ans": 0, "ex": o["why"]} for n in allc for o in chapters[n]["oddone"]])

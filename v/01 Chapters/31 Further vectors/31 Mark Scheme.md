@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/31 Further vectors/31 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH31", "where": "ms", "marks": 57})
+```
+
 > [!ms] CH31 Mark Scheme · Chapter 31: Further vectors
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/31 Further vectors/31 E
 | 5 (b) | $\lambda = -3$ ✓ <br> Correct method ✓ <br> Answer: $(11, 5, 0)$ ✓ | 3 | M1 M1 A1 | Final answer $(11, 5, 0)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Use the determinant with $\mathbf i, \mathbf j, \mathbf k$ in the top row. ✓ <br> Answer: $\begin{pmatrix}1 \\ 11 \\ -9\end{pmatrix}$ ✓ | 2 | M1 A1 | Final answer $\begin{pmatrix}1 \\ 11 \\ -9\end{pmatrix}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $d = \dfrac{\vert ax_0 + by_0 + cz_0 - d\vert }{\sqrt{a^2 + b^2 + c^2}}$ ✓ <br> Correct method ✓ <br> Answer: $\frac{\sqrt{22}}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{\sqrt{22}}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Parallel if the direction vectors are multiples of each other ✓ <br> Otherwise equate the general points to get three equations in two unknowns ✓ <br> Solve two equations and check the third ✓ <br> Consistent means they intersect ✓ <br> Inconsistent means skew: not parallel and never meet (they lie in different planes) ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

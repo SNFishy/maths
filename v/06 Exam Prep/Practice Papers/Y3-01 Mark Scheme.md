@@ -19,6 +19,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-01 Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-01", "where": "ms", "marks": 80})
+```
+
 > [!ms] Y3-01 Mark Scheme · University Year 3 examination · Paper 1
 > Maximum mark **80**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
@@ -27,22 +32,20 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-01 
 ### Question 1
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | Posterior precision $= \frac{1}{4} + \frac{25}{25} = \frac{5}{4}$ ✓ <br> Posterior mean = precision-weighted average of prior mean and $\bar x$ ✓ <br> Answer: $\frac{98}{5}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{98}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (b) | $P(+) = P(+\mid D)P(D) + P(+\mid D^c)P(D^c)$ ✓ <br> $P(D\mid +) = \frac{P(+\mid D)P(D)}{P(+)}$ ✓ <br> Answer: $0.0367$ ✓ | 3 | M1 M1 A1 | Final answer $0.0367$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (a) | Pointwise limit: integrand $\to e^{-x}$, dominated by $e^{-x}$ ✓ <br> Correct method ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 2
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | $I_1(p) = \frac{1}{p(1-p)}$ ✓ <br> Answer: $\frac{6}{625}$ ✓ | 2 | M1 A1 | Final answer $\frac{6}{625}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (b) | $\ell(p) = k\ln p + (n - k)\ln(1 - p)$ ✓ <br> $\hat p = k/n = 6/12$ ✓ <br> Answer: $0.5$ ✓ | 3 | M1 M1 A1 | Final answer $0.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (c) | $I_1 = 1/\lambda = \frac{1}{4}$ ✓ <br> Answer: $\frac{5}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{5}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (a) | Posterior precision $= \frac{1}{4} + \frac{25}{25} = \frac{5}{4}$ ✓ <br> Posterior mean = precision-weighted average of prior mean and $\bar x$ ✓ <br> Answer: $\frac{98}{5}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{98}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (b) | $P(+) = P(+\mid D)P(D) + P(+\mid D^c)P(D^c)$ ✓ <br> $P(D\mid +) = \frac{P(+\mid D)P(D)}{P(+)}$ ✓ <br> Answer: $0.0367$ ✓ | 3 | M1 M1 A1 | Final answer $0.0367$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 3
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 3 (a) | Pointwise limit: integrand $\to e^{-x}$, dominated by $e^{-x}$ ✓ <br> Correct method ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (b) | $\Vert f\Vert _1^1 = \int_0^1 x^{4}\,dx = \frac{1}{5}$ ✓ <br> Answer: $\frac{1}{5}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | $\int \sum a_i \mathbf 1_{A_i} = \sum a_i \lambda(A_i)$ ✓ <br> Answer: $8$ ✓ | 2 | M1 A1 | Final answer $8$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (a) | $I_1(p) = \frac{1}{p(1-p)}$ ✓ <br> Answer: $\frac{6}{625}$ ✓ | 2 | M1 A1 | Final answer $\frac{6}{625}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (b) | $\ell(p) = k\ln p + (n - k)\ln(1 - p)$ ✓ <br> $\hat p = k/n = 6/12$ ✓ <br> Answer: $0.5$ ✓ | 3 | M1 M1 A1 | Final answer $0.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (c) | $I_1 = 1/\lambda = \frac{1}{4}$ ✓ <br> Answer: $\frac{5}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{5}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |
@@ -93,6 +96,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-01 
 | 9 (c) | Solve $x = \frac{x}{3} + 3$ ✓ <br> Answer: $\frac{9}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{9}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (d) | $S^\circ = (-3, -1)$ ✓ <br> Answer: $-4$ ✓ | 2 | M1 A1 | Final answer $-4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (e) | $\vert f - g\vert  = \left\vert {x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{4}{27}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{4}{27}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 10
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 10 (a) | Prior mean $\tfrac12$, sample proportion $0.7$ ✓ <br> Posterior mean $0.643$ lies between them ✓ <br> It is a weighted average, with weights the prior "pseudo-trials" ($4$) and the real trials ($10$) ✓ <br> As $n$ grows, the data dominate and the posterior mean tends to the sample proportion ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

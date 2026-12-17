@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-12 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Paper.md", "code": "Y3-12", "mins": 120, "qs": [[1, 4], [2, 7], [3, 8], [4, 8], [5, 10], [6, 10], [7, 11], [8, 11], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Paper.md", "code": "Y3-12", "mins": 120, "qs": [[1, 6], [2, 8], [3, 8], [4, 10], [5, 11], [6, 11], [7, 11], [8, 11], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-12", "paper": "06 Exam Prep/Practice Papers/Y3-12 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-12", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-12 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,31 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y3-12 Mark Scheme.md", "code": "Y3-12", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & 3\\1 & 4\\1 & 5\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}4\\0\\5\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **likelihood theory**.
-
-<span class="xp">(a)</span> Geometric data (number of trials to first success, parameter $p$): 6, 2, 4, 1, 5. Find the MLE $\hat p$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $n = 20$ Poisson observations have $\sum x_i = 55$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 1$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the Cramér–Rao lower bound for unbiased estimators of $p$ from $n = 10$ Bernoulli trials with $p = \frac{3}{4}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **bayesian statistics**.
+<span class="xq">1</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Prior $\lambda \sim \mathrm{Gamma}(4, 2)$ (shape, rate). Poisson data: $n = 4$, $\sum x_i = 12$. Find the posterior mean of $\lambda$. <span class="xm">[3]</span>
 
@@ -81,29 +67,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Prior $\mu \sim N(2, 1)$; data: $n = 5$ observations from $N(\mu, 1)$ with $\bar x = 4$. Find the posterior variance of $\mu$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **markov chains and stochastic processes**.
-
-<span class="xp">(a)</span> For the irreducible chain with $P = \left(\begin{matrix}\frac{3}{10} & \frac{7}{10}\\\frac{7}{10} & \frac{3}{10}\end{matrix}\right)$, find the mean return time to state $1$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the stationary distribution $(\pi_1, \pi_2)$ of the Markov chain with transition matrix $P = \left(\begin{matrix}\frac{3}{5} & \frac{2}{5}\\\frac{1}{10} & \frac{9}{10}\end{matrix}\right)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Events occur as a Poisson process of rate $1$ per hour. Find the probability that the first event happens after time $3$ hours (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **galois theory**.
+<span class="xq">2</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find $[\mathbb Q(\sqrt{2}, \sqrt{8}) : \mathbb Q]$. <span class="xm">[2]</span>
 
@@ -125,34 +89,46 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Does Eisenstein's criterion at $p = 7$ apply directly to $x^{3} + 21 x^{2} + 21 x + 49$? <span class="xm">[2]</span>
+<span class="xq">3</span> This question is about **likelihood theory**.
 
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> A regression has total sum of squares $197$ and residual sum of squares $59$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> The fitted line is $\hat y = 1 - 2x$. Find the residual for the point $(2, -7)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (3, 11), (7, 18), (8, 24), (9, 26), (11, 30), (12, 28), (13, 31). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
+<span class="xp">(a)</span> Geometric data (number of trials to first success, parameter $p$): 6, 2, 4, 1, 5. Find the MLE $\hat p$ (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> For a full-rank design matrix $X$ ($n = 30$, $4$ columns), find $\mathrm{tr}(H)$ where $H = X(X^TX)^{-1}X^T$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> $n = 20$ Poisson observations have $\sum x_i = 55$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 1$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **linear models**.
+<span class="xp">(c)</span> In $n = 400$ trials there are $268$ successes. Find an approximate $95\%$ Wald interval for $p$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **linear models**.
+
+<span class="xp">(a)</span> In simple linear regression, $\hat\beta_1 = -0.44$, $s = 2.33$ and $S_{xx} = 257$. Find the $t$-statistic for $H_0: \beta_1 = 0$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> A regression has total sum of squares $197$ and residual sum of squares $59$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> The fitted line is $\hat y = 1 - 2x$. Find the residual for the point $(2, -7)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (3, 11), (7, 18), (8, 24), (9, 26), (11, 30), (12, 28), (13, 31). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **linear models**.
 
 <span class="xp">(a)</span> The fitted line is $\hat y = 9 + 2x$. Find the fitted value at $x = 1$. <span class="xm">[2]</span>
 
@@ -179,7 +155,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **metric spaces and topology**.
+<span class="xq">6</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> Find $d_2(\mathbf p, \mathbf q)$ (the Euclidean metric) for $\mathbf p = (2, 5)$ and $\mathbf q = (2, 2)$. <span class="xm">[2]</span>
 
@@ -206,7 +182,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **measure and integration**.
+<span class="xq">7</span> This question is about **markov chains and stochastic processes**.
+
+<span class="xp">(a)</span> For the irreducible chain with $P = \left(\begin{matrix}\frac{3}{10} & \frac{7}{10}\\\frac{7}{10} & \frac{3}{10}\end{matrix}\right)$, find the mean return time to state $1$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the stationary distribution $(\pi_1, \pi_2)$ of the Markov chain with transition matrix $P = \left(\begin{matrix}\frac{3}{5} & \frac{2}{5}\\\frac{1}{10} & \frac{9}{10}\end{matrix}\right)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Events occur as a Poisson process of rate $1$ per hour. Find the probability that the first event happens after time $3$ hours (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> For $P = \left(\begin{matrix}\frac{3}{5} & \frac{2}{5}\\\frac{1}{2} & \frac{1}{2}\end{matrix}\right)$, find $P(X_{2} = 2 \mid X_0 = 1)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **measure and integration**.
 
 <span class="xp">(a)</span> After $3$ steps of the middle-thirds Cantor construction on $[0, 1]$, what total length remains? <span class="xm">[2]</span>
 
@@ -229,6 +227,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-12 Pa
 >
 
 <span class="xp">(e)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^1 \frac{n x}{1 + n x}\,dx$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain what the Fisher information measures and how it is used to give an approximate confidence interval for a parameter. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

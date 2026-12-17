@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 49 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 49. Rate each card and it comes back when it is due.
+> 60 flashcards for chapter 49. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,21 @@ Residue of $\frac{1}{z(z - 2)}$ at 0?::$-\frac12$.
 Type of singularity of $\frac{\sin z}{z}$ at 0?::Removable.
 Type of $e^{1/z}$ at 0?::Essential.
 Liouville's theorem?::Bounded entire functions are constant.
+
+## Theorems
+#flashcards/oc/ch49/theorems
+State the theorem: Cauchy–Riemann equations::If $f = u + iv$ is complex differentiable at $z_0$ then $u_x = v_y$ and $u_y = -v_x$ there. Conversely, if $u, v$ have continuous partials satisfying them, $f$ is differentiable.
+Proof idea: Cauchy–Riemann equations::Compute $f'(z_0)$ as the limit along the real direction ($u_x + iv_x$) and along the imaginary direction ($v_y - iu_y$); the two must agree.
+State the theorem: Cauchy's theorem::If $f$ is holomorphic on a simply connected domain $D$ and $\gamma$ is a closed contour in $D$, then $\oint_\gamma f(z)\,dz = 0$.
+Proof idea: Cauchy's theorem::Write $\oint f\,dz = \oint (u\,dx - v\,dy) + i\oint(v\,dx + u\,dy)$, apply Green's theorem to each and use the Cauchy–Riemann equations to make both integrands zero (Goursat's proof removes the need for continuous $f'$).
+State the theorem: Cauchy's integral formula::If $f$ is holomorphic inside and on a simple closed contour $\gamma$ and $a$ is inside, then $f(a) = \dfrac{1}{2\pi i}\oint_\gamma \dfrac{f(z)}{z - a}\,dz$.
+Proof idea: Cauchy's integral formula::Shrink $\gamma$ to a small circle about $a$ (allowed by Cauchy's theorem). On it $f(z) \approx f(a)$ and $\oint \frac{dz}{z - a} = 2\pi i$; the error tends to $0$ by continuity.
+State the theorem: Liouville's theorem::A bounded entire function is constant.
+Proof idea: Liouville's theorem::By Cauchy's estimate $\lvert f'(a)\rvert \le M/R$ on a circle of radius $R$ about $a$; let $R \to \infty$ to get $f' \equiv 0$.
+State the theorem: Residue theorem::If $f$ is holomorphic inside and on $\gamma$ except for isolated singularities $a_k$ inside, then $\oint_\gamma f\,dz = 2\pi i\sum_k \operatorname{Res}(f, a_k)$.
+Proof idea: Residue theorem::Cut small circles round each singularity; by Cauchy's theorem the big contour integral equals the sum of the small ones, and on each small circle only the $\frac{c_{-1}}{z - a}$ term of the Laurent series survives, giving $2\pi i\,c_{-1}$.
+State the theorem: Fundamental theorem of algebra (via Liouville)::Every non-constant complex polynomial has a root.
+Proof idea: Fundamental theorem of algebra (via Liouville)::If $p$ had no root, $1/p$ would be entire, and $\lvert p(z)\rvert \to \infty$ makes $1/p$ bounded, so constant by Liouville: a contradiction.
 
 ## Explain why
 #flashcards/oc/ch49/why

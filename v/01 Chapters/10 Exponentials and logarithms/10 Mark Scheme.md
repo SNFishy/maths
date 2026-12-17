@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH10", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH10 Mark Scheme · Chapter 10: Exponentials and logarithms
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -70,6 +75,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Exponentials and log
 | 5 (c) | $\log_{2} \dfrac{8}{4} = \log_{2} 2 = 1$ ✓ <br> Answer: $2$ ✓ | 2 | M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\log b = 0.1761$ ✓ <br> Answer: $1.5$ ✓ | 2 | M1 A1 | Final answer $1.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $\log_{3}\dfrac{x + 5}{x} = \log_{3} 4$ ✓ <br> $x + 5 = 4x$ ✓ <br> Answer: $\frac{5}{3}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{5}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $200$ is the initial population (at $t = 0$) ✓ <br> $0.3$ is the growth rate: $\frac{dP}{dt} = 0.3P$ ✓ <br> Doubling: $e^{0.3t} = 2$ ✓ <br> $t = \frac{\ln 2}{0.3} \approx 2.31$ ✓ <br> The model grows without limit ✓ <br> Unrealistic long term: food, space or resources limit growth ✓ | 6 | B1 B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

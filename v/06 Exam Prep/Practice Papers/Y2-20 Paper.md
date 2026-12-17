@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-20 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Paper.md", "code": "Y2-20", "mins": 120, "qs": [[1, 7], [2, 8], [3, 9], [4, 10], [5, 11], [6, 11], [7, 11], [8, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Paper.md", "code": "Y2-20", "mins": 120, "qs": [[1, 6], [2, 7], [3, 9], [4, 10], [5, 11], [6, 11], [7, 11], [8, 11], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-20", "paper": "06 Exam Prep/Practice Papers/Y2-20 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-20", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-20 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,36 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-20 Mark Scheme.md", "code": "Y2-20", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\iint_D e^{- x^{2} - y^{2}}\,dA$ where $D$ is the disc $x^2 + y^2 \le 1$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $f(x, y) = x^{2} + 2 x + 2 y^{2} + 1$ has one stationary point, at $(-1, 0)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **complex analysis**.
-
-<span class="xp">(a)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{e^{z}}{z^{3}}$ about $z = 0$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\oint_{|z| = 1.5} \frac{dz}{(z - 1)(z - 5)}$ (anticlockwise). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the principal value of $\operatorname{Log}(1 - i)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **vector calculus**.
+<span class="xq">1</span> This question is about **vector calculus**.
 
 <span class="xp">(a)</span> Find $\nabla\cdot\mathbf F$ for $\mathbf F = (x y, y z, x z)$. <span class="xm">[2]</span>
 
@@ -86,29 +67,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find $\nabla\times\mathbf F$ at $(2, 0, -2)$ for $\mathbf F = (\sin{\left(y \right)}, \cos{\left(x \right)}, z)$. (Type three components.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **fourier series and pdes**.
-
-<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> For $u_t = 2u_{xx}$ on $0 < x < 2$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{2}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> For $u_t = \frac{1}{2}u_{xx}$ on $0 < x < 2$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{2}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">5</span> This question is about **numerical analysis**.
+<span class="xq">2</span> This question is about **numerical analysis**.
 
 <span class="xp">(a)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 0y = -8$, $-2x + 4y = 9$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
 
@@ -125,14 +84,65 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> For the composite trapezium rule (error $O(h^2)$), by what factor does the error shrink when $h$ is divided by $4$? <span class="xm">[1]</span>
+<span class="xq">3</span> This question is about **inner product spaces**.
+
+<span class="xp">(a)</span> Find the orthogonal projection of $\begin{pmatrix}3 \\ 4 \\ -1\end{pmatrix}$ onto $\begin{pmatrix}0 \\ 2 \\ 3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> $W$ is a subspace of $\mathbb R^{6}$ with $\dim W = 1$. Find $\dim W^\perp$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Find the value at $x = -1$ of the quadratic interpolating $(0, -1)$, $(2, -3)$, $(3, -2)$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle 1, x^{3}\rangle$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}0 \\ 0 \\ -1\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}0 \\ 2 \\ -1\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> For $u_t = 2u_{xx}$ on $0 < x < 2$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{2}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 4u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(0, 1)$ (4 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **multivariable calculus**.
+
+<span class="xp">(a)</span> Evaluate $\displaystyle\iint_D e^{- x^{2} - y^{2}}\,dA$ where $D$ is the disc $x^2 + y^2 \le 1$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> $f(x, y) = x^{2} + 2 x + 2 y^{2} + 1$ has one stationary point, at $(-1, 0)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find $\dfrac{\partial f}{\partial x}$ for $f(x, y) = x \ln{\left(y \right)} - 2 y$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = - 2 u + v$, $y = 3 u - 3 v$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">6</span> This question is about **rings and fields**.
@@ -189,29 +199,31 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **inner product spaces**.
+<span class="xq">8</span> This question is about **complex analysis**.
 
-<span class="xp">(a)</span> Find the orthogonal projection of $\begin{pmatrix}3 \\ 4 \\ -1\end{pmatrix}$ onto $\begin{pmatrix}0 \\ 2 \\ 3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $W$ is a subspace of $\mathbb R^{6}$ with $\dim W = 1$. Find $\dim W^\perp$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle 1, x^{3}\rangle$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find the gradient of the least-squares line through the points $(0, -2)$, $(3, -1.5)$, $(6, 0)$, $(7, 1.5)$, $(8, 2)$. Give 3 s.f. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{e^{z}}{z^{3}}$ about $z = 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}1 \\ 1 \\ -1\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}3 \\ 2 \\ 3\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
+<span class="xp">(b)</span> Evaluate $\displaystyle\oint_{|z| = 1.5} \frac{dz}{(z - 1)(z - 5)}$ (anticlockwise). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the principal value of $\operatorname{Log}(1 - i)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the residue of $f(z) = \frac{e^{z}}{z^{2}}$ at $z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the least squares solution of an inconsistent system $A\mathbf x = \mathbf b$ satisfies $A^TA\hat{\mathbf x} = A^T\mathbf b$, in terms of projection. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

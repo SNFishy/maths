@@ -5,7 +5,7 @@ paper: "FM-03"
 marks: 75
 type: "paper"
 markscheme: "FM-03 Mark Scheme"
-chapters: [28, 29, 30, 31, 32, 34, 35, 36]
+chapters: [28, 29, 30, 31, 32, 34, 36]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-03 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-03 Paper.md", "code": "FM-03", "mins": 90, "qs": [[1, 6], [2, 7], [3, 8], [4, 8], [5, 11], [6, 11], [7, 12], [8, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-03 Paper.md", "code": "FM-03", "mins": 90, "qs": [[1, 5], [2, 7], [3, 10], [4, 11], [5, 11], [6, 13], [7, 13], [8, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-03", "paper": "06 Exam Prep/Practice Papers/FM-03 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-03", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-03 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,14 +55,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-03 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-03 Mark Scheme.md", "code": "FM-03", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **further vectors**.
+<span class="xq">1</span> This question is about **maclaurin series and limits**.
 
-<span class="xp">(a)</span> Find where the line $\mathbf r = \begin{pmatrix}-2 \\ 3 \\ -4\end{pmatrix} + \lambda\begin{pmatrix}1 \\ 1 \\ 2\end{pmatrix}$ meets the plane $- x - y + 2 z = -7$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 4x}$ valid? Type the inequality. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the distance from $(1, 3, 1)$ to the plane $x - y + 3 z = 10$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{\ln{\left(4 x + 1 \right)}}{3 x}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -74,31 +84,46 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-03 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **differential equations**.
+<span class="xq">3</span> This question is about **complex numbers**.
 
-<span class="xp">(a)</span> Solve $\dfrac{d^2y}{dx^2}  + 4\dfrac{dy}{dx}  + 20y = 0$ given $y(0) = -2$ and $y'(0) = 3$. <span class="xm">[6]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $5$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find the Cartesian equation of the locus $|z - 0 - 2i| = 3$, with $z = x + iy$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **further calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{\infty} x e^{- x}\,dx$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Use de Moivre's theorem to write $\left[1\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right)\right]^{2}$ in the form $a + bi$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find $\displaystyle\int \frac{1}{\sqrt{16 - x^{2}}}\,dx$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find the modulus and argument of $z = 1 + 2 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Solve $x^{2} + 2 x + 5 = 0$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the mean value of $x^{2}$ over $[0, 2]$. <span class="xm">[3]</span>
+<span class="xq">4</span> This question is about **further vectors**.
+
+<span class="xp">(a)</span> Find where the line $\mathbf r = \begin{pmatrix}-2 \\ 3 \\ -4\end{pmatrix} + \lambda\begin{pmatrix}1 \\ 1 \\ 2\end{pmatrix}$ meets the plane $- x - y + 2 z = -7$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the distance from $(1, 3, 1)$ to the plane $x - y + 3 z = 10$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the Cartesian equation of the plane through $(2, -4, -4)$ with normal $\begin{pmatrix}-4 \\ 5 \\ 3\end{pmatrix}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the angle between $\begin{pmatrix}1 \\ -3 \\ 1\end{pmatrix}$ and $\begin{pmatrix}3 \\ -4 \\ 4\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -147,48 +172,33 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-03 Pa
 > [!answerlines|6]
 >
 
-<span class="xq">7</span> This question is about **complex numbers**.
-
-<span class="xp">(a)</span> Find the Cartesian equation of the locus $|z - 0 - 2i| = 3$, with $z = x + iy$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Evaluate $\displaystyle\sum_{r=1}^{34} r^3$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Use de Moivre's theorem to write $\left[1\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right)\right]^{2}$ in the form $a + bi$. <span class="xm">[3]</span>
+<span class="xq">7</span> This question is about **differential equations**.
 
-> [!answerlines|4]
+<span class="xp">(a)</span> Solve $\dfrac{d^2y}{dx^2}  + 4\dfrac{dy}{dx}  + 20y = 0$ given $y(0) = -2$ and $y'(0) = 3$. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
-<span class="xp">(c)</span> Find the modulus and argument of $z = 1 + 2 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the square roots of $9 + 40 i$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">8</span> This question is about **maclaurin series and limits**.
-
-<span class="xp">(a)</span> For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 4x}$ valid? Type the inequality. <span class="xm">[2]</span>
+<span class="xp">(b)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $5$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the Maclaurin series of $\cos{\left(x \right)}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Solve $\dfrac{dy}{dx} + 2 y = 1$ with $y = 4$ when $x = 0$. <span class="xm">[5]</span>
 
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
-<span class="xp">(c)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{\ln{\left(4 x + 1 \right)}}{3 x}$. <span class="xm">[3]</span>
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|4]
->
+<span class="xp">(a)</span> The matrix $\mathbf M$ has determinant $-3$. Interpret this as a transformation of the plane, and explain what a determinant of $0$ would mean for the corresponding simultaneous equations. <span class="xm">[5]</span>
 
-<span class="xp">(d)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{- 2 x + \sin{\left(2 x \right)}}{x^{3}}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

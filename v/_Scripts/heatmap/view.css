@@ -10,3 +10,8 @@
 .hx-ty { padding: 10px 12px; border-radius: 12px; display: flex; flex-direction: column; } .hx-ty b { font-size: 1.3em; } .hx-ty span { font-size: .8em; font-weight: 600; } .hx-ty em { font-style: normal; font-size: .7em; opacity: .7; }
 @media (max-width: 900px) { .hx-top { grid-template-columns: 1fr; } }
 .hx-t td { padding: 3px 6px !important; } .hx-t td.hx-c { height: 28px; font-size: .82em; }
+.hx { --c: var(--interactive-accent); }
+.hx-f2 { display: flex; gap: 6px; align-items: center; } .hx-f2 .hx-f { flex: 1; } .hx-f2 .ot-chip { cursor: pointer; font-size: .75em; }
+.hx .hx-bar { grid-template-columns: 150px 1fr 42px 48px; cursor: pointer; text-decoration: none !important; color: var(--text-normal) !important; } .hx .hx-bar em { font-style: normal; font-size: .75em; text-align: right; }
+.hx-ty { cursor: pointer; text-decoration: none !important; }
+@media (max-width: 600px) { .hx .hx-bar { grid-template-columns: 100px 1fr 38px; } .hx .hx-bar em { display: none; } .hx-t { font-size: .78em; } }

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH52", "where": "ms", "marks": 56})
+```
+
 > [!ms] CH52 Mark Scheme · Chapter 52: Joint distributions and limit theorems
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -71,6 +76,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/52 Joint distributions 
 | 5 (c) | Answer: $0.04$ ✓ | 1 | B1 | Final answer $0.04$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\bar X \approx N\left(39, \dfrac{2^2}{100}\right)$ ✓ <br> $z = 0.5$ ✓ <br> Answer: $0.691$ ✓ | 3 | M1 M1 A1 | Final answer $0.691$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $X + Y \sim N(59, 40)$ ✓ <br> Correct method ✓ <br> Answer: $0.1714$ ✓ | 3 | M1 M1 A1 | Final answer $0.1714$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | The CLT says sums of many independent, identically distributed variables are approximately normal ✓ <br> This holds whatever the original distribution (finite variance) ✓ <br> 100 is large enough for a good approximation ✓ <br> Independence may fail (parcels from one sender) or the distribution may be very skewed ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH05", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH05 Mark Scheme · Chapter 5: Polynomials and the factor theorem
-> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Polynomials and the 
 | 5 (b) | Find one root by trial: $f(-4) = 0$. ✓ <br> Divide: $x^{3} - x^{2} - 16 x + 16 = (x + 4)(x^{2} - 5 x + 4)$ ✓ <br> Correct method ✓ <br> Answer: $x = -4, x = 1, x = 4$ ✓ | 4 | M1 M1 M1 A1 | Final answer $x = -4, x = 1, x = 4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $-60 + k = 0$ ✓ <br> Answer: $60$ ✓ | 2 | M1 A1 | Final answer $60$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Remainder theorem: the remainder is $f(-4)$. ✓ <br> Answer: $-8$ ✓ | 2 | M1 A1 | Final answer $-8$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $(x - 2)$ is a factor of $f(x)$ (factor theorem) ✓ <br> The graph crosses or touches the $x$-axis at $x = 2$ ✓ <br> Divide $f(x)$ by $(x - 2)$ to get a quadratic ✓ <br> Solve the quadratic (factorise or formula) for the other roots ✓ <br> If its discriminant is negative there are no other real roots ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

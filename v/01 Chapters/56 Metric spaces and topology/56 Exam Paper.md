@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 56
 page: "paper"
 paper: "CH56"
-marks: 57
+marks: 61
 type: "paper"
 markscheme: "56 Mark Scheme"
 chapters: [56]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Metric spaces and to
 
 > [!paper] CH56 · Chapter paper
 > **Chapter 56: Metric spaces and topology**
-> Time allowed: **1 hour** · Total: **57 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Metric spaces and to
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "code": "CH56", "mins": 60, "qs": [[1, 12], [2, 11], [3, 11], [4, 11], [5, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "code": "CH56", "mins": 60, "qs": [[1, 12], [2, 11], [3, 11], [4, 11], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "ms": "01 Chapters/56 Metric spaces and topology/56 Mark Scheme.md", "code": "CH56", "marks": 57})
+await dv.view("_Scripts/grades", {"code": "CH56", "paper": "01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 56})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH56", "where": "paper", "marks": 61, "ms": "01 Chapters/56 Metric spaces and topology/56 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "ms": "01 Chapters/56 Metric spaces and topology/56 Mark Scheme.md", "code": "CH56", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **closure and interior**.
@@ -180,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/56 Metric spaces and topo
 >
 
 <span class="xp">(e)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x^{2}$ and $g(x) = 2 x^{3}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $[0, 1]$ is compact but $(0, 1)$ is not, using open covers. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

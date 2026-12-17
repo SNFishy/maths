@@ -19,6 +19,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-04 Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-04", "where": "ms", "marks": 80})
+```
+
 > [!ms] Y1-04 Mark Scheme · University Year 1 examination · Paper 4
 > Maximum mark **80**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
@@ -27,48 +32,45 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-04 
 ### Question 1
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | Try $y = k$: $3k = 1$ ✓ <br> Answer: $y = \frac{1}{3}$ ✓ | 2 | M1 A1 | Final answer $y = \frac{1}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (b) | $T = 19 + 80e^{-kt}$ ✓ <br> $k = 0.01625$ ✓ <br> Correct method ✓ <br> Answer: $88.5$ ✓ | 4 | M1 M1 M1 A1 | Final answer $88.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (a) | $\lambda^2 - (\text{tr}\,\mathbf A)\lambda + \det\mathbf A$, with tr $= 9$ and det $= 17$ ✓ <br> Answer: $\lambda^{2} - 9 \lambda + 17$ ✓ | 2 | M1 A1 | Final answer $\lambda^{2} - 9 \lambda + 17$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (b) | $\det(\mathbf A - \lambda\mathbf I) = \left(\lambda - 3\right) \left(\lambda - 1\right) = 0$ ✓ <br> Correct method ✓ <br> Answer: $1, 3$ ✓ | 3 | M1 M1 A1 | Final answer $1, 3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 2
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | $dx = 3\cos\theta\,d\theta$ ✓ <br> $9\displaystyle\int_0^{\pi/2}\cos^2\theta\,d\theta$ ✓ <br> Correct method ✓ <br> Answer: $\frac{9 \pi}{4}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{9 \pi}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (b) | $p = 2 > 1$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (a) | Try $y = k$: $3k = 1$ ✓ <br> Answer: $y = \frac{1}{3}$ ✓ | 2 | M1 A1 | Final answer $y = \frac{1}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (b) | $T = 19 + 80e^{-kt}$ ✓ <br> $k = 0.01625$ ✓ <br> Correct method ✓ <br> Answer: $88.5$ ✓ | 4 | M1 M1 M1 A1 | Final answer $88.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 3
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 3 (a) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $30$ ✓ | 2 | M1 A1 | Final answer $30$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (b) | Answer: $2$ ✓ | 1 | B1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $56$ ✓ | 2 | M1 A1 | Final answer $56$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (d) | Answer: $17$ ✓ | 1 | B1 | Final answer $17$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (e) | Answer: $68719476736$ ✓ | 1 | B1 | Final answer $68719476736$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (a) | $dx = 3\cos\theta\,d\theta$ ✓ <br> $9\displaystyle\int_0^{\pi/2}\cos^2\theta\,d\theta$ ✓ <br> Correct method ✓ <br> Answer: $\frac{9 \pi}{4}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{9 \pi}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (b) | $p = 2 > 1$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 4 (a) | $\dfrac{1}{(2n-1)(2n+1)} = \tfrac12\left(\dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right)$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (b) | Limit comparison with $\sum 1/n$. ✓ <br> Answer: diverges ✓ | 2 | M1 A1 | Final answer $\text{diverges}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (c) | Ratio test: $\lim\left\vert \dfrac{a_{n+1}}{a_n}\right\vert  < 1$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{5}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (a) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $30$ ✓ | 2 | M1 A1 | Final answer $30$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (b) | Answer: $2$ ✓ | 1 | B1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (c) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $56$ ✓ | 2 | M1 A1 | Final answer $56$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (d) | Answer: $17$ ✓ | 1 | B1 | Final answer $17$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (e) | Answer: $68719476736$ ✓ | 1 | B1 | Final answer $68719476736$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 5
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 5 (a) | Lagrange: the order of a subgroup divides the order of the group. ✓ <br> Answer: $1, 2, 3, 6, 9, 18$ ✓ | 2 | M1 A1 | Final answer $1, 2, 3, 6, 9, 18$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (b) | Number of inversions $= 20$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (c) | $a$ generates iff $\gcd(a, n) = 1$ ✓ <br> Answer: $6$ ✓ | 2 | M1 A1 | Final answer $6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (d) | Order $= \dfrac{n}{\gcd(a, n)} = \dfrac{38}{2}$ ✓ <br> Answer: $19$ ✓ | 2 | M1 A1 | Final answer $19$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (e) | Powers of $7$ mod $9$: 7, 4, 1 ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (a) | $\dfrac{1}{(2n-1)(2n+1)} = \tfrac12\left(\dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right)$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (b) | Limit comparison with $\sum 1/n$. ✓ <br> Answer: diverges ✓ | 2 | M1 A1 | Final answer $\text{diverges}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (c) | Ratio test: $\lim\left\vert \dfrac{a_{n+1}}{a_n}\right\vert  < 1$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{5}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 6
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 6 (a) | Answer: $0$ ✓ | 1 | B1 | Final answer $0$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (b) | $\lambda^2 - (\text{tr}\,\mathbf A)\lambda + \det\mathbf A$, with tr $= 9$ and det $= 17$ ✓ <br> Answer: $\lambda^{2} - 9 \lambda + 17$ ✓ | 2 | M1 A1 | Final answer $\lambda^{2} - 9 \lambda + 17$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (c) | $\det(\mathbf A - \lambda\mathbf I) = \left(\lambda - 3\right) \left(\lambda - 1\right) = 0$ ✓ <br> Correct method ✓ <br> Answer: $1, 3$ ✓ | 3 | M1 M1 A1 | Final answer $1, 3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (d) | Solve $(\mathbf A - 1\mathbf I)\mathbf v = \mathbf 0$ ✓ <br> Correct method ✓ <br> Answer: $\begin{pmatrix}0 \\ -1\end{pmatrix}$ ✓ | 3 | M1 M1 A1 | Final answer $\begin{pmatrix}0 \\ -1\end{pmatrix}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (e) | Answer: $2$ ✓ | 1 | B1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (a) | Lagrange: the order of a subgroup divides the order of the group. ✓ <br> Answer: $1, 2, 3, 6, 9, 18$ ✓ | 2 | M1 A1 | Final answer $1, 2, 3, 6, 9, 18$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (b) | Number of inversions $= 20$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (c) | $a$ generates iff $\gcd(a, n) = 1$ ✓ <br> Answer: $6$ ✓ | 2 | M1 A1 | Final answer $6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (d) | Order $= \dfrac{n}{\gcd(a, n)} = \dfrac{38}{2}$ ✓ <br> Answer: $19$ ✓ | 2 | M1 A1 | Final answer $19$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (e) | Powers of $7$ mod $9$: 7, 4, 1 ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 7
 | Question | Answer | Marks | AO | Guidance |
@@ -95,6 +97,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-04 
 | 9 (b) | $\tfrac00$ form: differentiate top and bottom (repeat if needed). ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{6}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{6}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (c) | $f'(c) = \dfrac{f(1) - f(0)}{1 - 0} = 1$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (d) | Right value: $-8 + k$ ✓ <br> Answer: $15$ ✓ | 2 | M1 A1 | Final answer $15$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 10
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 10 (a) | $P(X > s + t \mid X > s) = P(X > t)$ ✓ <br> Follows from $P(X > t) = e^{-\lambda t}$ ✓ <br> A bulb that has lasted $s$ hours is "as good as new" ✓ <br> Realistic if failures are random shocks, not wear ✓ <br> Unrealistic if bulbs age, when the failure rate increases ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

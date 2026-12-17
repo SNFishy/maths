@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Flashcard Flip
 
 > [!lede]
-> Every card, think then flip · 2,827 in the pool · Recall
+> Every card, think then flip · 3,005 in the pool · Recall
 
 > [!about]- How this page works
 > Every flashcard in the course. Think of the answer, flip, then rate yourself.

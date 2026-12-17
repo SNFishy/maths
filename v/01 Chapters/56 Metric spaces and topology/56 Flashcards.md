@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 56 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 56. Rate each card and it comes back when it is due.
+> 60 flashcards for chapter 56. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,21 @@ Is $\mathbb Q$ complete?::No.
 Heine–Borel in $\mathbb R^n$?::Compact ⇔ closed and bounded.
 Does $x^n$ converge uniformly on $[0, 1]$?::No.
 In the discrete metric, which sets are open?::All of them.
+
+## Theorems
+#flashcards/oc/ch56/theorems
+State the theorem: Continuity via open sets::$f: X \to Y$ between metric spaces is continuous if and only if the preimage of every open set is open.
+Proof idea: Continuity via open sets::(⇒) For $x \in f^{-1}(U)$ pick $\varepsilon$ with $B(f(x), \varepsilon) \subseteq U$ and the matching $\delta$. (⇐) Take $U = B(f(x), \varepsilon)$; its preimage is open and contains $x$, so contains some $B(x, \delta)$.
+State the theorem: Heine–Borel theorem::A subset of $\mathbb R^n$ is compact if and only if it is closed and bounded.
+Proof idea: Heine–Borel theorem::Closed and bounded sets sit inside a closed box; repeated bisection shows a box is compact, and a closed subset of a compact set is compact. Conversely, compact sets are bounded (cover by balls) and closed (limits stay inside).
+State the theorem: Continuous image of a compact set::If $f$ is continuous and $K$ is compact, then $f(K)$ is compact; in particular a continuous real function on a compact set is bounded and attains its bounds.
+Proof idea: Continuous image of a compact set::Pull an open cover of $f(K)$ back to an open cover of $K$, take a finite subcover, and push it forward.
+State the theorem: Contraction mapping theorem::A contraction on a non-empty complete metric space has exactly one fixed point, and iteration from any point converges to it.
+Proof idea: Contraction mapping theorem::The iterates form a Cauchy sequence because $d(x_{n+1}, x_n) \le K^n d(x_1, x_0)$ with $K < 1$; completeness gives a limit, continuity makes it a fixed point, and two fixed points would contradict $K < 1$.
+State the theorem: Uniform limit of continuous functions::If $f_n \to f$ uniformly and each $f_n$ is continuous, then $f$ is continuous.
+Proof idea: Uniform limit of continuous functions::The $\varepsilon/3$ argument: $\lvert f(x) - f(y)\rvert \le \lvert f - f_n\rvert(x) + \lvert f_n(x) - f_n(y)\rvert + \lvert f_n - f\rvert(y)$.
+State the theorem: Connectedness and the intermediate value theorem::The continuous image of a connected space is connected; so a continuous $f: [a, b] \to \mathbb R$ takes every value between $f(a)$ and $f(b)$.
+Proof idea: Connectedness and the intermediate value theorem::If $f(X)$ split into two disjoint open pieces, their preimages would split $X$. Connected subsets of $\mathbb R$ are intervals.
 
 ## Explain why
 #flashcards/oc/ch56/why

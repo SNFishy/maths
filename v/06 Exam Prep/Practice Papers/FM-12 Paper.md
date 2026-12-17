@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-12 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-12 Paper.md", "code": "FM-12", "mins": 90, "qs": [[1, 8], [2, 9], [3, 10], [4, 11], [5, 11], [6, 13], [7, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-12 Paper.md", "code": "FM-12", "mins": 90, "qs": [[1, 4], [2, 8], [3, 9], [4, 11], [5, 11], [6, 13], [7, 13], [8, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-12", "paper": "06 Exam Prep/Practice Papers/FM-12 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-12", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-12 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-12 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-12 Mark Scheme.md", "code": "FM-12", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **further calculus**.
+<span class="xq">1</span> This question is about **polar coordinates**.
+
+<span class="xp">(a)</span> Find the area enclosed by the curve $r = 10 \cos{\left(\theta \right)}$ for $- \frac{\pi}{2} \le \theta \le \frac{\pi}{2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **further calculus**.
 
 <span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{\infty} e^{- 3 x}\,dx$. <span class="xm">[3]</span>
 
@@ -62,7 +79,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-12 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **further vectors**.
+<span class="xq">3</span> This question is about **further vectors**.
 
 <span class="xp">(a)</span> Find $\begin{pmatrix}-1 \\ -1 \\ -4\end{pmatrix} \times \begin{pmatrix}-5 \\ 2 \\ -2\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
 
@@ -80,28 +97,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-12 Pa
 >
 
 <span class="xp">(d)</span> Find the Cartesian equation of the plane through $(1, -4, 5)$ with normal $\begin{pmatrix}-4 \\ 2 \\ 2\end{pmatrix}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **polar coordinates**.
-
-<span class="xp">(a)</span> Find the area enclosed by the curve $r = 10 \cos{\left(\theta \right)}$ for $- \frac{\pi}{2} \le \theta \le \frac{\pi}{2}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Convert the polar point $\left(3, \frac{\pi}{6}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of $r = 8\cos\theta$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Convert the polar point $\left(7, \frac{2 \pi}{3}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -185,6 +180,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-12 Pa
 >
 
 <span class="xp">(c)</span> Solve $\dfrac{dy}{dx} + 2 y = 6$ with $y = 0$ when $x = 0$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A spring system is modelled by $\ddot x + 2k\dot x + 9x = 0$. Explain how the value of $k$ decides the type of motion, and interpret each case physically. <span class="xm">[6]</span>
 
 > [!answerlines|6]
 >

@@ -1,0 +1,21 @@
+.ph { margin: 6px 0 14px; }
+.ph-bar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 14px; border-radius: 14px; background: var(--background-secondary); border: 1px dashed var(--background-modifier-border); }
+.ph-bar > div { flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px; } .ph-bar .ot-muted { font-size: .8em; }
+.ph-add { cursor: pointer; }
+.ph-th { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.ph-tw { position: relative; } .ph-tw img { height: 84px; border-radius: 8px; cursor: zoom-in; display: block; }
+.ph-x { position: absolute; top: 2px; right: 2px; font-size: .7em; padding: 1px 5px; border-radius: 6px; background: rgba(0,0,0,.6); color: #fff; border: 0; cursor: pointer; }
+figcaption .ph-x { position: static; margin-left: 6px; }
+.ph-panel { margin-top: 8px; display: flex; flex-direction: column; gap: 8px; }
+.ph-ph { display: flex; flex-direction: column; gap: 8px; } .ph-ph figure { margin: 0; } .ph-ph img { width: 100%; border-radius: 10px; cursor: zoom-in; display: block; }
+.ph-ph figcaption { font-size: .78em; color: var(--text-muted); margin-top: 2px; }
+.ph-self { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 8px 10px; border-radius: 12px; background: var(--background-secondary); }
+.ph-sc { width: 70px; font-size: 1.1em; font-weight: 800; text-align: center; }
+.ph-zoom { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.9); overflow: auto; display: flex; flex-direction: column; align-items: center; padding: 20px; cursor: zoom-out; }
+.ph-zoom img { max-width: none; width: min(1600px, 160vw); } .ph-zoom span { color: #ccc; font-size: .8em; margin: 8px; }
+@media (min-width: 900px) {
+  body.oc-ph-side .ph-panel.is-side { position: fixed; top: 70px; right: 12px; bottom: 12px; width: 40vw; z-index: 15; overflow: auto; padding: 10px; border-radius: 14px; background: var(--background-primary); border: 1px solid var(--background-modifier-border); box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+  body.oc-ph-side .ph-panel.is-side .ph-self { position: sticky; top: -10px; z-index: 1; order: -1; }
+  body.oc-ph-side .markdown-preview-sizer > :not(:first-child) { margin-right: calc(40vw + 12px) !important; }
+  body.oc-ph-side .ph-panel.is-side { top: 120px; }
+}

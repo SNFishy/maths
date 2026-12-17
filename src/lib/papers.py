@@ -84,6 +84,8 @@ def qbank(CHS, per=40):
         for s in C["short"][:6]:
             mk = _marks(s["q"])
             add(topic=short, type="explain" if re.match(r"(Explain|Prove|Show|Justify|Describe)", s["q"]) else "short", level=2 if mk <= 3 else 3, marks=mk, q=s["q"], options=None, answer=None, ms=s["ms"], guidance=s["g"] or "")
+        for e in C.get("explain", []):
+            add(topic="Explain and interpret", type="explain", level=3, marks=e["marks"], q=e["q"], options=None, answer=None, ms=e["ms"], guidance="One mark for each point, in any order and any wording that means the same.")
         used = {}
         i = 0
         while k < per and i < 400:
@@ -119,6 +121,18 @@ def _question(n, seed, target, title):
     return parts
 
 
+def _explain_q(C, i=0):
+    """The chapter's long 'explain and interpret' question as a one-part paper question."""
+    ex = C.get("explain") or []
+    if not ex:
+        return None
+    e = ex[i % len(ex)]
+    txt = re.sub(r"\s*\[\d+\]\s*$", "", e["q"])
+    pts = [m if "✓" in m else m + " ✓" for m in e["ms"]]
+    return ("This question asks you to **explain and interpret**. Write in full sentences.", C["n"],
+            [(txt, e["marks"], pts, " ".join(["B1"] * e["marks"]), "Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question.", None, "Explain and interpret")])
+
+
 def _paper_md(code, title, lead, qs, paper_path, ms_path, mins, tabs_md, crumbs, n_for_fm, tabs_ms, chapters_in, hub):
     total = sum(p[1] for _, _, parts in qs for p in parts)
     qs_list = [[k + 1, sum(p[1] for p in parts)] for k, (_, _, parts) in enumerate(qs)]
@@ -129,10 +143,13 @@ def _paper_md(code, title, lead, qs, paper_path, ms_path, mins, tabs_md, crumbs,
             f"> [!paper] {code} · {lead}\n> **{title}**\n> Time allowed: **{mins // 60} hour{'s' if mins >= 120 else ''}{f' {mins % 60} minutes' if mins % 60 else ''}** · Total: **{total} marks**\n>\n" + INTRO +
             f"\n>\n> When you finish, mark it with [[{ms_path.split('/')[-1][:-3]}]] and log your score and mistakes in [[Exam Prep]].",
             dv("timer", {"paper": paper_path, "code": code, "mins": mins, "qs": qs_list}),
+            dv("grades", {"code": code, "paper": paper_path, "marks": total, "mins": mins, **({"chapter": n_for_fm} if n_for_fm else {})}),
+            dv("photo", {"code": code, "where": "paper", "marks": total, "ms": ms_path}),
             dv("xmark", {"paper": paper_path, "ms": ms_path, "code": code, "marks": total})]
     ms = [fm(["oc-paper", "oc-site", "oc-exam", "oc-xpaper"], ["oc/markscheme"], **({"chapter": n_for_fm} if n_for_fm else {}), page="markscheme", paper=code, type="markscheme"),
           site(hub), crumbs, tabs_ms or "",
           dv("openx", {"items": [[paper_path, "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"}),
+          dv("photo", {"code": code, "where": "ms", "marks": total}),
           f"> [!ms] {code} Mark Scheme · {title}\n> Maximum mark **{total}**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.\n"
           "> **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.\n"
           "> A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted."]
@@ -178,6 +195,9 @@ def build(CHS, TOTAL):
         for k in range(5):
             parts = _question(n, f"{code}-{k}", 10, C["title"])
             qs.append((f"This question is about **{parts[0][6].lower() if parts else C['title'].lower()}**.", n, parts))
+        xq = _explain_q(C)
+        if xq:
+            qs.append(xq)
         t0 = CH.tabs(C, "Paper", TOTAL, "Exam Paper")
         tabs = t0.replace("**Paper**", "**Paper** [[" + nn + " Mark Scheme|Mark scheme]]")
         tabs_ms = t0.replace("**Paper**", "[[" + nn + " Exam Paper|Paper]] **Mark scheme**")
@@ -202,6 +222,10 @@ def build(CHS, TOTAL):
                 seq = pool[:]
                 r.shuffle(seq)
                 seq = (seq * 3)[:max(8, len(pool))]
+            xpool = [c for c in pool if CHS[c].get("explain")]
+            xq = _explain_q(CHS[r.choice(xpool)], p) if xpool else None
+            full_target = target
+            target = target - (xq[2][0][1] if xq else 0)
             qs, tot, k = [], 0, 0
             while tot < target and k < len(seq) * 2:
                 n = seq[k % len(seq)]
@@ -223,6 +247,10 @@ def build(CHS, TOTAL):
                         over = 0
                         break
             qs.sort(key=lambda x: sum(p[1] for p in x[2]))           # easier (shorter) questions first, as in real papers
+            if xq:
+                qs.append(xq)                                         # the long written question goes last
+                tot += xq[2][0][1]
+            target = full_target
             crumbs = back([["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], ["Practice Papers", "Practice Papers"], [None, code]])
             used = sorted({x[1] for x in qs})
             pmd, mmd, tot, ck = _paper_md(code, f"{title} · Paper {p}", lead, qs, pp, mp, mins, None, crumbs, None, None, used, "Exam Prep")

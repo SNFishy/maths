@@ -5,7 +5,7 @@ paper: "Y2-06"
 marks: 80
 type: "paper"
 markscheme: "Y2-06 Mark Scheme"
-chapters: [47, 48, 49, 50, 51, 52, 53, 54, 55]
+chapters: [47, 48, 49, 50, 51, 52, 53, 55]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-06 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Paper.md", "code": "Y2-06", "mins": 120, "qs": [[1, 6], [2, 8], [3, 8], [4, 8], [5, 9], [6, 10], [7, 10], [8, 10], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Paper.md", "code": "Y2-06", "mins": 120, "qs": [[1, 7], [2, 8], [3, 9], [4, 9], [5, 10], [6, 11], [7, 11], [8, 11], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-06", "paper": "06 Exam Prep/Practice Papers/Y2-06 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-06", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,36 +55,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-06 Mark Scheme.md", "code": "Y2-06", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **multivariable calculus**.
+<span class="xq">1</span> This question is about **numerical analysis**.
 
-<span class="xp">(a)</span> $f(x, y) = x^{2} + 4 x + 2 y^{2} + 4$ has one stationary point, at $(-2, 0)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> Find $\nabla^2 f$ for $f = x^{3} - 3 x y^{2}$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> One Jacobi iteration from $(0, 0)$ for $4x  + y = 3$, $-2x + 8y = -8$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find $\nabla\times\mathbf F$ at $(2, 0, 1)$ for $\mathbf F = (\sin{\left(y \right)}, \cos{\left(x \right)}, z)$. (Type three components.) <span class="xm">[3]</span>
+<span class="xp">(b)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Evaluate $\displaystyle\oint_C - 3 y\,dx + 3 x\,dy$ anticlockwise round the circle $x^2 + y^2 = 4$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> How many bisection steps guarantee an interval of width at most $0.01$ starting from $[0, 2]$? <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **inner product spaces**.
+<span class="xq">2</span> This question is about **inner product spaces**.
 
 <span class="xp">(a)</span> Find $\langle \mathbf u, \mathbf v\rangle$ for $\mathbf u = (-4, 1, -4, -4)$ and $\mathbf v = (2, -3, 3, -4)$ (standard inner product). <span class="xm">[1]</span>
 
@@ -91,24 +89,24 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **complex analysis**.
+<span class="xq">3</span> This question is about **multivariable calculus**.
 
-<span class="xp">(a)</span> Evaluate $\displaystyle\oint_{|z| = 1.5} \frac{dz}{(z - 1)(z - 4)}$ (anticlockwise). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the principal value of $i^i$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{2}}$ about $z = 0$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> $f(x, y) = x^{2} + 4 x + 2 y^{2} + 4$ has one stationary point, at $(-2, 0)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **joint distributions and limit theorems**.
+<span class="xp">(b)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the directional derivative of $f = x^{2} + 3 x y - y^{2}$ at $(-3, 3)$ in the direction of $\begin{pmatrix}4 \\ 3\end{pmatrix}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $\mathrm{Var}(X) = 25$, $\mathrm{Var}(Y) = 1$, $\mathrm{Cov}(X, Y) = -1.5$. Find $\mathrm{Var}(2 X + 2 Y)$. <span class="xm">[2]</span>
 
@@ -130,29 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **numerical analysis**.
-
-<span class="xp">(a)</span> One Jacobi iteration from $(0, 0)$ for $4x  + y = 3$, $-2x + 8y = -8$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the value at $x = 4$ of the quadratic interpolating $(0, 5)$, $(1, 8)$, $(2, 0)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> How many bisection steps guarantee an interval of width at most $1e-05$ starting from $[0, 2]$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">7</span> This question is about **statistical inference**.
+<span class="xq">5</span> This question is about **statistical inference**.
 
 <span class="xp">(a)</span> An estimator has bias $0$ and variance $1$. Find its mean squared error. <span class="xm">[1]</span>
 
@@ -169,29 +145,34 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> A die-like experiment with $5$ equally likely outcomes gives observed counts 16, 13, 8, 21, 17. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
+<span class="xp">(d)</span> A die-like experiment with $6$ equally likely outcomes gives observed counts 18, 8, 21, 6, 11, 14. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **fourier series and pdes**.
+<span class="xq">6</span> This question is about **vector calculus**.
 
-<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Find $\nabla^2 f$ for $f = x^{3} - 3 x y^{2}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find $\nabla\times\mathbf F$ at $(2, 0, 1)$ for $\mathbf F = (\sin{\left(y \right)}, \cos{\left(x \right)}, z)$. (Type three components.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Use d'Alembert's formula for $u_{tt} = u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(0, 1)$ (4 s.f.). <span class="xm">[3]</span>
+<span class="xp">(c)</span> Evaluate $\displaystyle\oint_C - 3 y\,dx + 3 x\,dy$ anticlockwise round the circle $x^2 + y^2 = 4$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> For $f(x) = x$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{1}$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> $\mathbf F = (- 6 x y + z, - 3 x^{2} - 3 z^{2}, x - 6 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **rings and fields**.
+<span class="xq">7</span> This question is about **rings and fields**.
 
 <span class="xp">(a)</span> Find the smallest non-negative $x$ with $x \equiv 1 \pmod{5}$ and $x \equiv 2 \pmod{11}$. <span class="xm">[3]</span>
 
@@ -214,6 +195,35 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-06 Pa
 >
 
 <span class="xp">(e)</span> Find the monic gcd of $x^{3} - x^{2} - 4 x + 4$ and $x^{3} - 3 x^{2} - 6 x + 8$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **complex analysis**.
+
+<span class="xp">(a)</span> Evaluate $\displaystyle\oint_{|z| = 1.5} \frac{dz}{(z - 1)(z - 4)}$ (anticlockwise). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the principal value of $i^i$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{2}}$ about $z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the residue of $f(z) = \frac{1}{\left(z - 4\right) \left(z - 2\right)}$ at $z = 2$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the least squares solution of an inconsistent system $A\mathbf x = \mathbf b$ satisfies $A^TA\hat{\mathbf x} = A^T\mathbf b$, in terms of projection. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

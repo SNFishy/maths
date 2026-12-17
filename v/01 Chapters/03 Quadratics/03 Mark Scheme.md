@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Quadratics/03 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH03", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH03 Mark Scheme · Chapter 3: Quadratics
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Quadratics/03 Exam P
 | 5 (b) | $x^{2} - 2 x + 10 = \left(x - 1\right)^{2} + 9$ ✓ <br> $p = -1$ and $q = 9$ ✓ <br> Turning point $(1, 9)$ ✓ | 3 | M1 M1 A1 | Final answer $\left(x - 1\right)^{2} + 9;\ (1, 9)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Factorise: $\left(x + 8\right) \left(3 x - 2\right) = 0$ ✓ <br> Answer: $x = -8 \text{ or } x = \frac{2}{3}$ ✓ | 2 | M1 A1 | Final answer $x = -8 \text{ or } x = \frac{2}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Two real roots: $b^2 - 4ac > 0$. ✓ <br> $k^2 > 48$ ✓ <br> Answer: $k < -4 \sqrt{3} \text{ or } k > 4 \sqrt{3}$ ✓ | 3 | M1 M1 A1 | Final answer $k < -4 \sqrt{3} \text{ or } k > 4 \sqrt{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Rearrange to $5t^2 - 20t + 25 = 0$, i.e. $t^2 - 4t + 5 = 0$ ✓ <br> Discriminant $16 - 20 = -4 < 0$ ✓ <br> No real solutions, so the ball never reaches 25 m ✓ <br> Maximum height is $20$ m (at $t = 2$) ✓ <br> Limitation: ignores air resistance / ball's size / model invalid after it lands ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

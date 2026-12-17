@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-06 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-06 Paper.md", "code": "FM-06", "mins": 90, "qs": [[1, 7], [2, 7], [3, 9], [4, 12], [5, 13], [6, 13], [7, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-06 Paper.md", "code": "FM-06", "mins": 90, "qs": [[1, 6], [2, 7], [3, 7], [4, 9], [5, 13], [6, 13], [7, 14], [8, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-06", "paper": "06 Exam Prep/Practice Papers/FM-06 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-06", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-06 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-06 Mark Scheme.md", "code": "FM-06", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **induction, series and roots of polynomials**.
+<span class="xq">1</span> This question is about **differential equations**.
+
+<span class="xp">(a)</span> Find a particular integral of $y'' + 2y' + y = x + 5$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> A particle moves with $\ddot x = -x$ and amplitude $4$ m. Find its maximum speed (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **induction, series and roots of polynomials**.
 
 <span class="xp">(a)</span> Evaluate $\displaystyle\sum_{r=1}^{39} 1r^2  + 0r$. <span class="xm">[2]</span>
 
@@ -62,7 +84,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-06 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **polar coordinates**.
+<span class="xq">3</span> This question is about **polar coordinates**.
 
 <span class="xp">(a)</span> Find the Cartesian equation of $r\sin\theta = 2$. <span class="xm">[1]</span>
 
@@ -79,7 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **further calculus**.
+<span class="xq">4</span> This question is about **further calculus**.
 
 <span class="xp">(a)</span> The region under $y = x^{2}$ from $x = 0$ to $x = 1$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume. <span class="xm">[4]</span>
 
@@ -94,23 +116,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-06 Pa
 <span class="xp">(c)</span> Find the mean value of $\frac{1}{x}$ over $[1, 2]$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **differential equations**.
-
-<span class="xp">(a)</span> Find a particular integral of $y'' + 2y' + y = x + 5$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $\dfrac{d^2y}{dx^2}  + 4\dfrac{dy}{dx}  + 0y = 0$ given $y(0) = 3$ and $y'(0) = -2$. <span class="xm">[6]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(c)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $8$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 <span class="xq">5</span> This question is about **complex numbers**.
@@ -192,6 +197,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-06 Pa
 <span class="xp">(e)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{- 3 x + \sin{\left(3 x \right)}}{x^{3}}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A spring system is modelled by $\ddot x + 2k\dot x + 9x = 0$. Explain how the value of $k$ decides the type of motion, and interpret each case physically. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

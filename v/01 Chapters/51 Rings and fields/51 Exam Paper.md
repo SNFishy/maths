@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 51
 page: "paper"
 paper: "CH51"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "51 Mark Scheme"
 chapters: [51]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/51 Rings and fields/51 
 
 > [!paper] CH51 · Chapter paper
 > **Chapter 51: Rings and fields**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/51 Rings and fields/51 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/51 Rings and fields/51 Exam Paper.md", "code": "CH51", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/51 Rings and fields/51 Exam Paper.md", "code": "CH51", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/51 Rings and fields/51 Exam Paper.md", "ms": "01 Chapters/51 Rings and fields/51 Mark Scheme.md", "code": "CH51", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH51", "paper": "01 Chapters/51 Rings and fields/51 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 51})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH51", "where": "paper", "marks": 58, "ms": "01 Chapters/51 Rings and fields/51 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/51 Rings and fields/51 Exam Paper.md", "ms": "01 Chapters/51 Rings and fields/51 Mark Scheme.md", "code": "CH51", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **finite fields**.
@@ -175,6 +185,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/51 Rings and fields/51 Ex
 >
 
 <span class="xp">(e)</span> Find the monic gcd of $x^{3} + 3 x^{2} - 16 x - 48$ and $x^{3} + 9 x^{2} + 26 x + 24$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\mathbb Z_6$ is not an integral domain but $\mathbb Z_7$ is a field, and what property of $6$ and $7$ is responsible. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

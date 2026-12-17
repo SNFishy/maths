@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/61 Linear models/61 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH61", "where": "ms", "marks": 55})
+```
+
 > [!ms] CH61 Mark Scheme · Chapter 61: Linear models
-> Maximum mark **50**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -66,6 +71,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/61 Linear models/61 Exa
 | 5 (b) | $\hat y = 16$ ✓ <br> Answer: $16$ ✓ | 2 | M1 A1 | Final answer $16$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $\mathrm{SE}(\hat\beta_1) = s/\sqrt{S_{xx}} = 0.0460$ ✓ <br> Answer: $0.0460$ ✓ | 2 | M1 A1 | Final answer $0.0460$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $X^TX = \left(\begin{matrix}3 & 3\\3 & 17\end{matrix}\right)$, $X^T\mathbf y = \left(\begin{matrix}-2\\-12\end{matrix}\right)$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $(\frac{1}{21}, - \frac{5}{7})$ ✓ | 4 | M1 M1 M1 A1 | Final answer $(\frac{1}{21}, - \frac{5}{7})$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Each extra hour is associated with $3.2$ more marks on average ✓ <br> $R^2 = 0.45$: 45% of the variation in scores is explained by the model ✓ <br> 55% is due to other factors ✓ <br> Correlation is not causation: confounders such as ability or motivation ✓ <br> An experiment (random allocation) would be needed for a causal claim ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -20,7 +20,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Progress",
 > Where you lose marks, from your papers, trainers, recall checks and mistake log
 
 > [!about]- How this page works
-> Red cells are your weakest areas, and grey cells have no data yet. Click a chapter to open it. The *Focus next* list at the top combines every measure.
+> Red is weakest, grey has no data yet. *Focus next* combines every measure, with buttons to practise that chapter or open its level drill. *Weakest question types* comes from the drills, so you can see exactly which kind of question costs you marks. Click any chapter to open its notes.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

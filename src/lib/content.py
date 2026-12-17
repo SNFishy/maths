@@ -170,3 +170,61 @@ def blocks_h3(s):
                 example = x
         out.append({"name": name, "latex": latex, "where": where, "use": use, "example": example, "md": body})
     return out
+
+
+def parse_extras(path):
+    """content/extras/*.md: '@@ N' starts a chapter; sections '=== thm' ('Name :: statement :: proof idea'),
+    '=== walk' ('### Title', 'q: ...', '1. prompt :: working', 'ans: ...') and '=== explain' (blocks like 'short')."""
+    out, cur, sec, buf = {}, None, None, []
+    def flush():
+        if cur is not None and sec:
+            out.setdefault(cur, {})[sec] = "\n".join(buf).strip("\n")
+    for line in open(path, encoding="utf-8").read().split("\n"):
+        m = re.match(r"^@@ (\d+)\s*$", line)
+        if m:
+            flush(); cur, sec, buf = int(m.group(1)), None, []
+            continue
+        m = re.match(r"^=== (\w+)\s*$", line)
+        if m:
+            flush(); sec, buf = m.group(1), []
+            continue
+        buf.append(line)
+    flush()
+    res = {}
+    for n, secs in out.items():
+        R = res.setdefault(n, {"thm": [], "walk": [], "explain": []})
+        for l in lines(secs.get("thm")):
+            p = [x.strip() for x in l.split(" :: ")]
+            assert len(p) == 3, (path, l)
+            R["thm"].append({"name": p[0], "stmt": p[1], "proof": p[2]})
+        for name, body in blocks_h3_raw(secs.get("walk", "")):
+            w = {"name": name, "q": "", "steps": [], "ans": ""}
+            for x in body.split("\n"):
+                x = x.strip()
+                mm = re.match(r"^\d+\.\s+(.*)$", x)
+                if mm:
+                    a, b = [y.strip() for y in mm.group(1).split(" :: ", 1)]
+                    w["steps"].append({"p": a, "w": b})
+                elif x.startswith("q:"):
+                    w["q"] = x[2:].strip()
+                elif x.startswith("ans:"):
+                    w["ans"] = x[4:].strip()
+            assert w["q"] and len(w["steps"]) >= 3, (path, n, name)
+            R["walk"].append(w)
+        for blk in re.split(r"\n\s*\n", secs.get("explain", "").strip()):
+            if not blk.strip():
+                continue
+            d = {"q": "", "ms": [], "kw": []}
+            for x in blk.split("\n"):
+                x = x.strip()
+                if x.startswith("ms:"):
+                    d["ms"] = [y.strip() for y in x[3:].split(" | ")]
+                elif x.startswith("kw:"):
+                    d["kw"] = [[a.strip() for a in k.split("|")] for k in x[3:].split(";")]
+                elif x:
+                    d["q"] = (d["q"] + " " + x).strip()
+            m = re.search(r"\[(\d+)\]\s*$", d["q"])
+            assert m and len(d["ms"]) == int(m.group(1)), (path, n, d["q"][:60], len(d["ms"]))
+            d["marks"] = int(m.group(1))
+            R["explain"].append(d)
+    return res

@@ -19,6 +19,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-06 Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-06", "where": "ms", "marks": 80})
+```
+
 > [!ms] Y1-06 Mark Scheme · University Year 1 examination · Paper 6
 > Maximum mark **80**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
@@ -28,12 +33,15 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-06 
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
 | 1 (a) | $\lambda^2 - (\text{tr}\,\mathbf A)\lambda + \det\mathbf A$, with tr $= 5$ and det $= 10$ ✓ <br> Answer: $\lambda^{2} - 5 \lambda + 10$ ✓ | 2 | M1 A1 | Final answer $\lambda^{2} - 5 \lambda + 10$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (b) | $\mathbf A = \mathbf P\mathbf D\mathbf P^{-1}$ with $\mathbf D = \mathrm{diag}(-3, 1)$ ✓ <br> $\mathbf A^{3} = \mathbf P\mathbf D^{3}\mathbf P^{-1} = \left(\begin{matrix}-27 & 56\\0 & 1\end{matrix}\right)$ ✓ <br> Correct method ✓ <br> Answer: $0$ ✓ | 4 | M1 M1 M1 A1 | Final answer $0$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 2
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | $\tfrac00$ form: differentiate top and bottom (repeat if needed). ✓ <br> Correct method ✓ <br> Answer: $3$ ✓ | 3 | M1 M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (b) | Right value: $3 + k$ ✓ <br> Answer: $-6$ ✓ | 2 | M1 A1 | Final answer $-6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (a) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $21$ ✓ | 2 | M1 A1 | Final answer $21$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (b) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $6$ ✓ | 2 | M1 A1 | Final answer $6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (c) | Answer: $3$ ✓ | 1 | B1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (d) | Answer: $81$ ✓ | 1 | B1 | Final answer $81$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 3
 | Question | Answer | Marks | AO | Guidance |
@@ -44,26 +52,25 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-06 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 4 (a) | Answer: $55$ ✓ | 1 | B1 | Final answer $55$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (b) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $21$ ✓ | 2 | M1 A1 | Final answer $21$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (c) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $6$ ✓ | 2 | M1 A1 | Final answer $6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (d) | Answer: $3$ ✓ | 1 | B1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (e) | Answer: $81$ ✓ | 1 | B1 | Final answer $81$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (a) | Try $y = k$: $-1k = 5$ ✓ <br> Answer: $y = -5$ ✓ | 2 | M1 A1 | Final answer $y = -5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (b) | Integrating factor $e^{-1x}$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $y = - 4 x + 8 e^{x} - 4$ ✓ | 5 | M1 M1 M1 M1 A1 | Final answer $y = - 4 x + 8 e^{x} - 4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (c) | Try $y = k$: $-6k = 5$ ✓ <br> Answer: $y = - \frac{5}{6}$ ✓ | 2 | M1 A1 | Final answer $y = - \frac{5}{6}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 5
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 5 (a) | Try $y = k$: $-1k = 5$ ✓ <br> Answer: $y = -5$ ✓ | 2 | M1 A1 | Final answer $y = -5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (b) | Integrating factor $e^{-1x}$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $y = - 4 x + 8 e^{x} - 4$ ✓ | 5 | M1 M1 M1 M1 A1 | Final answer $y = - 4 x + 8 e^{x} - 4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 5 (c) | Try $y = k$: $-6k = 5$ ✓ <br> Answer: $y = - \frac{5}{6}$ ✓ | 2 | M1 A1 | Final answer $y = - \frac{5}{6}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (a) | $\dfrac{1}{(2n-1)(2n+1)} = \tfrac12\left(\dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right)$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (b) | Add the first 6 terms. ✓ <br> Answer: $\frac{63}{64}$ ✓ | 2 | M1 A1 | Final answer $\frac{63}{64}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (c) | Ratio test: $\left\vert \dfrac{x}{n+1}\right\vert  \to 0$ for every $x$. ✓ <br> Answer: infinity ✓ | 2 | M1 A1 | Final answer $\infty$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 5 (d) | p-series with $p = \tfrac12 \le 1$. ✓ <br> Answer: diverges ✓ | 2 | M1 A1 | Final answer $\text{diverges}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 6
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 6 (a) | $\dfrac{1}{(2n-1)(2n+1)} = \tfrac12\left(\dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right)$ ✓ <br> Correct method ✓ <br> Answer: $\frac{1}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (b) | Add the first 6 terms. ✓ <br> Answer: $\frac{63}{64}$ ✓ | 2 | M1 A1 | Final answer $\frac{63}{64}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (c) | Ratio test: $\left\vert \dfrac{x}{n+1}\right\vert  \to 0$ for every $x$. ✓ <br> Answer: infinity ✓ | 2 | M1 A1 | Final answer $\infty$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 6 (d) | p-series with $p = \tfrac12 \le 1$. ✓ <br> Answer: diverges ✓ | 2 | M1 A1 | Final answer $\text{diverges}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (a) | $\dfrac{3}{n} < 0.001 \iff n > 3000$ ✓ <br> Answer: $3001$ ✓ | 2 | M1 A1 | Final answer $3001$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (b) | Divide top and bottom by the highest power of $n$. ✓ <br> Answer: $\frac{1}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (c) | $\ell = \sqrt{12 + \ell}$, so $\ell^2 - \ell - 12 = 0$ ✓ <br> Correct method ✓ <br> Answer: $4$ ✓ | 3 | M1 M1 A1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 6 (d) | $\left(1 + \frac{a}{n}\right)^n \to e^a$ ✓ <br> Answer: $e^{4}$ ✓ | 2 | M1 A1 | Final answer $e^{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 7
 | Question | Answer | Marks | AO | Guidance |
@@ -93,11 +100,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-06 
 ### Question 10
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 10 (a) | $\dfrac{3}{n} < 0.001 \iff n > 3000$ ✓ <br> Answer: $3001$ ✓ | 2 | M1 A1 | Final answer $3001$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 10 (b) | Divide top and bottom by the highest power of $n$. ✓ <br> Answer: $\frac{1}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 10 (c) | $\ell = \sqrt{12 + \ell}$, so $\ell^2 - \ell - 12 = 0$ ✓ <br> Correct method ✓ <br> Answer: $4$ ✓ | 3 | M1 M1 A1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 10 (d) | $\left(1 + \frac{a}{n}\right)^n \to e^a$ ✓ <br> Answer: $e^{4}$ ✓ | 2 | M1 A1 | Final answer $e^{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 10 (e) | $\dfrac{3}{n} < 0.01 \iff n > 300$ ✓ <br> Answer: $301$ ✓ | 2 | M1 A1 | Final answer $301$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 10 (a) | Take any non-identity element $g$ ✓ <br> The order of $g$ divides $p$ (Lagrange) ✓ <br> It is not $1$, so it is $p$ ✓ <br> So $\langle g\rangle$ is the whole group: cyclic ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

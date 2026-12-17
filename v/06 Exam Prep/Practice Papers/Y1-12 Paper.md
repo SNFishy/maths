@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-12 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Paper.md", "code": "Y1-12", "mins": 120, "qs": [[1, 7], [2, 8], [3, 9], [4, 9], [5, 9], [6, 11], [7, 13], [8, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Paper.md", "code": "Y1-12", "mins": 120, "qs": [[1, 4], [2, 7], [3, 8], [4, 9], [5, 9], [6, 11], [7, 13], [8, 14], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-12", "paper": "06 Exam Prep/Practice Papers/Y1-12 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-12", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-12 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-12 Mark Scheme.md", "code": "Y1-12", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **logic, sets and proof**.
+<span class="xq">1</span> This question is about **eigenvalues and diagonalisation**.
+
+<span class="xp">(a)</span> Find an eigenvector of $\left(\begin{matrix}-4 & 0\\-4 & -2\end{matrix}\right)$ for the eigenvalue $\lambda = -4$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> A $3\times3$ matrix has eigenvalues $4, -1, -3$. Find its trace. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> $|A| = 76$, $|B| = 34$ and $|A \cap B| = 12$. Find $|A \cup B|$. <span class="xm">[1]</span>
 
@@ -72,7 +94,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **linear systems and vector spaces**.
+<span class="xq">3</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find the rank of $\left(\begin{matrix}-3 & -2 & -3\\-6 & -4 & -6\\0 & 0 & 0\end{matrix}\right)$. <span class="xm">[2]</span>
 
@@ -94,7 +116,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **integration techniques and applications**.
+<span class="xq">4</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Find the arc length of $y = 2 x$ from $x = 0$ to $x = 4$. <span class="xm">[4]</span>
 
@@ -111,7 +133,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **sequences and limits**.
+<span class="xq">5</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> $a_1 = 1$ and $a_{n+1} = \sqrt{6 + a_n}$. Assuming the sequence converges, find its limit. <span class="xm">[3]</span>
 
@@ -131,23 +153,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Pa
 <span class="xp">(d)</span> Find $\displaystyle\lim_{n\to\infty} \left(1 + \frac{1}{n}\right)^{n}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **eigenvalues and diagonalisation**.
-
-<span class="xp">(a)</span> Find an eigenvector of $\left(\begin{matrix}-4 & 0\\-4 & -2\end{matrix}\right)$ for the eigenvalue $\lambda = -4$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}5 & 1\\0 & -5\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $\mathbf A = \left(\begin{matrix}3 & 0\\-6 & -3\end{matrix}\right)$. Use diagonalisation to find the $(2, 1)$ entry of $\mathbf A^{5}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
 >
 
 <span class="xq">6</span> This question is about **probability and random variables**.
@@ -224,6 +229,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-12 Pa
 <span class="xp">(e)</span> Find the degree-2 Taylor polynomial of $f(x) = e^{x}$ about $x = 1$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 23
 page: "paper"
 paper: "CH23"
-marks: 51
+marks: 56
 type: "paper"
 markscheme: "23 Mark Scheme"
 chapters: [23]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 The normal distribut
 
 > [!paper] CH23 · Chapter paper
 > **Chapter 23: The normal distribution**
-> Time allowed: **1 hour** · Total: **51 marks**
+> Time allowed: **1 hour** · Total: **56 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 The normal distribut
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 The normal distribution/23 Exam Paper.md", "code": "CH23", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/23 The normal distribution/23 Exam Paper.md", "code": "CH23", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 The normal distribution/23 Exam Paper.md", "ms": "01 Chapters/23 The normal distribution/23 Mark Scheme.md", "code": "CH23", "marks": 51})
+await dv.view("_Scripts/grades", {"code": "CH23", "paper": "01 Chapters/23 The normal distribution/23 Exam Paper.md", "marks": 56, "mins": 60, "chapter": 23})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH23", "where": "paper", "marks": 56, "ms": "01 Chapters/23 The normal distribution/23 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 The normal distribution/23 Exam Paper.md", "ms": "01 Chapters/23 The normal distribution/23 Mark Scheme.md", "code": "CH23", "marks": 56})
 ```
 
 <span class="xq">1</span> This question is about **inverse normal**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/23 The normal distributio
 <span class="xp">(d)</span> $X \sim B(50, 0.3)$. Use a normal approximation with a continuity correction to estimate $P(X \le 10)$, to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The lengths of 200 bolts have mean 30.1 mm, standard deviation 0.4 mm, and the histogram is symmetric. Explain why a normal model may be suitable and describe how you would check it using the data. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 3
 page: "paper"
 paper: "CH03"
-marks: 55
+marks: 60
 type: "paper"
 markscheme: "03 Mark Scheme"
 chapters: [3]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Quadratics/03 Mark S
 
 > [!paper] CH03 · Chapter paper
 > **Chapter 3: Quadratics**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/03 Quadratics/03 Mark S
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/03 Quadratics/03 Exam Paper.md", "code": "CH03", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/03 Quadratics/03 Exam Paper.md", "code": "CH03", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/03 Quadratics/03 Exam Paper.md", "ms": "01 Chapters/03 Quadratics/03 Mark Scheme.md", "code": "CH03", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH03", "paper": "01 Chapters/03 Quadratics/03 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 3})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH03", "where": "paper", "marks": 60, "ms": "01 Chapters/03 Quadratics/03 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/03 Quadratics/03 Exam Paper.md", "ms": "01 Chapters/03 Quadratics/03 Mark Scheme.md", "code": "CH03", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **turning points**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/03 Quadratics/03 Exam Pap
 <span class="xp">(d)</span> Find the set of values of $k$ for which $4x^2 + kx + 3 = 0$ has two distinct real roots. (Use $x$ for $k$ when you type the answer, e.g. -2 < x < 2.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The height of a ball is modelled by $h = 20t - 5t^2$ metres, $t$ seconds after it is thrown. Interpret the discriminant of $20t - 5t^2 = 25$ in this context, and comment on one limitation of the model. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

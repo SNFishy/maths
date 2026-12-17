@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 31
 page: "paper"
 paper: "CH31"
-marks: 52
+marks: 57
 type: "paper"
 markscheme: "31 Mark Scheme"
 chapters: [31]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/31 Further vectors/31 M
 
 > [!paper] CH31 · Chapter paper
 > **Chapter 31: Further vectors**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/31 Further vectors/31 M
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/31 Further vectors/31 Exam Paper.md", "code": "CH31", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/31 Further vectors/31 Exam Paper.md", "code": "CH31", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 10], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/31 Further vectors/31 Exam Paper.md", "ms": "01 Chapters/31 Further vectors/31 Mark Scheme.md", "code": "CH31", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH31", "paper": "01 Chapters/31 Further vectors/31 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 31})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH31", "where": "paper", "marks": 57, "ms": "01 Chapters/31 Further vectors/31 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/31 Further vectors/31 Exam Paper.md", "ms": "01 Chapters/31 Further vectors/31 Mark Scheme.md", "code": "CH31", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **vector product**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/31 Further vectors/31 Exa
 <span class="xp">(d)</span> Find the distance from $(0, 3, -4)$ to the plane $3 x - 3 y - 2 z = 10$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how to decide whether two lines in 3D are parallel, intersecting or skew, and what "skew" means geometrically. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

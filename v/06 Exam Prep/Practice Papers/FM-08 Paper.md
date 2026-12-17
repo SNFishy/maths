@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-08 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-08 Paper.md", "code": "FM-08", "mins": 90, "qs": [[1, 5], [2, 6], [3, 6], [4, 7], [5, 8], [6, 8], [7, 9], [8, 13], [9, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-08 Paper.md", "code": "FM-08", "mins": 90, "qs": [[1, 5], [2, 6], [3, 7], [4, 7], [5, 8], [6, 8], [7, 8], [8, 11], [9, 11], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-08", "paper": "06 Exam Prep/Practice Papers/FM-08 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-08", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-08 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -57,26 +67,24 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-08 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **complex numbers**.
+<span class="xq">2</span> This question is about **matrices**.
 
-<span class="xp">(a)</span> Write $\dfrac{- 4 i}{-4 + 3 i}$ in the form $a + bi$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Write down the matrix for a reflection in y = x. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the square roots of $-7 + 24 i$. <span class="xm">[4]</span>
+<span class="xp">(b)</span> Find $\mathbf{AB}$ where $\mathbf{A} = \left(\begin{matrix}3 & 1\\2 & 5\end{matrix}\right)$ and $\mathbf{B} = \left(\begin{matrix}1 & -4\\2 & 0\end{matrix}\right)$. (Type rows like 1 2; 3 4.) <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **differential equations**.
+<span class="xp">(c)</span> Find $k$ such that $\begin{pmatrix} 5 & -2 \\ -6 & k \end{pmatrix}$ is singular. <span class="xm">[2]</span>
 
-<span class="xp">(a)</span> Solve $\dfrac{d^2y}{dx^2}  - 4\dfrac{dy}{dx}  + 4y = 0$ given $y(0) = -2$ and $y'(0) = 0$. <span class="xm">[6]</span>
-
-> [!answerlines|6]
+> [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **induction, series and roots of polynomials**.
+<span class="xq">3</span> This question is about **induction, series and roots of polynomials**.
 
 <span class="xp">(a)</span> The roots of $x^{3} - 5 x^{2} + x + 5 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $-1\alpha, -1\beta, -1\gamma$. <span class="xm">[3]</span>
 
@@ -93,24 +101,53 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-08 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **matrices**.
+<span class="xq">4</span> This question is about **maclaurin series and limits**.
 
-<span class="xp">(a)</span> Write down the matrix for a reflection in y = x. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find $\mathbf{AB}$ where $\mathbf{A} = \left(\begin{matrix}3 & 1\\2 & 5\end{matrix}\right)$ and $\mathbf{B} = \left(\begin{matrix}1 & -4\\2 & 0\end{matrix}\right)$. (Type rows like 1 2; 3 4.) <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Solve $\;3 x - y + 3 z = -15,\ 2 x - 3 y - 2 z = -17,\ 2 x + z = -8$. Give $(x, y, z)$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{e^{2 x} - 1}{\sin{\left(2 x \right)}}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **polar coordinates**.
+<span class="xp">(b)</span> For which values of $x$ is the Maclaurin series of $\ln(1 + 3x)$ valid? Type the inequality. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> For which values of $x$ is the Maclaurin series of $\ln(1 + 3x)$ valid? Type the inequality. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **further vectors**.
+
+<span class="xp">(a)</span> Find where the line $\mathbf r = \begin{pmatrix}5 \\ -4 \\ 3\end{pmatrix} + \lambda\begin{pmatrix}-3 \\ -3 \\ 2\end{pmatrix}$ meets the plane $2 x - 2 y - 2 z = 24$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the angle between $\begin{pmatrix}1 \\ 0 \\ 2\end{pmatrix}$ and $\begin{pmatrix}-4 \\ -1 \\ 5\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the Cartesian equation of the plane through $(-2, 2, 5)$ with normal $\begin{pmatrix}4 \\ -5 \\ 1\end{pmatrix}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **differential equations**.
+
+<span class="xp">(a)</span> Solve $\dfrac{d^2y}{dx^2}  - 4\dfrac{dy}{dx}  + 4y = 0$ given $y(0) = -2$ and $y'(0) = 0$. <span class="xm">[6]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> A particle moves with $\ddot x = -9x$ and amplitude $6$ m. Find its maximum acceleration (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **polar coordinates**.
 
 <span class="xp">(a)</span> Find the Cartesian equation of $r = 8\cos\theta$. <span class="xm">[2]</span>
 
@@ -122,17 +159,34 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-08 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Convert the polar point $\left(7, \pi\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find the area enclosed by the curve $r = \theta$ for $0 \le \theta \le \pi$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **complex numbers**.
+
+<span class="xp">(a)</span> Write $\dfrac{- 4 i}{-4 + 3 i}$ in the form $a + bi$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find the Cartesian equation of $r = 10\cos\theta$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find the square roots of $-7 + 24 i$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Use de Moivre's theorem to write $\left[1\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right)\right]^{4}$ in the form $a + bi$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the Cartesian equation of the locus $|z + 2 + 1i| = 3$, with $z = x + iy$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **hyperbolic functions**.
+<span class="xq">9</span> This question is about **hyperbolic functions**.
 
 <span class="xp">(a)</span> Solve $\cosh x = 3$, giving exact answers. <span class="xm">[3]</span>
 
@@ -154,51 +208,14 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-08 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **further vectors**.
-
-<span class="xp">(a)</span> Find where the line $\mathbf r = \begin{pmatrix}5 \\ -4 \\ 3\end{pmatrix} + \lambda\begin{pmatrix}-3 \\ -3 \\ 2\end{pmatrix}$ meets the plane $2 x - 2 y - 2 z = 24$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the angle between $\begin{pmatrix}1 \\ 0 \\ 2\end{pmatrix}$ and $\begin{pmatrix}-4 \\ -1 \\ 5\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of the plane through $(-2, 2, 5)$ with normal $\begin{pmatrix}4 \\ -5 \\ 1\end{pmatrix}$. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Find $\operatorname{arsinh}\,\frac{5}{4}$ in logarithmic form. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find $\begin{pmatrix}5 \\ -5 \\ -2\end{pmatrix} \times \begin{pmatrix}4 \\ -2 \\ 2\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find the distance from $(0, -3, -2)$ to the plane $x - 3 y - 4 z = 8$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">9</span> This question is about **maclaurin series and limits**.
-
-<span class="xp">(a)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{e^{2 x} - 1}{\sin{\left(2 x \right)}}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> For which values of $x$ is the Maclaurin series of $\ln(1 + 3x)$ valid? Type the inequality. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the Maclaurin series of $\ln{\left(1 - x \right)}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the Maclaurin series of $- \sin{\left(3 x \right)}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
+<span class="xp">(a)</span> A hanging cable takes the shape $y = a\cosh\frac{x}{a}$. Explain why this is not a parabola, and why the two are similar near the lowest point. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

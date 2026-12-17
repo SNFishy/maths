@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Moments and friction/27 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH27", "where": "ms", "marks": 57})
+```
+
 > [!ms] CH27 Mark Scheme · Chapter 27: Moments and friction
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Moments and friction
 | 5 (b) | $mg\sin\theta = \mu mg\cos\theta$ ✓ <br> Answer: $0.577$ ✓ | 2 | M1 A1 | Final answer $0.577$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Down the slope: $mg\sin 15° = ma$ ✓ <br> Correct method ✓ <br> Answer: $2.54$ ✓ | 3 | M1 M1 A1 | Final answer $2.54$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $R = 13g = 127.4$ N, $F = \mu R = 31.85$ N ✓ <br> Correct method ✓ <br> Answer: $1.62$ ✓ | 3 | M1 M1 A1 | Final answer $1.62$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Weight at the midpoint; normal reaction and friction at the ground; normal reaction at the wall ✓ <br> Smooth wall: no friction there ✓ <br> Moments about the foot: the wall reaction balances the moment of the weights ✓ <br> Climbing higher increases the moment of the person's weight, so the wall reaction increases ✓ <br> Friction must equal the wall reaction, so it exceeds $\mu R$ sooner ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

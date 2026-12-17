@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 61
 page: "paper"
 paper: "CH61"
-marks: 50
+marks: 55
 type: "paper"
 markscheme: "61 Mark Scheme"
 chapters: [61]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/61 Linear models/61 Mar
 
 > [!paper] CH61 · Chapter paper
 > **Chapter 61: Linear models**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **55 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/61 Linear models/61 Mar
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/61 Linear models/61 Exam Paper.md", "code": "CH61", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/61 Linear models/61 Exam Paper.md", "code": "CH61", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/61 Linear models/61 Exam Paper.md", "ms": "01 Chapters/61 Linear models/61 Mark Scheme.md", "code": "CH61", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH61", "paper": "01 Chapters/61 Linear models/61 Exam Paper.md", "marks": 55, "mins": 60, "chapter": 61})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH61", "where": "paper", "marks": 55, "ms": "01 Chapters/61 Linear models/61 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/61 Linear models/61 Exam Paper.md", "ms": "01 Chapters/61 Linear models/61 Mark Scheme.md", "code": "CH61", "marks": 55})
 ```
 
 <span class="xq">1</span> This question is about **coefficient of determination**.
@@ -152,6 +162,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/61 Linear models/61 Exam 
 <span class="xp">(d)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & -1\\1 & 0\\1 & 4\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}4\\-4\\-2\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A regression of exam score on hours of revision gives slope $3.2$ and $R^2 = 0.45$. Interpret both numbers and explain why this does not prove that revising causes higher scores. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-01 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Paper.md", "code": "Y1-01", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 8], [5, 9], [6, 9], [7, 11], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Paper.md", "code": "Y1-01", "mins": 120, "qs": [[1, 5], [2, 6], [3, 6], [4, 7], [5, 8], [6, 9], [7, 9], [8, 12], [9, 13], [10, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-01", "paper": "06 Exam Prep/Practice Papers/Y1-01 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-01", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-01 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-01 Mark Scheme.md", "code": "Y1-01", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **groups**.
+<span class="xq">1</span> This question is about **linear systems and vector spaces**.
+
+<span class="xp">(a)</span> Find the coordinates of $\begin{pmatrix}-1 \\ 2\end{pmatrix}$ with respect to the basis $\left\{\begin{pmatrix}1 \\ -2\end{pmatrix}, \begin{pmatrix}-1 \\ 1\end{pmatrix}\right\}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find $\det \left(\begin{matrix}0 & 4 & 2\\0 & 1 & -1\\4 & -2 & -2\end{matrix}\right)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **groups**.
 
 <span class="xp">(a)</span> List every possible order of a subgroup of a group of order $30$. <span class="xm">[2]</span>
 
@@ -62,7 +84,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **series and convergence**.
+<span class="xq">3</span> This question is about **series and convergence**.
 
 <span class="xp">(a)</span> Find the partial sum $S_{5} = \displaystyle\sum_{n=1}^{5} 2^{- n}$ as a fraction. <span class="xm">[2]</span>
 
@@ -79,7 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **logic, sets and proof**.
+<span class="xq">4</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> How many subsets does a set with $3$ elements have? <span class="xm">[1]</span>
 
@@ -106,7 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **continuity, differentiability and the mean value theorem**.
+<span class="xq">5</span> This question is about **continuity, differentiability and the mean value theorem**.
 
 <span class="xp">(a)</span> $f(x) = x^{2} + 4$ for $x < 3$ and $f(x) = 3 x + k$ for $x \ge 3$. Find $k$ so that $f$ is continuous. <span class="xm">[2]</span>
 
@@ -123,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **integration techniques and applications**.
+<span class="xq">6</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Use Simpson's rule with $2$ strips to estimate $\displaystyle\int_0^{1} e^{- x^{2}}\,dx$, to 4 d.p. <span class="xm">[3]</span>
 
@@ -140,7 +162,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **sequences and limits**.
+<span class="xq">7</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> For $a_n = \dfrac{2}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.1$ for all $n \ge N$. <span class="xm">[2]</span>
 
@@ -158,33 +180,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 >
 
 <span class="xp">(d)</span> Find $\displaystyle\lim_{n\to\infty} - n + \sqrt{n^{2} + 2 n}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">7</span> This question is about **linear systems and vector spaces**.
-
-<span class="xp">(a)</span> Find the coordinates of $\begin{pmatrix}-1 \\ 2\end{pmatrix}$ with respect to the basis $\left\{\begin{pmatrix}1 \\ -2\end{pmatrix}, \begin{pmatrix}-1 \\ 1\end{pmatrix}\right\}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find $\det \left(\begin{matrix}0 & 4 & 2\\0 & 1 & -1\\4 & -2 & -2\end{matrix}\right)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the rank of $\left(\begin{matrix}2 & 0 & 3\\2 & 0 & 3\\2 & 0 & 3\end{matrix}\right)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Are $\begin{pmatrix}-3 \\ 1 \\ 1\end{pmatrix}$, $\begin{pmatrix}2 \\ 0 \\ 2\end{pmatrix}$, $\begin{pmatrix}-2 \\ 2 \\ 3\end{pmatrix}$ linearly independent or dependent? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find the dimension of the null space of $\left(\begin{matrix}0 & 0 & 0\\0 & 0 & 0\\-2 & -6 & 6\end{matrix}\right)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -218,24 +213,36 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-01 Pa
 
 <span class="xq">9</span> This question is about **eigenvalues and diagonalisation**.
 
-<span class="xp">(a)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}2 & -1\\3 & 5\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> A $3\times3$ matrix has eigenvalues $-5, -5, -4$. Find its trace. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the eigenvalues of $\left(\begin{matrix}-2 & -6 & 12\\-10 & -15 & 36\\-5 & -8 & 19\end{matrix}\right)$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}2 & -1\\3 & 5\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the eigenvalues of $\left(\begin{matrix}-2 & -6 & 12\\-10 & -15 & 36\\-5 & -8 & 19\end{matrix}\right)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find an eigenvector of $\left(\begin{matrix}3 & 0\\-5 & -2\end{matrix}\right)$ for the eigenvalue $\lambda = -2$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
+<span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}3 & 0\\-5 & -2\end{matrix}\right)$ for the eigenvalue $\lambda = -2$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> $\mathbf A = \left(\begin{matrix}3 & 2\\0 & 2\end{matrix}\right)$. Use diagonalisation to find the $(1, 2)$ entry of $\mathbf A^{6}$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> $\mathbf A = \left(\begin{matrix}3 & 2\\0 & 2\end{matrix}\right)$. Use diagonalisation to find the $(1, 2)$ entry of $\mathbf A^{6}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

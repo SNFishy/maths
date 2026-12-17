@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Trigonometry/09 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH09", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH09 Mark Scheme · Chapter 9: Trigonometry
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -68,6 +73,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Trigonometry/09 Exam
 | 5 (c) | $a^2 = b^2 + c^2 - 2bc\cos A$ ✓ <br> $a^2 = 13^2 + 9^2 - 2(13)(9)\cos 42° = 76.104$ ✓ <br> Answer: $8.72$ ✓ | 3 | M1 M1 A1 | Final answer $8.72$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Answer: $- \frac{\sqrt{3}}{2}$ ✓ | 1 | B1 | Final answer $- \frac{\sqrt{3}}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Area $= \tfrac12 ab\sin C$ ✓ <br> Answer: $14.4$ ✓ | 2 | M1 A1 | Final answer $14.4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\sin\theta = \sin(180° - \theta)$, so an acute and an obtuse angle share a sine ✓ <br> Both are valid if the angle sum stays below $180°$ ✓ <br> The cosine rule gives a unique length because $\cos$ is one-to-one on $(0°, 180°)$ ✓ <br> Lengths found from the cosine rule are positive square roots, one value ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -25,6 +25,12 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/cards", {"items": [["Chapter Mind Maps", "🕸️", "Each chapter on one page"], ["Course Map", "🗺️", "How the 62 chapters build on each other"]]})
 ```
 
+## Play with it
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/cards", {"items": [["Graph Lab", "📈", "Transformations, polar curves, phase portraits, distributions"]]})
+```
+
 ## Your space
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-02 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-02 Paper.md", "code": "FM-02", "mins": 90, "qs": [[1, 7], [2, 8], [3, 8], [4, 9], [5, 9], [6, 11], [7, 11], [8, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-02 Paper.md", "code": "FM-02", "mins": 90, "qs": [[1, 6], [2, 7], [3, 8], [4, 8], [5, 9], [6, 9], [7, 11], [8, 11], [9, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-02", "paper": "06 Exam Prep/Practice Papers/FM-02 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-02", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-02 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-02 Mark Scheme.md", "code": "FM-02", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **induction, series and roots of polynomials**.
+<span class="xq">1</span> This question is about **further calculus**.
+
+<span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{1} \frac{1}{\sqrt{x}}\,dx$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the mean value of $\sin{\left(x \right)}$ over $[0, \pi]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **induction, series and roots of polynomials**.
 
 <span class="xp">(a)</span> Prove by induction that $11^n - 1$ is divisible by $10$ for all positive integers $n$. As a check, find $(11^{1} - 1) \div 10$. <span class="xm">[5]</span>
 
@@ -57,7 +79,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **complex numbers**.
+<span class="xq">3</span> This question is about **complex numbers**.
 
 <span class="xp">(a)</span> Find the modulus and argument of $z = -1 - 2 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) <span class="xm">[3]</span>
 
@@ -74,7 +96,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **further vectors**.
+<span class="xq">4</span> This question is about **further vectors**.
 
 <span class="xp">(a)</span> Find where the line $\mathbf r = \begin{pmatrix}-2 \\ 1 \\ 4\end{pmatrix} + \lambda\begin{pmatrix}-2 \\ 3 \\ -1\end{pmatrix}$ meets the plane $- 2 z = -14$. <span class="xm">[3]</span>
 
@@ -91,7 +113,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **maclaurin series and limits**.
+<span class="xq">5</span> This question is about **maclaurin series and limits**.
 
 <span class="xp">(a)</span> For which values of $x$ is the Maclaurin series of $\dfrac{1}{1 - 2x}$ valid? Type the inequality. <span class="xm">[2]</span>
 
@@ -108,7 +130,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **matrices**.
+<span class="xq">6</span> This question is about **matrices**.
 
 <span class="xp">(a)</span> Find the inverse of $\left(\begin{matrix}3 & 2\\4 & 0\end{matrix}\right)$. (Type rows like 1 2; 3 4; fractions are fine.) <span class="xm">[3]</span>
 
@@ -125,7 +147,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **polar coordinates**.
+<span class="xq">7</span> This question is about **polar coordinates**.
 
 <span class="xp">(a)</span> Find the area enclosed by the curve $r = 10 \cos{\left(\theta \right)}$ for $- \frac{\pi}{2} \le \theta \le \frac{\pi}{2}$. <span class="xm">[4]</span>
 
@@ -152,7 +174,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **differential equations**.
+<span class="xq">8</span> This question is about **differential equations**.
 
 <span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + 2 y = 6$ with $y = 3$ when $x = 0$. <span class="xm">[5]</span>
 
@@ -169,26 +191,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **further calculus**.
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{1} \frac{1}{\sqrt{x}}\,dx$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A spring system is modelled by $\ddot x + 2k\dot x + 9x = 0$. Explain how the value of $k$ decides the type of motion, and interpret each case physically. <span class="xm">[6]</span>
 
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find $\displaystyle\int \frac{1}{\sqrt{4 - x^{2}}}\,dx$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the mean value of $x^{3} + 1$ over $[0, 1]$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> The region under $y = - x^{2} + 2 x$ from $x = 0$ to $x = 2$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume. <span class="xm">[4]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH25", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH25 Mark Scheme · Chapter 25: Forces and Newton's laws
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -71,6 +76,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/25 Forces and Newton's 
 | 5 (c) | Resolve vertically: $2T\cos 40° = 71$ ✓ <br> Answer: $46.3$ ✓ | 2 | M1 A1 | Final answer $46.3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $F - R = ma$: $36.5 - 14 = 9a$ ✓ <br> Answer: $2.5$ ✓ | 2 | M1 A1 | Final answer $2.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $T - 529g = 529(0.5)$ ✓ <br> Answer: $5449$ ✓ | 2 | M1 A1 | Final answer $5449$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Light: the string has no mass, so it needs no net force ✓ <br> So the tension is the same throughout the string ✓ <br> Inextensible: both particles have the same magnitude of acceleration ✓ <br> Smooth pulley: no friction, so the tension is the same on both sides ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

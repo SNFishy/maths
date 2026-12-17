@@ -263,6 +263,7 @@ if (typeof dv !== "undefined" && typeof window !== "undefined" && !window.ocMath
       for (const c of cands) { try { if (c && OM.check(c, opt.chk).ok) { final = true; break; } } catch (e) {} }
     } else final = !!(res.length && res[res.length - 1].math);
     if (final) res = res.map((r, i) => Object.assign({}, r, { ok: true, implied: !r.ok }));
+    if (!final && opt.chk && txt.trim() && OM.diagnose) { try { const L = txt.split(/\n/).map(s => s.trim()).filter(Boolean).pop().replace(/^(?:answer|ans|final answer|so|hence|therefore|thus|∴)\s*[:=]?\s*/i, ""); res.hint = OM.diagnose(L, opt.chk, opt.q) || ""; } catch (e) {} }
     return res;
   };
   const sameName = (ans, ref) => {
@@ -332,7 +333,7 @@ if (typeof dv !== "undefined" && typeof window !== "undefined" && !window.ocMath
       } else {
         h += `<div class="am-acts"><button class="ot-btn am-re">↻ Re-mark my edited answer</button></div></div>`;
         const s = score(), pc = tot ? s / tot : 0;
-        h += `<div class="am-res ${pc >= 1 ? "s2" : pc >= 0.5 ? "s1" : "s0"}"><div class="am-score"><b>${s}</b><span>/ ${tot}</span></div><div class="am-say">${mode === "auto" ? `<b>Auto-marked${autoGot !== s ? ` (was ${autoGot}, you changed it)` : ""}.</b> Tap a point to change it, or use − / +.` : `<b>Self-marking.</b> Tap each point your answer made.`}${!getTxt().trim() && mode === "auto" ? " <i>(no answer typed)</i>" : ""}</div>
+        h += `<div class="am-res ${pc >= 1 ? "s2" : pc >= 0.5 ? "s1" : "s0"}"><div class="am-score"><b>${s}</b><span>/ ${tot}</span></div><div class="am-say">${mode === "auto" ? `<b>Auto-marked${autoGot !== s ? ` (was ${autoGot}, you changed it)` : ""}.</b> Tap a point to change it, or use − / +.` : `<b>Self-marking.</b> Tap each point your answer made.`}${!getTxt().trim() && mode === "auto" ? " <i>(no answer typed)</i>" : ""}${mode === "auto" && res && res.hint ? `<div class="am-hint">💡 ${res.hint}</div>` : ""}</div>
           <div class="am-mode">${mode === "auto" ? `<button class="ot-btn am-self">Self-mark instead</button>` : `<button class="ot-btn am-auto">Auto-mark instead</button>`}</div></div>`;
         h += `<div class="am-pts">${pts.map((p, i) => { const r = res[i] || {}; const tip = mode === "auto" && !r.none ? (r.ok ? (r.found.length ? "found: " + r.found.slice(0, 6).join(", ") : "") : (r.miss && r.miss.length ? "looked for: " + r.miss.slice(0, 6).join(", ") : "")) : r.none ? "drawing or structure: mark this one yourself" : "";
           return `<div class="am-pt ${ticks[i] ? "is-on" : ""}" data-i="${i}"><span class="am-box">${ticks[i] ? "✓" : ""}</span><div><div class="am-pt-t">${p.h || md(p.t)}${(p.m || 1) > 1 ? ` <small class="am-m">[${p.m}]</small>` : ""}</div>${tip ? `<div class="am-tip">${esc(tip)}</div>` : ""}</div></div>`; }).join("")}</div>`;

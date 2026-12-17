@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 4
 page: "paper"
 paper: "CH04"
-marks: 56
+marks: 61
 type: "paper"
 markscheme: "04 Mark Scheme"
 chapters: [4]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Equations and inequa
 
 > [!paper] CH04 · Chapter paper
 > **Chapter 4: Equations and inequalities**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/04 Equations and inequa
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "code": "CH04", "mins": 60, "qs": [[1, 11], [2, 10], [3, 12], [4, 12], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "code": "CH04", "mins": 60, "qs": [[1, 11], [2, 10], [3, 12], [4, 12], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "ms": "01 Chapters/04 Equations and inequalities/04 Mark Scheme.md", "code": "CH04", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH04", "paper": "01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 4})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH04", "where": "paper", "marks": 61, "ms": "01 Chapters/04 Equations and inequalities/04 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Equations and inequalities/04 Exam Paper.md", "ms": "01 Chapters/04 Equations and inequalities/04 Mark Scheme.md", "code": "CH04", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **simultaneous linear equations**.
@@ -152,6 +162,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/04 Equations and inequali
 <span class="xp">(d)</span> Solve $6 x - 4 < 5 x - 2$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A student solves $\dfrac{3}{x} < 1$ by multiplying both sides by $x$ to get $x > 3$. Explain the error and give the correct solution set. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

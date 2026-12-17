@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 58 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 58. Rate each card and it comes back when it is due.
+> 58 flashcards for chapter 58. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,19 @@ Minimal polynomial of $\sqrt2$ over $\mathbb Q$?::$x^2 - 2$.
 $|\mathrm{Gal}(\mathbb Q(\zeta_7)/\mathbb Q)|$?::6.
 Galois group of the splitting field of $x^3 - 2$?::$S_3$.
 Is $x^5 - 4x + 2$ solvable by radicals?::No (group $S_5$).
+
+## Theorems
+#flashcards/oc/ch58/theorems
+State the theorem: Tower law::If $K \subseteq L \subseteq M$ are fields, then $[M : K] = [M : L][L : K]$.
+Proof idea: Tower law::If $\{a_i\}$ is a basis of $L$ over $K$ and $\{b_j\}$ a basis of $M$ over $L$, then the products $\{a_ib_j\}$ span $M$ over $K$ and are independent, so they form a basis.
+State the theorem: Fundamental theorem of Galois theory::For a finite Galois extension $L/K$ with group $G$, $H \mapsto L^H$ is an inclusion-reversing bijection between subgroups of $G$ and intermediate fields, with $[L : L^H] = \lvert H\rvert$; $L^H/K$ is normal if and only if $H \trianglelefteq G$.
+Proof idea: Fundamental theorem of Galois theory::Artin's lemma gives $[L : L^H] = \lvert H\rvert$; for a Galois extension $\operatorname{Gal}(L/M)$ is recovered from $M$; conjugate subgroups correspond to conjugate fields, so normality matches.
+State the theorem: Degree of a minimal polynomial::If $\alpha$ is algebraic over $K$ with minimal polynomial $m$, then $K(\alpha) \cong K[x]/(m)$ and $[K(\alpha) : K] = \deg m$.
+Proof idea: Degree of a minimal polynomial::The evaluation map $K[x] \to K(\alpha)$ has kernel $(m)$, which is maximal because $m$ is irreducible, and $1, \alpha, \dots, \alpha^{\deg m - 1}$ is a basis.
+State the theorem: Insolubility of the quintic::There is a quintic over $\mathbb Q$ (for example $x^5 - 6x + 3$) that is not soluble by radicals.
+Proof idea: Insolubility of the quintic::It is irreducible by Eisenstein with exactly three real roots, so its Galois group contains a 5-cycle and a transposition and equals $S_5$, which is not a soluble group.
+State the theorem: Constructible numbers have degree a power of 2::If $\alpha$ is constructible with ruler and compass then $[\mathbb Q(\alpha) : \mathbb Q]$ is a power of $2$.
+Proof idea: Constructible numbers have degree a power of 2::Each construction step solves at most a quadratic, so it lies in a tower of degree-2 extensions; the tower law gives a power of 2. Hence $\sqrt[3]{2}$ (doubling the cube) is not constructible.
 
 ## Explain why
 #flashcards/oc/ch58/why

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 17
 page: "paper"
 paper: "CH17"
-marks: 54
+marks: 59
 type: "paper"
 markscheme: "17 Mark Scheme"
 chapters: [17]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Further differentiat
 
 > [!paper] CH17 · Chapter paper
 > **Chapter 17: Further differentiation**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Further differentiat
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/17 Further differentiation/17 Exam Paper.md", "code": "CH17", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/17 Further differentiation/17 Exam Paper.md", "code": "CH17", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/17 Further differentiation/17 Exam Paper.md", "ms": "01 Chapters/17 Further differentiation/17 Mark Scheme.md", "code": "CH17", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH17", "paper": "01 Chapters/17 Further differentiation/17 Exam Paper.md", "marks": 59, "mins": 60, "chapter": 17})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH17", "where": "paper", "marks": 59, "ms": "01 Chapters/17 Further differentiation/17 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/17 Further differentiation/17 Exam Paper.md", "ms": "01 Chapters/17 Further differentiation/17 Mark Scheme.md", "code": "CH17", "marks": 59})
 ```
 
 <span class="xq">1</span> This question is about **the product rule**.
@@ -147,6 +157,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/17 Further differentiatio
 <span class="xp">(d)</span> Differentiate $y = \cot{\left(x \right)}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A spherical balloon is inflated at $10$ cm$^3$ s$^{-1}$. Explain how connected rates of change give the rate the radius increases, and interpret what happens to this rate as the balloon grows. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

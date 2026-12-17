@@ -8,7 +8,7 @@ if (typeof dv !== "undefined") {
   const wj = async (p, o) => { if (!(await ad.exists("_Data"))) await ad.mkdir("_Data"); await ad.write(p, JSON.stringify(o)); };
   await dv.view("_Scripts/automark");
   const msPts = q => (q.ms || []).map(m => ({ t: m.replace(/✓/g, "").trim(), m: Math.max(1, (m.match(/✓/g) || []).length) }));
-  const autoMark = q => { const P = msPts(q), r = window.ocMark.mark(st.ans[q.id] || "", P, { q: q.q, chk: q.chk }); return { ticks: r.map(x => x.ok), got: Math.min(q.marks, P.reduce((t, p, i) => t + (r[i].ok ? p.m : 0), 0)) }; };
+  const autoMark = q => { const P = msPts(q), r = window.ocMark.mark(st.ans[q.id] || "", P, { q: q.q, chk: q.chk }); return { hint: r.hint || "", ticks: r.map(x => x.ok), got: Math.min(q.marks, P.reduce((t, p, i) => t + (r[i].ok ? p.m : 0), 0)) }; };
   const Q = (await rj("_Data/qbank.json", [])).filter(q => !q.mech && q.marks <= 4);
   const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const MPX = await rj("_Data/minipapers.json", []);
@@ -65,7 +65,7 @@ if (typeof dv !== "undefined") {
           b.createEl("b", { text: L }); b.createSpan({ text: o }); b.disabled = st.done; b.onclick = () => { st.ans[q.id] = L; save(); draw(); }; });
       } else {
         const ta = card.createEl("textarea", { cls: "mp-ta" }); ta.rows = Math.max(2, q.marks * 2); ta.value = st.ans[q.id] || ""; ta.placeholder = "Write your answer…"; ta.disabled = st.done;
-        ta.oninput = () => { st.ans[q.id] = ta.value; save(); };
+        ta.oninput = () => { st.ans[q.id] = ta.value; save(); }; if (st.done && st.hint && st.hint[q.id]) card.createDiv({ cls: "am-hint", text: "💡 " + st.hint[q.id] });
       }
       if (st.done) {
         const ms = card.createDiv({ cls: "mp-ms" }); ms.createDiv({ cls: "ot-k", text: "Mark scheme" });
@@ -84,7 +84,7 @@ if (typeof dv !== "undefined") {
     const foot = box.createDiv({ cls: "mp-foot" });
     if (!st.done) {
       const fin = foot.createEl("button", { cls: "mp-main", text: "Finish and mark" });
-      fin.onclick = () => { st.done = true; st.secs = Math.round((Date.now() - st.start) / 1000); st.am = {}; st.auto = {}; for (const q of P) { if (q.options) st.marks[q.id] = st.ans[q.id] === q.answer ? 1 : 0; else { const a = autoMark(q); st.am[q.id] = a.ticks; st.auto[q.id] = a.got; st.marks[q.id] = a.got; } } save(); draw(); };
+      fin.onclick = () => { st.done = true; st.secs = Math.round((Date.now() - st.start) / 1000); st.am = {}; st.auto = {}; for (const q of P) { if (q.options) st.marks[q.id] = st.ans[q.id] === q.answer ? 1 : 0; else { const a = autoMark(q); st.am[q.id] = a.ticks; (st.hint = st.hint || {})[q.id] = a.hint; st.auto[q.id] = a.got; st.marks[q.id] = a.got; } } save(); draw(); };
     } else {
       const got = P.reduce((t, q) => t + (st.marks[q.id] || 0), 0), unmarked = P.filter(q => st.marks[q.id] == null).length;
       foot.createDiv({ cls: "mp-score", text: unmarked ? `${got}/${total} so far · mark ${unmarked} more answer${unmarked > 1 ? "s" : ""}` : `${got}/${total} · ${Math.round(100 * got / total)}%` });

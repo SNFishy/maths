@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 7
 page: "paper"
 paper: "CH07"
-marks: 56
+marks: 61
 type: "paper"
 markscheme: "07 Mark Scheme"
 chapters: [7]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Straight lines and c
 
 > [!paper] CH07 · Chapter paper
 > **Chapter 7: Straight lines and circles**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Straight lines and c
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "code": "CH07", "mins": 60, "qs": [[1, 10], [2, 11], [3, 12], [4, 13], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "code": "CH07", "mins": 60, "qs": [[1, 10], [2, 11], [3, 12], [4, 13], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "ms": "01 Chapters/07 Straight lines and circles/07 Mark Scheme.md", "code": "CH07", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH07", "paper": "01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 7})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH07", "where": "paper", "marks": 61, "ms": "01 Chapters/07 Straight lines and circles/07 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "ms": "01 Chapters/07 Straight lines and circles/07 Mark Scheme.md", "code": "CH07", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **centre and radius of a circle**.
@@ -147,6 +157,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/07 Straight lines and cir
 <span class="xp">(c)</span> The circle $C$ has equation $x^{2} - 4 x + y^{2} - 6 y + 12 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how to decide whether the line $y = x + k$ meets the circle $x^2 + y^2 = 8$, and interpret the case where the line is a tangent. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

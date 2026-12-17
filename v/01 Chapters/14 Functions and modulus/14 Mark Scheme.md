@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 Functions and modulus/14 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH14", "where": "ms", "marks": 55})
+```
+
 > [!ms] CH14 Mark Scheme · Chapter 14: Functions and modulus
-> Maximum mark **51**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -68,6 +73,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 Functions and modulu
 | 5 (b) | $g(0) = 0$ ✓ <br> Answer: $3$ ✓ | 2 | M1 A1 | Final answer $3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Complete the square: $f(x) = (x  - 3)^2  - 5$ ✓ <br> Answer: $-5$ ✓ | 2 | M1 A1 | Final answer $-5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $-3 < 3 x - 6 < 3$ ✓ <br> Correct method ✓ <br> Answer: $1 < x < 3$ ✓ | 3 | M1 M1 A1 | Final answer $1 < x < 3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | An inverse needs $f$ to be one-to-one ✓ <br> $f(2) = f(-2) = 4$, so it is many-to-one ✓ <br> Restrict to $x \ge 0$ ✓ <br> Then $f^{-1}(x) = \sqrt x$ with domain $x \ge 0$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

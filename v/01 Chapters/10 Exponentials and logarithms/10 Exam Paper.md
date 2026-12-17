@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 10
 page: "paper"
 paper: "CH10"
-marks: 54
+marks: 60
 type: "paper"
 markscheme: "10 Mark Scheme"
 chapters: [10]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Exponentials and log
 
 > [!paper] CH10 · Chapter paper
 > **Chapter 10: Exponentials and logarithms**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/10 Exponentials and log
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "code": "CH10", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "code": "CH10", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 11], [6, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "ms": "01 Chapters/10 Exponentials and logarithms/10 Mark Scheme.md", "code": "CH10", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH10", "paper": "01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 10})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH10", "where": "paper", "marks": 60, "ms": "01 Chapters/10 Exponentials and logarithms/10 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 Exponentials and logarithms/10 Exam Paper.md", "ms": "01 Chapters/10 Exponentials and logarithms/10 Mark Scheme.md", "code": "CH10", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **log equations**.
@@ -172,6 +182,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/10 Exponentials and logar
 <span class="xp">(e)</span> Solve $\log_{3}(x + 5) - \log_{3} x = \log_{3} 4$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A population is modelled by $P = 200e^{0.3t}$. Interpret the numbers $200$ and $0.3$, find when the population doubles, and comment on the model's long-term validity. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

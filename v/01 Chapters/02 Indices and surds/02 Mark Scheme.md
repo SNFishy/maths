@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Indices and surds/02 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH02", "where": "ms", "marks": 57})
+```
+
 > [!ms] CH02 Mark Scheme · Chapter 2: Indices and surds
-> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -70,6 +75,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Indices and surds/02
 | 5 (b) | Divide: subtract powers, $x^{11-3}$. ✓ <br> Answer: $5 x^{8}$ ✓ | 2 | M1 A1 | Final answer $5 x^{8}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Raise to the power $3$: $6^{3} = 216$. ✓ <br> Answer: $\frac{1}{216}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{216}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Write $625 = 5^{4}$, so the right side is $5^{4 x - 8}$. ✓ <br> Equate powers: $3 x - 1 = 4 x - 8$. ✓ <br> Answer: $7$ ✓ | 3 | M1 M1 A1 | Final answer $7$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Example such as $\sqrt 9 + \sqrt{16} = 7$ but $\sqrt{25} = 5$ ✓ <br> Square roots do not distribute over addition ✓ <br> Correct rule: $\sqrt{ab} = \sqrt a\sqrt b$ (for $a, b \ge 0$) ✓ <br> Only like surds add: $m\sqrt a + n\sqrt a = (m + n)\sqrt a$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

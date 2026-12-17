@@ -5,7 +5,7 @@ paper: "Y1-16"
 marks: 80
 type: "paper"
 markscheme: "Y1-16 Mark Scheme"
-chapters: [37, 38, 40, 42, 43, 44, 45, 46]
+chapters: [37, 38, 40, 42, 43, 44, 45]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-16 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Paper.md", "code": "Y1-16", "mins": 120, "qs": [[1, 4], [2, 7], [3, 10], [4, 11], [5, 11], [6, 11], [7, 13], [8, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Paper.md", "code": "Y1-16", "mins": 120, "qs": [[1, 7], [2, 10], [3, 11], [4, 11], [5, 11], [6, 12], [7, 13], [8, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-16", "paper": "06 Exam Prep/Practice Papers/Y1-16 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-16", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-16 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,19 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-16 Mark Scheme.md", "code": "Y1-16", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **groups**.
-
-<span class="xp">(a)</span> Find the order of the permutation $\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\ 7 & 5 & 3 & 9 & 4 & 2 & 6 & 8 & 1 \end{pmatrix}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> How many elements generate the cyclic group $\mathbb Z_{35}$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **logic, sets and proof**.
+<span class="xq">1</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> Find the inverse of $2$ modulo $19$ (an integer from $1$ to $18$). <span class="xm">[2]</span>
 
@@ -84,7 +82,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **probability and random variables**.
+<span class="xq">2</span> This question is about **probability and random variables**.
 
 <span class="xp">(a)</span> $X$ has pdf $f(x) = \frac{3 x^{2}}{8}$ for $0 \le x \le 2$. Find $E(X)$. <span class="xm">[2]</span>
 
@@ -106,7 +104,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **linear systems and vector spaces**.
+<span class="xq">3</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find the rank of $\left(\begin{matrix}4 & -6 & -2\\6 & -9 & -3\\6 & -9 & -3\end{matrix}\right)$. <span class="xm">[2]</span>
 
@@ -133,7 +131,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **continuity, differentiability and the mean value theorem**.
+<span class="xq">4</span> This question is about **continuity, differentiability and the mean value theorem**.
 
 <span class="xp">(a)</span> Find the value $c \in (0, 4)$ given by the mean value theorem for $f(x) = x^{2} + 3 x$ on $[0, 4]$. <span class="xm">[3]</span>
 
@@ -155,7 +153,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **sequences and limits**.
+<span class="xq">5</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> For $a_n = \dfrac{6}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.02$ for all $n \ge N$. <span class="xm">[2]</span>
 
@@ -182,6 +180,28 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|2]
 >
 
+<span class="xq">6</span> This question is about **eigenvalues and diagonalisation**.
+
+<span class="xp">(a)</span> $\mathbf A = \left(\begin{matrix}-3 & 0\\0 & -4\end{matrix}\right)$. Use diagonalisation to find the $(1, 1)$ entry of $\mathbf A^{6}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}-2 & 0\\-2 & 4\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find an eigenvector of $\left(\begin{matrix}1 & -6\\0 & 4\end{matrix}\right)$ for the eigenvalue $\lambda = 4$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the eigenvalues of $\left(\begin{matrix}46 & 41 & 16\\-50 & -45 & -16\\2 & 2 & -3\end{matrix}\right)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
 <span class="xq">7</span> This question is about **ordinary differential equations**.
 
 <span class="xp">(a)</span> Solve $y' + \dfrac{y}{x} = 2x$ for $x > 0$ with $y(1) = 4$. <span class="xm">[4]</span>
@@ -204,31 +224,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-16 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **eigenvalues and diagonalisation**.
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> A $3\times3$ matrix has eigenvalues $0, -5, -1$. Find its determinant. <span class="xm">[1]</span>
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
 
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $\mathbf A = \left(\begin{matrix}-3 & 0\\0 & -4\end{matrix}\right)$. Use diagonalisation to find the $(1, 1)$ entry of $\mathbf A^{6}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}-2 & 0\\-2 & 4\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}1 & -6\\0 & 4\end{matrix}\right)$ for the eigenvalue $\lambda = 4$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> Find the eigenvalues of $\left(\begin{matrix}46 & 41 & 16\\-50 & -45 & -16\\2 & 2 & -3\end{matrix}\right)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

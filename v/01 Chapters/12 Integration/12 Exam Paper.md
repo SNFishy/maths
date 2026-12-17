@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 12
 page: "paper"
 paper: "CH12"
-marks: 57
+marks: 62
 type: "paper"
 markscheme: "12 Mark Scheme"
 chapters: [12]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/12 Integration/12 Mark 
 
 > [!paper] CH12 · Chapter paper
 > **Chapter 12: Integration**
-> Time allowed: **1 hour** · Total: **57 marks**
+> Time allowed: **1 hour** · Total: **62 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/12 Integration/12 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/12 Integration/12 Exam Paper.md", "code": "CH12", "mins": 60, "qs": [[1, 11], [2, 11], [3, 14], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/12 Integration/12 Exam Paper.md", "code": "CH12", "mins": 60, "qs": [[1, 11], [2, 11], [3, 14], [4, 10], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/12 Integration/12 Exam Paper.md", "ms": "01 Chapters/12 Integration/12 Mark Scheme.md", "code": "CH12", "marks": 57})
+await dv.view("_Scripts/grades", {"code": "CH12", "paper": "01 Chapters/12 Integration/12 Exam Paper.md", "marks": 62, "mins": 60, "chapter": 12})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH12", "where": "paper", "marks": 62, "ms": "01 Chapters/12 Integration/12 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/12 Integration/12 Exam Paper.md", "ms": "01 Chapters/12 Integration/12 Mark Scheme.md", "code": "CH12", "marks": 62})
 ```
 
 <span class="xq">1</span> This question is about **finding a curve from its gradient**.
@@ -132,6 +142,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/12 Integration/12 Exam Pa
 <span class="xp">(c)</span> Find $\displaystyle\int \left(- 2 x^{\frac{3}{2}} - \frac{4}{x^{2}}\right)\,dx$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\displaystyle\int_{-1}^{2} x^3\,dx$ does not give the area between $y = x^3$ and the $x$-axis from $x = -1$ to $x = 2$, and find the correct area. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

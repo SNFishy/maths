@@ -5,7 +5,7 @@ paper: "Y2-10"
 marks: 80
 type: "paper"
 markscheme: "Y2-10 Mark Scheme"
-chapters: [47, 48, 49, 51, 52, 53, 54, 55]
+chapters: [47, 48, 49, 50, 51, 52, 53, 54, 55]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-10 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Paper.md", "code": "Y2-10", "mins": 120, "qs": [[1, 8], [2, 9], [3, 9], [4, 10], [5, 10], [6, 10], [7, 11], [8, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Paper.md", "code": "Y2-10", "mins": 120, "qs": [[1, 7], [2, 7], [3, 9], [4, 10], [5, 10], [6, 11], [7, 11], [8, 11], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-10", "paper": "06 Exam Prep/Practice Papers/Y2-10 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-10", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-10 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,24 +55,31 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-10 Mark Scheme.md", "code": "Y2-10", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **multivariable calculus**.
+<span class="xq">1</span> This question is about **fourier series and pdes**.
 
-<span class="xp">(a)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = x^{2} + 3 x y + 3 y^{2}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Use d'Alembert's formula for $u_{tt} = u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(1, 2)$ (4 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **rings and fields**.
+<span class="xp">(b)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **complex analysis**.
+
+<span class="xp">(a)</span> Use contour integration to evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{x^2 + 1}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{e^{z}}{z^{2}}$ about $z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">3</span> This question is about **rings and fields**.
 
 <span class="xp">(a)</span> Find the smallest non-negative $x$ with $x \equiv 3 \pmod{5}$ and $x \equiv 1 \pmod{7}$. <span class="xm">[3]</span>
 
@@ -84,29 +101,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **numerical analysis**.
+<span class="xq">4</span> This question is about **statistical inference**.
 
-<span class="xp">(a)</span> Find the value at $x = 5$ of the quadratic interpolating $(-2, 3)$, $(-1, 1)$, $(4, 1)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> For composite Simpson's rule (error $O(h^4)$), by what factor does the error shrink when $h$ is divided by $10$? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A die-like experiment with $4$ equally likely outcomes gives observed counts 21, 6, 18, 11. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> One Jacobi iteration from $(0, 0)$ for $7x  - 2y = -8$, $0x + 5y = 0$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> A sample of $64$ from $N(\mu, 9^2)$ has mean $54.0$. Find a $90\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> An estimator has bias $-2$ and variance $2$. Find its mean squared error. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **joint distributions and limit theorems**.
+<span class="xp">(d)</span> A sample of $10$ has $\bar x = 9.11$ and $s = 5.14$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $X$ has MGF $M(t) = \left(\frac{e^{t}}{4} + \frac{3}{4}\right)^{7}$. Find $E(X)$. <span class="xm">[2]</span>
 
@@ -133,38 +150,31 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **fourier series and pdes**.
+<span class="xq">6</span> This question is about **numerical analysis**.
 
-<span class="xp">(a)</span> Use d'Alembert's formula for $u_{tt} = u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(1, 2)$ (4 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^2}$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Find the value at $x = 5$ of the quadratic interpolating $(-2, 3)$, $(-1, 1)$, $(4, 1)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{2\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">6</span> This question is about **complex analysis**.
-
-<span class="xp">(a)</span> Use contour integration to evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{x^2 + 1}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Write $e^{2 + i\frac{\pi}{6}}$ in the form $a + bi$ (exact). <span class="xm">[2]</span>
+<span class="xp">(b)</span> For composite Simpson's rule (error $O(h^4)$), by what factor does the error shrink when $h$ is divided by $10$? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use contour integration to evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{x^2 + 1}$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(d)</span> One Jacobi iteration from $(0, 0)$ for $7x  - 2y = -8$, $0x + 5y = 0$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> How many bisection steps guarantee an interval of width at most $0.01$ starting from $[0, 2]$? <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">7</span> This question is about **vector calculus**.
@@ -189,29 +199,31 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **statistical inference**.
+<span class="xq">8</span> This question is about **multivariable calculus**.
 
-<span class="xp">(a)</span> A die-like experiment with $4$ equally likely outcomes gives observed counts 21, 6, 18, 11. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A sample of $64$ from $N(\mu, 9^2)$ has mean $54.0$. Find a $90\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> An estimator has bias $-2$ and variance $2$. Find its mean squared error. <span class="xm">[1]</span>
+<span class="xp">(b)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = x^{2} + 3 x y + 3 y^{2}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> A sample of $10$ has $\bar x = 9.11$ and $s = 5.14$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+<span class="xp">(c)</span> Evaluate $\displaystyle\int_{0}^{2}\int_{0}^{2} x y\,dx\,dy$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Find the maximum likelihood estimate of the normal mean $\mu$ from the data 3.6, 4.9, 1.1, 4.4. (3 s.f.) <span class="xm">[3]</span>
+<span class="xp">(d)</span> $f(x, y) = x^{2} - 6 x - y^{2} + 6 y + 3$ has one stationary point, at $(3, 3)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the least squares solution of an inconsistent system $A\mathbf x = \mathbf b$ satisfies $A^TA\hat{\mathbf x} = A^T\mathbf b$, in terms of projection. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

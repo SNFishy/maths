@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/38 Sequences and limits/38 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH38", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH38 Mark Scheme · Chapter 38: Sequences and limits
-> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/38 Sequences and limits
 | 5 (c) | $\ell = \sqrt{12 + \ell}$, so $\ell^2 - \ell - 12 = 0$ ✓ <br> Correct method ✓ <br> Answer: $4$ ✓ | 3 | M1 M1 A1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Divide top and bottom by the highest power of $n$. ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $\dfrac{4}{n} < 0.02 \iff n > 200$ ✓ <br> Answer: $201$ ✓ | 2 | M1 A1 | Final answer $201$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Example $(-1)^n$ is bounded but oscillates ✓ <br> It has two subsequential limits, $1$ and $-1$ ✓ <br> A monotone bounded sequence converges ✓ <br> Monotone convergence theorem (completeness of $\mathbb R$) ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

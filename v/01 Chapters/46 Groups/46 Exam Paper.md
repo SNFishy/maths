@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 46
 page: "paper"
 paper: "CH46"
-marks: 50
+marks: 54
 type: "paper"
 markscheme: "46 Mark Scheme"
 chapters: [46]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/46 Groups/46 Mark Schem
 
 > [!paper] CH46 · Chapter paper
 > **Chapter 46: Groups**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/46 Groups/46 Mark Schem
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/46 Groups/46 Exam Paper.md", "code": "CH46", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/46 Groups/46 Exam Paper.md", "code": "CH46", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/46 Groups/46 Exam Paper.md", "ms": "01 Chapters/46 Groups/46 Mark Scheme.md", "code": "CH46", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH46", "paper": "01 Chapters/46 Groups/46 Exam Paper.md", "marks": 54, "mins": 60, "chapter": 46})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH46", "where": "paper", "marks": 54, "ms": "01 Chapters/46 Groups/46 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/46 Groups/46 Exam Paper.md", "ms": "01 Chapters/46 Groups/46 Mark Scheme.md", "code": "CH46", "marks": 54})
 ```
 
 <span class="xq">1</span> This question is about **sign of a permutation**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/46 Groups/46 Exam Paper.m
 <span class="xp">(e)</span> How many elements generate the cyclic group $\mathbb Z_{13}$? <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why a group of prime order $p$ must be cyclic. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

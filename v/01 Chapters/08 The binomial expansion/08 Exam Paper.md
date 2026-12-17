@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 8
 page: "paper"
 paper: "CH08"
-marks: 53
+marks: 58
 type: "paper"
 markscheme: "08 Mark Scheme"
 chapters: [8]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/08 The binomial expansi
 
 > [!paper] CH08 · Chapter paper
 > **Chapter 8: The binomial expansion**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/08 The binomial expansi
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/08 The binomial expansion/08 Exam Paper.md", "code": "CH08", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/08 The binomial expansion/08 Exam Paper.md", "code": "CH08", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/08 The binomial expansion/08 Exam Paper.md", "ms": "01 Chapters/08 The binomial expansion/08 Mark Scheme.md", "code": "CH08", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH08", "paper": "01 Chapters/08 The binomial expansion/08 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 8})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH08", "where": "paper", "marks": 58, "ms": "01 Chapters/08 The binomial expansion/08 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/08 The binomial expansion/08 Exam Paper.md", "ms": "01 Chapters/08 The binomial expansion/08 Mark Scheme.md", "code": "CH08", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **expansions with rational powers**.
@@ -147,6 +157,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/08 The binomial expansion
 <span class="xp">(d)</span> Find the coefficient of $x^{4}$ in the expansion of $(3 - 2x)^{4}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The expansion of $(1 + 4x)^{-1/2}$ is used to approximate $\dfrac{1}{\sqrt{1.2}}$. Explain which value of $x$ you would use, why the expansion is valid for it, and how to judge the accuracy. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

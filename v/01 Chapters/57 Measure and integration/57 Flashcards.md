@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 57 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 57. Rate each card and it comes back when it is due.
+> 58 flashcards for chapter 57. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,19 @@ $\int_0^1\mathbb 1_{\mathbb Q}\,d\lambda$?::0.
 Is $\frac{1}{\sqrt x}$ in $L^1(0, 1)$?::Yes.
 Is $\frac1x$ in $L^1(0, 1)$?::No.
 Conjugate exponent of $p = 3$?::$\frac32$.
+
+## Theorems
+#flashcards/oc/ch57/theorems
+State the theorem: Monotone convergence theorem::If $0 \le f_1 \le f_2 \le \cdots$ are measurable and $f_n \to f$ pointwise, then $\int f_n \to \int f$.
+Proof idea: Monotone convergence theorem::$\int f_n$ increases and is at most $\int f$. For the reverse, take a simple $s \le f$ and $c < 1$: the sets $\{f_n \ge cs\}$ increase to the whole space, so $\lim\int f_n \ge c\int s$.
+State the theorem: Fatou's lemma::For non-negative measurable $f_n$: $\int\liminf f_n \le \liminf\int f_n$.
+Proof idea: Fatou's lemma::Apply monotone convergence to $g_k = \inf_{n \ge k}f_n$, which increase to $\liminf f_n$, and use $\int g_k \le \int f_n$ for every $n \ge k$.
+State the theorem: Dominated convergence theorem::If $f_n \to f$ pointwise and $\lvert f_n\rvert \le g$ with $g$ integrable, then $\int f_n \to \int f$.
+Proof idea: Dominated convergence theorem::Apply Fatou to $g + f_n \ge 0$ and $g - f_n \ge 0$: this gives $\int f \le \liminf\int f_n$ and $\limsup\int f_n \le \int f$.
+State the theorem: Countable additivity gives continuity of measure::If $A_1 \subseteq A_2 \subseteq \cdots$ then $\mu(\bigcup A_n) = \lim\mu(A_n)$.
+Proof idea: Countable additivity gives continuity of measure::Write the union as the disjoint union of the rings $A_1, A_2 \setminus A_1, \dots$ and use countable additivity on the partial sums.
+State the theorem: Countable sets have Lebesgue measure zero::Every countable subset of $\mathbb R$ (for example $\mathbb Q$) has Lebesgue measure $0$.
+Proof idea: Countable sets have Lebesgue measure zero::Cover the $n$-th point by an interval of length $\varepsilon/2^n$; the total length is $\varepsilon$, and $\varepsilon$ is arbitrary.
 
 ## Explain why
 #flashcards/oc/ch57/why

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 21
 page: "paper"
 paper: "CH21"
-marks: 55
+marks: 60
 type: "paper"
 markscheme: "21 Mark Scheme"
 chapters: [21]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 Probability/21 Mark 
 
 > [!paper] CH21 · Chapter paper
 > **Chapter 21: Probability**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 Probability/21 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/21 Probability/21 Exam Paper.md", "code": "CH21", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/21 Probability/21 Exam Paper.md", "code": "CH21", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/21 Probability/21 Exam Paper.md", "ms": "01 Chapters/21 Probability/21 Mark Scheme.md", "code": "CH21", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH21", "paper": "01 Chapters/21 Probability/21 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 21})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH21", "where": "paper", "marks": 60, "ms": "01 Chapters/21 Probability/21 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/21 Probability/21 Exam Paper.md", "ms": "01 Chapters/21 Probability/21 Mark Scheme.md", "code": "CH21", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **conditional probability**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/21 Probability/21 Exam Pa
 <span class="xp">(e)</span> $P(A) = 0.4$, $P(B \mid A) = 0.1$ and $P(B \mid A') = 0.2$. Find $P(A \mid B)$ to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Using the result that P(condition | positive) is only about $0.16$ when the test is 95% accurate, explain to a non-mathematician why a positive result is not as worrying as it seems. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

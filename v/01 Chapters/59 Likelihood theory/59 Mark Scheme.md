@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/59 Likelihood theory/59 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH59", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH59 Mark Scheme · Chapter 59: Likelihood theory
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/59 Likelihood theory/59
 | 5 (b) | $\ell(p) = n\ln p + (\sum x_i - n)\ln(1 - p)$ ✓ <br> $\hat p = n/\sum x_i = 7/26$ ✓ <br> Answer: $0.269$ ✓ | 3 | M1 M1 A1 | Final answer $0.269$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $U(\lambda) = \frac{\sum x_i}{\lambda} - n$ ✓ <br> Answer: $- \frac{1}{5}$ ✓ | 2 | M1 A1 | Final answer $- \frac{1}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $I_1 = 1/\lambda = \frac{1}{3}$ ✓ <br> Answer: $\frac{20}{3}$ ✓ | 2 | M1 A1 | Final answer $\frac{20}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Fisher information is the expected curvature of the log-likelihood, $-E(\ell'')$ ✓ <br> A sharply curved likelihood means the data pin the parameter down well ✓ <br> Asymptotically $\hat\theta \sim N(\theta, 1/(nI(\theta)))$ ✓ <br> Approximate CI: $\hat\theta \pm 1.96/\sqrt{nI(\hat\theta)}$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

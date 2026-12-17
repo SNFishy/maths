@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 9
 page: "paper"
 paper: "CH09"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "09 Mark Scheme"
 chapters: [9]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Trigonometry/09 Mark
 
 > [!paper] CH09 · Chapter paper
 > **Chapter 9: Trigonometry**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/09 Trigonometry/09 Mark
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/09 Trigonometry/09 Exam Paper.md", "code": "CH09", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/09 Trigonometry/09 Exam Paper.md", "code": "CH09", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/09 Trigonometry/09 Exam Paper.md", "ms": "01 Chapters/09 Trigonometry/09 Mark Scheme.md", "code": "CH09", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH09", "paper": "01 Chapters/09 Trigonometry/09 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 9})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH09", "where": "paper", "marks": 58, "ms": "01 Chapters/09 Trigonometry/09 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/09 Trigonometry/09 Exam Paper.md", "ms": "01 Chapters/09 Trigonometry/09 Mark Scheme.md", "code": "CH09", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **using tan = sin/cos**.
@@ -162,6 +172,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/09 Trigonometry/09 Exam P
 <span class="xp">(e)</span> Find the area of a triangle with sides $8$ cm and $7$ cm enclosing an angle of $149°$. Give 3 s.f. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the sine rule can give two possible triangles when you are given two sides and a non-included angle, but the cosine rule finding a side never does. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

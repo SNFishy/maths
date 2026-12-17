@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 5
 page: "paper"
 paper: "CH05"
-marks: 53
+marks: 58
 type: "paper"
 markscheme: "05 Mark Scheme"
 chapters: [5]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Polynomials and the 
 
 > [!paper] CH05 · Chapter paper
 > **Chapter 5: Polynomials and the factor theorem**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/05 Polynomials and the 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "code": "CH05", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "code": "CH05", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 11], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "ms": "01 Chapters/05 Polynomials and the factor theorem/05 Mark Scheme.md", "code": "CH05", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH05", "paper": "01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 5})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH05", "where": "paper", "marks": 58, "ms": "01 Chapters/05 Polynomials and the factor theorem/05 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/05 Polynomials and the factor theorem/05 Exam Paper.md", "ms": "01 Chapters/05 Polynomials and the factor theorem/05 Mark Scheme.md", "code": "CH05", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **the remainder theorem**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/05 Polynomials and the fa
 <span class="xp">(d)</span> Find the remainder when $x^{3} + 2 x^{2} - 6 x$ is divided by $(x + 4)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Given that $f(2) = 0$ for a cubic $f(x)$, explain what this tells you about the graph of $y = f(x)$ and about the factors of $f(x)$, and explain how you would find the other roots. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-08
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-08 Paper.md", "code": "AP1-08", "mins": 120, "qs": [[1, 7], [2, 8], [3, 9], [4, 9], [5, 10], [6, 10], [7, 10], [8, 11], [9, 13], [10, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-08 Paper.md", "code": "AP1-08", "mins": 120, "qs": [[1, 5], [2, 7], [3, 8], [4, 9], [5, 9], [6, 10], [7, 10], [8, 11], [9, 13], [10, 13], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-08", "paper": "06 Exam Prep/Practice Papers/AP1-08 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-08", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-08 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP1-08 Mark Scheme.md", "code": "AP1-08", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **graphs and transformations**.
+<span class="xq">1</span> This question is about **equations and inequalities**.
+
+<span class="xp">(a)</span> Solve $x^{2} - 9 x + 18 \le 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Solve $1 - x < 3 - 5 x$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> The curve $y = f(x)$ has a maximum at $(-1, 2)$. Write down the coordinates of the maximum point on $y = f(-x)$. <span class="xm">[2]</span>
 
@@ -62,7 +84,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **trigonometry**.
+<span class="xq">3</span> This question is about **trigonometry**.
 
 <span class="xp">(a)</span> Solve $\cos\,x = - \frac{\sqrt{2}}{2}$ for $0° \le x < 360°$. Give answers to 1 decimal place where not exact. <span class="xm">[3]</span>
 
@@ -79,7 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **quadratics**.
+<span class="xq">4</span> This question is about **quadratics**.
 
 <span class="xp">(a)</span> Find the coordinates of the turning point of $y = - x^{2} + 4 x$ and say whether it is a maximum or a minimum. (Type the coordinates.) <span class="xm">[3]</span>
 
@@ -96,7 +118,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **straight lines and circles**.
+<span class="xq">5</span> This question is about **straight lines and circles**.
 
 <span class="xp">(a)</span> Find the exact distance between $A(-3, 7)$ and $B(-1, -1)$. <span class="xm">[2]</span>
 
@@ -113,7 +135,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **further differentiation**.
+<span class="xq">6</span> This question is about **further differentiation**.
 
 <span class="xp">(a)</span> Differentiate $y = \frac{2 x + 1}{\ln{\left(x \right)}}$. <span class="xm">[3]</span>
 
@@ -130,7 +152,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **vectors**.
+<span class="xq">7</span> This question is about **vectors**.
 
 <span class="xp">(a)</span> $\mathbf{p} = -3\mathbf{i}  + 2\mathbf{j}$ and $\mathbf{q} = 9\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
 
@@ -155,23 +177,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 <span class="xp">(e)</span> Find the magnitude of $\mathbf{a} = -8\mathbf{i} +9\mathbf{j} -3\mathbf{k}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
->
-
-<span class="xq">7</span> This question is about **equations and inequalities**.
-
-<span class="xp">(a)</span> Solve $x^{2} - 9 x + 18 \le 0$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $\dfrac{4}{x} > 1$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the points where the line $y = 1 - 3 x$ meets the curve $y = x^{2} + 3$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
 >
 
 <span class="xq">8</span> This question is about **exponentials and logarithms**.
@@ -248,6 +253,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-08 P
 <span class="xp">(d)</span> Use one iteration of the Newton–Raphson method with $x_0 = 2.5$ to find an approximation to a root of $x^{3} + 3 x^{2} - 5 x - 6 = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A spherical balloon is inflated at $10$ cm$^3$ s$^{-1}$. Explain how connected rates of change give the rate the radius increases, and interpret what happens to this rate as the balloon grows. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

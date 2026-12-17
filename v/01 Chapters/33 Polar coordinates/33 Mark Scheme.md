@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/33 Polar coordinates/33 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH33", "where": "ms", "marks": 65})
+```
+
 > [!ms] CH33 Mark Scheme · Chapter 33: Polar coordinates
-> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **65**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -71,6 +76,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/33 Polar coordinates/33
 | 5 (c) | $A = \tfrac12\displaystyle\int r^2\,d\theta$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $16 \pi$ ✓ | 4 | M1 M1 M1 A1 | Final answer $16 \pi$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $x = r\cos\theta$, $y = r\sin\theta$ ✓ <br> Answer: $(4, 4 \sqrt{3})$ ✓ | 2 | M1 A1 | Final answer $(4, 4 \sqrt{3})$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $A = \tfrac12\displaystyle\int r^2\,d\theta$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $4 \pi$ ✓ | 4 | M1 M1 M1 A1 | Final answer $4 \pi$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Split the region into thin sectors of angle $\delta\theta$ ✓ <br> Each is approximately a sector of a circle of radius $r$ ✓ <br> Sector area $= \tfrac12r^2\delta\theta$ ✓ <br> Summing and letting $\delta\theta \to 0$ gives the integral ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

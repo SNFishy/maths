@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 Differentiation/11 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH11", "where": "ms", "marks": 57})
+```
+
 > [!ms] CH11 Mark Scheme · Chapter 11: Differentiation
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -63,6 +68,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 Differentiation/11 E
 | 5 (a) | $f'(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}$ ✓ <br> $f(x + h) - f(x) = - 3 h^{2} - 6 h x - h$ ✓ <br> Divide by $h$: $- 3 h - 6 x - 1$ ✓ <br> Answer: $- 6 x - 1$ ✓ | 4 | M1 M1 M1 A1 | Final answer $- 6 x - 1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $\dfrac{dy}{dx} = 3 x^{2} + 7$ ✓ <br> Answer: $19$ ✓ | 2 | M1 A1 | Final answer $19$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Point $(-3, 19)$ ✓ <br> $\dfrac{dy}{dx} = 2 x - 3 = -9$ at $x = -3$ ✓ <br> Correct method ✓ <br> Answer: $y = - 9 x - 8$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = - 9 x - 8$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\frac{dy}{dx} = 0$ means the tangent is horizontal (a stationary point) ✓ <br> For $y = x^3$, $\frac{dy}{dx} = 3x^2 = 0$ at $x = 0$ ✓ <br> But the gradient is positive on both sides, so it is a point of inflection ✓ <br> Use the second derivative: positive means minimum, negative maximum ✓ <br> If $\frac{d^2y}{dx^2} = 0$, check the sign of the gradient either side ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

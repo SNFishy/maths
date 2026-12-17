@@ -181,7 +181,7 @@ if (typeof dv !== "undefined") {
         const d = await rj(XM_EP, {}); const PP = (d.papers = d.papers || {}), t = (PP[o.paper] = PP[o.paper] || {}); let i = 1; while (t[i] && i < 5) i++;
         if (t[i]) { b(".xm-msg").textContent = "All 5 redo slots in Exam Prep are full. Clear one there first."; return; }
         t[i] = { t: Date.now(), s: `${T2.got}/${total}`, auto: true }; await wj(XM_EP, d);
-        const res = await rj(XM_RES, []); res.push({ code, paper: o.paper, t: Date.now(), got: T2.got, of: total, auto: T2.auto, parts: Object.fromEntries(Object.entries(R).map(([k, v]) => [k, [v.got, v.of]])) }); await wj(XM_RES, res);
+        const res = await rj(XM_RES, []); res.push({ code, paper: o.paper, t: Date.now(), got: T2.got, of: total, auto: T2.auto, secs: (() => { try { const s = JSON.parse(localStorage.getItem("oc-tm-" + code) || "{}"); return Math.round(((s.acc || 0) + (s.run ? Date.now() - s.t0 : 0)) / 1000) || null; } catch (e) { return null; } })(), exam: localStorage.getItem("oc-exdone-" + code) ? 1 : 0, parts: Object.fromEntries(Object.entries(R).map(([k, v]) => [k, [v.got, v.of]])) }); await wj(XM_RES, res);
         const a = await rj(XM_ACT, []); a.push({ t: Date.now(), k: "paper", s: T2.got / total, c: null, p: code, auto: 1 }); await ad.write(XM_ACT, JSON.stringify(a.slice(-20000)));
         window.dispatchEvent(new CustomEvent("ep-change")); window.dispatchEvent(new CustomEvent("xr-change", { detail: code })); if (window.ocDecks) try { window.ocDecks.missed(); } catch (e) {}
         b(".xm-msg").textContent = `Saved ${T2.got}/${total} as redo ${i} in Exam Prep. It counts on your Progress page.`;

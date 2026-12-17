@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 50 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 50. Rate each card and it comes back when it is due.
+> 60 flashcards for chapter 50. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,21 @@ Inverse of an orthogonal matrix?::Its transpose.
 Least squares equations?::$A^TA\mathbf x = A^T\mathbf b$.
 Eigenvalues of a symmetric matrix are?::Real.
 Coordinates in orthonormal basis?::$\langle\mathbf v, \mathbf e_i\rangle$.
+
+## Theorems
+#flashcards/oc/ch50/theorems
+State the theorem: Cauchy–Schwarz inequality::$\lvert\langle\mathbf u, \mathbf v\rangle\rvert \le \lVert\mathbf u\rVert\,\lVert\mathbf v\rVert$, with equality if and only if $\mathbf u, \mathbf v$ are linearly dependent.
+Proof idea: Cauchy–Schwarz inequality::For real $t$, $0 \le \lVert\mathbf u + t\mathbf v\rVert^2 = \lVert\mathbf u\rVert^2 + 2t\langle\mathbf u, \mathbf v\rangle + t^2\lVert\mathbf v\rVert^2$; a quadratic in $t$ that is never negative has discriminant $\le 0$.
+State the theorem: Triangle inequality::$\lVert\mathbf u + \mathbf v\rVert \le \lVert\mathbf u\rVert + \lVert\mathbf v\rVert$.
+Proof idea: Triangle inequality::Expand $\lVert\mathbf u + \mathbf v\rVert^2$ and bound the cross term with Cauchy–Schwarz: you get $(\lVert\mathbf u\rVert + \lVert\mathbf v\rVert)^2$.
+State the theorem: Gram–Schmidt::Any linearly independent list $\mathbf v_1, \dots, \mathbf v_n$ can be replaced by an orthonormal list $\mathbf e_1, \dots, \mathbf e_n$ with the same span at every stage.
+Proof idea: Gram–Schmidt::Induction: subtract from $\mathbf v_k$ its projections onto $\mathbf e_1, \dots, \mathbf e_{k-1}$; the result is orthogonal to them and non-zero by independence, so normalise it.
+State the theorem: Best approximation::If $W$ is a finite-dimensional subspace, the orthogonal projection $\mathbf p$ of $\mathbf v$ onto $W$ is the unique closest point of $W$ to $\mathbf v$.
+Proof idea: Best approximation::For $\mathbf w \in W$, $\mathbf v - \mathbf w = (\mathbf v - \mathbf p) + (\mathbf p - \mathbf w)$ with orthogonal parts, so Pythagoras gives $\lVert\mathbf v - \mathbf w\rVert^2 = \lVert\mathbf v - \mathbf p\rVert^2 + \lVert\mathbf p - \mathbf w\rVert^2$.
+State the theorem: Spectral theorem (real symmetric)::A real symmetric matrix has real eigenvalues and an orthonormal basis of eigenvectors, so $A = QDQ^T$ with $Q$ orthogonal.
+Proof idea: Spectral theorem (real symmetric)::Eigenvalues are real since $\bar{\mathbf x}^TA\mathbf x$ is real; take one unit eigenvector, note that its orthogonal complement is invariant under $A$, and use induction on the dimension.
+State the theorem: Eigenvectors of a self-adjoint map are orthogonal::If $T = T^*$ and $T\mathbf u = \lambda\mathbf u$, $T\mathbf v = \mu\mathbf v$ with $\lambda \ne \mu$, then $\langle\mathbf u, \mathbf v\rangle = 0$.
+Proof idea: Eigenvectors of a self-adjoint map are orthogonal::$\lambda\langle\mathbf u, \mathbf v\rangle = \langle T\mathbf u, \mathbf v\rangle = \langle\mathbf u, T\mathbf v\rangle = \mu\langle\mathbf u, \mathbf v\rangle$, and $\lambda \ne \mu$.
 
 ## Explain why
 #flashcards/oc/ch50/why

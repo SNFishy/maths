@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Integration techniques and applications/41 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH41", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH41 Mark Scheme · Chapter 41: Integration techniques and applications
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -63,6 +68,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/41 Integration techniqu
 | 5 (a) | $s = \displaystyle\int \sqrt{1 + (y')^2}\,dx$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\sinh{\left(2 \right)}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\sinh{\left(2 \right)}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | Integrate by parts (twice if needed). ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\pi$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\pi$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $p = \frac{3}{2} > 1$ ✓ <br> Answer: $2$ ✓ | 2 | M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $1 - \sin^2\theta = \cos^2\theta$ removes the square root ✓ <br> $dx = \cos\theta\,d\theta$, integrand becomes $\cos^2\theta$ ✓ <br> $\int_{-1}^{1}\sqrt{1 - x^2}\,dx$ is the area of a semicircle of radius 1 ✓ <br> So it equals $\frac{\pi}{2}$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

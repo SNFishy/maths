@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-11 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Paper.md", "code": "Y3-11", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 7], [5, 9], [6, 10], [7, 11], [8, 11], [9, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Paper.md", "code": "Y3-11", "mins": 120, "qs": [[1, 7], [2, 7], [3, 7], [4, 9], [5, 10], [6, 11], [7, 11], [8, 13], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-11", "paper": "06 Exam Prep/Practice Papers/Y3-11 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-11", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-11 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -47,34 +57,22 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 
 <span class="xq">1</span> This question is about **linear models**.
 
-<span class="xp">(a)</span> The fitted line is $\hat y = 9 + 0.5x$. Find the residual for the point $(4, 10.0)$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> A linear model with $5$ parameters (including the intercept) is fitted to $n = 41$ observations. How many residual degrees of freedom are there? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & -3\\1 & 2\\1 & 3\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}6\\-4\\-1\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
+<span class="xp">(b)</span> The fitted line is $\hat y = 9 + 0.5x$. Find the residual for the point $(4, 10.0)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & -3\\1 & 2\\1 & 3\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}6\\-4\\-1\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> A model with $2$ parameters fitted to $n = 40$ points has RSS $= 274$. Find the unbiased estimate $s^2$ of $\sigma^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> In simple linear regression, $\hat\beta_1 = 0.4$, $s = 1.86$ and $S_{xx} = 374$. Find the $t$-statistic for $H_0: \beta_1 = 0$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A regression has total sum of squares $71$ and residual sum of squares $44$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **metric spaces and topology**.
+<span class="xq">2</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> Find $d_\infty(\mathbf p, \mathbf q)$ (the sup metric) for $\mathbf p = (-1, 1)$ and $\mathbf q = (-4, -5)$. <span class="xm">[2]</span>
 
@@ -91,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **markov chains and stochastic processes**.
+<span class="xq">3</span> This question is about **markov chains and stochastic processes**.
 
 <span class="xp">(a)</span> For $P = \left(\begin{matrix}\frac{3}{10} & \frac{7}{10}\\\frac{7}{10} & \frac{3}{10}\end{matrix}\right)$, find $P(X_{2} = 2 \mid X_0 = 1)$. <span class="xm">[3]</span>
 
@@ -108,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **bayesian statistics**.
+<span class="xq">4</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Data: $2$ successes in $5$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{1}{2}$ against $H_0: p = \frac{1}{3}$ (3 s.f.). <span class="xm">[3]</span>
 
@@ -125,7 +123,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **linear models**.
+<span class="xq">5</span> This question is about **linear models**.
 
 <span class="xp">(a)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & 0\\1 & 2\\1 & 5\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}-2\\-2\\-1\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
 
@@ -147,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **measure and integration**.
+<span class="xq">6</span> This question is about **measure and integration**.
 
 <span class="xp">(a)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = 0\,\mathbf 1_{[0, 1)} + 4\,\mathbf 1_{[1, 8)}$. <span class="xm">[2]</span>
 
@@ -174,7 +172,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **galois theory**.
+<span class="xq">7</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find $[\mathbb Q(\sqrt{5}, \sqrt{20}) : \mathbb Q]$. <span class="xm">[2]</span>
 
@@ -201,7 +199,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **likelihood theory**.
+<span class="xq">8</span> This question is about **likelihood theory**.
 
 <span class="xp">(a)</span> $n = 20$ Poisson observations have $\sum x_i = 109$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 2$. <span class="xm">[2]</span>
 
@@ -226,6 +224,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-11 Pa
 <span class="xp">(e)</span> In $n = 200$ trials there are $89$ successes. Find an approximate $95\%$ Wald interval for $p$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A website's visitors move between pages as a Markov chain with stationary distribution $\boldsymbol\pi$. Interpret $\pi_i$ in two ways, and explain why irreducibility and aperiodicity matter. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH16", "where": "ms", "marks": 57})
+```
+
 > [!ms] CH16 Mark Scheme · Chapter 16: Radians and trigonometric identities
-> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -68,6 +73,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Radians and trigonom
 | 5 (c) | $\cos(A - B) = \cos A\cos B + \sin A\sin B$ ✓ <br> Correct method ✓ <br> Answer: $\frac{\sqrt{3}}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{\sqrt{3}}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Answer: $\frac{5 \pi}{6}$ ✓ | 1 | B1 | Final answer $\frac{5 \pi}{6}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $s = r\theta$ ✓ <br> Answer: $6.4$ ✓ | 2 | M1 A1 | Final answer $6.4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | It comes from the derivative of $\sin$ at $0$ being $1$, which holds only in radians ✓ <br> In degrees $\frac{d}{dx}\sin x° = \frac{\pi}{180}\cos x°$ ✓ <br> $\sin 0.1 = 0.0998$ ✓ <br> The error is about $\theta^3/6 \approx 0.00017$, under 0.2% ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

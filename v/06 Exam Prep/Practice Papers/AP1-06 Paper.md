@@ -5,7 +5,7 @@ paper: "AP1-06"
 marks: 100
 type: "paper"
 markscheme: "AP1-06 Mark Scheme"
-chapters: [1, 2, 3, 4, 8, 11, 12, 13, 14, 16, 19]
+chapters: [1, 2, 3, 4, 8, 12, 13, 14, 16, 19]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-06
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-06 Paper.md", "code": "AP1-06", "mins": 120, "qs": [[1, 5], [2, 7], [3, 8], [4, 8], [5, 9], [6, 10], [7, 10], [8, 10], [9, 11], [10, 11], [11, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-06 Paper.md", "code": "AP1-06", "mins": 120, "qs": [[1, 3], [2, 7], [3, 9], [4, 9], [5, 10], [6, 10], [7, 10], [8, 11], [9, 11], [10, 15], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-06", "paper": "06 Exam Prep/Practice Papers/AP1-06 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-06", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,75 +55,26 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-06 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP1-06 Mark Scheme.md", "code": "AP1-06", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **differentiation**.
+<span class="xq">1</span> This question is about **quadratics**.
 
-<span class="xp">(a)</span> The curve $y = - x^{3} + 48 x$ has a stationary point at $x = -4$. Is it a maximum or a minimum? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the gradient of $y = - x^{3} + 5 x^{2} - 5 x + 1$ at the point where $x = -3$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **radians and trigonometric identities**.
-
-<span class="xp">(a)</span> A sector has radius $9$ cm and angle $1.2$ radians. Find its arc length. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $x$ is acute and $\sin x = \frac{5}{13}$. Find the exact value of $\cos 2x$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Use small angle approximations to find the limit of $\dfrac{1 - \cos x}{x\sin 4x}$ as $x \to 0$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Solve $x^{4} - 37 x^{2} + 36 = 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **vectors**.
+<span class="xq">2</span> This question is about **integration**.
 
-<span class="xp">(a)</span> Forces $(6\mathbf{i}  - 6\mathbf{j})$ N , $(3\mathbf{i}  - 1\mathbf{j})$ N , $(3\mathbf{i}  + 7\mathbf{j})$ N act on a particle. Find the magnitude of the resultant force. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the angle that $\mathbf{v} = 5\mathbf{i} - 3\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $\mathbf{p} = 1\mathbf{i}  + 4\mathbf{j}$ and $\mathbf{q} = -3\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> $A$ and $B$ have position vectors $(5, 4, 1)$ and $(13, 4, 3)$. Find the position vector of the midpoint of $AB$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **equations and inequalities**.
-
-<span class="xp">(a)</span> Solve $9 - 6 x < 5 x + 5$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Solve $x^{2} + 3 x - 18 \ge 0$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find $\displaystyle\int \left(- 4 x - \frac{3}{\sqrt{x}}\right)\,dx$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Solve the simultaneous equations $x + y = -9$ and $- 5 x + 5 y = 5$. Give $(x, y)$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the area enclosed by the curve $y = - x^{2} - 2 x + 3$ and the $x$-axis. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **functions and modulus**.
+<span class="xq">3</span> This question is about **functions and modulus**.
 
 <span class="xp">(a)</span> Solve $|2 x - 4| = 9$. <span class="xm">[2]</span>
 
@@ -135,19 +96,73 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-06 P
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **integration**.
+<span class="xq">4</span> This question is about **indices and surds**.
 
-<span class="xp">(a)</span> Find $\displaystyle\int \left(- 4 x - \frac{3}{\sqrt{x}}\right)\,dx$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Simplify $3\sqrt{63} + \sqrt{63}$, giving your answer in the form $k\sqrt{7}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Rationalise the denominator of $\dfrac{5}{1 - \sqrt{6}}$. Simplify fully. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find the area enclosed by the curve $y = - x^{2} - 2 x + 3$ and the $x$-axis. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Simplify $\dfrac{3x^{6} \times 3x^{4}}{3x^{8}}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Expand and simplify $(4 + 3\sqrt{7})(5 - 4\sqrt{7})$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **vectors**.
+
+<span class="xp">(a)</span> Forces $(6\mathbf{i}  - 6\mathbf{j})$ N , $(3\mathbf{i}  - 1\mathbf{j})$ N , $(3\mathbf{i}  + 7\mathbf{j})$ N act on a particle. Find the magnitude of the resultant force. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the angle that $\mathbf{v} = 5\mathbf{i} - 3\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $\mathbf{p} = 1\mathbf{i}  + 4\mathbf{j}$ and $\mathbf{q} = -3\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> $A$ and $B$ have position vectors $(5, 4, 1)$ and $(13, 4, 3)$. Find the position vector of the midpoint of $AB$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Find the magnitude of $\mathbf{a} = 2\mathbf{i} +4\mathbf{j} -6\mathbf{k}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **radians and trigonometric identities**.
+
+<span class="xp">(a)</span> A sector has radius $9$ cm and angle $1.2$ radians. Find its arc length. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> $x$ is acute and $\sin x = \frac{5}{13}$. Find the exact value of $\cos 2x$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Use small angle approximations to find the limit of $\dfrac{1 - \cos x}{x\sin 4x}$ as $x \to 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Evaluate $\displaystyle\int_{1}^{4} \left(2 x^{2} - 3 x\right)dx$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Solve $\sin\,x = \frac{\sqrt{3}}{2}$ for $0 \le x < 2\pi$, giving exact answers. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -174,24 +189,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **the binomial expansion**.
-
-<span class="xp">(a)</span> Find the coefficient of $x^{3}$ in the expansion of $(3 - 2x)^{6}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Expand $(1 + 3x)^{\frac{1}{2}}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the first three terms, in ascending powers of $x$, of $(2 - 2x)^{4}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">9</span> This question is about **proof**.
+<span class="xq">8</span> This question is about **proof**.
 
 <span class="xp">(a)</span> A student claims that $n^{2} - 3 n + 19$ is prime for every positive integer $n$. Find the smallest positive integer $n$ that is a counterexample. <span class="xm">[2]</span>
 
@@ -218,53 +216,60 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">10</span> This question is about **indices and surds**.
+<span class="xq">9</span> This question is about **equations and inequalities**.
 
-<span class="xp">(a)</span> Simplify $3\sqrt{63} + \sqrt{63}$, giving your answer in the form $k\sqrt{7}$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Solve $9 - 6 x < 5 x + 5$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Rationalise the denominator of $\dfrac{5}{1 - \sqrt{6}}$. Simplify fully. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Solve $x^{2} + 3 x - 18 \ge 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Simplify $\dfrac{3x^{6} \times 3x^{4}}{3x^{8}}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Expand and simplify $(4 + 3\sqrt{7})(5 - 4\sqrt{7})$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Evaluate $36^{1}$ exactly. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">11</span> This question is about **quadratics**.
-
-<span class="xp">(a)</span> Solve $x^{4} - 37 x^{2} + 36 = 0$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Solve the simultaneous equations $x + y = -9$ and $- 5 x + 5 y = 5$. Give $(x, y)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find the coordinates of the turning point of $y = 2 x^{2} - 12 x - 1$ and say whether it is a maximum or a minimum. (Type the coordinates.) <span class="xm">[3]</span>
+<span class="xp">(d)</span> Solve $\dfrac{1}{x} > 5$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Solve $x^{2} + 2 x - 8 = 0$. <span class="xm">[2]</span>
+<span class="xq">10</span> This question is about **the binomial expansion**.
+
+<span class="xp">(a)</span> Evaluate $\dbinom{8}{3}$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> The equation $x^2 + kx + 2 = 0$ has equal roots. Find the possible values of $k$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the coefficient of $x^{3}$ in the expansion of $(3 - 2x)^{6}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Expand $(1 + 3x)^{\frac{1}{2}}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the first three terms, in ascending powers of $x$, of $(2 - 2x)^{4}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Expand $(1 + 2x)^{-1}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The expansion of $(1 + 4x)^{-1/2}$ is used to approximate $\dfrac{1}{\sqrt{1.2}}$. Explain which value of $x$ you would use, why the expansion is valid for it, and how to judge the accuracy. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -5,7 +5,7 @@ paper: "AP3-06"
 marks: 100
 type: "paper"
 markscheme: "AP3-06 Mark Scheme"
-chapters: [2, 6, 9, 11, 14, 24, 25, 26, 27]
+chapters: [2, 6, 9, 11, 14, 18, 24, 25, 26, 27]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP3-06
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-06 Paper.md", "code": "AP3-06", "mins": 120, "qs": [[1, 6], [2, 7], [3, 7], [4, 7], [5, 8], [6, 10], [7, 10], [8, 11], [9, 11], [10, 11], [11, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-06 Paper.md", "code": "AP3-06", "mins": 120, "qs": [[1, 7], [2, 7], [3, 7], [4, 8], [5, 10], [6, 10], [7, 11], [8, 11], [9, 11], [10, 12], [11, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP3-06", "paper": "06 Exam Prep/Practice Papers/AP3-06 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP3-06", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP3-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,24 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP3-06 Mark Scheme.md", "code": "AP3-06", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **forces and newton's laws**.
-
-<span class="xp">(a)</span> A weight of $100$ N hangs from two strings, each making $30°$ with the vertical. Find the tension in each string (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> A box of mass $30$ kg is pulled along a horizontal floor by a horizontal force of $108$ N against a resistance of $33$ N. Find its acceleration. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A lift of mass $276$ kg accelerates upwards at $2$ m s⁻². Find the tension in the cable ($g = 9.8$). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **trigonometry**.
+<span class="xq">1</span> This question is about **trigonometry**.
 
 <span class="xp">(a)</span> A triangle has sides $7$, $11$ and $12$. Find its largest angle in degrees, to 1 decimal place. <span class="xm">[3]</span>
 
@@ -75,6 +68,28 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 >
 
 <span class="xp">(c)</span> In triangle $ABC$, $a = 4$ cm, $A = 77°$ and $B = 42°$. Find $b$ to 3 significant figures. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **forces and newton's laws**.
+
+<span class="xp">(a)</span> A weight of $100$ N hangs from two strings, each making $30°$ with the vertical. Find the tension in each string (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> A force of $48$ N acts at $60°$ above the horizontal. Find its horizontal component (3 s.f.). <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> A box of mass $30$ kg is pulled along a horizontal floor by a horizontal force of $108$ N against a resistance of $33$ N. Find its acceleration. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> A lift of mass $276$ kg accelerates upwards at $2$ m s⁻². Find the tension in the cable ($g = 9.8$). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -96,24 +111,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **moments and friction**.
-
-<span class="xp">(a)</span> A uniform beam of length $8$ m and weight $161$ N rests on supports at its ends $A$ and $B$. A load of $38$ N sits $1$ m from $A$. Find the reaction at $B$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A block is on the point of slipping down a rough slope inclined at $25°$. Find the coefficient of friction (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the centre of mass of: 2 kg at $x = 2$, 3 kg at $x = -3$, 4 kg at $x = 1$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **indices and surds**.
+<span class="xq">4</span> This question is about **indices and surds**.
 
 <span class="xp">(a)</span> Evaluate $64^{\frac{3}{2}}$ exactly. <span class="xm">[2]</span>
 
@@ -135,7 +133,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **graphs and transformations**.
+<span class="xq">5</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> Write down the equations of the asymptotes of $y = \dfrac{-1}{x - 2}  + 4$. Type them as a point (x-asymptote, y-asymptote). <span class="xm">[2]</span>
 
@@ -162,7 +160,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **functions and modulus**.
+<span class="xq">6</span> This question is about **functions and modulus**.
 
 <span class="xp">(a)</span> Find $f^{-1}(x)$ for $f(x) = \sqrt{x - 3} + 4$. <span class="xm">[3]</span>
 
@@ -184,7 +182,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **differentiation**.
+<span class="xq">7</span> This question is about **differentiation**.
 
 <span class="xp">(a)</span> Squares of side $x$ cm are cut from the corners of a $18$ cm square sheet, which is folded into an open box. Find the maximum volume. <span class="xm">[5]</span>
 
@@ -201,7 +199,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **kinematics**.
+<span class="xq">8</span> This question is about **kinematics**.
 
 <span class="xp">(a)</span> A particle moves with velocity $v = 2 t^{2} - 2 t + 5$ m s⁻¹. Find its displacement from $t = 0$ to $t = 1$. <span class="xm">[3]</span>
 
@@ -228,7 +226,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">10</span> This question is about **kinematics**.
+<span class="xq">9</span> This question is about **kinematics**.
 
 <span class="xp">(a)</span> A stone is thrown vertically downwards at $10$ m s⁻¹ from a height of $45$ m. Find its speed when it hits the ground ($g = 9.8$ m s⁻²). <span class="xm">[2]</span>
 
@@ -255,7 +253,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">11</span> This question is about **projectiles**.
+<span class="xq">10</span> This question is about **projectiles**.
 
 <span class="xp">(a)</span> A stone is thrown horizontally at $20$ m s⁻¹ from a cliff $45$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. <span class="xm">[3]</span>
 
@@ -275,6 +273,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-06 P
 <span class="xp">(d)</span> A stone is thrown horizontally at $10$ m s⁻¹ from a cliff $10$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A tank drains so that $\dfrac{dh}{dt} = -k\sqrt h$. Explain how to solve this, interpret the constant $k$, and say what the solution predicts about when the tank empties. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

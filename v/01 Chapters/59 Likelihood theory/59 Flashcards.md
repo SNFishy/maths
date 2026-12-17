@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 59 · Flashcards
 
 > [!lede]
-> 51 flashcards for chapter 59. Rate each card and it comes back when it is due.
+> 63 flashcards for chapter 59. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -75,6 +75,21 @@ Fisher information for Poisson($\lambda$), one obs?::$\frac1\lambda$.
 $E[U(\theta)]$?::0.
 MLE of $\sigma^2$ for normal?::$\frac1n\sum(x_i - \bar x)^2$.
 LRT df?::Number of restrictions.
+
+## Theorems
+#flashcards/oc/ch59/theorems
+State the theorem: Invariance of the MLE::If $\hat\theta$ is the MLE of $\theta$, then $g(\hat\theta)$ is the MLE of $g(\theta)$.
+Proof idea: Invariance of the MLE::For one-to-one $g$, reparametrising the likelihood does not move its maximum; in general define the induced likelihood of $\eta = g(\theta)$ as the maximum over $\{\theta : g(\theta) = \eta\}$.
+State the theorem: Asymptotic normality of the MLE::Under regularity conditions, $\sqrt n(\hat\theta - \theta) \to N\big(0, I(\theta)^{-1}\big)$, where $I$ is the Fisher information of one observation.
+Proof idea: Asymptotic normality of the MLE::Taylor expand the score about $\theta$: $0 = U(\hat\theta) \approx U(\theta) + (\hat\theta - \theta)U'(\theta)$. The CLT makes $U(\theta)/\sqrt n$ normal with variance $I$, and $-U'/n \to I$ by the law of large numbers.
+State the theorem: Cramér–Rao lower bound::For an unbiased estimator $T$ of $\theta$ under regularity conditions, $\operatorname{Var}(T) \ge \dfrac{1}{nI(\theta)}$.
+Proof idea: Cramér–Rao lower bound::Differentiate $E(T) = \theta$ to get $\operatorname{Cov}(T, U) = 1$, then use the Cauchy–Schwarz inequality with $\operatorname{Var}(U) = nI(\theta)$.
+State the theorem: Score has mean zero::$E\left(\dfrac{\partial}{\partial\theta}\log f(X; \theta)\right) = 0$ and its variance is $I(\theta)$.
+Proof idea: Score has mean zero::$E(U) = \int \dfrac{\partial_\theta f}{f}f\,dx = \partial_\theta\int f\,dx = \partial_\theta 1 = 0$; differentiating again gives $\operatorname{Var}(U) = -E(\partial_\theta^2\log f)$.
+State the theorem: Wilks' theorem::Under $H_0$ with $r$ restricted parameters, $2\log\Lambda = 2\big(\ell(\hat\theta) - \ell(\hat\theta_0)\big) \to \chi^2_r$.
+Proof idea: Wilks' theorem::A second-order Taylor expansion of the log-likelihood about the MLE makes $2\log\Lambda$ a quadratic form in asymptotically normal estimators, which is $\chi^2$ with $r$ degrees of freedom.
+State the theorem: Factorisation theorem::$T(\mathbf X)$ is sufficient for $\theta$ if and only if $f(\mathbf x; \theta) = g(T(\mathbf x), \theta)\,h(\mathbf x)$.
+Proof idea: Factorisation theorem::(⇐) The conditional distribution of $\mathbf X$ given $T = t$ is $h(\mathbf x)/\sum_{T(\mathbf y)=t}h(\mathbf y)$, free of $\theta$. (⇒) Take $g = P(T = t)$ and $h = P(\mathbf X = \mathbf x \mid T = t)$.
 
 ## Explain why
 #flashcards/oc/ch59/why

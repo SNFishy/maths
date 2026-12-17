@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Kinematics/24 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH24", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH24 Mark Scheme · Chapter 24: Kinematics
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Kinematics/24 Exam P
 | 5 (c) | $a = \dfrac{d^2s}{dt^2} = 2 \left(3 t + 4\right)$ ✓ <br> Answer: $14$ ✓ | 2 | M1 A1 | Final answer $14$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Correct method ✓ <br> Answer: $1.5$ ✓ | 2 | M1 A1 | Final answer $1.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Distance = area under the velocity–time graph (a trapezium). ✓ <br> Answer: $594.5$ ✓ | 2 | M1 A1 | Final answer $594.5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Gradient $= \frac{8 - 2}{10} = 0.6$ m s$^{-2}$ is the acceleration ✓ <br> Area under the graph is the displacement ✓ <br> Area $= \tfrac12(2 + 8)(10) = 50$ m ✓ <br> A straight line means constant acceleration ✓ <br> Assume the cyclist is a particle / moves in a straight line ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

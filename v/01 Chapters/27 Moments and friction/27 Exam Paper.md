@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 27
 page: "paper"
 paper: "CH27"
-marks: 52
+marks: 57
 type: "paper"
 markscheme: "27 Mark Scheme"
 chapters: [27]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Moments and friction
 
 > [!paper] CH27 · Chapter paper
 > **Chapter 27: Moments and friction**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/27 Moments and friction
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/27 Moments and friction/27 Exam Paper.md", "code": "CH27", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/27 Moments and friction/27 Exam Paper.md", "code": "CH27", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 10], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/27 Moments and friction/27 Exam Paper.md", "ms": "01 Chapters/27 Moments and friction/27 Mark Scheme.md", "code": "CH27", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH27", "paper": "01 Chapters/27 Moments and friction/27 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 27})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH27", "where": "paper", "marks": 57, "ms": "01 Chapters/27 Moments and friction/27 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/27 Moments and friction/27 Exam Paper.md", "ms": "01 Chapters/27 Moments and friction/27 Mark Scheme.md", "code": "CH27", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **moments on a beam**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/27 Moments and friction/2
 <span class="xp">(d)</span> A $13$ kg block is pulled across rough horizontal ground ($\mu = 0.25$) by a horizontal force of $52.9$ N. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A uniform ladder rests against a smooth wall on rough ground. Explain which forces act on it and why it slips more easily when a person climbs higher. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

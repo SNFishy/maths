@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Vectors/13 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH13", "where": "ms", "marks": 54})
+```
+
 > [!ms] CH13 Mark Scheme · Chapter 13: Vectors
-> Maximum mark **50**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Vectors/13 Exam Pape
 | 5 (c) | $\vert \mathbf{a}\vert  = \sqrt{(5)^2 + (1)^2}$ ✓ <br> Answer: $\sqrt{26}$ ✓ | 2 | M1 A1 | Final answer $\sqrt{26}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\mathbf{m} = \tfrac12(\mathbf{a} + \mathbf{b})$ ✓ <br> Answer: $(6, 7, -3)$ ✓ | 2 | M1 A1 | Final answer $(6, 7, -3)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $\mathbf{q} = \lambda\mathbf{p}$ with $\lambda = \dfrac{-12}{3} = -4$ ✓ <br> Answer: $-4$ ✓ | 2 | M1 A1 | Final answer $-4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Speed is the magnitude $\sqrt{3^2 + 4^2} = 5$ m s$^{-1}$ ✓ <br> Direction $\arctan(4/3) \approx 53.1°$ above the $\mathbf i$ direction ✓ <br> Position $=$ start $+$ time $\times$ velocity ✓ <br> After 10 s: $30\mathbf i + 40\mathbf j$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

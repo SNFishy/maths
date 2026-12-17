@@ -366,7 +366,59 @@
     try { return text.split(/(<=|>=|<|>|=)/).map((x, i) => i % 2 ? ({ "<=": "\\le", ">=": "\\ge" }[x] || x) : x.trim() ? pieces(x).map(y => P(parse(y))).join(",\\ ") : "").join(" "); } catch (e) { return null; }
   };
 
-  const M = { v: 1, evalC, cplxOf, norm, tokenize, parse, evalAt, varsOf, fromTex, check, keysOfPoint, candidates, inText, toTex, equivTrees, numMatch, ineqSame };
+
+  // ------------------------------------------------------------------ why was it wrong? common slips, checked against the key
+  const diagnose = (ans, chk, q) => {
+    const a = String(ans == null ? "" : ans).trim(); if (!a || !chk) return "";
+    const Q = String(q || "");
+    const R = (x, y, rel) => close(x, y, rel || 1e-6);
+    const numHint = (u, v) => {
+      if (!isFinite(u) || !isFinite(v)) return "";
+      if (Math.abs(v) > 1e-12 && R(u, -v)) return "Sign error: your answer has the right size but the wrong sign.";
+      if (R(u, v * 180 / Math.PI, 1e-3)) return "Your answer is in degrees; this one needs radians.";
+      if (R(u, v * Math.PI / 180, 1e-3)) return "Your answer looks like radians; this one needs degrees.";
+      if (Math.abs(v) > 1e-12 && R(u, 1 / v)) return "That's the reciprocal of the answer: check which way up the fraction goes.";
+      for (const k of [2, 3, 4]) { if (R(u, v * k)) return `Your answer is ${k} times too big: check for a missing 1/${k} (e.g. ½ in a formula, or dividing by the new power).`; if (R(u, v / k)) return `Your answer is ${k} times too small: check for a missing factor of ${k} (e.g. the chain rule factor, or a coefficient).`; }
+      for (const k of [10, 100, 1000]) if (R(u, v * k) || R(u, v / k)) return "Off by a power of 10: check units or the decimal point.";
+      if (Math.abs(v) > 1e-12 && R(u, v * v)) return "You've squared the answer: did you forget a square root?";
+      if (v > 0 && R(u, Math.sqrt(v))) return "That's the square root of the answer: did you forget to square?";
+      if (Math.abs(v) > 1e-9 && Math.abs(u - v) / Math.abs(v) < 0.02) return "Very close: you've probably rounded too early. Keep full accuracy until the last step and give 3 s.f.";
+      if (Math.abs(u - v) === 1 || Math.abs(Math.abs(u - v) - 1) < 1e-9) return "Off by one: check the number of terms or the end points.";
+      return "";
+    };
+    try {
+      switch (chk.t) {
+        case "num": { const s = stripLhs(a).replace(/\s*(?:units?|cm|m|kg|s|N|J|W|°|degrees|rad)\s*$/i, ""); const T = tryParse(s); if (!T) return "Couldn't read that as a number."; return numHint(evalAt(T, {}), chk.v); }
+        case "expr": {
+          const A = tryParse(stripLhs(a).replace(/\+\s*(?:c|C|k|const)\s*$/, "")), B = parse(chk.e); if (!A) return "Couldn't read that expression: check brackets and use * for multiplication if needed.";
+          const names = [...new Set([...varsOf(A), ...varsOf(B)])]; const pts = samples(names, 24, 7);
+          let neg = 0, ratio = null, rOK = 0, diff = null, dOK = 0, n = 0;
+          for (const V of pts) { const x = evalAt(A, V), y = evalAt(B, V); if (!isFinite(x) || !isFinite(y)) continue; n++;
+            if (R(x, -y)) neg++;
+            if (Math.abs(y) > 1e-9) { const r = x / y; if (ratio == null) ratio = r; if (R(r, ratio)) rOK++; }
+            const d = x - y; if (diff == null) diff = d; if (R(d, diff)) dOK++; }
+          if (n >= 4) {
+            if (neg === n) return "Sign error: your expression is the negative of the answer.";
+            if (rOK === n && ratio != null && !R(ratio, 1)) { const k = Math.round(ratio * 1000) / 1000; return `Your answer is ${k} times the correct one: check a constant factor (chain rule, a coefficient, or dividing by the new power).`; }
+            if (dOK === n && diff != null && Math.abs(diff) > 1e-9) return /integrat|∫|\\int/i.test(Q) ? "Your answer differs from the key by a constant only, which is fine for an indefinite integral; check the question doesn't fix the constant." : "Your answer is off by a constant: check the constant term.";
+          }
+          if (/integrat|∫|\\int/i.test(Q) && !/\+\s*(c|C|k|const)\b/.test(a) && !/\\int_|∫_|\bfrom\b|definite/i.test(Q)) return "Not quite, and remember the + c for an indefinite integral.";
+          if (/\bdeg|°/.test(a) || (/\b(sin|cos|tan)\b/.test(a) && /\d{2,3}\b/.test(a))) return "Check you're working in radians for calculus.";
+          return "";
+        }
+        case "set": case "tuple": { const P = pieces(a).map(stripLhs); const got = chk.items.filter(c => P.some(x => { try { return check(x, c).ok; } catch (e) { return false; } })).length;
+          if (got && got < chk.items.length) return `${got} of ${chk.items.length} values are right: look for a missing solution (e.g. the other root, or another angle in the range).`;
+          if (got === chk.items.length && P.length > chk.items.length) return "You have all the right values plus extra ones: reject solutions outside the range or that make a log/denominator invalid.";
+          if (chk.t === "tuple" && got === chk.items.length) return "Right values, wrong order.";
+          return ""; }
+        case "cplx": { const z = cplxOf(stripLhs(a)); if (R(z[0], chk.re) && R(z[1], -chk.im)) return "You've given the complex conjugate: check the sign of the imaginary part."; if (R(z[0], -chk.re) && R(z[1], -chk.im)) return "Sign error: that's the negative of the answer."; if (R(z[0], chk.im) && R(z[1], chk.re)) return "Real and imaginary parts are swapped."; return ""; }
+        case "mat": { const flat = a.replace(/[\[\]{}]/g, " ").trim(); const nums = flat.split(/[,;\s]+/).filter(Boolean).map(x => evalAt(parse(x), {})); const R0 = chk.rows; if (nums.length === R0.flat().length) { const T = R0[0].map((_, j) => R0.map(r => r[j])).flat(); if (T.every((w, i) => R(nums[i], w))) return "That's the transpose: check rows vs columns (and the order of a matrix product)."; if (R0.flat().every((w, i) => R(nums[i], -w))) return "Sign error throughout."; } return ""; }
+        case "ineq": return /</.test(a) !== /</.test(String(chk.e)) ? "Check the direction of the inequality (it flips when you multiply or divide by a negative)." : "Check the critical values and whether the end points are included.";
+      }
+    } catch (e) {}
+    return "";
+  };
+  const M = { v: 1, diagnose, evalC, cplxOf, norm, tokenize, parse, evalAt, varsOf, fromTex, check, keysOfPoint, candidates, inText, toTex, equivTrees, numMatch, ineqSame };
   if (typeof window !== "undefined") window.ocMath = M;
   if (typeof module !== "undefined") module.exports = M;
 })();

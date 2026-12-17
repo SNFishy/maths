@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 6
 page: "paper"
 paper: "CH06"
-marks: 51
+marks: 55
 type: "paper"
 markscheme: "06 Mark Scheme"
 chapters: [6]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Graphs and transform
 
 > [!paper] CH06 · Chapter paper
 > **Chapter 6: Graphs and transformations**
-> Time allowed: **1 hour** · Total: **51 marks**
+> Time allowed: **1 hour** · Total: **55 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/06 Graphs and transform
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Graphs and transformations/06 Exam Paper.md", "code": "CH06", "mins": 60, "qs": [[1, 11], [2, 10], [3, 9], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/06 Graphs and transformations/06 Exam Paper.md", "code": "CH06", "mins": 60, "qs": [[1, 11], [2, 10], [3, 9], [4, 10], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Graphs and transformations/06 Exam Paper.md", "ms": "01 Chapters/06 Graphs and transformations/06 Mark Scheme.md", "code": "CH06", "marks": 51})
+await dv.view("_Scripts/grades", {"code": "CH06", "paper": "01 Chapters/06 Graphs and transformations/06 Exam Paper.md", "marks": 55, "mins": 60, "chapter": 6})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH06", "where": "paper", "marks": 55, "ms": "01 Chapters/06 Graphs and transformations/06 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Graphs and transformations/06 Exam Paper.md", "ms": "01 Chapters/06 Graphs and transformations/06 Mark Scheme.md", "code": "CH06", "marks": 55})
 ```
 
 <span class="xq">1</span> This question is about **direct and inverse proportion**.
@@ -180,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/06 Graphs and transformat
 >
 
 <span class="xp">(e)</span> $y \propto x$, and $y = 12$ when $x = 2$. Find $y$ when $x = 6$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the graph of $y = f(2x)$ is a stretch with scale factor $\tfrac12$, not $2$, parallel to the $x$-axis. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Fourier series and PDEs/54 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH54", "where": "ms", "marks": 54})
+```
+
 > [!ms] CH54 Mark Scheme · Chapter 54: Fourier series and PDEs
-> Maximum mark **50**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -62,6 +67,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/54 Fourier series and P
 | 5 (a) | $u = \tfrac12[f(x + 2t) + f(x - 2t)]$ ✓ <br> Correct method ✓ <br> Answer: $0.06923$ ✓ | 3 | M1 M1 A1 | Final answer $0.06923$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $b_n = \frac1\pi\int_{-\pi}^{\pi} f\sin nx\,dx$ ✓ <br> Correct method ✓ <br> Answer: $-1$ ✓ | 3 | M1 M1 A1 | Final answer $-1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Fourier series of $x^2$ at $x = 0$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{\pi^{2}}{12}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{\pi^{2}}{12}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | At a jump it converges to the average of the one-sided limits ✓ <br> At $x = 0$: $\tfrac12(-1 + 1) = 0$ (every term is $0$) ✓ <br> Near the jump the partial sums overshoot by about 9% of the jump ✓ <br> The overshoot does not shrink as more terms are added; it only moves closer to the jump ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 40
 page: "paper"
 paper: "CH40"
-marks: 55
+marks: 59
 type: "paper"
 markscheme: "40 Mark Scheme"
 chapters: [40]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Continuity, differen
 
 > [!paper] CH40 · Chapter paper
 > **Chapter 40: Continuity, differentiability and the mean value theorem**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Continuity, differen
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "code": "CH40", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "code": "CH40", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "ms": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Mark Scheme.md", "code": "CH40", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH40", "paper": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "marks": 59, "mins": 60, "chapter": 40})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH40", "where": "paper", "marks": 59, "ms": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "ms": "01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Mark Scheme.md", "code": "CH40", "marks": 59})
 ```
 
 <span class="xq">1</span> This question is about **l'hôpital's rule**.
@@ -155,6 +165,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/40 Continuity, differenti
 >
 
 <span class="xp">(d)</span> Find the value $c \in (0, 1)$ given by the mean value theorem for $f(x) = x^{3}$ on $[0, 1]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $f(x) = \lvert x\rvert$ is continuous but not differentiable at $0$, referring to the limit definition of the derivative. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

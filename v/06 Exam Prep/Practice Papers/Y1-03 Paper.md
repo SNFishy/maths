@@ -5,7 +5,7 @@ paper: "Y1-03"
 marks: 80
 type: "paper"
 markscheme: "Y1-03 Mark Scheme"
-chapters: [38, 39, 40, 41, 42, 43, 44, 45, 46]
+chapters: [38, 39, 40, 42, 43, 44, 45, 46]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-03 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Paper.md", "code": "Y1-03", "mins": 120, "qs": [[1, 4], [2, 6], [3, 6], [4, 9], [5, 9], [6, 11], [7, 11], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Paper.md", "code": "Y1-03", "mins": 120, "qs": [[1, 7], [2, 7], [3, 9], [4, 9], [5, 10], [6, 10], [7, 11], [8, 11], [9, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-03", "paper": "06 Exam Prep/Practice Papers/Y1-03 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-03", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-03 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,43 +55,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-03 Mark Scheme.md", "code": "Y1-03", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **integration techniques and applications**.
+<span class="xq">1</span> This question is about **series and convergence**.
 
-<span class="xp">(a)</span> Express $\dfrac{- x^{2} + 7 x}{(x - 1)(x^2 + 1)}$ in partial fractions. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **groups**.
-
-<span class="xp">(a)</span> Find the order of $6$ in the multiplicative group $U(7) = (\mathbb Z_{7}^\times, \times)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the sign ($+1$ or $-1$) of the permutation sending $1, \ldots, 5$ to $5, 4, 1, 2, 3$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> List every possible order of a subgroup of a group of order $10$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **continuity, differentiability and the mean value theorem**.
-
-<span class="xp">(a)</span> Use $f'(a) = \displaystyle\lim_{h\to0}\frac{f(a + h) - f(a)}{h}$ to find $f'(2)$ for $f(x) = \sqrt{x}$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find the radius of convergence of $\displaystyle\sum_{n\ge1} \dfrac{x^n}{4^n}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find $\displaystyle\lim_{x\to 1} \frac{x^{5} - 1}{x - 1}$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the partial sum $S_{3} = \displaystyle\sum_{n=1}^{3} \frac{1}{n^{2}}$ as a fraction. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **probability and random variables**.
+<span class="xp">(c)</span> Does $\sum \frac{n^2 + 1}{n^4 + 3}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **probability and random variables**.
 
 <span class="xp">(a)</span> From $15$ students, $10$ of whom are in year 1, a committee of $4$ is chosen at random. Find the probability that exactly $2$ are in year 1. <span class="xm">[3]</span>
 
@@ -98,12 +89,95 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> $P(X = -2) = \frac{1}{12}$, $P(X = 0) = \frac{1}{4}$, $P(X = 4) = \frac{1}{3}$, $P(X = 7) = \frac{1}{3}$. Find $\mathrm{E}(X)$. <span class="xm">[2]</span>
+<span class="xq">3</span> This question is about **ordinary differential equations**.
+
+<span class="xp">(a)</span> Solve $y'  + y = 2x$ with $y(0) = 2$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> Find the particular solution of $y''   - 9y = 1$ that is constant. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **sequences and limits**.
+<span class="xp">(c)</span> Find the particular solution of $y''  + 3y'  + 2y = 7$ that is constant. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **continuity, differentiability and the mean value theorem**.
+
+<span class="xp">(a)</span> Use $f'(a) = \displaystyle\lim_{h\to0}\frac{f(a + h) - f(a)}{h}$ to find $f'(2)$ for $f(x) = \sqrt{x}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find $\displaystyle\lim_{x\to 1} \frac{x^{5} - 1}{x - 1}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the value $c \in (0, 1)$ given by the mean value theorem for $f(x) = x^{3}$ on $[0, 1]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **eigenvalues and diagonalisation**.
+
+<span class="xp">(a)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}2 & -1\\0 & -3\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> A $3\times3$ matrix has eigenvalues $-1, 5, 4$. Find its trace. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the eigenvalues of $\left(\begin{matrix}-3 & 0\\-2 & -1\end{matrix}\right)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}-2 & 0\\14 & 5\end{matrix}\right)$ for the eigenvalue $\lambda = 5$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> A $3\times3$ matrix has eigenvalues $-5, -4, 5$. Find its determinant. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **groups**.
+
+<span class="xp">(a)</span> Find the order of $6$ in the multiplicative group $U(7) = (\mathbb Z_{7}^\times, \times)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the sign ($+1$ or $-1$) of the permutation sending $1, \ldots, 5$ to $5, 4, 1, 2, 3$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> List every possible order of a subgroup of a group of order $10$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> How many elements generate the cyclic group $\mathbb Z_{22}$? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Find the order of $2$ in the group $(\mathbb Z_{34}, +)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> Find $\displaystyle\lim_{n\to\infty} 2^{- n} n^{2}$. <span class="xm">[2]</span>
 
@@ -125,34 +199,12 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **series and convergence**.
-
-<span class="xp">(a)</span> Find the radius of convergence of $\displaystyle\sum_{n\ge1} \dfrac{x^n}{4^n}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the partial sum $S_{3} = \displaystyle\sum_{n=1}^{3} \frac{1}{n^{2}}$ as a fraction. <span class="xm">[2]</span>
+<span class="xp">(e)</span> For $a_n = \dfrac{3}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.001$ for all $n \ge N$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Does $\sum \frac{n^2 + 1}{n^4 + 3}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find $\displaystyle\sum_{n=1}^{\infty} \left(\frac{1}{4}\right)^n$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find the partial sum $S_{6} = \displaystyle\sum_{n=1}^{6} \frac{1}{n^{2}}$ as a fraction. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">7</span> This question is about **linear systems and vector spaces**.
+<span class="xq">8</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find $\det \left(\begin{matrix}4 & 4 & 2\\2 & 3 & -1\\4 & 0 & 4\end{matrix}\right)$. <span class="xm">[3]</span>
 
@@ -179,48 +231,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-03 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **eigenvalues and diagonalisation**.
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}2 & -1\\0 & -3\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the eigenvalues of $\left(\begin{matrix}-3 & 0\\-2 & -1\end{matrix}\right)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find an eigenvector of $\left(\begin{matrix}-2 & 0\\14 & 5\end{matrix}\right)$ for the eigenvalue $\lambda = 5$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> $\mathbf A = \left(\begin{matrix}0 & 2\\-4 & -6\end{matrix}\right)$. Use diagonalisation to find the $(1, 2)$ entry of $\mathbf A^{5}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">9</span> This question is about **ordinary differential equations**.
-
-<span class="xp">(a)</span> Solve $y'  + y = 2x$ with $y(0) = 2$. <span class="xm">[5]</span>
+<span class="xp">(a)</span> For the logistic equation $\dfrac{dP}{dt} = rP\left(1 - \dfrac PK\right)$, interpret $r$ and $K$, find the equilibria and their stability, and describe the long-term behaviour. <span class="xm">[6]</span>
 
 > [!answerlines|6]
->
-
-<span class="xp">(b)</span> Find the particular solution of $y''   - 9y = 1$ that is constant. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Use Euler's method with step $h = 0.2$ to estimate $y(0.6)$ for $y' = x + 2 y$, $y(0) = 1$. Give 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the particular solution of $y''  - 2y'  - 3y = 4$ that is constant. <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 > [!pagefoot]

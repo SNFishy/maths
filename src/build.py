@@ -52,6 +52,12 @@ CHS = {}
 for p in sorted(glob.glob(os.path.join(HERE, "content", "ch*.md"))):
     C = content.parse(p)
     CHS[C["n"]] = C
+for C in CHS.values():
+    C.setdefault("thm", []); C.setdefault("walk", []); C.setdefault("explain", [])
+for p in sorted(glob.glob(os.path.join(HERE, "content", "extras", "*.md"))):
+    for n, X in content.parse_extras(p).items():
+        for k, v in X.items():
+            CHS[n][k] += v
 N = len(CHS)
 TOTAL = max(CHS)
 chapters_json, glossary, equations, qfiles, book_spec, spec_modules, cards_by_ch = {}, [], [], {}, [], [], {}
@@ -118,7 +124,9 @@ TR = trdata.build(CHS, cards_by_ch, DR)
 for k, t in TR.items():
     putj(f"_Data/tr/{k}.json", t)
 tr_counts = {k: t.get("n") or len(t["items"]) for k, t in TR.items()}
-pool = {"qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
+WALK = [{"id": f"w{n:02d}-{i}", "c": n, "title": CHS[n]["title"], **w} for n in sorted(CHS) for i, w in enumerate(CHS[n]["walk"])]
+putj("_Data/walk.json", WALK)
+pool = {"walk": len(WALK), "qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
 putj("_Data/trainers.json", [{"k": k, "i": i, "t": page, "p": page, "d": d, "g": g, "n": tr_counts.get(k, pool.get(k))} for k, page, i, d, g, s in TRAINERS])
 putj("_Data/home.json", {"mechs": n_derivs, "mols": n_drill, "tables": 0, "tablesOk": 0})
 putj("_Data/explore.json", refpages.explore_json(CHS))

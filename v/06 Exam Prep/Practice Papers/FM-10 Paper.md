@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-10 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-10 Paper.md", "code": "FM-10", "mins": 90, "qs": [[1, 7], [2, 8], [3, 9], [4, 10], [5, 11], [6, 13], [7, 17]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-10 Paper.md", "code": "FM-10", "mins": 90, "qs": [[1, 7], [2, 9], [3, 9], [4, 9], [5, 11], [6, 12], [7, 13], [8, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-10", "paper": "06 Exam Prep/Practice Papers/FM-10 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-10", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-10 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,24 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-10 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-10 Mark Scheme.md", "code": "FM-10", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **maclaurin series and limits**.
+<span class="xq">1</span> This question is about **further vectors**.
+
+<span class="xp">(a)</span> Find $\begin{pmatrix}-2 \\ -5 \\ 2\end{pmatrix} \times \begin{pmatrix}2 \\ 3 \\ -1\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the distance from $(2, 0, -4)$ to the plane $- 2 x = -8$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the Cartesian equation of the plane through $(3, 2, 5)$ with normal $\begin{pmatrix}3 \\ 1 \\ -3\end{pmatrix}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **maclaurin series and limits**.
 
 <span class="xp">(a)</span> Find the Maclaurin series of $\ln{\left(1 - x \right)}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
 
@@ -57,7 +84,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-10 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **hyperbolic functions**.
+<span class="xp">(c)</span> For which values of $x$ is the Maclaurin series of $\ln(1 + 2x)$ valid? Type the inequality. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **complex numbers**.
+
+<span class="xp">(a)</span> Find the square roots of $7 - 24 i$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Use de Moivre's theorem to write $\left[\sqrt{2}\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)\right]^{5}$ in the form $a + bi$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the Cartesian equation of the locus $|z - 3 - 1i| = 5$, with $z = x + iy$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **hyperbolic functions**.
 
 <span class="xp">(a)</span> Find $\operatorname{arsinh}\,2$ in logarithmic form. <span class="xm">[2]</span>
 
@@ -79,7 +128,51 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **polar coordinates**.
+<span class="xp">(e)</span> Differentiate $\sinh{\left(2 x \right)}$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **differential equations**.
+
+<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + 3 y = 2$ with $y = 3$ when $x = 0$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $3$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find a particular integral of $y'' + 5y' + 3 y = e^{- x}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **further calculus**.
+
+<span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{\infty} x e^{- x}\,dx$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> The region under $y = x + 1$ from $x = 0$ to $x = 1$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the mean value of $x^{3} + 1$ over $[0, 3]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find $\displaystyle\int \frac{1}{\sqrt{16 - x^{2}}}\,dx$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **polar coordinates**.
 
 <span class="xp">(a)</span> Find the Cartesian equation of $r\sin\theta = 1$. <span class="xm">[1]</span>
 
@@ -101,90 +194,14 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **further calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\int_{0}^{\infty} x e^{- x}\,dx$. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Find the area enclosed by the curve $r = \cos{\left(\theta \right)} + 1$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> The region under $y = x + 1$ from $x = 0$ to $x = 1$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume. <span class="xm">[4]</span>
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the mean value of $x^{3} + 1$ over $[0, 3]$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">5</span> This question is about **further vectors**.
-
-<span class="xp">(a)</span> Find $\begin{pmatrix}-2 \\ -5 \\ 2\end{pmatrix} \times \begin{pmatrix}2 \\ 3 \\ -1\end{pmatrix}$. (Type the three components.) <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the distance from $(2, 0, -4)$ to the plane $- 2 x = -8$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find where the line $\mathbf r = \begin{pmatrix}-3 \\ -1 \\ -1\end{pmatrix} + \lambda\begin{pmatrix}3 \\ 2 \\ 3\end{pmatrix}$ meets the plane $- 3 x - 2 z = 26$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the angle between $\begin{pmatrix}-2 \\ 3 \\ 2\end{pmatrix}$ and $\begin{pmatrix}-1 \\ -3 \\ -1\end{pmatrix}$, in degrees to 1 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">6</span> This question is about **complex numbers**.
-
-<span class="xp">(a)</span> Find the square roots of $7 - 24 i$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Use de Moivre's theorem to write $\left[\sqrt{2}\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)\right]^{5}$ in the form $a + bi$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of the locus $|z - 3 - 1i| = 5$, with $z = x + iy$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Solve $x^{2} + 10 x + 41 = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Write $2(-2 - 3 i) - (-6 + 4 i)$ in the form $a + bi$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">7</span> This question is about **differential equations**.
-
-<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + 3 y = 2$ with $y = 3$ when $x = 0$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $3$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find a particular integral of $y'' + 5y' + 3 y = e^{- x}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Solve $\dfrac{d^2y}{dx^2}  + 6\dfrac{dy}{dx}  + 9y = 0$ given $y(0) = 3$ and $y'(0) = -2$. <span class="xm">[6]</span>
+<span class="xp">(a)</span> The Maclaurin series of $\ln(1 + x)$ is used to estimate $\ln 3$ by putting $x = 2$. Explain why this fails and suggest how to estimate $\ln 3$ correctly with series. <span class="xm">[5]</span>
 
 > [!answerlines|6]
 >

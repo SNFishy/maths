@@ -19,6 +19,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-06 Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-06", "where": "ms", "marks": 75})
+```
+
 > [!ms] FM-06 Mark Scheme · Further Mathematics · Core Pure · Paper 6
 > Maximum mark **75**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
@@ -27,30 +32,29 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-06 
 ### Question 1
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | Use $\sum r = \tfrac12 n(n+1)$, $\sum r^2 = \tfrac16 n(n+1)(2n+1)$, $\sum r^3 = \tfrac14 n^2(n+1)^2$. ✓ <br> Answer: $20540$ ✓ | 2 | M1 A1 | Final answer $20540$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (b) | Substitute $x = \dfrac{u}{-1}$ (then write $x$ for $u$). ✓ <br> Correct method ✓ <br> Answer: $x^{3} + 5 x^{2} + 2 x + 4 = 0$ ✓ | 3 | M1 M1 A1 | Final answer $x^{3} + 5 x^{2} + 2 x + 4 = 0$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (c) | $\sum\alpha = -\dfrac{b}{a} = -1$, $\sum\alpha\beta = \dfrac{c}{a} = -1$, $\alpha\beta\gamma = -\dfrac{d}{a} = -4$ ✓ <br> Answer: $-1$ ✓ | 2 | M1 A1 | Final answer $-1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (a) | Try the same form as the right-hand side. ✓ <br> Substitute and compare coefficients. ✓ <br> Correct method ✓ <br> Answer: $y = x + 3$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = x + 3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (b) | $v_{max} = a\omega$ ✓ <br> Answer: $4$ ✓ | 2 | M1 A1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 2
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | Answer: $y = 2$ ✓ | 1 | B1 | Final answer $y = 2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (b) | $x = r\cos\theta$, $y = r\sin\theta$ ✓ <br> Answer: $(- 2 \sqrt{3}, 2)$ ✓ | 2 | M1 A1 | Final answer $(- 2 \sqrt{3}, 2)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (c) | $A = \tfrac12\displaystyle\int r^2\,d\theta$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{3 \pi}{2}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{3 \pi}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (a) | Use $\sum r = \tfrac12 n(n+1)$, $\sum r^2 = \tfrac16 n(n+1)(2n+1)$, $\sum r^3 = \tfrac14 n^2(n+1)^2$. ✓ <br> Answer: $20540$ ✓ | 2 | M1 A1 | Final answer $20540$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (b) | Substitute $x = \dfrac{u}{-1}$ (then write $x$ for $u$). ✓ <br> Correct method ✓ <br> Answer: $x^{3} + 5 x^{2} + 2 x + 4 = 0$ ✓ | 3 | M1 M1 A1 | Final answer $x^{3} + 5 x^{2} + 2 x + 4 = 0$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (c) | $\sum\alpha = -\dfrac{b}{a} = -1$, $\sum\alpha\beta = \dfrac{c}{a} = -1$, $\alpha\beta\gamma = -\dfrac{d}{a} = -4$ ✓ <br> Answer: $-1$ ✓ | 2 | M1 A1 | Final answer $-1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 3
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 3 (a) | $V = \pi\displaystyle\int y^2\,dx$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{\pi}{5}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{\pi}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (b) | Standard integral (formula book). ✓ <br> Answer: $\frac{\arctan{\left(\frac{x}{2} \right)}}{2} + c$ ✓ | 2 | M1 A1 | Final answer $\frac{\arctan{\left(\frac{x}{2} \right)}}{2} + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | Mean value $= \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx$ ✓ <br> Correct method ✓ <br> Answer: $\ln{\left(2 \right)}$ ✓ | 3 | M1 M1 A1 | Final answer $\ln{\left(2 \right)}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (a) | Answer: $y = 2$ ✓ | 1 | B1 | Final answer $y = 2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (b) | $x = r\cos\theta$, $y = r\sin\theta$ ✓ <br> Answer: $(- 2 \sqrt{3}, 2)$ ✓ | 2 | M1 A1 | Final answer $(- 2 \sqrt{3}, 2)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (c) | $A = \tfrac12\displaystyle\int r^2\,d\theta$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{3 \pi}{2}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{3 \pi}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 4 (a) | Try the same form as the right-hand side. ✓ <br> Substitute and compare coefficients. ✓ <br> Correct method ✓ <br> Answer: $y = x + 3$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = x + 3$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (b) | Auxiliary equation $m^2  + 4m  + 0 = 0$ ✓ <br> General solution $y = Ae^{-4x} + Be^{0x}$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $y = \frac{5}{2} + \frac{e^{- 4 x}}{2}$ ✓ | 6 | M1 M1 M1 M1 M1 A1 | Final answer $y = \frac{5}{2} + \frac{e^{- 4 x}}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 4 (c) | $T = \dfrac{2\pi}{\omega}$ ✓ <br> Answer: $12.6$ ✓ | 2 | M1 A1 | Final answer $12.6$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (a) | $V = \pi\displaystyle\int y^2\,dx$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{\pi}{5}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{\pi}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (b) | Standard integral (formula book). ✓ <br> Answer: $\frac{\arctan{\left(\frac{x}{2} \right)}}{2} + c$ ✓ | 2 | M1 A1 | Final answer $\frac{\arctan{\left(\frac{x}{2} \right)}}{2} + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 4 (c) | Mean value $= \dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx$ ✓ <br> Correct method ✓ <br> Answer: $\ln{\left(2 \right)}$ ✓ | 3 | M1 M1 A1 | Final answer $\ln{\left(2 \right)}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 5
 | Question | Answer | Marks | AO | Guidance |
@@ -78,6 +82,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-06 
 | 7 (c) | Replace each function by its series and cancel the lowest power of $x$. ✓ <br> Correct method ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (d) | $\ln(1 + u)$ is valid for $-1 < u \le 1$ ✓ <br> Answer: $-\frac{1}{4} < x \le \frac{1}{4}$ ✓ | 2 | M1 A1 | Final answer $-\frac{1}{4} < x \le \frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 7 (e) | Replace each function by its series and cancel the lowest power of $x$. ✓ <br> Correct method ✓ <br> Answer: $- \frac{9}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $- \frac{9}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 8
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 8 (a) | Auxiliary equation $m^2 + 2km + 9 = 0$ with discriminant $4k^2 - 36$ ✓ <br> $0 < k < 3$: complex roots, light damping, decaying oscillations ✓ <br> $k = 3$: repeated root, critical damping, returns fastest without oscillating ✓ <br> $k > 3$: two negative real roots, heavy damping, slow return with no oscillation ✓ <br> $k = 0$: simple harmonic motion, period $\frac{2\pi}{3}$ ✓ <br> Physically $k$ measures the resistance (damper) ✓ | 6 | B1 B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 55 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 55. Rate each card and it comes back when it is due.
+> 58 flashcards for chapter 55. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,19 @@ Global error of Euler?::$O(h)$.
 Global error of RK4?::$O(h^4)$.
 Double precision machine epsilon?::About $2.2\times10^{-16}$.
 Gauss–Seidel converges for?::Diagonally dominant matrices.
+
+## Theorems
+#flashcards/oc/ch55/theorems
+State the theorem: Convergence of Newton's method::If $f(r) = 0$, $f'(r) \ne 0$ and $f''$ is continuous, Newton's method converges quadratically for starting values close enough to $r$: $e_{n+1} \approx \dfrac{f''(r)}{2f'(r)}e_n^2$.
+Proof idea: Convergence of Newton's method::Taylor expand $f(r) = 0$ about $x_n$ to second order and subtract the Newton step; what remains is the $e_n^2$ term.
+State the theorem: Fixed-point (contraction) theorem::If $g$ maps $[a, b]$ into itself and $\lvert g'(x)\rvert \le K < 1$ there, then $x_{n+1} = g(x_n)$ converges to the unique fixed point for any start in $[a, b]$.
+Proof idea: Fixed-point (contraction) theorem::By the mean value theorem $\lvert x_{n+1} - r\rvert \le K\lvert x_n - r\rvert$, so the error falls at least like $K^n$; two fixed points would contradict $K < 1$.
+State the theorem: Error of the trapezium rule::On $[a, b]$ with $n$ strips of width $h$, the error is $-\dfrac{(b - a)h^2}{12}f''(\xi)$ for some $\xi$.
+Proof idea: Error of the trapezium rule::For one strip, compare $f$ with its linear interpolant: the error integral is $\tfrac12\int f''(\eta)(x - x_0)(x - x_1)\,dx = -\tfrac{h^3}{12}f''$; add the $n$ strips.
+State the theorem: Simpson's rule is exact for cubics::Simpson's rule integrates every polynomial of degree at most 3 exactly.
+Proof idea: Simpson's rule is exact for cubics::It is exact for $1, x, x^2$ by construction, and for $x^3$ by odd symmetry about the midpoint; its error term involves $f^{(4)}$.
+State the theorem: Lagrange interpolation error::If $p$ interpolates $f$ at $n + 1$ points, then $f(x) - p(x) = \dfrac{f^{(n+1)}(\xi)}{(n + 1)!}\prod_{i=0}^{n}(x - x_i)$.
+Proof idea: Lagrange interpolation error::Fix $x$ and apply Rolle's theorem $n + 1$ times to $g(t) = f(t) - p(t) - C\prod(t - x_i)$, which has $n + 2$ zeros.
 
 ## Explain why
 #flashcards/oc/ch55/why

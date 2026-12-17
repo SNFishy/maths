@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-09 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Paper.md", "code": "Y2-09", "mins": 120, "qs": [[1, 6], [2, 7], [3, 8], [4, 9], [5, 9], [6, 10], [7, 10], [8, 10], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Paper.md", "code": "Y2-09", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 7], [5, 9], [6, 9], [7, 10], [8, 10], [9, 12], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-09", "paper": "06 Exam Prep/Practice Papers/Y2-09 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-09", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-09 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,70 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-09 Mark Scheme.md", "code": "Y2-09", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **statistical inference**.
-
-<span class="xp">(a)</span> Find the maximum likelihood estimate of the exponential rate $\lambda$ from the data 1.9, 2.4, 1.6, 1.0. (3 s.f.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> How large a sample is needed so that a $90\%$ confidence interval for $\mu$ has half-width at most $0.25$, when $\sigma = 20$? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **numerical analysis**.
-
-<span class="xp">(a)</span> How many bisection steps guarantee an interval of width at most $1e-05$ starting from $[0, 4]$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 0y = -2$, $2x + 6y = 5$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Use one step of Heun's method (RK2) with $h = 0.1$ on $y' = x + y$, $y(0) = 2$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **rings and fields**.
-
-<span class="xp">(a)</span> Find the monic gcd of $x^{3} - 5 x^{2} + 2 x + 8$ and $x^{3} + x^{2} - 16 x - 16$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $4x \equiv 5 \pmod{9}$, giving $x$ with $0 \le x < 9$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the smallest non-negative $x$ with $x \equiv 1 \pmod{4}$ and $x \equiv 3 \pmod{7}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the minimum of $x^2 + y^2$ subject to $x + y = 12$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = - 3 x^{2} y + 2 y^{3}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **joint distributions and limit theorems**.
+<span class="xq">1</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $X$ has MGF $M(t) = e^{2 e^{t} - 2}$. Find $E(X^2)$. <span class="xm">[3]</span>
 
@@ -120,12 +67,36 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> $X \sim N(37, 49)$ and $Y \sim N(50, 64)$ are independent. Find $P(X + Y < 77)$ to 4 d.p. <span class="xm">[3]</span>
+<span class="xq">2</span> This question is about **rings and fields**.
+
+<span class="xp">(a)</span> Find the monic gcd of $x^{3} - 5 x^{2} + 2 x + 8$ and $x^{3} + x^{2} - 16 x - 16$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **fourier series and pdes**.
+<span class="xp">(b)</span> Solve $4x \equiv 5 \pmod{9}$, giving $x$ with $0 \le x < 9$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> What is the order of the (cyclic) multiplicative group of $\mathbb F_{25}$? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **multivariable calculus**.
+
+<span class="xp">(a)</span> Spherical coordinates $x = r\sin\phi\cos\theta$, $y = r\sin\phi\sin\theta$, $z = r\cos\phi$. The Jacobian is $r^2\sin\phi$. Use it to find the volume of a ball of radius 2. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the minimum of $x^2 + y^2$ subject to $x + y = 12$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **fourier series and pdes**.
 
 <span class="xp">(a)</span> For $f(x) = x^2$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $a_{1}$. <span class="xm">[3]</span>
 
@@ -137,12 +108,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 9u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(2, 1)$ (4 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **complex analysis**.
+<span class="xq">5</span> This question is about **complex analysis**.
 
 <span class="xp">(a)</span> Find the residue of $f(z) = \frac{1}{\left(z - 2\right) \left(z + 3\right)}$ at $z = 2$. <span class="xm">[3]</span>
 
@@ -154,34 +120,12 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 25)^2}$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xq">8</span> This question is about **inner product spaces**.
-
-<span class="xp">(a)</span> $W$ is a subspace of $\mathbb R^{5}$ with $\dim W = 4$. Find $\dim W^\perp$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find $\langle \mathbf u, \mathbf v\rangle$ for $\mathbf u = (-4, 0, 0, 2)$ and $\mathbf v = (2, 2, 3, -1)$ (standard inner product). <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the gradient of the least-squares line through the points $(0, 1)$, $(1, 2)$, $(2, 0)$, $(4, -1)$, $(7, -5)$, $(8, -5)$. Give 3 s.f. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Use contour integration to evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{x^2 + 25}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find the gradient of the least-squares line through the points $(3, 6)$, $(4, 10)$, $(5, 13)$, $(6, 17)$, $(8, 22)$, $(9, 25)$. Give 3 s.f. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">9</span> This question is about **vector calculus**.
+<span class="xq">6</span> This question is about **vector calculus**.
 
 <span class="xp">(a)</span> Find $\nabla\cdot\mathbf F$ for $\mathbf F = (y z, x z, x y)$. <span class="xm">[2]</span>
 
@@ -198,9 +142,82 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find $\nabla^2 f$ for $f = x^{3} - 3 x y^{2}$. <span class="xm">[2]</span>
+<span class="xq">7</span> This question is about **numerical analysis**.
+
+<span class="xp">(a)</span> How many bisection steps guarantee an interval of width at most $1e-05$ starting from $[0, 4]$? <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(b)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 0y = -2$, $2x + 6y = 5$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Use one step of Heun's method (RK2) with $h = 0.1$ on $y' = x + y$, $y(0) = 2$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the value at $x = 0$ of the quadratic interpolating $(1, -5)$, $(3, 5)$, $(4, -1)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **statistical inference**.
+
+<span class="xp">(a)</span> Find the maximum likelihood estimate of the exponential rate $\lambda$ from the data 1.9, 2.4, 1.6, 1.0. (3 s.f.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> How large a sample is needed so that a $90\%$ confidence interval for $\mu$ has half-width at most $0.25$, when $\sigma = 20$? <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> An estimator has bias $-2$ and variance $1$. Find its mean squared error. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> A sample of $10$ has $\bar x = 41.65$ and $s = 6.85$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question is about **inner product spaces**.
+
+<span class="xp">(a)</span> $W$ is a subspace of $\mathbb R^{5}$ with $\dim W = 4$. Find $\dim W^\perp$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find $\langle \mathbf u, \mathbf v\rangle$ for $\mathbf u = (-4, 0, 0, 2)$ and $\mathbf v = (2, 2, 3, -1)$ (standard inner product). <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the gradient of the least-squares line through the points $(0, 1)$, $(1, 2)$, $(2, 0)$, $(4, -1)$, $(7, -5)$, $(8, -5)$. Give 3 s.f. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the orthogonal projection of $\begin{pmatrix}-4 \\ -4 \\ 2\end{pmatrix}$ onto $\begin{pmatrix}-3 \\ 0 \\ -3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}-2 \\ 2 \\ 2\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}-2 \\ 1 \\ 1\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the least squares solution of an inconsistent system $A\mathbf x = \mathbf b$ satisfies $A^TA\hat{\mathbf x} = A^T\mathbf b$, in terms of projection. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/45 Probability and random variables/45 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH45", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH45 Mark Scheme · Chapter 45: Probability and random variables
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -70,6 +75,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/45 Probability and rand
 | 5 (b) | $\dfrac{\binom{11}{1}\binom{4}{1}}{\binom{15}{2}}$ ✓ <br> Correct method ✓ <br> Answer: $\frac{44}{105}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{44}{105}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $F(m) = - m^{2} + 2 m = \tfrac12$ ✓ <br> Correct method ✓ <br> Answer: $1 - \frac{\sqrt{2}}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $1 - \frac{\sqrt{2}}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $E(X) = \sum xP(X = x) = \frac{37}{15}$ ✓ <br> $\mathrm{Var}(X) = E(X^2) - E(X)^2$ ✓ <br> Answer: $\frac{2786}{225}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{2786}{225}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $P(X > s + t \mid X > s) = P(X > t)$ ✓ <br> Follows from $P(X > t) = e^{-\lambda t}$ ✓ <br> A bulb that has lasted $s$ hours is "as good as new" ✓ <br> Realistic if failures are random shocks, not wear ✓ <br> Unrealistic if bulbs age, when the failure rate increases ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

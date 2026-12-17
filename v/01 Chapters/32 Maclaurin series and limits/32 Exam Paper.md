@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 32
 page: "paper"
 paper: "CH32"
-marks: 62
+marks: 67
 type: "paper"
 markscheme: "32 Mark Scheme"
 chapters: [32]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/32 Maclaurin series and
 
 > [!paper] CH32 · Chapter paper
 > **Chapter 32: Maclaurin series and limits**
-> Time allowed: **1 hour** · Total: **62 marks**
+> Time allowed: **1 hour** · Total: **67 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/32 Maclaurin series and
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/32 Maclaurin series and limits/32 Exam Paper.md", "code": "CH32", "mins": 60, "qs": [[1, 12], [2, 11], [3, 13], [4, 13], [5, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/32 Maclaurin series and limits/32 Exam Paper.md", "code": "CH32", "mins": 60, "qs": [[1, 12], [2, 11], [3, 13], [4, 13], [5, 13], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/32 Maclaurin series and limits/32 Exam Paper.md", "ms": "01 Chapters/32 Maclaurin series and limits/32 Mark Scheme.md", "code": "CH32", "marks": 62})
+await dv.view("_Scripts/grades", {"code": "CH32", "paper": "01 Chapters/32 Maclaurin series and limits/32 Exam Paper.md", "marks": 67, "mins": 60, "chapter": 32})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH32", "where": "paper", "marks": 67, "ms": "01 Chapters/32 Maclaurin series and limits/32 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/32 Maclaurin series and limits/32 Exam Paper.md", "ms": "01 Chapters/32 Maclaurin series and limits/32 Mark Scheme.md", "code": "CH32", "marks": 67})
 ```
 
 <span class="xq">1</span> This question is about **maclaurin series**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/32 Maclaurin series and l
 <span class="xp">(d)</span> Find the Maclaurin series of $\arctan{\left(x \right)}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The Maclaurin series of $\ln(1 + x)$ is used to estimate $\ln 3$ by putting $x = 2$. Explain why this fails and suggest how to estimate $\ln 3$ correctly with series. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

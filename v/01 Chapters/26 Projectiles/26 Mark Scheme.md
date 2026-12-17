@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Projectiles/26 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH26", "where": "ms", "marks": 64})
+```
+
 > [!ms] CH26 Mark Scheme · Chapter 26: Projectiles
-> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **64**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Projectiles/26 Exam 
 | 5 (b) | Vertically: $30 = \tfrac12(9.8)t^2$, $t = 2.474$ s ✓ <br> Correct method ✓ <br> Answer: $37.1$ ✓ | 3 | M1 M1 A1 | Final answer $37.1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Components: $u_x = 37\cos 35° = 30.31$, $u_y = 37\sin 35° = 21.22$ ✓ <br> $R = u_x \times T$ ✓ <br> Answer: $131$ ✓ | 3 | M1 M1 A1 | Final answer $131$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $v_x = 8.426$, $v_y = 7.071 - 9.8(1.5) = -7.629$ ✓ <br> Correct method ✓ <br> Answer: $11.4$ ✓ | 3 | M1 M1 A1 | Final answer $11.4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | The only force is gravity, which acts vertically ✓ <br> So there is no horizontal acceleration ✓ <br> Vertical acceleration is $g$ downwards ✓ <br> Real motion: air resistance slows it; spin or wind; the ball is not a particle ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

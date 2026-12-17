@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 Complex numbers/28 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH28", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH28 Mark Scheme · Chapter 28: Complex numbers
-> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 Complex numbers/28 E
 | 5 (b) | A circle centre $(-2, -5)$, radius $1$ ✓ <br> Answer: $(x  + 2)^2 + (y  + 5)^2 = 1$ ✓ | 2 | M1 A1 | Final answer $(x  + 2)^2 + (y  + 5)^2 = 1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $(a + bi)^2 = -3 + 4 i$: $a^2 - b^2 = -3$ and $2ab = 4$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\pm(1 + 2 i)$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\pm(1 + 2 i)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $= 1\left(\cos\frac{2 \pi}{3} + i\sin\frac{2 \pi}{3}\right)$ ✓ <br> Correct method ✓ <br> Answer: $- \frac{1}{2} + \frac{\sqrt{3} i}{2}$ ✓ | 3 | M1 M1 A1 | Final answer $- \frac{1}{2} + \frac{\sqrt{3} i}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | If $p(z) = 0$ then $p(z^*) = (p(z))^* = 0$ because the coefficients are real ✓ <br> So $z^*$ is also a root ✓ <br> Non-real roots pair up ✓ <br> A cubic has three roots (with multiplicity) ✓ <br> An odd number cannot be made of pairs, so at least one root is real ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

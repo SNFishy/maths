@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 58
 page: "paper"
 paper: "CH58"
-marks: 50
+marks: 55
 type: "paper"
 markscheme: "58 Mark Scheme"
 chapters: [58]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/58 Galois theory/58 Mar
 
 > [!paper] CH58 · Chapter paper
 > **Chapter 58: Galois theory**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **55 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/58 Galois theory/58 Mar
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/58 Galois theory/58 Exam Paper.md", "code": "CH58", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/58 Galois theory/58 Exam Paper.md", "code": "CH58", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/58 Galois theory/58 Exam Paper.md", "ms": "01 Chapters/58 Galois theory/58 Mark Scheme.md", "code": "CH58", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH58", "paper": "01 Chapters/58 Galois theory/58 Exam Paper.md", "marks": 55, "mins": 60, "chapter": 58})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH58", "where": "paper", "marks": 55, "ms": "01 Chapters/58 Galois theory/58 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/58 Galois theory/58 Exam Paper.md", "ms": "01 Chapters/58 Galois theory/58 Mark Scheme.md", "code": "CH58", "marks": 55})
 ```
 
 <span class="xq">1</span> This question is about **cyclotomic fields**.
@@ -167,6 +177,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/58 Galois theory/58 Exam 
 <span class="xp">(d)</span> Find $[\mathbb Q(\sqrt{2}, \sqrt{8}) : \mathbb Q]$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the ancient problem of trisecting a $60°$ angle with ruler and compass is impossible. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

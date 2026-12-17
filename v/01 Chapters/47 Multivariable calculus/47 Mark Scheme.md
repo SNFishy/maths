@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH47", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH47 Mark Scheme · Chapter 47: Multivariable calculus
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -65,6 +70,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calcul
 | 5 (a) | $\displaystyle\int_0^{2\pi}\int_0^\pi\int_0^2 r^2\sin\phi\,dr\,d\phi\,d\theta$ ✓ <br> Correct method ✓ <br> Answer: $\frac{32\pi}{3}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{32\pi}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $dA = r\,dr\,d\theta$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $9 \pi$ ✓ | 4 | M1 M1 M1 A1 | Final answer $9 \pi$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $2x = \lambda$, $2y = \lambda$ so $x = y$ ✓ <br> $x = y = \frac{7}{2}$ ✓ <br> Correct method ✓ <br> Answer: $\frac{49}{2}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $\frac{49}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\nabla f$ points in the direction of steepest ascent ✓ <br> Its magnitude is the steepest slope ✓ <br> Along a contour $f$ is constant, so the directional derivative is $0$ ✓ <br> $\nabla f\cdot\mathbf t = 0$ for the tangent $\mathbf t$, so they are perpendicular ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

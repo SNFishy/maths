@@ -5,7 +5,7 @@ paper: "AP1-05"
 marks: 100
 type: "paper"
 markscheme: "AP1-05 Mark Scheme"
-chapters: [1, 2, 3, 4, 9, 11, 12, 13, 14, 15, 17, 19]
+chapters: [1, 2, 3, 4, 9, 11, 12, 13, 14, 15, 17]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-05
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-05 Paper.md", "code": "AP1-05", "mins": 120, "qs": [[1, 6], [2, 6], [3, 6], [4, 6], [5, 7], [6, 7], [7, 7], [8, 8], [9, 10], [10, 11], [11, 12], [12, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-05 Paper.md", "code": "AP1-05", "mins": 120, "qs": [[1, 6], [2, 6], [3, 6], [4, 7], [5, 7], [6, 8], [7, 9], [8, 10], [9, 11], [10, 12], [11, 13], [12, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-05", "paper": "06 Exam Prep/Practice Papers/AP1-05 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-05", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-05 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -62,24 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **sequences and series**.
-
-<span class="xp">(a)</span> Find the sum of the first $51$ terms of the arithmetic series $9 + 18 + 27 + \cdots$ <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\sum_{r=1}^{20} (3 r - 2)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A geometric series has first term $21$ and common ratio $\frac{1}{2}$. Find its sum to infinity. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **proof**.
+<span class="xq">2</span> This question is about **proof**.
 
 <span class="xp">(a)</span> List every possible remainder when the square of an odd integer is divided by $8$. <span class="xm">[2]</span>
 
@@ -96,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **indices and surds**.
+<span class="xq">3</span> This question is about **indices and surds**.
 
 <span class="xp">(a)</span> Simplify $\dfrac{4x^{7} \times 6x^{3}}{4x^{8}}$. <span class="xm">[2]</span>
 
@@ -113,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **further differentiation**.
+<span class="xq">4</span> This question is about **further differentiation**.
 
 <span class="xp">(a)</span> A curve has parametric equations $x = t^{3}$, $y = t^{2} - 2 t$. Find $\dfrac{dy}{dx}$ when $t = -3$. <span class="xm">[3]</span>
 
@@ -130,7 +123,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **differentiation**.
+<span class="xq">5</span> This question is about **differentiation**.
 
 <span class="xp">(a)</span> The curve $y = - x^{3} + 6 x^{2}$ has a stationary point at $x = 0$. Is it a maximum or a minimum? <span class="xm">[3]</span>
 
@@ -147,16 +140,38 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **equations and inequalities**.
+<span class="xq">6</span> This question is about **integration**.
 
-<span class="xp">(a)</span> Find the points where the line $y = 2 x$ meets the curve $y = x^{2} - 2 x + 3$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Find the area of the region enclosed by the line $y = 1 - 2 x$ and the curve $y = x^{2} - 3 x - 1$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> Evaluate $\displaystyle\int_{2}^{4} \left(- x^{2} - x - 6\right)dx$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Solve $\dfrac{5}{x} > 1$. <span class="xm">[3]</span>
+<span class="xq">7</span> This question is about **functions and modulus**.
+
+<span class="xp">(a)</span> Solve $|3 x + 4| > 2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xp">(b)</span> $f(x) = x^{2} + 6 x + 6$ for $x \in \mathbb{R}$. Find the least value of $f(x)$, which gives the range $f(x) \ge$ this value. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $f(x) = 2 - x$ and $g(x) = \sqrt{x + 2}$. Find $fg(x)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> $f(x) = - 3 x - 6$ and $g(x) = x^{2} + 2$. Find $fg(2)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">8</span> This question is about **vectors**.
@@ -181,68 +196,39 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **functions and modulus**.
-
-<span class="xp">(a)</span> Solve $|3 x + 4| > 2$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $f(x) = x^{2} + 6 x + 6$ for $x \in \mathbb{R}$. Find the least value of $f(x)$, which gives the range $f(x) \ge$ this value. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Find the angle that $\mathbf{v} = -8\mathbf{i} + 1\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> $f(x) = 2 - x$ and $g(x) = \sqrt{x + 2}$. Find $fg(x)$. <span class="xm">[2]</span>
+<span class="xq">9</span> This question is about **sequences and series**.
+
+<span class="xp">(a)</span> Find the sum of the first $51$ terms of the arithmetic series $9 + 18 + 27 + \cdots$ <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find $f^{-1}(x)$ for $f(x) = \ln{\left(x + 1 \right)}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">10</span> This question is about **parametric equations and numerical methods**.
-
-<span class="xp">(a)</span> $f(x) = x^{3} + 4 x + 5$. Calculate $f(-1.0) \times f(-0.9)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the Cartesian equation of the curve $x = t + 4$, $y = 3 t^{2}$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Evaluate $\displaystyle\sum_{r=1}^{20} (3 r - 2)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use one iteration of the Newton–Raphson method with $x_0 = 2.5$ to find an approximation to a root of $x^{3} + x^{2} - 5 x - 5 = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A geometric series has first term $21$ and common ratio $\frac{1}{2}$. Find its sum to infinity. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> A sequence is defined by $u_{n+1} = 3u_n  + 4$, $u_1 = -4$. Find $u_4$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> A geometric sequence has first term $2$ and common ratio $1.1$. Find the first term that exceeds $4.965$, giving its position $n$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Use the iteration $x_{n+1} = \sqrt[3]{2x_n + 2}$ with $x_0 = 3$ to find $x_3$, to 4 decimal places. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">11</span> This question is about **integration**.
-
-<span class="xp">(a)</span> Find the area of the region enclosed by the line $y = 1 - 2 x$ and the curve $y = x^{2} - 3 x - 1$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\int_{-3}^{1} \left(3 x^{2} + 3 x - 5\right)dx$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> A curve has $\dfrac{dy}{dx} = 3 x^{2} - 2 x - 4$ and passes through $(-1, -3)$. Find $y$ in terms of $x$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">12</span> This question is about **quadratics**.
+<span class="xq">10</span> This question is about **quadratics**.
 
 <span class="xp">(a)</span> The equation $x^2 + kx + 3 = 0$ has equal roots. Find the possible values of $k$. <span class="xm">[3]</span>
 
@@ -259,14 +245,38 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-05 P
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Solve $2 x^{2} - 20 x + 32 = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Solve $x^{4} - 25 x^{2} + 144 = 0$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Solve $x^{4} - 25 x^{2} + 144 = 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">11</span> This question is about **equations and inequalities**.
+
+<span class="xp">(a)</span> Find the points where the line $y = 2 x$ meets the curve $y = x^{2} - 2 x + 3$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Solve $\dfrac{5}{x} > 1$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Solve $x^{2} - 2 x < 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Solve the simultaneous equations $- x - 4 y = 9$ and $5 x + 5 y = -30$. Give $(x, y)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">12</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A student solves $\dfrac{3}{x} < 1$ by multiplying both sides by $x$ to get $x > 3$. Explain the error and give the correct solution set. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

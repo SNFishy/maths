@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 13
 page: "paper"
 paper: "CH13"
-marks: 50
+marks: 54
 type: "paper"
 markscheme: "13 Mark Scheme"
 chapters: [13]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Vectors/13 Mark Sche
 
 > [!paper] CH13 · Chapter paper
 > **Chapter 13: Vectors**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/13 Vectors/13 Mark Sche
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Vectors/13 Exam Paper.md", "code": "CH13", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/13 Vectors/13 Exam Paper.md", "code": "CH13", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Vectors/13 Exam Paper.md", "ms": "01 Chapters/13 Vectors/13 Mark Scheme.md", "code": "CH13", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH13", "paper": "01 Chapters/13 Vectors/13 Exam Paper.md", "marks": 54, "mins": 60, "chapter": 13})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH13", "where": "paper", "marks": 54, "ms": "01 Chapters/13 Vectors/13 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Vectors/13 Exam Paper.md", "ms": "01 Chapters/13 Vectors/13 Mark Scheme.md", "code": "CH13", "marks": 54})
 ```
 
 <span class="xq">1</span> This question is about **resultant of forces**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/13 Vectors/13 Exam Paper.
 <span class="xp">(e)</span> $\mathbf{p} = 3\mathbf{i}  + 1\mathbf{j}$ and $\mathbf{q} = -12\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A drone starts at the origin and flies with velocity $(3\mathbf i + 4\mathbf j)$ m s$^{-1}$. Interpret the magnitude and direction of this vector, and explain how you would find where it is after 10 seconds. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

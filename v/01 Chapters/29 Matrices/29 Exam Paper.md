@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 29
 page: "paper"
 paper: "CH29"
-marks: 54
+marks: 59
 type: "paper"
 markscheme: "29 Mark Scheme"
 chapters: [29]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/29 Matrices/29 Mark Sch
 
 > [!paper] CH29 · Chapter paper
 > **Chapter 29: Matrices**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/29 Matrices/29 Mark Sch
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/29 Matrices/29 Exam Paper.md", "code": "CH29", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/29 Matrices/29 Exam Paper.md", "code": "CH29", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/29 Matrices/29 Exam Paper.md", "ms": "01 Chapters/29 Matrices/29 Mark Scheme.md", "code": "CH29", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH29", "paper": "01 Chapters/29 Matrices/29 Exam Paper.md", "marks": 59, "mins": 60, "chapter": 29})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH29", "where": "paper", "marks": 59, "ms": "01 Chapters/29 Matrices/29 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/29 Matrices/29 Exam Paper.md", "ms": "01 Chapters/29 Matrices/29 Mark Scheme.md", "code": "CH29", "marks": 59})
 ```
 
 <span class="xq">1</span> This question is about **inverse matrices**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/29 Matrices/29 Exam Paper
 <span class="xp">(d)</span> Write down the matrix for a reflection in y = x. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The matrix $\mathbf M$ has determinant $-3$. Interpret this as a transformation of the plane, and explain what a determinant of $0$ would mean for the corresponding simultaneous equations. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

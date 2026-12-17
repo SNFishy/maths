@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 60 · Flashcards
 
 > [!lede]
-> 51 flashcards for chapter 60. Rate each card and it comes back when it is due.
+> 61 flashcards for chapter 60. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -75,6 +75,19 @@ Beta(1, 1) is?::Uniform on $[0, 1]$.
 Conjugate prior for Poisson?::Gamma.
 Loss minimised by posterior mean?::Squared error.
 MCMC needs the normalising constant?::No.
+
+## Theorems
+#flashcards/oc/ch60/theorems
+State the theorem: Bayes' theorem for parameters::$\pi(\theta \mid \mathbf x) = \dfrac{f(\mathbf x \mid \theta)\pi(\theta)}{\int f(\mathbf x \mid \theta)\pi(\theta)\,d\theta} \propto$ likelihood × prior.
+Proof idea: Bayes' theorem for parameters::The definition of conditional density applied to the joint density $f(\mathbf x \mid \theta)\pi(\theta)$, divided by the marginal of $\mathbf x$.
+State the theorem: Beta–binomial conjugacy::With prior $\theta \sim \text{Beta}(a, b)$ and $x$ successes in $n$ trials, the posterior is $\text{Beta}(a + x, b + n - x)$.
+Proof idea: Beta–binomial conjugacy::Multiply $\theta^{a-1}(1-\theta)^{b-1}$ by the likelihood $\theta^x(1-\theta)^{n-x}$ and recognise the kernel of a beta density.
+State the theorem: Normal–normal conjugacy::With $X_i \sim N(\theta, \sigma^2)$ ($\sigma^2$ known) and prior $\theta \sim N(\mu_0, \tau^2)$, the posterior is normal with precision $\dfrac{1}{\tau^2} + \dfrac{n}{\sigma^2}$ and mean the precision-weighted average of $\mu_0$ and $\bar x$.
+Proof idea: Normal–normal conjugacy::The log posterior is a quadratic in $\theta$; complete the square to read off the mean and variance.
+State the theorem: Bayes estimator under squared loss::The estimator minimising posterior expected squared error is the posterior mean.
+Proof idea: Bayes estimator under squared loss::$E\big((\theta - a)^2 \mid \mathbf x\big) = \operatorname{Var}(\theta \mid \mathbf x) + \big(E(\theta \mid \mathbf x) - a\big)^2$ is smallest at $a = E(\theta \mid \mathbf x)$. (Absolute loss gives the median.)
+State the theorem: Gamma–Poisson conjugacy::With prior $\lambda \sim \text{Gamma}(\alpha, \beta)$ and Poisson counts $x_1, \dots, x_n$, the posterior is $\text{Gamma}(\alpha + \sum x_i, \beta + n)$.
+Proof idea: Gamma–Poisson conjugacy::Multiply $\lambda^{\alpha-1}e^{-\beta\lambda}$ by $\lambda^{\sum x_i}e^{-n\lambda}$ and recognise the gamma kernel.
 
 ## Explain why
 #flashcards/oc/ch60/why

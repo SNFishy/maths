@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Sequences and series/15 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH15", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH15 Mark Scheme · Chapter 15: Sequences and series
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Sequences and series
 | 5 (c) | $u_3 = -5$ ✓ <br> Answer: $-13$ ✓ | 2 | M1 A1 | Final answer $-13$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $1(3)^{n-1} > 16650$ ✓ <br> $n - 1 > \dfrac{\ln(16650/1)}{\ln 3} = 8.848$ ✓ <br> Answer: $10$ ✓ | 3 | M1 M1 A1 | Final answer $10$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $\vert r\vert  < 1$, so $S_\infty = \dfrac{a}{1 - r}$ ✓ <br> Answer: $56$ ✓ | 2 | M1 A1 | Final answer $56$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | The bounce heights form a geometric sequence with $r = 0.6$ ✓ <br> Each bounce is travelled up and down, so it counts twice ✓ <br> Total $= 2 + 2 \times \dfrac{1.2}{1 - 0.6}$ ✓ <br> $= 2 + 6 = 8$ m ✓ <br> The model has infinitely many bounces, but in reality the ball stops ✓ <br> Also assumes a constant 60% ratio and no air resistance ✓ | 6 | B1 B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH42", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH42 Mark Scheme · Chapter 42: Linear systems and vector spaces
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/42 Linear systems and v
 | 5 (c) | $\det = 0$ ✓ <br> Answer: dependent ✓ | 2 | M1 A1 | Final answer $\text{dependent}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Row reduce and count the non-zero rows. ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Solve $a\mathbf b_1 + b\mathbf b_2 = \mathbf v$. ✓ <br> Answer: $(-3, 2)$ ✓ | 2 | M1 A1 | Final answer $(-3, 2)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Rank–nullity: rank $+$ nullity $= 5$ (number of columns) ✓ <br> So the null space has dimension $2$ ✓ <br> Rank $3$ means the columns span $\mathbb R^3$, so a solution exists for every $\mathbf b$ ✓ <br> Solutions are a particular solution plus the null space ✓ <br> So there are infinitely many, forming a 2-dimensional affine plane ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

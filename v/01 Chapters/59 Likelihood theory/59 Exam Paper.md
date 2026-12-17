@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 59
 page: "paper"
 paper: "CH59"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "59 Mark Scheme"
 chapters: [59]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/59 Likelihood theory/59
 
 > [!paper] CH59 · Chapter paper
 > **Chapter 59: Likelihood theory**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/59 Likelihood theory/59
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/59 Likelihood theory/59 Exam Paper.md", "code": "CH59", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/59 Likelihood theory/59 Exam Paper.md", "code": "CH59", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 11], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/59 Likelihood theory/59 Exam Paper.md", "ms": "01 Chapters/59 Likelihood theory/59 Mark Scheme.md", "code": "CH59", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH59", "paper": "01 Chapters/59 Likelihood theory/59 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 59})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH59", "where": "paper", "marks": 58, "ms": "01 Chapters/59 Likelihood theory/59 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/59 Likelihood theory/59 Exam Paper.md", "ms": "01 Chapters/59 Likelihood theory/59 Mark Scheme.md", "code": "CH59", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **likelihood ratio tests**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/59 Likelihood theory/59 E
 <span class="xp">(d)</span> Find the Fisher information $I_n$ in a sample of $n = 20$ from Poisson($\lambda$) at $\lambda = 3$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain what the Fisher information measures and how it is used to give an approximate confidence interval for a parameter. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP2-08
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-08 Paper.md", "code": "AP2-08", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 8], [5, 8], [6, 9], [7, 9], [8, 10], [9, 11], [10, 13], [11, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-08 Paper.md", "code": "AP2-08", "mins": 120, "qs": [[1, 6], [2, 6], [3, 8], [4, 8], [5, 9], [6, 9], [7, 10], [8, 13], [9, 13], [10, 13], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP2-08", "paper": "06 Exam Prep/Practice Papers/AP2-08 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP2-08", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP2-08 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -69,24 +79,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **sampling and data**.
-
-<span class="xp">(a)</span> Grouped data (class: frequency) — 0–10: 6, 10–20: 17, 20–30: 7, 30–40: 15, 40–50: 16, 50–60: 17. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A data set has $Q_1 = 37$ and $Q_3 = 47$. Using the rule '1.5 × IQR beyond the quartiles', find the upper limit for outliers. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the interquartile range of: 5, 11, 13, 16, 17, 19, 19, 27, 34, 40, 47, 49, 56. (Use the medians of the lower and upper halves.) <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **graphs and transformations**.
+<span class="xq">3</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> The curve $y = \left(2 - x\right) \left(x - 3\right) \left(x + 2\right)$ crosses the $y$-axis at $(0, c)$. Find $c$. <span class="xm">[1]</span>
 
@@ -108,7 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **functions and modulus**.
+<span class="xq">4</span> This question is about **functions and modulus**.
 
 <span class="xp">(a)</span> $f(x) = - 2 x - 2$ and $g(x) = \sqrt{x + 5}$. Find $fg(x)$. <span class="xm">[2]</span>
 
@@ -130,7 +123,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **the binomial distribution and hypothesis testing**.
+<span class="xq">5</span> This question is about **the binomial distribution and hypothesis testing**.
 
 <span class="xp">(a)</span> A test of $H_0: p = 0.4$ against $H_1: p < 0.4$ uses $n = 20$ trials and $5\%$ significance. $7$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
 
@@ -152,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **probability**.
+<span class="xq">6</span> This question is about **probability**.
 
 <span class="xp">(a)</span> $P(A) = 0.3$, $P(B \mid A) = 0.7$ and $P(B \mid A') = 0.2$. Find $P(A \mid B)$ to 3 s.f. <span class="xm">[3]</span>
 
@@ -174,29 +167,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **the normal distribution**.
-
-<span class="xp">(a)</span> $X \sim N(89, \sigma^2)$ and $P(X > 106) = 0.025$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $X \sim N(158, 17^2)$. Find $a$ such that $P(X < a) = 0.9$. Give 3 s.f. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $X \sim N(51, 27^2)$. Find $P(X > 24)$ to 4 d.p. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> $X \sim N(42, \sigma^2)$ and $P(X > 59) = 0.2$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">9</span> This question is about **sampling and data**.
+<span class="xq">7</span> This question is about **sampling and data**.
 
 <span class="xp">(a)</span> Data are coded with $y = \dfrac{x  - 38}{0.1}$. The coded data have mean $1$ and standard deviation $1$. Find the mean of $x$. <span class="xm">[2]</span>
 
@@ -208,22 +179,17 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find the median of: 29, 55, 15, 29, 58, 43, 39, 12, 42, 44, 21. <span class="xm">[1]</span>
+<span class="xp">(c)</span> A data set has $Q_1 = 13$ and $Q_3 = 30$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> A data set has $Q_1 = 13$ and $Q_3 = 30$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Grouped data (class: frequency) — 0–20: 2, 20–40: 6, 40–60: 18, 60–80: 10, 80–100: 7, 100–120: 15. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Grouped data (class: frequency) — 0–20: 2, 20–40: 6, 40–60: 18, 60–80: 10, 80–100: 7, 100–120: 15. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **straight lines and circles**.
+<span class="xq">8</span> This question is about **straight lines and circles**.
 
 <span class="xp">(a)</span> Find the equation of the perpendicular bisector of $A(-6, 6)$ and $B(-14, 4)$. <span class="xm">[4]</span>
 
@@ -245,7 +211,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 > [!answerlines|4]
 >
 
-<span class="xq">11</span> This question is about **the normal distribution**.
+<span class="xq">9</span> This question is about **the normal distribution**.
 
 <span class="xp">(a)</span> $X \sim N(48, \sigma^2)$ and $P(X > 72) = 0.1$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
 
@@ -270,6 +236,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-08 P
 <span class="xp">(e)</span> $X \sim B(80, 0.3)$. Use a normal approximation with a continuity correction to estimate $P(X \le 19)$, to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">10</span> This question is about **the normal distribution**.
+
+<span class="xp">(a)</span> $X \sim N(89, \sigma^2)$ and $P(X > 106) = 0.025$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> $X \sim N(158, 17^2)$. Find $a$ such that $P(X < a) = 0.9$. Give 3 s.f. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $X \sim N(51, 27^2)$. Find $P(X > 24)$ to 4 d.p. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> $X \sim B(120, 0.5)$. Use a normal approximation with a continuity correction to estimate $P(X \le 62)$, to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> $H_0: \mu = 20$, $\sigma = 10$. A sample of $50$ has mean $22.19$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A council surveys the first 50 people leaving a library on a Monday morning to find out how often residents use the library. Explain why the results may be biased and suggest a better sampling method. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

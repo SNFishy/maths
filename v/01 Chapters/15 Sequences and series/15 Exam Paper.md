@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 15
 page: "paper"
 paper: "CH15"
-marks: 55
+marks: 61
 type: "paper"
 markscheme: "15 Mark Scheme"
 chapters: [15]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Sequences and series
 
 > [!paper] CH15 · Chapter paper
 > **Chapter 15: Sequences and series**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/15 Sequences and series
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 Sequences and series/15 Exam Paper.md", "code": "CH15", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/15 Sequences and series/15 Exam Paper.md", "code": "CH15", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 Sequences and series/15 Exam Paper.md", "ms": "01 Chapters/15 Sequences and series/15 Mark Scheme.md", "code": "CH15", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH15", "paper": "01 Chapters/15 Sequences and series/15 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 15})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH15", "where": "paper", "marks": 61, "ms": "01 Chapters/15 Sequences and series/15 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 Sequences and series/15 Exam Paper.md", "ms": "01 Chapters/15 Sequences and series/15 Mark Scheme.md", "code": "CH15", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **geometric series**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/15 Sequences and series/1
 <span class="xp">(e)</span> A geometric series has first term $28$ and common ratio $\frac{1}{2}$. Find its sum to infinity. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A ball is dropped from 2 m and each bounce reaches 60% of the previous height. Explain how a geometric series models the total distance travelled and comment on whether the answer is realistic. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

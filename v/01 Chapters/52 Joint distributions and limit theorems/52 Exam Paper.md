@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 52
 page: "paper"
 paper: "CH52"
-marks: 52
+marks: 56
 type: "paper"
 markscheme: "52 Mark Scheme"
 chapters: [52]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/52 Joint distributions 
 
 > [!paper] CH52 · Chapter paper
 > **Chapter 52: Joint distributions and limit theorems**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **56 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/52 Joint distributions 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "code": "CH52", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "code": "CH52", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "ms": "01 Chapters/52 Joint distributions and limit theorems/52 Mark Scheme.md", "code": "CH52", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH52", "paper": "01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "marks": 56, "mins": 60, "chapter": 52})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH52", "where": "paper", "marks": 56, "ms": "01 Chapters/52 Joint distributions and limit theorems/52 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/52 Joint distributions and limit theorems/52 Exam Paper.md", "ms": "01 Chapters/52 Joint distributions and limit theorems/52 Mark Scheme.md", "code": "CH52", "marks": 56})
 ```
 
 <span class="xq">1</span> This question is about **covariance and correlation**.
@@ -175,6 +185,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/52 Joint distributions an
 >
 
 <span class="xp">(e)</span> $X \sim N(14, 36)$ and $Y \sim N(45, 4)$ are independent. Find $P(X + Y < 53)$ to 4 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the central limit theorem lets you use a normal approximation for the total of 100 parcels even if individual masses are not normal, and state one assumption that might fail in practice. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

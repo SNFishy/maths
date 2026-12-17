@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 26
 page: "paper"
 paper: "CH26"
-marks: 60
+marks: 64
 type: "paper"
 markscheme: "26 Mark Scheme"
 chapters: [26]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Projectiles/26 Mark 
 
 > [!paper] CH26 · Chapter paper
 > **Chapter 26: Projectiles**
-> Time allowed: **1 hour** · Total: **60 marks**
+> Time allowed: **1 hour** · Total: **64 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/26 Projectiles/26 Mark 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/26 Projectiles/26 Exam Paper.md", "code": "CH26", "mins": 60, "qs": [[1, 12], [2, 12], [3, 12], [4, 12], [5, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/26 Projectiles/26 Exam Paper.md", "code": "CH26", "mins": 60, "qs": [[1, 12], [2, 12], [3, 12], [4, 12], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/26 Projectiles/26 Exam Paper.md", "ms": "01 Chapters/26 Projectiles/26 Mark Scheme.md", "code": "CH26", "marks": 60})
+await dv.view("_Scripts/grades", {"code": "CH26", "paper": "01 Chapters/26 Projectiles/26 Exam Paper.md", "marks": 64, "mins": 60, "chapter": 26})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH26", "where": "paper", "marks": 64, "ms": "01 Chapters/26 Projectiles/26 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/26 Projectiles/26 Exam Paper.md", "ms": "01 Chapters/26 Projectiles/26 Mark Scheme.md", "code": "CH26", "marks": 64})
 ```
 
 <span class="xq">1</span> This question is about **projectile from a height**.
@@ -155,6 +165,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/26 Projectiles/26 Exam Pa
 >
 
 <span class="xp">(d)</span> A projectile is launched at $11$ m s⁻¹ at $40°$ above the horizontal. Find its speed after $1.5$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why, in the projectile model, the horizontal velocity stays constant while the vertical velocity changes, and state two ways the real motion differs. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

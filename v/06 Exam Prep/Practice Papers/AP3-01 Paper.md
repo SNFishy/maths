@@ -5,7 +5,7 @@ paper: "AP3-01"
 marks: 100
 type: "paper"
 markscheme: "AP3-01 Mark Scheme"
-chapters: [4, 6, 7, 13, 15, 24, 25, 26, 27]
+chapters: [4, 6, 7, 13, 14, 15, 24, 25, 26, 27]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP3-01
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-01 Paper.md", "code": "AP3-01", "mins": 120, "qs": [[1, 4], [2, 6], [3, 6], [4, 7], [5, 10], [6, 10], [7, 10], [8, 11], [9, 11], [10, 12], [11, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-01 Paper.md", "code": "AP3-01", "mins": 120, "qs": [[1, 6], [2, 6], [3, 8], [4, 8], [5, 10], [6, 11], [7, 11], [8, 11], [9, 12], [10, 13], [11, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP3-01", "paper": "06 Exam Prep/Practice Papers/AP3-01 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP3-01", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP3-01 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,19 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP3-01 Mark Scheme.md", "code": "AP3-01", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **forces and newton's laws**.
-
-<span class="xp">(a)</span> A weight of $36$ N hangs from two strings, each making $40°$ with the vertical. Find the tension in each string (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> A box of mass $40$ kg is pulled along a horizontal floor by a horizontal force of $68$ N against a resistance of $28$ N. Find its acceleration. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **equations and inequalities**.
+<span class="xq">1</span> This question is about **equations and inequalities**.
 
 <span class="xp">(a)</span> Solve the simultaneous equations $5 x - y = 25$ and $- 3 x + 3 y = -27$. Give $(x, y)$. <span class="xm">[3]</span>
 
@@ -69,33 +67,55 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 P
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **projectiles**.
+<span class="xq">2</span> This question is about **vectors**.
 
-<span class="xp">(a)</span> A projectile is launched at $21$ m s⁻¹ at $60°$ above the horizontal. Find its speed after $1.5$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A stone is thrown horizontally at $9$ m s⁻¹ from a cliff $20$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **sequences and series**.
-
-<span class="xp">(a)</span> A geometric sequence has first term $1$ and common ratio $2$. Find the first term that exceeds $1450$, giving its position $n$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A geometric series has first term $22$ and common ratio $- \frac{1}{2}$. Find its sum to infinity. <span class="xm">[2]</span>
+<span class="xp">(a)</span> $A$ and $B$ have position vectors $(1, -3, 5)$ and $(7, -13, -1)$. Find the position vector of the midpoint of $AB$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> A sequence is defined by $u_{n+1} = 3u_n  + 2$, $u_1 = 5$. Find $u_4$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find the angle that $\mathbf{v} = 4\mathbf{i} + 6\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Forces $(-3\mathbf{i}  + 1\mathbf{j})$ N , $(-2\mathbf{i}  - 4\mathbf{j})$ N , $(-7\mathbf{i}  - 3\mathbf{j})$ N act on a particle. Find the magnitude of the resultant force. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **straight lines and circles**.
+
+<span class="xp">(a)</span> Find the exact distance between $A(-7, 5)$ and $B(5, -2)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the equation of the circle with centre $(3, -6)$ that passes through $(1, -6)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the equation of the circle with centre $(-5, 6)$ that passes through $(-6, 1)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **moments and friction**.
+
+<span class="xp">(a)</span> A uniform beam of length $4$ m and weight $163$ N rests on supports at its ends $A$ and $B$. A load of $32$ N sits $3$ m from $A$. Find the reaction at $B$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the centre of mass of: 1 kg at $x = 8$, 5 kg at $x = 8$, 4 kg at $x = -3$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> A $3$ kg block is pulled across rough horizontal ground ($\mu = 0.2$) by a horizontal force of $23.9$ N. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">5</span> This question is about **graphs and transformations**.
@@ -125,29 +145,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **vectors**.
+<span class="xq">6</span> This question is about **sequences and series**.
 
-<span class="xp">(a)</span> $A$ and $B$ have position vectors $(1, -3, 5)$ and $(7, -13, -1)$. Find the position vector of the midpoint of $AB$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> A geometric sequence has first term $1$ and common ratio $2$. Find the first term that exceeds $1450$, giving its position $n$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> A geometric series has first term $22$ and common ratio $- \frac{1}{2}$. Find its sum to infinity. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the angle that $\mathbf{v} = 4\mathbf{i} + 6\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
+<span class="xp">(c)</span> A sequence is defined by $u_{n+1} = 3u_n  + 2$, $u_1 = 5$. Find $u_4$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Forces $(-3\mathbf{i}  + 1\mathbf{j})$ N , $(-2\mathbf{i}  - 4\mathbf{j})$ N , $(-7\mathbf{i}  - 3\mathbf{j})$ N act on a particle. Find the magnitude of the resultant force. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Find the sum of the first $8$ terms of the geometric series with first term $5$ and common ratio $3$. Give the exact value. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find the magnitude of $\mathbf{a} = 4\mathbf{i} -6\mathbf{j} -4\mathbf{k}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> $\mathbf{p} = 5\mathbf{i}  - 3\mathbf{j}$ and $\mathbf{q} = 15\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Find the sum of the first $29$ terms of the arithmetic series $-9 + -1 + 7 + \cdots$ <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -169,7 +189,12 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 P
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Particles of mass $2$ kg and $14$ kg hang on either side of a smooth pulley and are released from rest. Find the acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[4]</span>
+<span class="xp">(d)</span> A force of $58$ N acts at $60°$ above the horizontal. Find its vertical component (3 s.f.). <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Particles of mass $2$ kg and $14$ kg hang on either side of a smooth pulley and are released from rest. Find the acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -201,51 +226,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **moments and friction**.
+<span class="xq">9</span> This question is about **projectiles**.
 
-<span class="xp">(a)</span> A uniform beam of length $4$ m and weight $163$ N rests on supports at its ends $A$ and $B$. A load of $32$ N sits $3$ m from $A$. Find the reaction at $B$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the centre of mass of: 1 kg at $x = 8$, 5 kg at $x = 8$, 4 kg at $x = -3$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A $3$ kg block is pulled across rough horizontal ground ($\mu = 0.2$) by a horizontal force of $23.9$ N. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A projectile is launched at $21$ m s⁻¹ at $60°$ above the horizontal. Find its speed after $1.5$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> A particle slides down a smooth slope inclined at $15°$ to the horizontal. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(b)</span> A stone is thrown horizontally at $9$ m s⁻¹ from a cliff $20$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **straight lines and circles**.
-
-<span class="xp">(a)</span> Find the exact distance between $A(-7, 5)$ and $B(5, -2)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the equation of the circle with centre $(3, -6)$ that passes through $(1, -6)$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A ball is projected from ground level at $39$ m s⁻¹ at $20°$ above the horizontal. Find the greatest height ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> The circle $C$ has equation $x^{2} - 6 x + y^{2} - 6 y + 17 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
+<span class="xp">(d)</span> A projectile is launched at $27$ m s⁻¹ at $45°$ above the horizontal. Find its speed after $1$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find the equation of the perpendicular bisector of $A(6, 3)$ and $B(12, -5)$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">11</span> This question is about **moments and friction**.
+<span class="xq">10</span> This question is about **moments and friction**.
 
 <span class="xp">(a)</span> Find the centre of mass of: 1 kg at $x = 8$, 8 kg at $x = -4$, 2 kg at $x = 3$. <span class="xm">[2]</span>
 
@@ -268,6 +271,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-01 P
 >
 
 <span class="xp">(e)</span> A particle slides down a rough slope inclined at $35°$ to the horizontal with $\mu = 0.1$. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $f(x) = x^2$ with domain $\mathbb R$ has no inverse function, and how restricting the domain fixes this. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

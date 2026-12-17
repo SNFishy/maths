@@ -5,7 +5,7 @@ paper: "Y1-02"
 marks: 80
 type: "paper"
 markscheme: "Y1-02 Mark Scheme"
-chapters: [37, 39, 40, 41, 42, 43, 44, 46]
+chapters: [37, 40, 41, 42, 43, 44, 45, 46]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-02 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Paper.md", "code": "Y1-02", "mins": 120, "qs": [[1, 6], [2, 6], [3, 9], [4, 10], [5, 11], [6, 11], [7, 13], [8, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Paper.md", "code": "Y1-02", "mins": 120, "qs": [[1, 7], [2, 9], [3, 10], [4, 11], [5, 11], [6, 13], [7, 14], [8, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-02", "paper": "06 Exam Prep/Practice Papers/Y1-02 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-02", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-02 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -52,39 +62,27 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Use Euclid's algorithm to find $\gcd(437, 437)$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> How many injective functions are there from a set of size $4$ to a set of size $5$? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> In how many of the four rows of its truth table is $P \wedge \neg Q$ true? <span class="xm">[1]</span>
+<span class="xp">(c)</span> Use Euclid's algorithm to find $\gcd(437, 437)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> $|A| = 25$, $|B| = 76$ and $|A \cap B| = 20$. Find $|A \setminus B|$. <span class="xm">[1]</span>
+<span class="xp">(d)</span> In how many of the four rows of its truth table is $P \wedge \neg Q$ true? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **series and convergence**.
-
-<span class="xp">(a)</span> Does $\sum \frac{3^n}{n!}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
+<span class="xp">(e)</span> $|A| = 25$, $|B| = 76$ and $|A \cap B| = 20$. Find $|A \setminus B|$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the partial sum $S_{7} = \displaystyle\sum_{n=1}^{7} 2^{- n}$ as a fraction. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the radius of convergence of $\displaystyle\sum \dfrac{x^n}{n!}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **eigenvalues and diagonalisation**.
+<span class="xq">2</span> This question is about **eigenvalues and diagonalisation**.
 
 <span class="xp">(a)</span> Find an eigenvector of $\left(\begin{matrix}4 & -6\\0 & -2\end{matrix}\right)$ for the eigenvalue $\lambda = -2$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
 
@@ -106,7 +104,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **groups**.
+<span class="xq">3</span> This question is about **groups**.
 
 <span class="xp">(a)</span> How many elements generate the cyclic group $\mathbb Z_{31}$? <span class="xm">[2]</span>
 
@@ -133,7 +131,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **linear systems and vector spaces**.
+<span class="xq">4</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find the coordinates of $\begin{pmatrix}0 \\ -1\end{pmatrix}$ with respect to the basis $\left\{\begin{pmatrix}0 \\ 1\end{pmatrix}, \begin{pmatrix}-2 \\ -3\end{pmatrix}\right\}$. <span class="xm">[2]</span>
 
@@ -160,7 +158,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **ordinary differential equations**.
+<span class="xq">5</span> This question is about **ordinary differential equations**.
 
 <span class="xp">(a)</span> By Newton's law of cooling, $\dfrac{dT}{dt} = -k(T - 20)$. A drink cools from $73$°C to $61$°C in $19$ minutes. How long from the start until it reaches $59$°C? (3 s.f.) <span class="xm">[4]</span>
 
@@ -177,7 +175,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **integration techniques and applications**.
+<span class="xq">6</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Evaluate $\displaystyle\int_{1}^{e} \ln{\left(x \right)}\,dx$. <span class="xm">[4]</span>
 
@@ -199,7 +197,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **continuity, differentiability and the mean value theorem**.
+<span class="xq">7</span> This question is about **continuity, differentiability and the mean value theorem**.
 
 <span class="xp">(a)</span> Find the degree-2 Taylor polynomial of $f(x) = e^{x}$ about $x = 2$. <span class="xm">[3]</span>
 
@@ -224,6 +222,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-02 Pa
 <span class="xp">(e)</span> Find the degree-2 Taylor polynomial of $f(x) = \frac{1}{x}$ about $x = 2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

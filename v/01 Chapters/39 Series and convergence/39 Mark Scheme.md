@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/39 Series and convergence/39 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH39", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH39 Mark Scheme · Chapter 39: Series and convergence
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -71,6 +76,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/39 Series and convergen
 | 5 (c) | Geometric, first term $\frac{4}{9}$, ratio $\frac{2}{3}$ ✓ <br> Answer: $\frac{4}{3}$ ✓ | 2 | M1 A1 | Final answer $\frac{4}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Ratio test: $\left\vert \dfrac{x}{n+1}\right\vert  \to 0$ for every $x$. ✓ <br> Answer: infinity ✓ | 2 | M1 A1 | Final answer $\infty$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Limit comparison with $\sum 1/n$. ✓ <br> Answer: diverges ✓ | 2 | M1 A1 | Final answer $\text{diverges}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Group terms: $\frac12$, $\frac13 + \frac14 > \frac12$, $\frac15 + \cdots + \frac18 > \frac12$, ... ✓ <br> Infinitely many groups each exceed $\frac12$, so the sum is unbounded ✓ <br> Terms tending to zero is necessary but not sufficient ✓ <br> The alternating series converges by the alternating series test (to $\ln 2$) ✓ <br> It converges conditionally, not absolutely ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

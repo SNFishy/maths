@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP2-10
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-10 Paper.md", "code": "AP2-10", "mins": 120, "qs": [[1, 5], [2, 6], [3, 6], [4, 6], [5, 7], [6, 9], [7, 9], [8, 9], [9, 9], [10, 10], [11, 11], [12, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-10 Paper.md", "code": "AP2-10", "mins": 120, "qs": [[1, 3], [2, 6], [3, 6], [4, 6], [5, 6], [6, 7], [7, 9], [8, 9], [9, 9], [10, 10], [11, 11], [12, 13], [13, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP2-10", "paper": "06 Exam Prep/Practice Papers/AP2-10 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP2-10", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP2-10 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,14 +55,9 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP2-10 Mark Scheme.md", "code": "AP2-10", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **the binomial distribution and hypothesis testing**.
+<span class="xq">1</span> This question is about **probability**.
 
-<span class="xp">(a)</span> $X \sim B(11, 0.3)$. Find $P(X = 3)$, to 4 decimal places. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $X \sim B(30, p)$. Find the critical region for a test of $H_0: p = 0.3$ against $H_1: p > 0.3$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
+<span class="xp">(a)</span> $P(A) = 0.2$, $P(B \mid A) = 0.5$ and $P(B \mid A') = 0.2$. Find $P(A \mid B)$ to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -100,6 +105,23 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 
 <span class="xq">5</span> This question is about **the binomial distribution and hypothesis testing**.
 
+<span class="xp">(a)</span> $X \sim B(147, 0.1)$. Find E(X). <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> $X \sim B(11, 0.3)$. Find $P(X = 3)$, to 4 decimal places. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $X \sim B(30, p)$. Find the critical region for a test of $H_0: p = 0.3$ against $H_1: p > 0.3$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **the binomial distribution and hypothesis testing**.
+
 <span class="xp">(a)</span> A test of $H_0: p = 0.5$ against $H_1: p > 0.5$ uses $n = 25$ trials and $5\%$ significance. $14$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
@@ -115,7 +137,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **indices and surds**.
+<span class="xq">7</span> This question is about **indices and surds**.
 
 <span class="xp">(a)</span> Simplify $3\sqrt{250} + 4\sqrt{90}$, giving your answer in the form $k\sqrt{10}$. <span class="xm">[2]</span>
 
@@ -137,7 +159,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **parametric equations and numerical methods**.
+<span class="xq">8</span> This question is about **parametric equations and numerical methods**.
 
 <span class="xp">(a)</span> Use one iteration of the Newton–Raphson method with $x_0 = 2$ to find an approximation to a root of $x^{3} + 2 x^{2} - 4 x - 1 = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
 
@@ -154,7 +176,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **sampling and data**.
+<span class="xq">9</span> This question is about **sampling and data**.
 
 <span class="xp">(a)</span> Grouped data (class: frequency) — 0–20: 12, 20–40: 8, 40–60: 14, 60–80: 19, 80–100: 2, 100–120: 4. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
 
@@ -172,28 +194,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 >
 
 <span class="xp">(d)</span> A data set has $Q_1 = 26$ and $Q_3 = 34$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">9</span> This question is about **probability**.
-
-<span class="xp">(a)</span> $P(A) = 0.2$, $P(B \mid A) = 0.5$ and $P(B \mid A') = 0.2$. Find $P(A \mid B)$ to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $P(A) = 0.5$, $P(B) = 0.3$ and $P(A \cap B) = 0.18$. Find $P(A \cup B)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A bag holds $3$ red and $2$ blue counters. Two are taken without replacement. Find the probability of getting both blue. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> $A$ and $B$ are independent with $P(A) = 0.6$ and $P(B) = 0.25$. Find the probability that both of $A$ and $B$ occur. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -267,6 +267,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-10 P
 <span class="xp">(d)</span> Solve $\dfrac{dy}{dx} = \dfrac{1x}{y}$, $y > 0$, given that $y = 1$ when $x = 0$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">13</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A council surveys the first 50 people leaving a library on a Monday morning to find out how often residents use the library. Explain why the results may be biased and suggest a better sampling method. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

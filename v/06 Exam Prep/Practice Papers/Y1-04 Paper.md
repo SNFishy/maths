@@ -5,7 +5,7 @@ paper: "Y1-04"
 marks: 80
 type: "paper"
 markscheme: "Y1-04 Mark Scheme"
-chapters: [37, 38, 39, 40, 41, 42, 43, 44, 46]
+chapters: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-04 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Paper.md", "code": "Y1-04", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 8], [5, 10], [6, 10], [7, 11], [8, 11], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Paper.md", "code": "Y1-04", "mins": 120, "qs": [[1, 5], [2, 6], [3, 6], [4, 7], [5, 8], [6, 10], [7, 11], [8, 11], [9, 11], [10, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-04", "paper": "06 Exam Prep/Practice Papers/Y1-04 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-04", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-04 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-04 Mark Scheme.md", "code": "Y1-04", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **ordinary differential equations**.
+<span class="xq">1</span> This question is about **eigenvalues and diagonalisation**.
+
+<span class="xp">(a)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}5 & 1\\3 & 4\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the eigenvalues of $\left(\begin{matrix}-1 & 4\\-2 & 5\end{matrix}\right)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **ordinary differential equations**.
 
 <span class="xp">(a)</span> Find the particular solution of $y''  + 4y'  + 3y = 1$ that is constant. <span class="xm">[2]</span>
 
@@ -57,7 +79,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **integration techniques and applications**.
+<span class="xq">3</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Use $x = 3\sin\theta$ to evaluate $\displaystyle\int_0^{3} \sqrt{9 - x^2}\,dx$. <span class="xm">[4]</span>
 
@@ -69,7 +91,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **logic, sets and proof**.
+<span class="xq">4</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> Find the inverse of $30$ modulo $31$ (an integer from $1$ to $30$). <span class="xm">[2]</span>
 
@@ -96,7 +118,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **series and convergence**.
+<span class="xq">5</span> This question is about **series and convergence**.
 
 <span class="xp">(a)</span> Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{(2n-1)(2n+1)}$. <span class="xm">[3]</span>
 
@@ -113,7 +135,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **groups**.
+<span class="xq">6</span> This question is about **groups**.
 
 <span class="xp">(a)</span> List every possible order of a subgroup of a group of order $18$. <span class="xm">[2]</span>
 
@@ -136,33 +158,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 >
 
 <span class="xp">(e)</span> Find the order of $7$ in the multiplicative group $U(9) = (\mathbb Z_{9}^\times, \times)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **eigenvalues and diagonalisation**.
-
-<span class="xp">(a)</span> A $3\times3$ matrix has eigenvalues $-4, 5, -1$. Find its trace. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}5 & 1\\3 & 4\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the eigenvalues of $\left(\begin{matrix}-1 & 4\\-2 & 5\end{matrix}\right)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}0 & 0\\0 & 1\end{matrix}\right)$ for the eigenvalue $\lambda = 1$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> A $3\times3$ matrix has eigenvalues $5, -1, -2$. Find its trace. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -241,6 +236,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-04 Pa
 <span class="xp">(d)</span> $f(x) = x^{2} + 3$ for $x < 2$ and $f(x) = - 4 x + k$ for $x \ge 2$. Find $k$ so that $f$ is continuous. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

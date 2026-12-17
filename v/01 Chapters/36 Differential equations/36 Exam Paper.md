@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 36
 page: "paper"
 paper: "CH36"
-marks: 53
+marks: 59
 type: "paper"
 markscheme: "36 Mark Scheme"
 chapters: [36]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/36 Differential equatio
 
 > [!paper] CH36 · Chapter paper
 > **Chapter 36: Differential equations**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **59 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/36 Differential equatio
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/36 Differential equations/36 Exam Paper.md", "code": "CH36", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/36 Differential equations/36 Exam Paper.md", "code": "CH36", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 10], [6, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/36 Differential equations/36 Exam Paper.md", "ms": "01 Chapters/36 Differential equations/36 Mark Scheme.md", "code": "CH36", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH36", "paper": "01 Chapters/36 Differential equations/36 Exam Paper.md", "marks": 59, "mins": 60, "chapter": 36})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH36", "where": "paper", "marks": 59, "ms": "01 Chapters/36 Differential equations/36 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/36 Differential equations/36 Exam Paper.md", "ms": "01 Chapters/36 Differential equations/36 Mark Scheme.md", "code": "CH36", "marks": 59})
 ```
 
 <span class="xq">1</span> This question is about **second-order homogeneous equations**.
@@ -120,6 +130,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/36 Differential equations
 >
 
 <span class="xp">(b)</span> Solve $\dfrac{d^2y}{dx^2}  + 4\dfrac{dy}{dx}  + 20y = 0$ given $y(0) = -2$ and $y'(0) = 3$. <span class="xm">[6]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A spring system is modelled by $\ddot x + 2k\dot x + 9x = 0$. Explain how the value of $k$ decides the type of motion, and interpret each case physically. <span class="xm">[6]</span>
 
 > [!answerlines|6]
 >

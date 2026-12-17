@@ -10,9 +10,10 @@ if (typeof dv !== "undefined") {
   const NN = n => String(n).padStart(2, "0");
   const box = dv.container.createDiv({ cls: "ot pn" });
   const draw = async () => {
-    const S = Object.assign({ goal: "", mins: 60, days: [1, 2, 3, 4, 5, 6], done: {} }, await rj(PN_FILE, {}));
+    const S = Object.assign({ goal: "", mins: 60, days: [1, 2, 3, 4, 5, 6], done: {}, scope: ["ap", "as"] }, await rj(PN_FILE, {}));
+    const PN_SC = [["ap", "A-level Pure", 1, 19], ["as", "Stats + Mechanics", 20, 27], ["fm", "Further Maths", 28, 36], ["y1", "Uni Year 1", 37, 46], ["y2", "Uni Year 2", 47, 55], ["y3", "Uni Year 3", 56, 62]];
     const [chapters, act] = await Promise.all([rj("_Data/chapters.json", {}), rj("_Data/activity.json", [])]);
-    const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b);
+    const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b).filter(c => PN_SC.some(([k, , a, b]) => S.scope.includes(k) && c >= a && c <= b));
     const today = new Date(); today.setHours(0, 0, 0, 0);
     // weakness per chapter: low accuracy, few answers and a long time since you last practised it all push it up
     const st = {}; for (const c of chs) st[c] = { n: 0, s: 0, last: 0 };
@@ -22,7 +23,7 @@ if (typeof dv !== "undefined") {
     const weakest = chs.slice().sort((a, b) => W[b].w - W[a].w);
     let h = `<div class="ot-panel pn-set"><label>Goal date <input type="date" class="pn-goal" value="${S.goal}"></label>
       <label>Minutes a day <select class="pn-mins">${[30, 45, 60, 90, 120, 180].map(m => `<option ${S.mins == m ? "selected" : ""}>${m}</option>`).join("")}</select></label>
-      <span class="pn-days">${["S", "M", "T", "W", "T", "F", "S"].map((d, i) => `<button class="pn-d ${S.days.includes(i) ? "is-on" : ""}" data-d="${i}">${d}</button>`).join("")}</span></div>`;
+      <span class="pn-scope"><span class="ot-k">My exam covers</span>${PN_SC.map(([k, t]) => `<button class="pn-d pn-sc ${S.scope.includes(k) ? "is-on" : ""}" data-s="${k}">${t}</button>`).join("")}</span><span class="pn-days">${["S", "M", "T", "W", "T", "F", "S"].map((d, i) => `<button class="pn-d ${S.days.includes(i) ? "is-on" : ""}" data-d="${i}">${d}</button>`).join("")}</span></div>`;
     if (!S.goal) { box.innerHTML = h + `<div class="ot-panel pn-empty">Pick a goal date, such as your exam or a mock, and your plan appears here.</div>`; bind(S); return; }
     const goal = new Date(S.goal + "T00:00:00"), left = Math.round((goal - today) / 864e5);
     if (left < 1) { box.innerHTML = h + `<div class="ot-panel pn-empty">That date has passed. Pick a date in the future.</div>`; bind(S); return; }
@@ -34,7 +35,7 @@ if (typeof dv !== "undefined") {
     const plan = days.map((d, di) => {
       const final = (goal - d) / 864e5 <= 7, items = [];
       if (final) {
-        items.push({ t: "Mini-paper", ch: 0, l: "Mini Papers", i: "⏱️", m: 30, note: "30 marks across all chapters" });
+        items.push(di % 2 ? { t: "Mini-paper", ch: 0, l: "Mini Papers", i: "⏱️", m: 30, note: "30 marks, pick your level" } : { t: "Full paper, exam conditions", ch: 0, l: "Practice Papers", i: "📝", m: 120, note: "timed, with grade boundaries" });
         if (blocks > 1) { const c = weakest[di % Math.min(6, weakest.length)]; items.push({ t: "Questions", ch: c, l: `${NN(c)} Practice Questions`, i: "❓", m: 30 }); }
         if (blocks > 2) items.push({ t: "Flashcards", ch: 0, l: "Weekly Interleaved Deck", i: "🃏", m: 20, note: "mixed deck" });
         return { d, items, final };
@@ -61,6 +62,7 @@ if (typeof dv !== "undefined") {
     const save = async () => { await wj(PN_FILE, S); await draw(); };
     box.querySelector(".pn-goal").onchange = e => { S.goal = e.target.value; save(); };
     box.querySelector(".pn-mins").onchange = e => { S.mins = Number(e.target.value); save(); };
+    box.querySelectorAll(".pn-sc").forEach(b => b.onclick = () => { const k = b.dataset.s; S.scope = S.scope.includes(k) ? S.scope.filter(x => x !== k) : [...S.scope, k]; if (!S.scope.length) S.scope = [k]; save(); });
     box.querySelectorAll(".pn-d").forEach(b => b.onclick = () => { const d = Number(b.dataset.d); S.days = S.days.includes(d) ? S.days.filter(x => x !== d) : [...S.days, d].sort(); if (!S.days.length) S.days = [d]; save(); });
     box.querySelectorAll(".pn-tick").forEach(b => b.onclick = () => { const k = b.dataset.k, j = b.dataset.j; S.done[k] = S.done[k] || {}; if (S.done[k][j]) delete S.done[k][j]; else S.done[k][j] = 1; save(); });
     box.querySelectorAll("[data-l]").forEach(a => a.onclick = () => app.workspace.openLinkText(a.dataset.l, "", false));

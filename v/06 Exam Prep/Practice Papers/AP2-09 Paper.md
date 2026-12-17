@@ -5,7 +5,7 @@ paper: "AP2-09"
 marks: 100
 type: "paper"
 markscheme: "AP2-09 Mark Scheme"
-chapters: [2, 6, 8, 13, 15, 20, 21, 22, 23]
+chapters: [2, 6, 8, 13, 15, 16, 20, 21, 22, 23]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP2-09
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-09 Paper.md", "code": "AP2-09", "mins": 120, "qs": [[1, 6], [2, 11], [3, 11], [4, 11], [5, 11], [6, 11], [7, 11], [8, 13], [9, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-09 Paper.md", "code": "AP2-09", "mins": 120, "qs": [[1, 7], [2, 9], [3, 10], [4, 10], [5, 11], [6, 11], [7, 11], [8, 12], [9, 15], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP2-09", "paper": "06 Exam Prep/Practice Papers/AP2-09 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP2-09", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP2-09 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,46 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP2-09 Mark Scheme.md", "code": "AP2-09", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **vectors**.
+<span class="xq">1</span> This question is about **indices and surds**.
+
+<span class="xp">(a)</span> Evaluate $32^{- \frac{1}{5}}$ exactly. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Simplify $2\sqrt{245} + \sqrt{45}$, giving your answer in the form $k\sqrt{5}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Solve $2^{4 x} = 4^{x}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **the binomial distribution and hypothesis testing**.
+
+<span class="xp">(a)</span> $X \sim B(20, p)$. Find the critical region for a test of $H_0: p = 0.4$ against $H_1: p < 0.4$ at the $10\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> $X \sim B(24, 0.1)$. Find $P(X \ge 0)$, to 4 decimal places. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $X \sim B(114, 0.4)$. Find Var(X). <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> A test of $H_0: p = 0.5$ against $H_1: p > 0.5$ uses $n = 25$ trials and $5\%$ significance. $23$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">3</span> This question is about **vectors**.
 
 <span class="xp">(a)</span> Find the angle that $\mathbf{v} = 9\mathbf{i} + 1\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
 
@@ -62,7 +111,39 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **graphs and transformations**.
+<span class="xp">(d)</span> Find the magnitude of $\mathbf{a} = 3\mathbf{i} -6\mathbf{j}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Forces $(6\mathbf{i}  + 7\mathbf{j})$ N , $(-3\mathbf{i}  + 0\mathbf{j})$ N act on a particle. Find the magnitude of the resultant force. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **the normal distribution**.
+
+<span class="xp">(a)</span> $X \sim N(39, 2^2)$. Find $P(X < 41.4)$ to 4 d.p. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> $X \sim B(80, 0.6)$. Use a normal approximation with a continuity correction to estimate $P(X \le 54)$, to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> $H_0: \mu = 37$, $\sigma = 12$. A sample of $16$ has mean $42.71$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> $X \sim N(68, 2^2)$. Find $a$ such that $P(X < a) = 0.1$. Give 3 s.f. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> Write down the equations of the asymptotes of $y = \dfrac{-3}{x + 5}  + 5$. Type them as a point (x-asymptote, y-asymptote). <span class="xm">[2]</span>
 
@@ -89,7 +170,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **sequences and series**.
+<span class="xq">6</span> This question is about **sequences and series**.
 
 <span class="xp">(a)</span> A sequence is defined by $u_{n+1} = -2u_n  + 0$, $u_1 = 5$. Find $u_4$. <span class="xm">[2]</span>
 
@@ -116,34 +197,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **indices and surds**.
-
-<span class="xp">(a)</span> Evaluate $32^{- \frac{1}{5}}$ exactly. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Simplify $2\sqrt{245} + \sqrt{45}$, giving your answer in the form $k\sqrt{5}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Solve $2^{4 x} = 4^{x}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Simplify $\dfrac{6x^{9} \times 6x^{4}}{6x^{6}}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Expand and simplify $(5 + 3\sqrt{2})(1 - 3\sqrt{2})$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **probability**.
+<span class="xq">7</span> This question is about **probability**.
 
 <span class="xp">(a)</span> A bag holds $6$ red and $6$ blue counters. Two are taken without replacement. Find the probability of getting both red. <span class="xm">[2]</span>
 
@@ -170,29 +224,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **the binomial distribution and hypothesis testing**.
-
-<span class="xp">(a)</span> $X \sim B(20, p)$. Find the critical region for a test of $H_0: p = 0.4$ against $H_1: p < 0.4$ at the $10\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $X \sim B(24, 0.1)$. Find $P(X \ge 0)$, to 4 decimal places. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A test of $H_0: p = 0.5$ against $H_1: p > 0.5$ uses $n = 25$ trials and $5\%$ significance. $23$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> $X \sim B(20, p)$. Find the critical region for a test of $H_0: p = 0.5$ against $H_1: p < 0.5$ at the $10\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **sampling and data**.
+<span class="xq">8</span> This question is about **sampling and data**.
 
 <span class="xp">(a)</span> Data are coded with $y = \dfrac{x  - 32}{0.1}$. The coded data have mean $3$ and standard deviation $3$. Find the standard deviation of $x$. <span class="xm">[2]</span>
 
@@ -214,34 +246,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> A data set has $Q_1 = 15$ and $Q_3 = 25$. Using the rule '1.5 × IQR beyond the quartiles', find the lower limit for outliers. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">8</span> This question is about **the normal distribution**.
-
-<span class="xp">(a)</span> $X \sim N(39, 2^2)$. Find $P(X < 41.4)$ to 4 d.p. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $X \sim B(80, 0.6)$. Use a normal approximation with a continuity correction to estimate $P(X \le 54)$, to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> $H_0: \mu = 37$, $\sigma = 12$. A sample of $16$ has mean $42.71$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> $X \sim N(68, 2^2)$. Find $a$ such that $P(X < a) = 0.1$. Give 3 s.f. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> $X \sim N(21, \sigma^2)$ and $P(X > 31) = 0.025$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Grouped data (class: frequency) — 0–10: 10, 10–20: 9, 20–30: 4, 30–40: 14, 40–50: 15, 50–60: 6. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -269,6 +274,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-09 P
 >
 
 <span class="xp">(e)</span> Expand $(1 + 3x)^{- \frac{1}{2}}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the small-angle approximation $\sin\theta \approx \theta$ only works when $\theta$ is in radians, and how accurate it is for $\theta = 0.1$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

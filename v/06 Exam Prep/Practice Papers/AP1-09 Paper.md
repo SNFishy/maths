@@ -5,7 +5,7 @@ paper: "AP1-09"
 marks: 100
 type: "paper"
 markscheme: "AP1-09 Mark Scheme"
-chapters: [3, 4, 5, 6, 7, 8, 11, 14, 15, 16, 19]
+chapters: [4, 5, 6, 7, 8, 11, 14, 15, 16, 19]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-09
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-09 Paper.md", "code": "AP1-09", "mins": 120, "qs": [[1, 5], [2, 6], [3, 7], [4, 8], [5, 8], [6, 9], [7, 11], [8, 11], [9, 11], [10, 12], [11, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-09 Paper.md", "code": "AP1-09", "mins": 120, "qs": [[1, 4], [2, 6], [3, 8], [4, 8], [5, 9], [6, 10], [7, 11], [8, 12], [9, 13], [10, 14], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-09", "paper": "06 Exam Prep/Practice Papers/AP1-09 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-09", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-09 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,53 +55,31 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-09 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP1-09 Mark Scheme.md", "code": "AP1-09", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **quadratics**.
+<span class="xq">1</span> This question is about **graphs and transformations**.
 
-<span class="xp">(a)</span> Solve $x^{2} - 9 x + 20 = 0$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> The curve $y = \left(- x - 4\right) \left(x - 5\right) \left(x + 2\right)$ crosses the $y$-axis at $(0, c)$. Find $c$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> The equation $2x^2 + kx + 3 = 0$ has equal roots. Find the possible values of $k$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> $y \propto \frac{1}{x^2}$, and $y = 19$ when $x = 16$. Find $y$ when $x = 36$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **radians and trigonometric identities**.
+<span class="xq">2</span> This question is about **parametric equations and numerical methods**.
 
-<span class="xp">(a)</span> A sector has radius $6$ cm and angle $2.1$ radians. Find its arc length. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Use a compound angle formula to find the exact value of $\cos(135° - 30°)$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Use the iteration $x_{n+1} = \sqrt[3]{5x_n + 3}$ with $x_0 = 1$ to find $x_3$, to 4 decimal places. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Convert $270°$ to radians, as an exact multiple of $\pi$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **equations and inequalities**.
-
-<span class="xp">(a)</span> Solve $2 x + 9 < x - 3$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Solve the simultaneous equations $- 3 x + 3 y = -18$ and $4 x + 5 y = -3$. Give $(x, y)$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> $f(x) = x^{3} - x - 4$. Calculate $f(1.7) \times f(1.8)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Solve $3 - 3 x < 5 x - 2$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **straight lines and circles**.
+<span class="xq">3</span> This question is about **straight lines and circles**.
 
 <span class="xp">(a)</span> Find the exact distance between $A(-5, 4)$ and $B(4, 6)$. <span class="xm">[2]</span>
 
@@ -103,48 +91,70 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-09 P
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> The circle $C$ has equation $x^{2} - 2 x + y^{2} - 2 y - 23 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
+<span class="xp">(c)</span> The circle $C$ has equation $x^{2} + 4 x + y^{2} - 2 y - 59 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **graphs and transformations**.
+<span class="xq">4</span> This question is about **the binomial expansion**.
 
-<span class="xp">(a)</span> $y \propto \frac{1}{x^2}$, and $y = 19$ when $x = 16$. Find $y$ when $x = 36$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Expand $(1 - 2x)^{\frac{1}{2}}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> The curve $y = f(x)$ passes through $(3, 5)$. Write down the image of this point on the curve $y = -4f(x)$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find the first three terms, in ascending powers of $x$, of $(2 + x)^{6}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Evaluate $\dbinom{6}{5}$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Write down the equations of the asymptotes of $y = \dfrac{5}{x - 6}$. Type them as a point (x-asymptote, y-asymptote). <span class="xm">[2]</span>
+<span class="xq">5</span> This question is about **functions and modulus**.
+
+<span class="xp">(a)</span> $f(x) = 5 - 3 x$ and $g(x) = \frac{1}{x - 2}$. Find $gf(x)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> The curve $y = \left(x + 2\right) \left(x + 4\right) \left(2 x - 2\right)$ crosses the $y$-axis at $(0, c)$. Find $c$. <span class="xm">[1]</span>
+<span class="xp">(b)</span> Solve $|2 x + 5| > 5$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Solve $|4 - 4 x| = 5$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **differentiation**.
-
-<span class="xp">(a)</span> Find the gradient of $y = - x^{3} - 3 x^{2} - 4 x + 9$ at the point where $x = -3$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> $f(x) = x^{2} + 4 x - 3$ for $x \in \mathbb{R}$. Find the least value of $f(x)$, which gives the range $f(x) \ge$ this value. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find $\dfrac{dy}{dx}$ when $y = 3 x^{4} + 2 x$. <span class="xm">[2]</span>
+<span class="xq">6</span> This question is about **radians and trigonometric identities**.
+
+<span class="xp">(a)</span> A sector has radius $6$ cm and angle $2.1$ radians. Find its arc length. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Squares of side $x$ cm are cut from the corners of a $18$ cm square sheet, which is folded into an open box. Find the maximum volume. <span class="xm">[5]</span>
+<span class="xp">(b)</span> Use a compound angle formula to find the exact value of $\cos(135° - 30°)$. <span class="xm">[3]</span>
 
-> [!answerlines|6]
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Express $1\cos x + 3\sin x$ in the form $R\cos(x - \alpha)$ with $R > 0$ and $0° < \alpha < 90°$. Type $R$, then $\alpha$ in degrees to 1 d.p. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Convert $60°$ to radians, as an exact multiple of $\pi$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">7</span> This question is about **sequences and series**.
@@ -191,85 +201,65 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-09 P
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> $(x - 2)$ is a factor of $f(x) = x^{3} + 2 x^{2} - 5 x + k$. Find $k$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Divide $2 x^{3} + 3 x^{2} - 3 x - 9$ by $(x - 1)$. Give the quotient. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question is about **differentiation**.
+
+<span class="xp">(a)</span> Find the gradient of $y = - x^{3} - 3 x^{2} - 4 x + 9$ at the point where $x = -3$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **functions and modulus**.
-
-<span class="xp">(a)</span> $f(x) = 4 x + 5$ and $g(x) = x^{2} + 5$. Find $fg(-3)$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find $\dfrac{dy}{dx}$ when $y = 3 x^{4} + 2 x$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> $f(x) = 5 - 3 x$ and $g(x) = \frac{1}{x - 2}$. Find $gf(x)$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Squares of side $x$ cm are cut from the corners of a $18$ cm square sheet, which is folded into an open box. Find the maximum volume. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(d)</span> Use differentiation from first principles to find the derivative of $f(x) = 4 x^{2} + 6 x$. Give $f'(x)$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question is about **equations and inequalities**.
+
+<span class="xp">(a)</span> Solve $2 x + 9 < x - 3$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Solve $|2 x + 5| > 5$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Solve the simultaneous equations $- 3 x + 3 y = -18$ and $4 x + 5 y = -3$. Give $(x, y)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Solve $|4 - 4 x| = 5$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> $f(x) = x^{2} + 4 x - 3$ for $x \in \mathbb{R}$. Find the least value of $f(x)$, which gives the range $f(x) \ge$ this value. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">10</span> This question is about **the binomial expansion**.
-
-<span class="xp">(a)</span> Expand $(1 - 2x)^{\frac{1}{2}}$ in ascending powers of $x$ up to and including the $x^2$ term, and state the values of $x$ for which it is valid. <span class="xm">[4]</span>
+<span class="xp">(c)</span> Solve $x^{2} - 4 x > 0$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find the first three terms, in ascending powers of $x$, of $(2 + x)^{6}$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Solve $\dfrac{1}{x} > 4$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Evaluate $\dbinom{6}{5}$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find the coefficient of $x^{2}$ in the expansion of $(2 - 2x)^{8}$. <span class="xm">[3]</span>
+<span class="xp">(e)</span> Solve the simultaneous equations $- 4 x - 2 y = -4$ and $- x - 4 y = 6$. Give $(x, y)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Evaluate $\dbinom{11}{3}$. <span class="xm">[1]</span>
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|2]
->
+<span class="xp">(a)</span> Given that $f(2) = 0$ for a cubic $f(x)$, explain what this tells you about the graph of $y = f(x)$ and about the factors of $f(x)$, and explain how you would find the other roots. <span class="xm">[5]</span>
 
-<span class="xq">11</span> This question is about **parametric equations and numerical methods**.
-
-<span class="xp">(a)</span> Use the iteration $x_{n+1} = \sqrt[3]{5x_n + 3}$ with $x_0 = 1$ to find $x_3$, to 4 decimal places. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $f(x) = x^{3} - x - 4$. Calculate $f(1.7) \times f(1.8)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of the curve $x = 5\cos t$, $y = 5\sin t$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Use one iteration of the Newton–Raphson method with $x_0 = -1$ to find an approximation to a root of $x^{3} + 2 x^{2} + 2 x - 2 = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

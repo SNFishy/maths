@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 11
 page: "paper"
 paper: "CH11"
-marks: 52
+marks: 57
 type: "paper"
 markscheme: "11 Mark Scheme"
 chapters: [11]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 Differentiation/11 M
 
 > [!paper] CH11 · Chapter paper
 > **Chapter 11: Differentiation**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/11 Differentiation/11 M
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/11 Differentiation/11 Exam Paper.md", "code": "CH11", "mins": 60, "qs": [[1, 11], [2, 10], [3, 10], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/11 Differentiation/11 Exam Paper.md", "code": "CH11", "mins": 60, "qs": [[1, 11], [2, 10], [3, 10], [4, 11], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/11 Differentiation/11 Exam Paper.md", "ms": "01 Chapters/11 Differentiation/11 Mark Scheme.md", "code": "CH11", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH11", "paper": "01 Chapters/11 Differentiation/11 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 11})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH11", "where": "paper", "marks": 57, "ms": "01 Chapters/11 Differentiation/11 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/11 Differentiation/11 Exam Paper.md", "ms": "01 Chapters/11 Differentiation/11 Mark Scheme.md", "code": "CH11", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **tangents and normals**.
@@ -137,6 +147,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/11 Differentiation/11 Exa
 <span class="xp">(c)</span> Find the equation of the tangent to $y = x^{2} - 3 x + 1$ at the point where $x = -3$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\dfrac{dy}{dx} = 0$ at $x = a$ is not enough to say there is a maximum or minimum at $a$, using $y = x^3$ as an example, and describe how to decide. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

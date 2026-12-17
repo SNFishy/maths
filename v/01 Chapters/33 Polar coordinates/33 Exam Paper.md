@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 33
 page: "paper"
 paper: "CH33"
-marks: 61
+marks: 65
 type: "paper"
 markscheme: "33 Mark Scheme"
 chapters: [33]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/33 Polar coordinates/33
 
 > [!paper] CH33 · Chapter paper
 > **Chapter 33: Polar coordinates**
-> Time allowed: **1 hour** · Total: **61 marks**
+> Time allowed: **1 hour** · Total: **65 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/33 Polar coordinates/33
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/33 Polar coordinates/33 Exam Paper.md", "code": "CH33", "mins": 60, "qs": [[1, 12], [2, 11], [3, 12], [4, 13], [5, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/33 Polar coordinates/33 Exam Paper.md", "code": "CH33", "mins": 60, "qs": [[1, 12], [2, 11], [3, 12], [4, 13], [5, 13], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/33 Polar coordinates/33 Exam Paper.md", "ms": "01 Chapters/33 Polar coordinates/33 Mark Scheme.md", "code": "CH33", "marks": 61})
+await dv.view("_Scripts/grades", {"code": "CH33", "paper": "01 Chapters/33 Polar coordinates/33 Exam Paper.md", "marks": 65, "mins": 60, "chapter": 33})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH33", "where": "paper", "marks": 65, "ms": "01 Chapters/33 Polar coordinates/33 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/33 Polar coordinates/33 Exam Paper.md", "ms": "01 Chapters/33 Polar coordinates/33 Mark Scheme.md", "code": "CH33", "marks": 65})
 ```
 
 <span class="xq">1</span> This question is about **polar equations of lines and circles**.
@@ -175,6 +185,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/33 Polar coordinates/33 E
 >
 
 <span class="xp">(e)</span> Find the area enclosed by the curve $r = 4 \cos{\left(\theta \right)}$ for $- \frac{\pi}{2} \le \theta \le \frac{\pi}{2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the area of a polar region is $\tfrac12\int r^2\,d\theta$ rather than $\int r\,d\theta$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

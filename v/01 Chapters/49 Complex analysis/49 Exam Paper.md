@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 49
 page: "paper"
 paper: "CH49"
-marks: 52
+marks: 56
 type: "paper"
 markscheme: "49 Mark Scheme"
 chapters: [49]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Complex analysis/49 
 
 > [!paper] CH49 · Chapter paper
 > **Chapter 49: Complex analysis**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **56 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Complex analysis/49 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/49 Complex analysis/49 Exam Paper.md", "code": "CH49", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 12]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/49 Complex analysis/49 Exam Paper.md", "code": "CH49", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/49 Complex analysis/49 Exam Paper.md", "ms": "01 Chapters/49 Complex analysis/49 Mark Scheme.md", "code": "CH49", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH49", "paper": "01 Chapters/49 Complex analysis/49 Exam Paper.md", "marks": 56, "mins": 60, "chapter": 49})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH49", "where": "paper", "marks": 56, "ms": "01 Chapters/49 Complex analysis/49 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/49 Complex analysis/49 Exam Paper.md", "ms": "01 Chapters/49 Complex analysis/49 Mark Scheme.md", "code": "CH49", "marks": 56})
 ```
 
 <span class="xq">1</span> This question is about **complex exponential and logarithm**.
@@ -135,6 +145,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/49 Complex analysis/49 Ex
 >
 
 <span class="xp">(d)</span> Find the residue of $f(z) = \frac{1}{\left(z - 3\right) \left(z - 2\right)}$ at $z = 2$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the arc integral vanishes in the residue calculation of $\int_{-\infty}^\infty\frac{dx}{x^2 + 4}$, and why the method would need changing for $\int\frac{\cos x}{x^2 + 4}\,dx$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

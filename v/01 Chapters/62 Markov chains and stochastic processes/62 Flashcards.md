@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 62 · Flashcards
 
 > [!lede]
-> 51 flashcards for chapter 62. Rate each card and it comes back when it is due.
+> 63 flashcards for chapter 62. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -75,6 +75,21 @@ Stationary distribution of a symmetric random walk on a 4-cycle?::Uniform, $\fra
 Gambler's ruin fair game, from $i$ to $N$?::$\frac iN$.
 Inter-arrival times of a Poisson process?::Exponential($\lambda$).
 Simple random walk on $\mathbb Z$ period?::2.
+
+## Theorems
+#flashcards/oc/ch62/theorems
+State the theorem: Chapman–Kolmogorov equations::For a Markov chain, $P^{(m+n)} = P^{(m)}P^{(n)}$, so the $n$-step transition matrix is $P^n$.
+Proof idea: Chapman–Kolmogorov equations::Condition on the state at time $m$ and use the Markov property: $p^{(m+n)}_{ij} = \sum_k p^{(m)}_{ik}p^{(n)}_{kj}$.
+State the theorem: Convergence to equilibrium::An irreducible, aperiodic, positive recurrent chain has a unique stationary distribution $\boldsymbol\pi$, and $P(X_n = j) \to \pi_j$ from any start.
+Proof idea: Convergence to equilibrium::Coupling: run an independent copy started from $\boldsymbol\pi$; aperiodicity and irreducibility make them meet in finite time, after which they have the same distribution.
+State the theorem: Mean return time::For an irreducible positive recurrent chain, $\pi_i = 1/m_i$, where $m_i$ is the mean return time to $i$.
+Proof idea: Mean return time::By the ergodic theorem the long-run fraction of time spent in $i$ is $\pi_i$, and returns happen on average every $m_i$ steps.
+State the theorem: Recurrence criterion::A state $i$ is recurrent if and only if $\sum_n p^{(n)}_{ii} = \infty$.
+Proof idea: Recurrence criterion::The expected number of returns is $\sum_n p^{(n)}_{ii}$; if the return probability is $f < 1$ the number of returns is geometric with finite mean $f/(1 - f)$.
+State the theorem: Gambler's ruin::With win probability $p \ne \tfrac12$ per round and $q = 1 - p$, starting at $k$ and stopping at $0$ or $N$, the probability of reaching $N$ is $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$.
+Proof idea: Gambler's ruin::First-step analysis gives $h_k = ph_{k+1} + qh_{k-1}$ with $h_0 = 0$, $h_N = 1$; the general solution is $A + B(q/p)^k$.
+State the theorem: Poisson process interarrival times::In a Poisson process of rate $\lambda$, the times between events are independent $\text{Exp}(\lambda)$.
+Proof idea: Poisson process interarrival times::$P(T_1 > t) = P(N(t) = 0) = e^{-\lambda t}$, and independent increments make later gaps independent copies.
 
 ## Explain why
 #flashcards/oc/ch62/why

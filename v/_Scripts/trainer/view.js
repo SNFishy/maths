@@ -14,7 +14,7 @@ const trLev = (a, b) => { const m = a.length, n = b.length; if (!m) return n; if
 const trClose = (ans, targets) => { const a = trNorm(ans).replace(/s$/, ""); if (!a) return 0; for (const t0 of targets) { const t = trNorm(t0).replace(/s$/, ""); if (a === t || trLev(a, t) <= Math.max(1, Math.floor(t.length / 7))) return 1; } for (const t0 of targets) { const t = trNorm(t0); if (trLev(a, t) <= Math.ceil(t.length / 3.5) || (t.length > 4 && (a.includes(t) || t.includes(a) && a.length > 3))) return 0.5; } return 0; };
 const trNum = s => { let t = String(s).trim().replace(/\s+/g, "").replace(/×10\^?/g, "e").replace(/x10\^?/gi, "e").replace(/\*10\^?/g, "e").replace(/[⁻−–]/g, "-").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, c => "⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(c)).replace(/,/g, ""); const m = t.match(/^[-+]?\d*\.?\d+(e[-+]?\d+)?/i); return m ? Number(m[0]) : NaN; };
 const trShuf = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-const trMath = s => { s = trEsc(s); try { if (window.katex) s = s.replace(/\$\$([^$]+)\$\$/g, (_, x) => katex.renderToString(x.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"), { throwOnError: false, displayMode: true })).replace(/\$([^$]+)\$/g, (_, x) => katex.renderToString(x.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"), { throwOnError: false })); } catch (e) {} return s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>"); };
+const trMath = s => { s = trEsc(s).replace(/\n/g, "\u0001"); try { if (window.katex) s = s.replace(/\$\$([^$]+)\$\$/g, (_, x) => katex.renderToString(x.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"), { throwOnError: false, displayMode: true })).replace(/\$([^$]+)\$/g, (_, x) => katex.renderToString(x.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"), { throwOnError: false })); } catch (e) {} return s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\u0001/g, "<br>"); };
 
 if (typeof dv !== "undefined") {
   const ad = app.vault.adapter, ID = input && input.id;
@@ -74,7 +74,7 @@ if (typeof dv !== "undefined") {
     // ---- multiple choice (and speed rounds)
     M.mcq = x => {
       if (!view.order) view.order = trShuf(x.opts.map((o, i) => i));
-      let h = head(x) + `<div class="tr-q">${trMath(x.q)}</div><div class="tr-opts">${view.order.map(i => `<button class="tr-opt ${done ? (i === x.ans ? "is-right" : i === view.pick ? "is-wrong" : "") : ""}" data-i="${i}" ${done ? "disabled" : ""}>${trMath(x.opts[i])}</button>`).join("")}</div>`;
+      let h = head(x) + `<div class="tr-q">${trMath(x.q)}</div><div class="tr-opts${ID === "t-gaps" ? " tr-col" : ""}">${view.order.map(i => `<button class="tr-opt ${done ? (i === x.ans ? "is-right" : i === view.pick ? "is-wrong" : "") : ""}" data-i="${i}" ${done ? "disabled" : ""}>${trMath(x.opts[i])}</button>`).join("")}</div>`;
       if (done) h += verdict(done.s, trMath(x.ex || "")) + nextRow();
       card.innerHTML = h;
       card.querySelectorAll(".tr-opt").forEach(b => b.onclick = async () => { view.pick = Number(b.dataset.i); const s = view.pick === x.ans ? 1 : 0; done = { s }; await record(s, x.q, x.opts[x.ans]); draw(); });
@@ -196,7 +196,7 @@ if (typeof dv !== "undefined") {
       }
       card.innerHTML = h;
       const inp = card.querySelector(".tr-mi"), pv = card.querySelector(".tr-pv");
-      const go = async v => { let r = { ok: false }; try { r = v.trim() ? OM.check(v, it.chk) : { ok: false }; } catch (e) {} const s = r.ok ? 1 : 0; done = { s, given: v.trim(), why: r.why || "" }; await record(s, it.q, "$" + it.ans + "$"); draw(); };
+      const go = async v => { let r = { ok: false }; try { r = v.trim() ? OM.check(v, it.chk) : { ok: false }; } catch (e) {} const s = r.ok ? 1 : 0; let why = r.why || ""; if (!r.ok && v.trim() && !why) { try { why = OM.diagnose(v, it.chk, it.q) || ""; } catch (e) {} } done = { s, given: v.trim(), why }; await record(s, it.q, "$" + it.ans + "$"); draw(); };
       if (inp) {
         inp.focus();
         inp.oninput = () => { const tx = OM && inp.value.trim() ? OM.toTex(inp.value) : null; try { pv.innerHTML = tx ? katex.renderToString(tx, { throwOnError: false }) : inp.value.trim() ? "<i>can't read that yet</i>" : ""; } catch (e) { pv.textContent = tx || ""; } };

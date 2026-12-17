@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 50
 page: "paper"
 paper: "CH50"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "50 Mark Scheme"
 chapters: [50]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/50 Inner product spaces
 
 > [!paper] CH50 · Chapter paper
 > **Chapter 50: Inner product spaces**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/50 Inner product spaces
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/50 Inner product spaces/50 Exam Paper.md", "code": "CH50", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 13]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/50 Inner product spaces/50 Exam Paper.md", "code": "CH50", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 13], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/50 Inner product spaces/50 Exam Paper.md", "ms": "01 Chapters/50 Inner product spaces/50 Mark Scheme.md", "code": "CH50", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH50", "paper": "01 Chapters/50 Inner product spaces/50 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 50})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH50", "where": "paper", "marks": 58, "ms": "01 Chapters/50 Inner product spaces/50 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/50 Inner product spaces/50 Exam Paper.md", "ms": "01 Chapters/50 Inner product spaces/50 Mark Scheme.md", "code": "CH50", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **orthogonal complements**.
@@ -160,6 +170,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/50 Inner product spaces/5
 >
 
 <span class="xp">(e)</span> Find the gradient of the least-squares line through the points $(0, 4)$, $(1, 3)$, $(2, 1)$, $(4, -2)$, $(5, -3)$, $(9, -6)$. Give 3 s.f. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the least squares solution of an inconsistent system $A\mathbf x = \mathbf b$ satisfies $A^TA\hat{\mathbf x} = A^T\mathbf b$, in terms of projection. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

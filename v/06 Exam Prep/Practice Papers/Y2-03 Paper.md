@@ -5,7 +5,7 @@ paper: "Y2-03"
 marks: 80
 type: "paper"
 markscheme: "Y2-03 Mark Scheme"
-chapters: [47, 48, 49, 51, 52, 53, 54, 55]
+chapters: [47, 48, 49, 52, 53, 54, 55]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-03 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Paper.md", "code": "Y2-03", "mins": 120, "qs": [[1, 2], [2, 8], [3, 9], [4, 9], [5, 11], [6, 13], [7, 13], [8, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Paper.md", "code": "Y2-03", "mins": 120, "qs": [[1, 8], [2, 9], [3, 9], [4, 9], [5, 13], [6, 13], [7, 15], [8, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-03", "paper": "06 Exam Prep/Practice Papers/Y2-03 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-03", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-03 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,14 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-03 Mark Scheme.md", "code": "Y2-03", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **rings and fields**.
-
-<span class="xp">(a)</span> How many units does $\mathbb Z_{23}$ have? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **joint distributions and limit theorems**.
+<span class="xq">1</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $X$ has MGF $M(t) = e^{6 e^{t} - 6}$. Find $E(X^2)$. <span class="xm">[3]</span>
 
@@ -69,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **statistical inference**.
+<span class="xq">2</span> This question is about **statistical inference**.
 
 <span class="xp">(a)</span> A sample of $15$ has $\bar x = 11.85$ and $s = 5.82$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
 
@@ -86,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **multivariable calculus**.
+<span class="xq">3</span> This question is about **multivariable calculus**.
 
 <span class="xp">(a)</span> $f(x, y) = - x^{2} - 3 y^{2} + 6 y - 7$ has one stationary point, at $(0, 1)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
 
@@ -103,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **numerical analysis**.
+<span class="xq">4</span> This question is about **numerical analysis**.
 
 <span class="xp">(a)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 2$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
 
@@ -125,12 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 2y = -10$, $2x + 6y = 1$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **fourier series and pdes**.
+<span class="xq">5</span> This question is about **fourier series and pdes**.
 
 <span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
 
@@ -152,7 +150,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **vector calculus**.
+<span class="xq">6</span> This question is about **vector calculus**.
 
 <span class="xp">(a)</span> Find $\nabla\times\mathbf F$ at $(0, 0, 1)$ for $\mathbf F = (- x^{2}, 3 y^{2}, - 3 z^{2})$. (Type three components.) <span class="xm">[3]</span>
 
@@ -174,7 +172,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **complex analysis**.
+<span class="xq">7</span> This question is about **complex analysis**.
 
 <span class="xp">(a)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 1)^2}$. <span class="xm">[5]</span>
 
@@ -192,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-03 Pa
 >
 
 <span class="xp">(d)</span> $u(x, y) = x^{3} - 3 x y^{2}$ is the real part of an analytic function. Find a harmonic conjugate $v(x, y)$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the difference between truncation error and rounding error in a numerical method, and why making $h$ extremely small can make results worse. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

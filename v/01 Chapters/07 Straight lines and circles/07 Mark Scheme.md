@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Straight lines and circles/07 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH07", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH07 Mark Scheme · Chapter 7: Straight lines and circles
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -65,6 +70,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/07 Straight lines and c
 | 5 (a) | $m = \dfrac{-7 - (-6)}{7 - (4)} = - \frac{1}{3}$ ✓ <br> $y - (-6) = - \frac{1}{3}(x - (4))$ ✓ <br> Answer: $y = - \frac{x}{3} - \frac{14}{3}$ ✓ | 3 | M1 M1 A1 | Final answer $y = - \frac{x}{3} - \frac{14}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | Midpoint $(-3, -3)$ ✓ <br> Gradient $AB = \frac{3}{2}$, so the perpendicular gradient is $- \frac{2}{3}$ ✓ <br> Correct method ✓ <br> Answer: $y = - \frac{2 x}{3} - 5$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = - \frac{2 x}{3} - 5$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Complete the square: $(x  - 2)^2 + (y  - 3)^2 = 1$ ✓ <br> Correct method ✓ <br> Answer: $(2, 3),\ r = 1$ ✓ | 3 | M1 M1 A1 | Final answer $(2, 3),\ r = 1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Substitute: $x^2 + (x + k)^2 = 8$ ✓ <br> $2x^2 + 2kx + k^2 - 8 = 0$ ✓ <br> Discriminant $4k^2 - 8(k^2 - 8) = 64 - 4k^2$ ✓ <br> Two, one or no intersections when it is positive, zero or negative ✓ <br> Tangent when $k = \pm 4$: one repeated root, the line touches the circle once ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Metric spaces and topology/56 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH56", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH56 Mark Scheme · Chapter 56: Metric spaces and topology
-> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/56 Metric spaces and to
 | 5 (c) | $S^\circ = (-2, 1)$ ✓ <br> Answer: $-1$ ✓ | 2 | M1 A1 | Final answer $-1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\vert f - g\vert  = \left\vert {x^{2} - x}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $\frac{1}{4}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{1}{4}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $\vert f - g\vert  = \left\vert {2 x^{3} - x^{2}}\right\vert$ ✓ <br> Check endpoints and stationary points in $[0, 1]$ ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Compact means every open cover has a finite subcover ✓ <br> $(0, 1)$ is covered by $(\frac1n, 1)$, $n \ge 2$ ✓ <br> No finite subfamily covers it: points near $0$ are missed ✓ <br> $[0, 1]$ is closed and bounded, so compact by Heine–Borel ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

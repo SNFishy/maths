@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-07 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Paper.md", "code": "Y3-07", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 8], [5, 9], [6, 10], [7, 10], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Paper.md", "code": "Y3-07", "mins": 120, "qs": [[1, 6], [2, 7], [3, 8], [4, 9], [5, 10], [6, 10], [7, 12], [8, 13], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-07", "paper": "06 Exam Prep/Practice Papers/Y3-07 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-07", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-07 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -62,19 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (2, -1), (3, -1), (4, -8), (13, -24), (14, -26). Find $\hat\beta_1$ (3 s.f.). <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A regression has total sum of squares $486$ and residual sum of squares $414$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **metric spaces and topology**.
+<span class="xq">2</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> Find $d_2(\mathbf p, \mathbf q)$ (the Euclidean metric) for $\mathbf p = (-4, 3)$ and $\mathbf q = (-4, -3)$. <span class="xm">[2]</span>
 
@@ -91,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **linear models**.
+<span class="xq">3</span> This question is about **linear models**.
 
 <span class="xp">(a)</span> A regression has total sum of squares $68$ and residual sum of squares $31$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
 
@@ -108,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **galois theory**.
+<span class="xq">4</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find $[\mathbb Q(\sqrt[3]{3}) : \mathbb Q]$. <span class="xm">[2]</span>
 
@@ -130,7 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **likelihood theory**.
+<span class="xq">5</span> This question is about **likelihood theory**.
 
 <span class="xp">(a)</span> $n = 10$ Poisson observations have $\sum x_i = 26$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 4$. <span class="xm">[2]</span>
 
@@ -152,7 +150,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **markov chains and stochastic processes**.
+<span class="xq">6</span> This question is about **markov chains and stochastic processes**.
 
 <span class="xp">(a)</span> Find the stationary distribution $(\pi_1, \pi_2)$ of the Markov chain with transition matrix $P = \left(\begin{matrix}\frac{3}{10} & \frac{7}{10}\\\frac{1}{5} & \frac{4}{5}\end{matrix}\right)$. <span class="xm">[3]</span>
 
@@ -174,29 +172,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & 1\\1 & 4\\1 & 5\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}3\\-2\\7\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (3, 10), (5, 6), (6, 5), (7, 10), (8, 7), (14, 10). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> The fitted line is $\hat y = 6 + 1.5x$. Find the residual for the point $(2, 13.0)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> A regression has total sum of squares $409$ and residual sum of squares $294$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">9</span> This question is about **bayesian statistics**.
+<span class="xq">7</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Prior $\mu \sim N(7, 16)$; data: $n = 10$ observations from $N(\mu, 25)$ with $\bar x = 9$. Find the posterior mean of $\mu$. <span class="xm">[3]</span>
 
@@ -216,6 +192,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-07 Pa
 <span class="xp">(d)</span> Data: $3$ successes in $11$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{1}{4}$ against $H_0: p = \frac{2}{3}$ (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **linear models**.
+
+<span class="xp">(a)</span> A linear model with $4$ parameters (including the intercept) is fitted to $n = 36$ observations. How many residual degrees of freedom are there? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Solve the normal equations $X^TX\boldsymbol\beta = X^T\mathbf y$ for $X = \left(\begin{matrix}1 & 1\\1 & 4\\1 & 5\end{matrix}\right)$, $\mathbf y = \left(\begin{matrix}3\\-2\\7\end{matrix}\right)$. Type $(\beta_0, \beta_1)$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (3, 10), (5, 6), (6, 5), (7, 10), (8, 7), (14, 10). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> The fitted line is $\hat y = 6 + 1.5x$. Find the residual for the point $(2, 13.0)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> A regression has total sum of squares $409$ and residual sum of squares $294$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A regression of exam score on hours of revision gives slope $3.2$ and $R^2 = 0.45$. Interpret both numbers and explain why this does not prove that revising causes higher scores. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

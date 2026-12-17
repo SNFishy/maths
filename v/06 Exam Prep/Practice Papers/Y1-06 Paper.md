@@ -5,7 +5,7 @@ paper: "Y1-06"
 marks: 80
 type: "paper"
 markscheme: "Y1-06 Mark Scheme"
-chapters: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+chapters: [37, 38, 39, 41, 42, 43, 44, 45, 46]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-06 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Paper.md", "code": "Y1-06", "mins": 120, "qs": [[1, 2], [2, 5], [3, 6], [4, 7], [5, 9], [6, 9], [7, 10], [8, 10], [9, 11], [10, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Paper.md", "code": "Y1-06", "mins": 120, "qs": [[1, 6], [2, 6], [3, 6], [4, 9], [5, 9], [6, 9], [7, 10], [8, 10], [9, 11], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-06", "paper": "06 Exam Prep/Practice Papers/Y1-06 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-06", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -52,14 +62,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **continuity, differentiability and the mean value theorem**.
-
-<span class="xp">(a)</span> Find $\displaystyle\lim_{x\to 1} \frac{x^{3} - 1}{x - 1}$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> $\mathbf A = \left(\begin{matrix}-3 & 8\\0 & 1\end{matrix}\right)$. Use diagonalisation to find the $(2, 1)$ entry of $\mathbf A^{3}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> $f(x) = x^{2} - 4$ for $x < -1$ and $f(x) = - 3 x + k$ for $x \ge -1$. Find $k$ so that $f$ is continuous. <span class="xm">[2]</span>
+<span class="xq">2</span> This question is about **logic, sets and proof**.
+
+<span class="xp">(a)</span> Use Euclid's algorithm to find $\gcd(609, 210)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the inverse of $11$ modulo $13$ (an integer from $1$ to $12$). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> In how many of the four rows of its truth table is $P \vee \neg Q$ true? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> How many functions are there from a set of size $4$ to a set of size $3$? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
@@ -76,34 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **logic, sets and proof**.
-
-<span class="xp">(a)</span> $|A| = 49$, $|B| = 44$ and $|A \cap B| = 38$. Find $|A \cup B|$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Use Euclid's algorithm to find $\gcd(609, 210)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the inverse of $11$ modulo $13$ (an integer from $1$ to $12$). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> In how many of the four rows of its truth table is $P \vee \neg Q$ true? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> How many functions are there from a set of size $4$ to a set of size $3$? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **ordinary differential equations**.
+<span class="xq">4</span> This question is about **ordinary differential equations**.
 
 <span class="xp">(a)</span> Find the particular solution of $y''   - y = 5$ that is constant. <span class="xm">[2]</span>
 
@@ -120,7 +118,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **series and convergence**.
+<span class="xq">5</span> This question is about **series and convergence**.
 
 <span class="xp">(a)</span> Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{(2n-1)(2n+1)}$. <span class="xm">[3]</span>
 
@@ -138,6 +136,28 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Pa
 >
 
 <span class="xp">(d)</span> Does $\sum \frac{1}{\sqrt n}$ (from $n = 2$) converge or diverge? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **sequences and limits**.
+
+<span class="xp">(a)</span> For $a_n = \dfrac{3}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.001$ for all $n \ge N$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find $\displaystyle\lim_{n\to\infty} \frac{7 - n}{- 2 n}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $a_1 = 1$ and $a_{n+1} = \sqrt{12 + a_n}$. Assuming the sequence converges, find its limit. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find $\displaystyle\lim_{n\to\infty} \left(1 + \frac{4}{n}\right)^{n}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -213,31 +233,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **sequences and limits**.
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> For $a_n = \dfrac{3}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.001$ for all $n \ge N$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find $\displaystyle\lim_{n\to\infty} \frac{7 - n}{- 2 n}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $a_1 = 1$ and $a_{n+1} = \sqrt{12 + a_n}$. Assuming the sequence converges, find its limit. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Explain why a group of prime order $p$ must be cyclic. <span class="xm">[4]</span>
 
 > [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find $\displaystyle\lim_{n\to\infty} \left(1 + \frac{4}{n}\right)^{n}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> For $a_n = \dfrac{3}{n}$, find the smallest $N$ such that $|a_n - 0| < 0.01$ for all $n \ge N$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 > [!pagefoot]

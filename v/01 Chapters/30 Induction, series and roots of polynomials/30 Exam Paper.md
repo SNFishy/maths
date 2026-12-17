@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 30
 page: "paper"
 paper: "CH30"
-marks: 51
+marks: 55
 type: "paper"
 markscheme: "30 Mark Scheme"
 chapters: [30]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/30 Induction, series an
 
 > [!paper] CH30 · Chapter paper
 > **Chapter 30: Induction, series and roots of polynomials**
-> Time allowed: **1 hour** · Total: **51 marks**
+> Time allowed: **1 hour** · Total: **55 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/30 Induction, series an
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "code": "CH30", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "code": "CH30", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "ms": "01 Chapters/30 Induction, series and roots of polynomials/30 Mark Scheme.md", "code": "CH30", "marks": 51})
+await dv.view("_Scripts/grades", {"code": "CH30", "paper": "01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "marks": 55, "mins": 60, "chapter": 30})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH30", "where": "paper", "marks": 55, "ms": "01 Chapters/30 Induction, series and roots of polynomials/30 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/30 Induction, series and roots of polynomials/30 Exam Paper.md", "ms": "01 Chapters/30 Induction, series and roots of polynomials/30 Mark Scheme.md", "code": "CH30", "marks": 55})
 ```
 
 <span class="xq">1</span> This question is about **transforming equations**.
@@ -147,6 +157,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/30 Induction, series and 
 <span class="xp">(c)</span> Prove by induction that $5^n - 1$ is divisible by $4$ for all positive integers $n$. As a check, find $(5^{4} - 1) \div 4$. <span class="xm">[5]</span>
 
 > [!answerlines|6]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why both the base case and the inductive step are needed in a proof by induction, giving an example of a false statement where one of them works. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

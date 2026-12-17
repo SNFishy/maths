@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 Bayesian statistics/60 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH60", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH60 Mark Scheme · Chapter 60: Bayesian statistics
-> Maximum mark **57**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/60 Bayesian statistics/
 | 5 (b) | $B_{10} = \frac{L(p_1)}{L(p_0)}$ (binomial coefficients cancel) ✓ <br> $= \frac{(\frac{3}{4})^{7}(\frac{1}{4})^{3}}{(\frac{1}{2})^{7}(\frac{1}{2})^{3}}$ ✓ <br> Answer: $2.14$ ✓ | 3 | M1 M1 A1 | Final answer $2.14$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Posterior precision $= \frac{1}{9} + \frac{4}{16} = \frac{13}{36}$ ✓ <br> Posterior mean = precision-weighted average of prior mean and $\bar x$ ✓ <br> Answer: $\frac{50}{13}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{50}{13}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $B_{10} = \frac{L(p_1)}{L(p_0)}$ (binomial coefficients cancel) ✓ <br> $= \frac{(\frac{2}{3})^{8}(\frac{1}{3})^{1}}{(\frac{1}{4})^{8}(\frac{3}{4})^{1}}$ ✓ <br> Answer: $1140$ ✓ | 3 | M1 M1 A1 | Final answer $1140$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Prior mean $\tfrac12$, sample proportion $0.7$ ✓ <br> Posterior mean $0.643$ lies between them ✓ <br> It is a weighted average, with weights the prior "pseudo-trials" ($4$) and the real trials ($10$) ✓ <br> As $n$ grows, the data dominate and the posterior mean tends to the sample proportion ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

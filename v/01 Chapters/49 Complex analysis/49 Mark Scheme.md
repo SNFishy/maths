@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Complex analysis/49 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH49", "where": "ms", "marks": 56})
+```
+
 > [!ms] CH49 Mark Scheme · Chapter 49: Complex analysis
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -63,6 +68,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/49 Complex analysis/49 
 | 5 (b) | $e^{a + ib} = e^a(\cos b + i\sin b)$ ✓ <br> Answer: $\frac{\sqrt{3} e}{2} + \frac{e i}{2}$ ✓ | 2 | M1 A1 | Final answer $\frac{\sqrt{3} e}{2} + \frac{e i}{2}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $v_y = u_x$ and $v_x = -u_y$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $- 2 x y - 2 y + c$ ✓ | 4 | M1 M1 M1 A1 | Final answer $- 2 x y - 2 y + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Simple pole: $\lim (z - z_0)f(z)$ ✓ <br> Correct method ✓ <br> Answer: $-1$ ✓ | 3 | M1 M1 A1 | Final answer $-1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | On the arc $\lvert z^2 + 4\rvert \ge R^2 - 4$ ✓ <br> So the integral is at most $\frac{\pi R}{R^2 - 4} \to 0$ ✓ <br> $\cos z$ grows exponentially in the imaginary direction, so do not use it directly ✓ <br> Use $e^{iz}$ instead (bounded in the upper half-plane) and take the real part ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -5,7 +5,7 @@ paper: "AP1-04"
 marks: 100
 type: "paper"
 markscheme: "AP1-04 Mark Scheme"
-chapters: [1, 2, 5, 7, 9, 12, 13, 17, 18, 19]
+chapters: [1, 2, 5, 7, 9, 11, 12, 13, 17, 18, 19]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-04
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-04 Paper.md", "code": "AP1-04", "mins": 120, "qs": [[1, 7], [2, 7], [3, 9], [4, 10], [5, 10], [6, 11], [7, 11], [8, 11], [9, 11], [10, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-04 Paper.md", "code": "AP1-04", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 8], [5, 9], [6, 10], [7, 11], [8, 11], [9, 11], [10, 13], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-04", "paper": "06 Exam Prep/Practice Papers/AP1-04 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-04", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-04 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,19 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-04 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP1-04 Mark Scheme.md", "code": "AP1-04", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **integration**.
+<span class="xq">1</span> This question is about **further integration**.
+
+<span class="xp">(a)</span> Use the substitution $u = x^2 + 4$ to evaluate $\displaystyle\int_0^{3} x(x^2 + 4)^{4}\,dx$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> Find $\displaystyle\int e^{x - 4}\,dx$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **integration**.
 
 <span class="xp">(a)</span> Find the area enclosed by the curve $y = 1 - x^{2}$ and the $x$-axis. <span class="xm">[4]</span>
 
@@ -57,41 +79,63 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-04 P
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **polynomials and the factor theorem**.
+<span class="xq">3</span> This question is about **trigonometry**.
 
-<span class="xp">(a)</span> $(x + 4)$ is a factor of $f(x) = x^{3} - 3 x^{2} + x + k$. Find $k$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Simplify $\dfrac{x^{2} + 4 x - 5}{x^{2} + 9 x + 20}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Divide $2 x^{3} - 5 x^{2} - x + 8$ by $(x - 2)$. Give the quotient. <span class="xm">[3]</span>
+<span class="xp">(a)</span> In triangle $ABC$, $b = 6$, $c = 14$ and $A = 31°$. Find $a$ to 3 significant figures. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **straight lines and circles**.
-
-<span class="xp">(a)</span> Find the equation of the perpendicular bisector of $A(-4, -1)$ and $B(0, -5)$. <span class="xm">[4]</span>
+<span class="xp">(b)</span> Solve $\cos\,x = - \frac{\sqrt{2}}{2}$ for $0° \le x < 360°$. Give answers to 1 decimal place where not exact. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> The circle $C$ has equation $x^{2} + 12 x + y^{2} - 2 y - 27 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the exact distance between $A(-1, 8)$ and $B(6, 4)$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find the area of a triangle with sides $4$ cm and $18$ cm enclosing an angle of $66°$. Give 3 s.f. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **vectors**.
+<span class="xq">4</span> This question is about **further differentiation**.
+
+<span class="xp">(a)</span> Find the gradient of $y = \left(3 x - 1\right)^{3}$ when $x = 1$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Differentiate $y = \ln{\left(- x - 2 \right)}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the gradient of $y = \left(3 x - 1\right)^{3}$ when $x = 1$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **proof**.
+
+<span class="xp">(a)</span> Find the largest integer that divides $n \left(n^{2} + 2\right)$ for every integer $n$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> A student claims that $n^{2} - n + 5$ is prime for every positive integer $n$. Find the smallest positive integer $n$ that is a counterexample. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> List every possible remainder when the square of an odd integer is divided by $5$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find the sum of the first $54$ positive even numbers. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **vectors**.
 
 <span class="xp">(a)</span> Find the angle that $\mathbf{v} = 4\mathbf{i} + 3\mathbf{j}$ makes with the positive $x$-axis, measured anticlockwise, between $0°$ and $360°$ (1 d.p.). <span class="xm">[2]</span>
 
@@ -118,29 +162,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-04 P
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **trigonometry**.
-
-<span class="xp">(a)</span> In triangle $ABC$, $b = 6$, $c = 14$ and $A = 31°$. Find $a$ to 3 significant figures. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $\cos\,x = - \frac{\sqrt{2}}{2}$ for $0° \le x < 360°$. Give answers to 1 decimal place where not exact. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the area of a triangle with sides $4$ cm and $18$ cm enclosing an angle of $66°$. Give 3 s.f. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> In triangle $ABC$, $a = 14$ cm, $A = 46°$ and $B = 39°$. Find $b$ to 3 significant figures. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **indices and surds**.
+<span class="xq">7</span> This question is about **indices and surds**.
 
 <span class="xp">(a)</span> Rationalise the denominator of $\dfrac{8}{5 + \sqrt{2}}$. Simplify fully. <span class="xm">[3]</span>
 
@@ -167,24 +189,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-04 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **further integration**.
+<span class="xq">8</span> This question is about **polynomials and the factor theorem**.
 
-<span class="xp">(a)</span> Use the substitution $u = x^2 + 4$ to evaluate $\displaystyle\int_0^{3} x(x^2 + 4)^{4}\,dx$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> Solve $\dfrac{dy}{dx} = \dfrac{3x}{y}$, $y > 0$, given that $y = 7$ when $x = 0$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find $\displaystyle\int \frac{1}{x + 4}\,dx$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> $(x + 4)$ is a factor of $f(x) = x^{3} - 3 x^{2} + x + k$. Find $k$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **parametric equations and numerical methods**.
+<span class="xp">(b)</span> Simplify $\dfrac{x^{2} + 4 x - 5}{x^{2} + 9 x + 20}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Divide $2 x^{3} - 5 x^{2} - x + 8$ by $(x - 2)$. Give the quotient. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Solve $x^{3} + x^{2} - 22 x - 40 = 0$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question is about **parametric equations and numerical methods**.
 
 <span class="xp">(a)</span> Use the trapezium rule with $2$ strips to estimate $\displaystyle\int_{0}^{2} \ln{\left(x + 1 \right)}\,dx$. Give 3 s.f. <span class="xm">[4]</span>
 
@@ -206,58 +233,33 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-04 P
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **proof**.
+<span class="xq">10</span> This question is about **straight lines and circles**.
 
-<span class="xp">(a)</span> Find the largest integer that divides $n \left(n^{2} + 2\right)$ for every integer $n$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A student claims that $n^{2} - n + 5$ is prime for every positive integer $n$. Find the smallest positive integer $n$ that is a counterexample. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> List every possible remainder when the square of an odd integer is divided by $5$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find the sum of the first $54$ positive even numbers. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> List every possible remainder when the square of an odd integer is divided by $4$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">10</span> This question is about **further differentiation**.
-
-<span class="xp">(a)</span> Differentiate $y = \sec{\left(x \right)}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the gradient of $y = \left(3 x - 1\right)^{3}$ when $x = 1$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find the equation of the perpendicular bisector of $A(-4, -1)$ and $B(0, -5)$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Differentiate $y = \ln{\left(- x - 2 \right)}$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> The circle $C$ has equation $x^{2} + 12 x + y^{2} - 2 y - 27 = 0$. Find its centre and radius. (Type centre-x, centre-y, radius.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> The circle $(x  - 4)^2 + (y  + 2)^2 = 25$ passes through $P(8, 1)$. Find the equation of the tangent at $P$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the exact distance between $A(-6, 2)$ and $B(-2, -3)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Differentiate $y = x^{2} \ln{\left(x \right)}$. <span class="xm">[3]</span>
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|4]
->
+<span class="xp">(a)</span> Explain why $\dfrac{dy}{dx} = 0$ at $x = a$ is not enough to say there is a maximum or minimum at $a$, using $y = x^3$ as an example, and describe how to decide. <span class="xm">[5]</span>
 
-<span class="xp">(e)</span> Differentiate $y = \frac{x}{\cos{\left(x \right)}}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 1
 page: "paper"
 paper: "CH01"
-marks: 56
+marks: 61
 type: "paper"
 markscheme: "01 Mark Scheme"
 chapters: [1]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Proof/01 Mark Scheme
 
 > [!paper] CH01 · Chapter paper
 > **Chapter 1: Proof**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Proof/01 Mark Scheme
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/01 Proof/01 Exam Paper.md", "code": "CH01", "mins": 60, "qs": [[1, 12], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/01 Proof/01 Exam Paper.md", "code": "CH01", "mins": 60, "qs": [[1, 12], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/01 Proof/01 Exam Paper.md", "ms": "01 Chapters/01 Proof/01 Mark Scheme.md", "code": "CH01", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH01", "paper": "01 Chapters/01 Proof/01 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 1})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH01", "where": "paper", "marks": 61, "ms": "01 Chapters/01 Proof/01 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/01 Proof/01 Exam Paper.md", "ms": "01 Chapters/01 Proof/01 Mark Scheme.md", "code": "CH01", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **counterexamples**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/01 Proof/01 Exam Paper.md
 <span class="xp">(e)</span> Find the sum of the first $53$ positive odd numbers. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A student says: "I checked $n^2 + n + 41$ for $n = 1, 2, \dots, 10$ and got a prime every time, so it is always prime." Explain what is wrong with this argument and settle the claim. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

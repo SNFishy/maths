@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 The normal distribution/23 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH23", "where": "ms", "marks": 56})
+```
+
 > [!ms] CH23 Mark Scheme · Chapter 23: The normal distribution
-> Maximum mark **51**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/23 The normal distribut
 | 5 (b) | $\bar X \sim N\left(79, \dfrac{3^2}{64}\right)$ ✓ <br> Correct method ✓ <br> Answer: $1.50$ ✓ | 3 | M1 M1 A1 | Final answer $1.50$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $z = \Phi^{-1}(0.9) = 1.2816$ ✓ <br> Answer: $142$ ✓ | 2 | M1 A1 | Final answer $142$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $Y \sim N(15, 10.5)$ ✓ <br> $P(Y < 10.5)$ ✓ <br> Answer: $0.0825$ ✓ | 3 | M1 M1 A1 | Final answer $0.0825$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Symmetric, single-peaked distribution suggests a normal model ✓ <br> About 68% should lie within $1$ s.d. (29.7 to 30.5) ✓ <br> About 95% within $2$ s.d. (29.3 to 30.9) ✓ <br> Almost all within $3$ s.d. ✓ <br> Compare these proportions with the data (or a normal probability plot) ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

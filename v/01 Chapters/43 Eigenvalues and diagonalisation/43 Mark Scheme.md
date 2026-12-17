@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH43", "where": "ms", "marks": 56})
+```
+
 > [!ms] CH43 Mark Scheme · Chapter 43: Eigenvalues and diagonalisation
-> Maximum mark **51**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -66,6 +71,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/43 Eigenvalues and diag
 | 5 (a) | Solve $(\mathbf A - 3\mathbf I)\mathbf v = \mathbf 0$ ✓ <br> Correct method ✓ <br> Answer: $\begin{pmatrix}-1 \\ 2\end{pmatrix}$ ✓ | 3 | M1 M1 A1 | Final answer $\begin{pmatrix}-1 \\ 2\end{pmatrix}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $\det(\mathbf A - \lambda\mathbf I) = \left(\lambda - 2\right) \left(\lambda + 4\right) = 0$ ✓ <br> Correct method ✓ <br> Answer: $-4, 2$ ✓ | 3 | M1 M1 A1 | Final answer $-4, 2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $\mathbf A = \mathbf P\mathbf D\mathbf P^{-1}$ with $\mathbf D = \mathrm{diag}(-3, -1)$ ✓ <br> $\mathbf A^{8} = \mathbf P\mathbf D^{8}\mathbf P^{-1} = \left(\begin{matrix}-6559 & -13120\\6560 & 13121\end{matrix}\right)$ ✓ <br> Correct method ✓ <br> Answer: $6560$ ✓ | 4 | M1 M1 M1 A1 | Final answer $6560$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $A^n = PD^nP^{-1}$ because the inner $P^{-1}P$ cancel ✓ <br> $D^n$ just raises each diagonal entry to the power $n$ ✓ <br> Write $\mathbf x$ in the eigenvector basis ✓ <br> The component with the largest $\lvert\lambda\rvert$ dominates ✓ <br> So $A^n\mathbf x$ grows like $5^n$ in the direction $(1, 1)$ ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP2-01
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-01 Paper.md", "code": "AP2-01", "mins": 120, "qs": [[1, 2], [2, 9], [3, 10], [4, 10], [5, 10], [6, 11], [7, 11], [8, 12], [9, 12], [10, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-01 Paper.md", "code": "AP2-01", "mins": 120, "qs": [[1, 9], [2, 10], [3, 10], [4, 10], [5, 11], [6, 11], [7, 11], [8, 12], [9, 12], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP2-01", "paper": "06 Exam Prep/Practice Papers/AP2-01 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP2-01", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP2-01 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,14 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP2-01 Mark Scheme.md", "code": "AP2-01", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **probability**.
-
-<span class="xp">(a)</span> A bag holds $8$ red and $3$ blue counters. Two are taken without replacement. Find the probability of getting one of each. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **further integration**.
+<span class="xq">1</span> This question is about **further integration**.
 
 <span class="xp">(a)</span> Solve $\dfrac{dy}{dx} = 1y$ given that $y = 9$ when $x = 0$. <span class="xm">[4]</span>
 
@@ -69,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **further differentiation**.
+<span class="xq">2</span> This question is about **further differentiation**.
 
 <span class="xp">(a)</span> Differentiate $y = - \tan{\left(x \right)}$. <span class="xm">[2]</span>
 
@@ -91,7 +94,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **vectors**.
+<span class="xq">3</span> This question is about **vectors**.
 
 <span class="xp">(a)</span> $A$ and $B$ have position vectors $(3, 4, 7)$ and $(-1, 6, -1)$. Find the position vector of the midpoint of $AB$. <span class="xm">[2]</span>
 
@@ -118,7 +121,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **sampling and data**.
+<span class="xq">4</span> This question is about **sampling and data**.
 
 <span class="xp">(a)</span> Data are coded with $y = \dfrac{x  - 19}{0.1}$. The coded data have mean $7$ and standard deviation $9$. Find the standard deviation of $x$. <span class="xm">[2]</span>
 
@@ -145,7 +148,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **sequences and series**.
+<span class="xq">5</span> This question is about **sequences and series**.
 
 <span class="xp">(a)</span> A sequence is defined by $u_{n+1} = -2u_n  - 5$, $u_1 = -2$. Find $u_4$. <span class="xm">[2]</span>
 
@@ -172,7 +175,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **probability**.
+<span class="xq">6</span> This question is about **probability**.
 
 <span class="xp">(a)</span> A bag holds $8$ red and $3$ blue counters. Two are taken without replacement. Find the probability of getting both red. <span class="xm">[2]</span>
 
@@ -197,6 +200,28 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 <span class="xp">(e)</span> $A$ and $B$ are independent with $P(A) = 0.4$ and $P(B) = 0.25$. Find the probability that neither of $A$ and $B$ occur. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **the normal distribution**.
+
+<span class="xp">(a)</span> $X \sim N(171, 25^2)$. Find $a$ such that $P(X < a) = 0.05$. Give 3 s.f. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> $X \sim N(32, \sigma^2)$ and $P(X > 44) = 0.2$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> $X \sim B(50, 0.3)$. Use a normal approximation with a continuity correction to estimate $P(X \le 13)$, to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> $H_0: \mu = 20$, $\sigma = 5$. A sample of $36$ has mean $19.12$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">8</span> This question is about **functions and modulus**.
@@ -253,31 +278,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-01 P
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **the normal distribution**.
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> $X \sim N(171, 25^2)$. Find $a$ such that $P(X < a) = 0.05$. Give 3 s.f. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $X \sim N(32, \sigma^2)$ and $P(X > 44) = 0.2$. Find $\sigma$ to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A test at the 5% level does not reject $H_0$. A student writes "so $H_0$ is true". Explain why this is wrong, and what a Type I error means in this test. <span class="xm">[4]</span>
 
 > [!answerlines|4]
->
-
-<span class="xp">(c)</span> $X \sim B(50, 0.3)$. Use a normal approximation with a continuity correction to estimate $P(X \le 13)$, to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> $H_0: \mu = 20$, $\sigma = 5$. A sample of $36$ has mean $19.12$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> $X \sim N(191, 16^2)$. Find $P(X < 183)$ to 4 d.p. <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 > [!pagefoot]

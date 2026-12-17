@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-19 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Paper.md", "code": "Y2-19", "mins": 120, "qs": [[1, 5], [2, 6], [3, 6], [4, 7], [5, 7], [6, 8], [7, 9], [8, 10], [9, 10], [10, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Paper.md", "code": "Y2-19", "mins": 120, "qs": [[1, 7], [2, 7], [3, 7], [4, 7], [5, 8], [6, 8], [7, 9], [8, 9], [9, 14], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-19", "paper": "06 Exam Prep/Practice Papers/Y2-19 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-19", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-19 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,43 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-19 Mark Scheme.md", "code": "Y2-19", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **joint distributions and limit theorems**.
-
-<span class="xp">(a)</span> $X \sim N(40, 16)$ and $Y \sim N(48, 36)$ are independent. Find $P(X + Y < 91)$ to 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $\mathrm{Var}(X) = 9$, $\mathrm{Var}(Y) = 4$, $\mathrm{Cov}(X, Y) = -3.6$. Find $\mathrm{Var}(3 X + Y)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **statistical inference**.
-
-<span class="xp">(a)</span> A sample of $15$ has $\bar x = 48.92$ and $s = 2.27$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> How large a sample is needed so that a $99\%$ confidence interval for $\mu$ has half-width at most $1$, when $\sigma = 16$? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> Find $\nabla^2 f$ for $f = x^{2} y + y^{3}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x y, y z, x z)$ through the surface of the cube $[0, 3]^3$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **numerical analysis**.
+<span class="xq">1</span> This question is about **numerical analysis**.
 
 <span class="xp">(a)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = x + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
 
@@ -98,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **complex analysis**.
+<span class="xq">2</span> This question is about **complex analysis**.
 
 <span class="xp">(a)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 16)^2}$. <span class="xm">[5]</span>
 
@@ -108,6 +82,52 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Pa
 <span class="xp">(b)</span> Find the principal value of $\operatorname{Log}(i)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^2}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{4\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">4</span> This question is about **multivariable calculus**.
+
+<span class="xp">(a)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = 2 u + 3 v$, $y = 3 u - 2 v$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the directional derivative of $f = x^{2} + 3 x y + 2 y^{2}$ at $(-3, -1)$ in the direction of $\begin{pmatrix}5 \\ 12\end{pmatrix}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find $\dfrac{\partial f}{\partial x}$ for $f(x, y) = e^{4 x} \sin{\left(2 y \right)}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **inner product spaces**.
+
+<span class="xp">(a)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle x^{2}, x^{2}\rangle$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the orthogonal projection of $\begin{pmatrix}0 \\ -1 \\ -1\end{pmatrix}$ onto $\begin{pmatrix}0 \\ 2 \\ -3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}0 \\ -1 \\ 0\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}3 \\ -2 \\ 1\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
 <span class="xq">6</span> This question is about **rings and fields**.
@@ -127,29 +147,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **inner product spaces**.
-
-<span class="xp">(a)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle x^{2}, x^{2}\rangle$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the orthogonal projection of $\begin{pmatrix}0 \\ -1 \\ -1\end{pmatrix}$ onto $\begin{pmatrix}0 \\ 2 \\ -3\end{pmatrix}$. (Type three components.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> $W$ is a subspace of $\mathbb R^{6}$ with $\dim W = 2$. Find $\dim W^\perp$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}0 \\ -1 \\ 0\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}3 \\ -2 \\ 1\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">8</span> This question is about **joint distributions and limit theorems**.
+<span class="xq">7</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> Chebyshev's inequality gives an upper bound for $P(|X - \mu| \ge 1.5\sigma)$. Find it. <span class="xm">[1]</span>
 
@@ -171,46 +169,53 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-19 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> $\mathrm{SD}(X) = 4$, $\mathrm{SD}(Y) = 2$ and $\rho(X, Y) = -0.6$. Find $\mathrm{Cov}(X, Y)$. <span class="xm">[1]</span>
+<span class="xq">8</span> This question is about **statistical inference**.
+
+<span class="xp">(a)</span> A sample of $15$ has $\bar x = 48.92$ and $s = 2.27$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> How large a sample is needed so that a $99\%$ confidence interval for $\mu$ has half-width at most $1$, when $\sigma = 16$? <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the maximum likelihood estimate of the Poisson rate $\lambda$ from the data 5, 1, 6, 0, 2, 1, 1. (3 s.f.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question is about **vector calculus**.
+
+<span class="xp">(a)</span> Find $\nabla^2 f$ for $f = x^{2} y + y^{3}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **fourier series and pdes**.
-
-<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^2}$. <span class="xm">[4]</span>
+<span class="xp">(b)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x y, y z, x z)$ through the surface of the cube $[0, 3]^3$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{4\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> For $u_t = 2u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{1\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">10</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = 2 u + 3 v$, $y = 3 u - 2 v$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find $\nabla\cdot\mathbf F$ for $\mathbf F = (x + y, y - z, - z)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the directional derivative of $f = x^{2} + 3 x y + 2 y^{2}$ at $(-3, -1)$ in the direction of $\begin{pmatrix}5 \\ 12\end{pmatrix}$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> $\mathbf F = (- 6 x y - 2 z, - 3 x^{2} - 3 z^{2}, - 2 x - 6 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find the maximum of $f = xy$ subject to $x + y = 11$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Find $\nabla\times\mathbf F$ at $(2, 2, -1)$ for $\mathbf F = (x^{2} y, - y z, x z^{2})$. (Type three components.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> $f(x, y) = x^{2} + 4 x - y^{2} - 6 y - 10$ has one stationary point, at $(-2, -3)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\mathbb Z_6$ is not an integral domain but $\mathbb Z_7$ is a field, and what property of $6$ and $7$ is responsible. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

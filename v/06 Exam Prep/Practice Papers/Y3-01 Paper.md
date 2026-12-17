@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-01 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Paper.md", "code": "Y3-01", "mins": 120, "qs": [[1, 6], [2, 7], [3, 7], [4, 8], [5, 9], [6, 9], [7, 11], [8, 11], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Paper.md", "code": "Y3-01", "mins": 120, "qs": [[1, 3], [2, 6], [3, 7], [4, 8], [5, 9], [6, 9], [7, 11], [8, 11], [9, 12], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-01", "paper": "06 Exam Prep/Practice Papers/Y3-01 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-01", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-01 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y3-01 Mark Scheme.md", "code": "Y3-01", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **bayesian statistics**.
+<span class="xq">1</span> This question is about **measure and integration**.
+
+<span class="xp">(a)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^\infty e^{-x}\cos(x/n)\,dx$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Prior $\mu \sim N(18, 4)$; data: $n = 25$ observations from $N(\mu, 25)$ with $\bar x = 20$. Find the posterior mean of $\mu$. <span class="xm">[3]</span>
 
@@ -57,7 +74,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **likelihood theory**.
+<span class="xq">3</span> This question is about **likelihood theory**.
 
 <span class="xp">(a)</span> Find the Cramér–Rao lower bound for unbiased estimators of $p$ from $n = 25$ Bernoulli trials with $p = \frac{3}{5}$. <span class="xm">[2]</span>
 
@@ -70,23 +87,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Pa
 >
 
 <span class="xp">(c)</span> Find the Fisher information $I_n$ in a sample of $n = 10$ from Poisson($\lambda$) at $\lambda = 4$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **measure and integration**.
-
-<span class="xp">(a)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^\infty e^{-x}\cos(x/n)\,dx$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find $\|f\|_{1}$ on $[0, 1]$ for $f(x) = x^{4}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = 0\,\mathbf 1_{[0, 4)} + 1\,\mathbf 1_{[4, 6)} + 2\,\mathbf 1_{[6, 9)}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -229,6 +229,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-01 Pa
 >
 
 <span class="xp">(e)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x^{2}$ and $g(x) = x^{3}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how the posterior mean $\frac{9}{14}$ compromises between the prior mean and the data, and what happens as the number of trials grows. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

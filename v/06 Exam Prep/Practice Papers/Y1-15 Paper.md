@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-15 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Paper.md", "code": "Y1-15", "mins": 120, "qs": [[1, 6], [2, 7], [3, 8], [4, 8], [5, 9], [6, 9], [7, 11], [8, 11], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Paper.md", "code": "Y1-15", "mins": 120, "qs": [[1, 5], [2, 6], [3, 7], [4, 8], [5, 8], [6, 9], [7, 11], [8, 11], [9, 11], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-15", "paper": "06 Exam Prep/Practice Papers/Y1-15 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-15", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-15 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-15 Mark Scheme.md", "code": "Y1-15", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **logic, sets and proof**.
+<span class="xq">1</span> This question is about **ordinary differential equations**.
+
+<span class="xp">(a)</span> Solve $y'  + 2y = 1x$ with $y(0) = 2$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">2</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> Use Euclid's algorithm to find $\gcd(176, 352)$. <span class="xm">[2]</span>
 
@@ -67,7 +84,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **integration techniques and applications**.
+<span class="xq">3</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Express $\dfrac{-6}{(x - 1)(x^2 + 1)}$ in partial fractions. <span class="xm">[4]</span>
 
@@ -79,7 +96,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **continuity, differentiability and the mean value theorem**.
+<span class="xq">4</span> This question is about **continuity, differentiability and the mean value theorem**.
 
 <span class="xp">(a)</span> Find $\displaystyle\lim_{x\to 0} \frac{\ln{\left(2 x + 1 \right)}}{\sin{\left(4 x \right)}}$. <span class="xm">[3]</span>
 
@@ -96,7 +113,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **groups**.
+<span class="xq">5</span> This question is about **groups**.
 
 <span class="xp">(a)</span> List every possible order of a subgroup of a group of order $16$. <span class="xm">[2]</span>
 
@@ -118,7 +135,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **eigenvalues and diagonalisation**.
+<span class="xq">6</span> This question is about **eigenvalues and diagonalisation**.
 
 <span class="xp">(a)</span> Find the eigenvalues of $\left(\begin{matrix}4 & 0 & 0\\-5 & -1 & 0\\-4 & -6 & 2\end{matrix}\right)$. <span class="xm">[3]</span>
 
@@ -138,23 +155,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 <span class="xp">(d)</span> Find an eigenvector of $\left(\begin{matrix}11 & -12\\6 & -7\end{matrix}\right)$ for the eigenvalue $\lambda = 5$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
->
-
-<span class="xq">6</span> This question is about **ordinary differential equations**.
-
-<span class="xp">(a)</span> Solve $y'  + 2y = 1x$ with $y(0) = 2$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> Find the particular solution of $y''  - 5y'  + 6y = 1$ that is constant. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the particular solution of $y''   - y = 3$ that is constant. <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 <span class="xq">7</span> This question is about **sequences and limits**.
@@ -236,6 +236,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-15 Pa
 <span class="xp">(e)</span> Find the partial sum $S_{6} = \displaystyle\sum_{n=1}^{6} 2^{- n}$ as a fraction. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why a group of prime order $p$ must be cyclic. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

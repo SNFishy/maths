@@ -5,7 +5,7 @@ paper: "FM-09"
 marks: 75
 type: "paper"
 markscheme: "FM-09 Mark Scheme"
-chapters: [28, 29, 30, 31, 32, 33, 36]
+chapters: [28, 29, 30, 31, 32, 33, 35, 36]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-09 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-09 Paper.md", "code": "FM-09", "mins": 90, "qs": [[1, 7], [2, 8], [3, 10], [4, 11], [5, 11], [6, 13], [7, 15]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-09 Paper.md", "code": "FM-09", "mins": 90, "qs": [[1, 6], [2, 8], [3, 10], [4, 10], [5, 11], [6, 11], [7, 15], [8, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "FM-09", "paper": "06 Exam Prep/Practice Papers/FM-09 Paper.md", "marks": 75, "mins": 90})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-09", "where": "paper", "marks": 75, "ms": "06 Exam Prep/Practice Papers/FM-09 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,16 +55,16 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-09 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-09 Mark Scheme.md", "code": "FM-09", "marks": 75})
 ```
 
-<span class="xq">1</span> This question is about **differential equations**.
+<span class="xq">1</span> This question is about **polar coordinates**.
 
-<span class="xp">(a)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $9$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find the area enclosed by the curve $r = \cos{\left(\theta \right)} + 1$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Solve $\dfrac{dy}{dx} + 4 y = 5$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
+<span class="xp">(b)</span> Convert the polar point $\left(7, \frac{3 \pi}{4}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
 
-> [!answerlines|6]
+> [!answerlines|2]
 >
 
 <span class="xq">2</span> This question is about **further vectors**.
@@ -74,29 +84,51 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-09 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **polar coordinates**.
+<span class="xq">3</span> This question is about **complex numbers**.
 
-<span class="xp">(a)</span> Find the area enclosed by the curve $r = \cos{\left(\theta \right)} + 1$ for $0 \le \theta \le 2 \pi$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Solve $x^{2} + 8 x + 20 = 0$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Write $(-2 + 4 i)\overline{(2 - 6 i)}$ in the form $a + bi$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the square roots of $24 - 10 i$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Convert the polar point $\left(7, \frac{3 \pi}{4}\right)$ to Cartesian coordinates. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Find the Cartesian equation of the locus $|z + 5 + 3i| = 4$, with $z = x + iy$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the Cartesian equation of $r = 4\cos\theta$. <span class="xm">[2]</span>
+<span class="xq">4</span> This question is about **induction, series and roots of polynomials**.
+
+<span class="xp">(a)</span> The roots of $x^{3} - x^{2} - 3 x - 1 = 0$ are $\alpha, \beta, \gamma$. Find $\alpha + \beta + \gamma$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find the Cartesian equation of $r = 10\cos\theta$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> The roots of $x^{3} + x^{2} - 3 x + 5 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $3\alpha, 3\beta, 3\gamma$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{40} \dfrac{1}{r(r+1)}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Evaluate $\displaystyle\sum_{r=1}^{9} r$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **matrices**.
+<span class="xq">5</span> This question is about **matrices**.
 
 <span class="xp">(a)</span> Find $k$ such that $\begin{pmatrix} 6 & 4 \\ -2 & k \end{pmatrix}$ is singular. <span class="xm">[2]</span>
 
@@ -123,7 +155,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-09 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **maclaurin series and limits**.
+<span class="xq">6</span> This question is about **maclaurin series and limits**.
 
 <span class="xp">(a)</span> Use Maclaurin series to find $\displaystyle\lim_{x \to 0} \frac{e^{2 x} - 1}{\sin{\left(3 x \right)}}$. <span class="xm">[3]</span>
 
@@ -145,58 +177,33 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-09 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **complex numbers**.
+<span class="xq">7</span> This question is about **differential equations**.
 
-<span class="xp">(a)</span> Solve $x^{2} + 8 x + 20 = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Write $(-2 + 4 i)\overline{(2 - 6 i)}$ in the form $a + bi$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> A particle moves with $\ddot x = -0.25x$ and amplitude $9$ m. Find its period (3 s.f.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the square roots of $24 - 10 i$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the Cartesian equation of the locus $|z + 5 + 3i| = 4$, with $z = x + iy$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find the modulus and argument of $z = 5 + 8 i$. Give the argument in radians in $(-\pi, \pi]$ to 3 s.f. (Type modulus, argument.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **induction, series and roots of polynomials**.
-
-<span class="xp">(a)</span> The roots of $x^{3} - x^{2} - 3 x - 1 = 0$ are $\alpha, \beta, \gamma$. Find $\alpha + \beta + \gamma$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> The roots of $x^{3} + x^{2} - 3 x + 5 = 0$ are $\alpha, \beta, \gamma$. Find a cubic equation with integer coefficients whose roots are $3\alpha, 3\beta, 3\gamma$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{40} \dfrac{1}{r(r+1)}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Evaluate $\displaystyle\sum_{r=1}^{9} r$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Prove by induction that $3^n - 1$ is divisible by $2$ for all positive integers $n$. As a check, find $(3^{5} - 1) \div 2$. <span class="xm">[5]</span>
+<span class="xp">(b)</span> Solve $\dfrac{dy}{dx} + 4 y = 5$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
 
 > [!answerlines|6]
+>
+
+<span class="xp">(c)</span> Find a particular integral of $y'' + 3y' + 5 y = e^{2 x}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find a particular integral of $y'' + 5y' + 3 y = 5 x + 1$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\displaystyle\int_1^\infty\frac{1}{x^2}\,dx$ is finite but $\displaystyle\int_1^\infty\frac1x\,dx$ is not, even though both integrands tend to zero. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

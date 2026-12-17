@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 57
 page: "paper"
 paper: "CH57"
-marks: 53
+marks: 57
 type: "paper"
 markscheme: "57 Mark Scheme"
 chapters: [57]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/57 Measure and integrat
 
 > [!paper] CH57 · Chapter paper
 > **Chapter 57: Measure and integration**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/57 Measure and integrat
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/57 Measure and integration/57 Exam Paper.md", "code": "CH57", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/57 Measure and integration/57 Exam Paper.md", "code": "CH57", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 11], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/57 Measure and integration/57 Exam Paper.md", "ms": "01 Chapters/57 Measure and integration/57 Mark Scheme.md", "code": "CH57", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH57", "paper": "01 Chapters/57 Measure and integration/57 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 57})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH57", "where": "paper", "marks": 57, "ms": "01 Chapters/57 Measure and integration/57 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/57 Measure and integration/57 Exam Paper.md", "ms": "01 Chapters/57 Measure and integration/57 Mark Scheme.md", "code": "CH57", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **the cantor set**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/57 Measure and integratio
 <span class="xp">(e)</span> After $2$ steps of the middle-thirds Cantor construction on $[0, 1]$, how many closed intervals remain? <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> The functions $f_n = n\mathbf 1_{(0, 1/n)}$ tend to $0$ pointwise but $\int f_n = 1$ for every $n$. Explain which hypothesis of the dominated convergence theorem fails. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

@@ -45,7 +45,7 @@ await dv.view("_Scripts/cards", {"items": [["Flashcard Flip", "🃏", "Every car
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Explain Why", "🧠", "Written explanations, auto-marked"], ["Concept Check", "💡", "Multiple choice on the ideas"], ["Odd One Out", "🧩", "Which doesn't belong, and why"], ["Sort It", "🗂️", "Put each item in its group"], ["Put It in Order", "🔢", "Methods and processes in order"], ["If This, Then That", "🔗", "What follows from this?"], ["Spot the Mistake", "🔍", "Fix the wrong statement"], ["Pick the Method", "🧭", "Which technique solves it?"], ["Build the Proof", "✍️", "Put each proof's steps in order"], ["Teach It Back", "🗣️", "Explain a topic in your own words"]]})
+await dv.view("_Scripts/cards", {"items": [["Explain Why", "🧠", "Written explanations, auto-marked"], ["Concept Check", "💡", "Multiple choice on the ideas"], ["Odd One Out", "🧩", "Which doesn't belong, and why"], ["Sort It", "🗂️", "Put each item in its group"], ["Put It in Order", "🔢", "Methods and processes in order"], ["If This, Then That", "🔗", "What follows from this?"], ["Spot the Mistake", "🔍", "Fix the wrong statement"], ["Pick the Method", "🧭", "Which technique solves it?"], ["Build the Proof", "✍️", "Put each proof's steps in order"], ["Teach It Back", "🗣️", "Explain a topic in your own words"], ["Proof Gaps", "🕳️", "Fill the missing steps of each proof"], ["Step-by-Step Walkthroughs", "👣", "One worked example per chapter, a step at a time"]]})
 ```
 
 ## Calculation
@@ -63,7 +63,7 @@ await dv.view("_Scripts/cards", {"items": [["Question Drill", "🔢", "Every que
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "Exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Every chapter's practice questions"], ["Daily 10", "🌟", "10 mixed questions a day"], ["Mini Papers", "⏱️", "250 papers, 30 marks in 30 min"], ["Mock Exams", "🕐", "Timed, auto-marked, grade estimate"], ["Practice Papers", "📄", "100 papers + chapter papers"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Redo Mistakes", "♻️", "Everything you got wrong"], ["Command Words", "🗝️", "Show that, hence, exact, prove…"], ["Mark It Yourself", "🖊️", "Be the examiner: mark an answer"]]})
+await dv.view("_Scripts/cards", {"items": [["Question Bank", "❓", "Exam questions, typed + auto-marked"], ["Chapter Questions", "📝", "Every chapter's practice questions"], ["Daily 10", "🌟", "10 mixed questions a day"], ["Mini Papers", "⏱️", "250 papers, 30 marks in 30 min"], ["Mock Exams", "🕐", "Timed, auto-marked, grade estimate"], ["Practice Papers", "📄", "100 papers + chapter papers"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Redo Mistakes", "♻️", "Everything you got wrong"], ["Command Words", "🗝️", "Show that, hence, exact, prove…"], ["Mark It Yourself", "🖊️", "Be the examiner: mark an answer"], ["Explain and Interpret", "📝", "Long exam-style written answers, auto-marked"]]})
 ```
 
 > [!pagefoot]

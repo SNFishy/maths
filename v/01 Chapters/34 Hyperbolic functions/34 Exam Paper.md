@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 34
 page: "paper"
 paper: "CH34"
-marks: 52
+marks: 56
 type: "paper"
 markscheme: "34 Mark Scheme"
 chapters: [34]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/34 Hyperbolic functions
 
 > [!paper] CH34 · Chapter paper
 > **Chapter 34: Hyperbolic functions**
-> Time allowed: **1 hour** · Total: **52 marks**
+> Time allowed: **1 hour** · Total: **56 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/34 Hyperbolic functions
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "code": "CH34", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "code": "CH34", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 10], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "ms": "01 Chapters/34 Hyperbolic functions/34 Mark Scheme.md", "code": "CH34", "marks": 52})
+await dv.view("_Scripts/grades", {"code": "CH34", "paper": "01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "marks": 56, "mins": 60, "chapter": 34})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH34", "where": "paper", "marks": 56, "ms": "01 Chapters/34 Hyperbolic functions/34 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "ms": "01 Chapters/34 Hyperbolic functions/34 Mark Scheme.md", "code": "CH34", "marks": 56})
 ```
 
 <span class="xq">1</span> This question is about **inverse hyperbolic functions**.
@@ -180,6 +190,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/34 Hyperbolic functions/3
 >
 
 <span class="xp">(e)</span> Solve $\cosh x = \frac{5}{3}$, giving exact answers. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A hanging cable takes the shape $y = a\cosh\frac{x}{a}$. Explain why this is not a parabola, and why the two are similar near the lowest point. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

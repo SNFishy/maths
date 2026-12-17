@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 20
 page: "paper"
 paper: "CH20"
-marks: 48
+marks: 53
 type: "paper"
 markscheme: "20 Mark Scheme"
 chapters: [20]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Sampling and data/20
 
 > [!paper] CH20 · Chapter paper
 > **Chapter 20: Sampling and data**
-> Time allowed: **1 hour** · Total: **48 marks**
+> Time allowed: **1 hour** · Total: **53 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Sampling and data/20
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/20 Sampling and data/20 Exam Paper.md", "code": "CH20", "mins": 60, "qs": [[1, 10], [2, 10], [3, 9], [4, 9], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/20 Sampling and data/20 Exam Paper.md", "code": "CH20", "mins": 60, "qs": [[1, 10], [2, 10], [3, 9], [4, 9], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/20 Sampling and data/20 Exam Paper.md", "ms": "01 Chapters/20 Sampling and data/20 Mark Scheme.md", "code": "CH20", "marks": 48})
+await dv.view("_Scripts/grades", {"code": "CH20", "paper": "01 Chapters/20 Sampling and data/20 Exam Paper.md", "marks": 53, "mins": 60, "chapter": 20})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH20", "where": "paper", "marks": 53, "ms": "01 Chapters/20 Sampling and data/20 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/20 Sampling and data/20 Exam Paper.md", "ms": "01 Chapters/20 Sampling and data/20 Mark Scheme.md", "code": "CH20", "marks": 53})
 ```
 
 <span class="xq">1</span> This question is about **linear coding**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/20 Sampling and data/20 E
 <span class="xp">(e)</span> Grouped data (class: frequency) — 0–20: 2, 20–40: 11, 40–60: 12, 60–80: 10, 80–100: 14, 100–120: 16. Estimate the median by linear interpolation, to 3 s.f. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A council surveys the first 50 people leaving a library on a Monday morning to find out how often residents use the library. Explain why the results may be biased and suggest a better sampling method. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Continuity, differentiability and the mean value theorem/40 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH40", "where": "ms", "marks": 59})
+```
+
 > [!ms] CH40 Mark Scheme · Chapter 40: Continuity, differentiability and the mean value theorem
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **59**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/40 Continuity, differen
 | 5 (b) | Right value: $6 + k$ ✓ <br> Answer: $-2$ ✓ | 2 | M1 A1 | Final answer $-2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $\dfrac{f(4 + h) - f(4)}{h} = - \frac{1}{4 h + 16}$ ✓ <br> Correct method ✓ <br> Answer: $- \frac{1}{16}$ ✓ | 3 | M1 M1 A1 | Final answer $- \frac{1}{16}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $f'(c) = \dfrac{f(1) - f(0)}{1 - 0} = 1$ ✓ <br> Correct method ✓ <br> Answer: $\frac{\sqrt{3}}{3}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{\sqrt{3}}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\lim_{x\to0}\lvert x\rvert = 0 = f(0)$, so continuous ✓ <br> Difference quotient $\frac{\lvert h\rvert}{h}$ ✓ <br> It is $1$ for $h > 0$ and $-1$ for $h < 0$ ✓ <br> The one-sided limits differ, so the derivative does not exist (a corner) ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

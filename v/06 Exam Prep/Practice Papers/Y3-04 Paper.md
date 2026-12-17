@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-04 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Paper.md", "code": "Y3-04", "mins": 120, "qs": [[1, 2], [2, 6], [3, 6], [4, 10], [5, 10], [6, 11], [7, 11], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Paper.md", "code": "Y3-04", "mins": 120, "qs": [[1, 6], [2, 10], [3, 11], [4, 12], [5, 12], [6, 12], [7, 13], [8, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-04", "paper": "06 Exam Prep/Practice Papers/Y3-04 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-04", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-04 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -46,13 +56,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 ```
 
 <span class="xq">1</span> This question is about **galois theory**.
-
-<span class="xp">(a)</span> Does Eisenstein's criterion at $p = 3$ apply directly to $x^{5} + 3 x^{4} + 9 x^{3} - 9 x^{2} - 9 x - 9$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find the minimal polynomial of $\sqrt{2} + \sqrt{7}$ over $\mathbb Q$. <span class="xm">[3]</span>
 
@@ -64,24 +67,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **likelihood theory**.
-
-<span class="xp">(a)</span> Find the Cramér–Rao lower bound for the variance of an unbiased estimator of $\lambda$ from $n = 50$ Poisson observations with $\lambda = 7$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the Fisher information $I_n$ in a sample of $n = 100$ from Poisson($\lambda$) at $\lambda = 5$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $n = 5$ Poisson observations have $\sum x_i = 5$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 1$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **measure and integration**.
+<span class="xq">2</span> This question is about **measure and integration**.
 
 <span class="xp">(a)</span> After $2$ steps of the middle-thirds Cantor construction on $[0, 1]$, how many closed intervals remain? <span class="xm">[1]</span>
 
@@ -108,56 +94,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **galois theory**.
-
-<span class="xp">(a)</span> Find the minimal polynomial of $\sqrt{3} + 2$ over $\mathbb Q$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> What is the order of the multiplicative group $\mathbb F_{2^{12}}^\times$? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Does Eisenstein's criterion at $p = 5$ apply directly to $x^{5} + 10 x^{4} + 15 x^{3} + 10 x^{2} + 5 x + 15$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> Find $[\mathbb Q(\sqrt{2}, \sqrt{8}) : \mathbb Q]$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find $[\mathbb Q(\zeta_{7}) : \mathbb Q]$, where $\zeta_{7}$ is a primitive 7th root of unity. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **markov chains and stochastic processes**.
-
-<span class="xp">(a)</span> For the irreducible chain with $P = \left(\begin{matrix}\frac{1}{10} & \frac{9}{10}\\\frac{3}{10} & \frac{7}{10}\end{matrix}\right)$, find the mean return time to state $1$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> From state 1 a chain moves to absorbing state 0 with probability $\frac{1}{2}$, to absorbing state 2 with probability $\frac{2}{5}$, and stays at 1 otherwise. Find the probability it is absorbed at 0. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> For $P = \left(\begin{matrix}\frac{7}{10} & \frac{3}{10}\\\frac{1}{5} & \frac{4}{5}\end{matrix}\right)$, find $P(X_{2} = 1 \mid X_0 = 1)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> A gambler starts with £$3$ and bets £1 at a time, winning each bet with probability $\frac{1}{5}$. Find the probability of reaching £$4$ before £0 (3 s.f. if not exact). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **metric spaces and topology**.
+<span class="xq">3</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> Find the length (Lebesgue measure) of the closure of $S = (0, 3]$ in $\mathbb R$. <span class="xm">[2]</span>
 
@@ -184,7 +121,34 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **bayesian statistics**.
+<span class="xq">4</span> This question is about **likelihood theory**.
+
+<span class="xp">(a)</span> Find the Cramér–Rao lower bound for the variance of an unbiased estimator of $\lambda$ from $n = 50$ Poisson observations with $\lambda = 7$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the Fisher information $I_n$ in a sample of $n = 100$ from Poisson($\lambda$) at $\lambda = 5$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $n = 5$ Poisson observations have $\sum x_i = 5$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 1$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Bernoulli($p$) data: 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1. Find the MLE $\hat p$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> In $n = 200$ trials there are $104$ successes. Find an approximate $95\%$ Wald interval for $p$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">5</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Prior $p \sim \mathrm{Beta}(1, 5)$. You observe $20$ successes in $22$ trials. Find the posterior mean of $p$. <span class="xm">[3]</span>
 
@@ -206,7 +170,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **linear models**.
+<span class="xq">6</span> This question is about **linear models**.
 
 <span class="xp">(a)</span> A regression has total sum of squares $82$ and residual sum of squares $25$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
 
@@ -231,6 +195,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-04 Pa
 <span class="xp">(e)</span> In simple linear regression, $\hat\beta_1 = -0.38$, $s = 2.05$ and $S_{xx} = 199$. Find the $t$-statistic for $H_0: \beta_1 = 0$ (3 s.f.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **markov chains and stochastic processes**.
+
+<span class="xp">(a)</span> For the irreducible chain with $P = \left(\begin{matrix}\frac{1}{10} & \frac{9}{10}\\\frac{3}{10} & \frac{7}{10}\end{matrix}\right)$, find the mean return time to state $1$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> From state 1 a chain moves to absorbing state 0 with probability $\frac{1}{2}$, to absorbing state 2 with probability $\frac{2}{5}$, and stays at 1 otherwise. Find the probability it is absorbed at 0. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> For $P = \left(\begin{matrix}\frac{7}{10} & \frac{3}{10}\\\frac{1}{5} & \frac{4}{5}\end{matrix}\right)$, find $P(X_{2} = 1 \mid X_0 = 1)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> A gambler starts with £$3$ and bets £1 at a time, winning each bet with probability $\frac{1}{5}$. Find the probability of reaching £$4$ before £0 (3 s.f. if not exact). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> Events occur as a Poisson process of rate $1.5$ per hour. Find $P(N(2) = 1)$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $[0, 1]$ is compact but $(0, 1)$ is not, using open covers. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 48 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 48. Rate each card and it comes back when it is due.
+> 60 flashcards for chapter 48. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,21 @@ curl grad $f$?::$\mathbf 0$.
 div curl $\mathbf F$?::0.
 Conservative field line integral depends on?::Only the endpoints.
 Area by Green?::$\frac12\oint(x\,dy - y\,dx)$.
+
+## Theorems
+#flashcards/oc/ch48/theorems
+State the theorem: Gradient theorem::If $\mathbf F = \nabla\phi$ on a region containing the curve $C$ from $A$ to $B$, then $\int_C \mathbf F\cdot d\mathbf r = \phi(B) - \phi(A)$.
+Proof idea: Gradient theorem::Parametrise $C$ by $\mathbf r(t)$: the integrand is $\nabla\phi\cdot\mathbf r'(t) = \dfrac{d}{dt}\phi(\mathbf r(t))$, so the fundamental theorem of calculus finishes it.
+State the theorem: Green's theorem::For a simple closed curve $C$ traversed anticlockwise bounding $R$: $\oint_C P\,dx + Q\,dy = \iint_R \left(\dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y}\right) dA$.
+Proof idea: Green's theorem::Prove it for regions that are both $x$-simple and $y$-simple: $-\iint P_y\,dA$ integrates in $y$ to the top minus bottom values of $P$, which is $\oint P\,dx$; similarly for $Q$. Glue general regions from such pieces; interior edges cancel.
+State the theorem: Stokes' theorem::For an oriented surface $S$ with boundary curve $C$ (right-hand rule): $\oint_C \mathbf F\cdot d\mathbf r = \iint_S (\nabla\times\mathbf F)\cdot d\mathbf S$.
+Proof idea: Stokes' theorem::Split $S$ into tiny patches; on each, Green's theorem in the tangent plane gives circulation = curl · area. Adding the patches, interior edges are traversed twice in opposite directions and cancel, leaving the boundary.
+State the theorem: Divergence theorem::For a closed surface $S$ with outward normal enclosing $V$: $\iint_S \mathbf F\cdot d\mathbf S = \iiint_V \nabla\cdot\mathbf F\,dV$.
+Proof idea: Divergence theorem::For a small box the net outward flux through opposite faces is $\dfrac{\partial F_1}{\partial x}\,dx\,dy\,dz$ and so on, so flux = div × volume. Sum over boxes: shared faces cancel.
+State the theorem: Conservative field test::On a simply connected region, a $C^1$ field $\mathbf F$ is conservative if and only if $\nabla\times\mathbf F = \mathbf 0$.
+Proof idea: Conservative field test::Conservative ⇒ $\nabla\times\nabla\phi = \mathbf 0$ by symmetry of second derivatives. Conversely, Stokes' theorem makes every closed loop integral zero, so $\phi(P) = \int_{P_0}^{P}\mathbf F\cdot d\mathbf r$ is well defined and $\nabla\phi = \mathbf F$.
+State the theorem: Curl of a gradient, divergence of a curl::$\nabla\times(\nabla\phi) = \mathbf 0$ and $\nabla\cdot(\nabla\times\mathbf F) = 0$ for $C^2$ fields.
+Proof idea: Curl of a gradient, divergence of a curl::Expand in components: every term is a mixed second partial minus the same partial in the other order, which cancel by Clairaut's theorem.
 
 ## Explain why
 #flashcards/oc/ch48/why

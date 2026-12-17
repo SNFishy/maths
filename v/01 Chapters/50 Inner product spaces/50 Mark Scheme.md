@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/50 Inner product spaces/50 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH50", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH50 Mark Scheme · Chapter 50: Inner product spaces
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -68,6 +73,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/50 Inner product spaces
 | 5 (c) | $\displaystyle\int_0^1 x^{2} + x\,dx$ ✓ <br> Answer: $\frac{5}{6}$ ✓ | 2 | M1 A1 | Final answer $\frac{5}{6}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Answer: $4$ ✓ | 1 | B1 | Final answer $4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Normal equations $\mathbf A^T\mathbf A\boldsymbol\beta = \mathbf A^T\mathbf y$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $-1.15$ ✓ | 4 | M1 M1 M1 A1 | Final answer $-1.15$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $A\mathbf x$ ranges over the column space of $A$ ✓ <br> The closest point to $\mathbf b$ is its orthogonal projection onto that space ✓ <br> So the residual $\mathbf b - A\hat{\mathbf x}$ is orthogonal to every column ✓ <br> That is $A^T(\mathbf b - A\hat{\mathbf x}) = \mathbf 0$ ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

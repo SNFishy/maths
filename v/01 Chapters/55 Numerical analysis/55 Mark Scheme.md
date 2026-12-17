@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/55 Numerical analysis/55 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH55", "where": "ms", "marks": 59})
+```
+
 > [!ms] CH55 Mark Scheme · Chapter 55: Numerical analysis
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **59**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/55 Numerical analysis/5
 | 5 (c) | $p(x) = \frac{17 x^{2}}{12} - \frac{13 x}{12} - \frac{3}{2}$ ✓ <br> Correct method ✓ <br> Answer: $\frac{19}{3}$ ✓ | 3 | M1 M1 A1 | Final answer $\frac{19}{3}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Answer: $16$ ✓ | 1 | B1 | Final answer $16$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $k_1 = 2.00000$ ✓ <br> $k_2 = f(h, y_0 + hk_1) = 2.40000$ ✓ <br> Answer: $2.44000$ ✓ | 3 | M1 M1 A1 | Final answer $2.44000$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Truncation error comes from approximating the mathematics (e.g. ignoring higher Taylor terms) ✓ <br> It falls as $h$ decreases ✓ <br> Rounding error comes from finite-precision arithmetic, and accumulates with more steps ✓ <br> Very small $h$ means many steps (and cancellation), so rounding error dominates ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

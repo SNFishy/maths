@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Sampling and data/20 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH20", "where": "ms", "marks": 53})
+```
+
 > [!ms] CH20 Mark Scheme · Chapter 20: Sampling and data
-> Maximum mark **48**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **53**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/20 Sampling and data/20
 | 5 (c) | Answer: $30.12$ ✓ | 1 | B1 | Final answer $30.12$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | IQR $= 18$ ✓ <br> Answer: $8$ ✓ | 2 | M1 A1 | Final answer $8$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $n = 65$, median position $32.5$ ✓ <br> Median class starts at $60$ with cumulative frequency before it $25$ ✓ <br> Answer: $75$ ✓ | 3 | M1 M1 A1 | Final answer $75$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | This is an opportunity (convenience) sample ✓ <br> People leaving a library already use it, so usage is overestimated ✓ <br> Monday morning excludes people at work or school ✓ <br> Use a random sample (or stratified) from the list of all residents (electoral roll) ✓ <br> So every resident has an equal (known) chance of selection ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

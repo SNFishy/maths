@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 44
 page: "paper"
 paper: "CH44"
-marks: 54
+marks: 60
 type: "paper"
 markscheme: "44 Mark Scheme"
 chapters: [44]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Ordinary differentia
 
 > [!paper] CH44 · Chapter paper
 > **Chapter 44: Ordinary differential equations**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Ordinary differentia
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "code": "CH44", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 12], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "code": "CH44", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 12], [5, 10], [6, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "ms": "01 Chapters/44 Ordinary differential equations/44 Mark Scheme.md", "code": "CH44", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH44", "paper": "01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 44})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH44", "where": "paper", "marks": 60, "ms": "01 Chapters/44 Ordinary differential equations/44 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "ms": "01 Chapters/44 Ordinary differential equations/44 Mark Scheme.md", "code": "CH44", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **first-order linear odes**.
@@ -137,6 +147,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/44 Ordinary differential 
 <span class="xp">(c)</span> Find the particular solution of $y''  - y'  - 2y = 4$ that is constant. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> For the logistic equation $\dfrac{dP}{dt} = rP\left(1 - \dfrac PK\right)$, interpret $r$ and $K$, find the equilibria and their stability, and describe the long-term behaviour. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

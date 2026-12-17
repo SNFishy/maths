@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Vector calculus/48 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH48", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH48 Mark Scheme · Chapter 48: Vector calculus
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -66,6 +71,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Vector calculus/48 E
 | 5 (a) | $\nabla\times\mathbf F = (0, 0, 0)$ ✓ <br> Correct method ✓ <br> Answer: $(0, 0, 0)$ ✓ | 3 | M1 M1 A1 | Final answer $(0, 0, 0)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | Green's theorem: $\displaystyle\iint (\partial_x Q - \partial_y P)\,dA$ ✓ <br> Correct method ✓ <br> Answer: $- \pi$ ✓ | 3 | M1 M1 A1 | Final answer $- \pi$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $\nabla\cdot\mathbf F = 0$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $0$ ✓ | 4 | M1 M1 M1 A1 | Final answer $0$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Divergence is the net outflow per unit volume at a point (source or sink) ✓ <br> Curl measures local rotation (twice the angular velocity of a small paddle wheel) ✓ <br> $\nabla\cdot\mathbf v = 0$: incompressible ✓ <br> What flows into any region flows out ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

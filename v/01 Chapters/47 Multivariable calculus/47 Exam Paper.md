@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 47
 page: "paper"
 paper: "CH47"
-marks: 56
+marks: 60
 type: "paper"
 markscheme: "47 Mark Scheme"
 chapters: [47]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calcul
 
 > [!paper] CH47 · Chapter paper
 > **Chapter 47: Multivariable calculus**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calcul
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "code": "CH47", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 13], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "code": "CH47", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 13], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "ms": "01 Chapters/47 Multivariable calculus/47 Mark Scheme.md", "code": "CH47", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH47", "paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 47})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH47", "where": "paper", "marks": 60, "ms": "01 Chapters/47 Multivariable calculus/47 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "ms": "01 Chapters/47 Multivariable calculus/47 Mark Scheme.md", "code": "CH47", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **double integrals**.
@@ -145,6 +155,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/47 Multivariable calculus
 >
 
 <span class="xp">(c)</span> Find the minimum of $x^2 + y^2$ subject to $x + y = 7$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Interpret the gradient vector $\nabla f$ at a point of a hill whose height is $f(x, y)$, and explain why it is perpendicular to the contour through that point. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

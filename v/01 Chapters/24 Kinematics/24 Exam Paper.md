@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 24
 page: "paper"
 paper: "CH24"
-marks: 55
+marks: 60
 type: "paper"
 markscheme: "24 Mark Scheme"
 chapters: [24]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Kinematics/24 Mark S
 
 > [!paper] CH24 · Chapter paper
 > **Chapter 24: Kinematics**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/24 Kinematics/24 Mark S
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/24 Kinematics/24 Exam Paper.md", "code": "CH24", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/24 Kinematics/24 Exam Paper.md", "code": "CH24", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/24 Kinematics/24 Exam Paper.md", "ms": "01 Chapters/24 Kinematics/24 Mark Scheme.md", "code": "CH24", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH24", "paper": "01 Chapters/24 Kinematics/24 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 24})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH24", "where": "paper", "marks": 60, "ms": "01 Chapters/24 Kinematics/24 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/24 Kinematics/24 Exam Paper.md", "ms": "01 Chapters/24 Kinematics/24 Mark Scheme.md", "code": "CH24", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **variable acceleration**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/24 Kinematics/24 Exam Pap
 <span class="xp">(e)</span> A train accelerates uniformly from rest to $29$ m s⁻¹ in $6$ s, travels at that speed for $15$ s, then decelerates uniformly to rest in $5$ s. Find the total distance. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A velocity–time graph for a cyclist is a straight line from $(0, 2)$ to $(10, 8)$. Interpret the gradient and the area under the graph, and explain one modelling assumption. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

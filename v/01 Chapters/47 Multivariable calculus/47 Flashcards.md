@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 47 · Flashcards
 
 > [!lede]
-> 46 flashcards for chapter 47. Rate each card and it comes back when it is due.
+> 58 flashcards for chapter 47. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -70,6 +70,21 @@ $D < 0$ means?::Saddle.
 Jacobian for polar?::$r$.
 $\iint_{x^2+y^2\le1}1\,dA$?::$\pi$.
 Lagrange condition?::$\nabla f = \lambda\nabla g$.
+
+## Theorems
+#flashcards/oc/ch47/theorems
+State the theorem: Clairaut's (Schwarz's) theorem::If $f_{xy}$ and $f_{yx}$ are continuous near a point, then $f_{xy} = f_{yx}$ there.
+Proof idea: Clairaut's (Schwarz's) theorem::Write the second difference $\Delta = f(a+h, b+k) - f(a+h, b) - f(a, b+k) + f(a, b)$ and apply the mean value theorem twice, in each order; continuity lets $h, k \to 0$ give the same limit both ways.
+State the theorem: Chain rule (several variables)::If $z = f(x, y)$ is differentiable and $x = x(t)$, $y = y(t)$, then $\dfrac{dz}{dt} = f_x \dfrac{dx}{dt} + f_y \dfrac{dy}{dt}$.
+Proof idea: Chain rule (several variables)::Differentiability gives $\Delta z = f_x\Delta x + f_y\Delta y + o(\lvert(\Delta x, \Delta y)\rvert)$; divide by $\Delta t$ and let $\Delta t \to 0$.
+State the theorem: Second derivative test (two variables)::At a stationary point let $D = f_{xx}f_{yy} - f_{xy}^2$. If $D > 0$ and $f_{xx} > 0$ it is a local minimum; $D > 0$ and $f_{xx} < 0$ a local maximum; $D < 0$ a saddle; $D = 0$ the test fails.
+Proof idea: Second derivative test (two variables)::The second-order Taylor expansion is a quadratic form with the Hessian; $D > 0$ with $f_{xx} > 0$ means the Hessian is positive definite, and $D < 0$ means it is indefinite.
+State the theorem: Lagrange multipliers::If $f$ has a local extremum on $g = c$ at a point where $\nabla g \ne \mathbf 0$, then $\nabla f = \lambda \nabla g$ there for some $\lambda$.
+Proof idea: Lagrange multipliers::Along any curve in the constraint surface through the point, $f$ is stationary, so $\nabla f$ is perpendicular to every tangent direction; so is $\nabla g$, and the tangent space has codimension 1, so they are parallel.
+State the theorem: Change of variables in a double integral::$\iint_R f(x, y)\,dx\,dy = \iint_S f(x(u, v), y(u, v))\,\lvert J\rvert\,du\,dv$ with $J = \dfrac{\partial(x, y)}{\partial(u, v)}$.
+Proof idea: Change of variables in a double integral::A small rectangle $du\,dv$ maps to approximately a parallelogram spanned by $\mathbf r_u\,du$ and $\mathbf r_v\,dv$, whose area is $\lvert\det(\mathbf r_u, \mathbf r_v)\rvert\,du\,dv = \lvert J\rvert\,du\,dv$.
+State the theorem: Fubini's theorem::If $f$ is continuous on a rectangle $[a, b] \times [c, d]$ then $\iint f\,dA = \int_a^b\!\int_c^d f\,dy\,dx = \int_c^d\!\int_a^b f\,dx\,dy$.
+Proof idea: Fubini's theorem::Both iterated integrals are limits of the same double Riemann sums, summed in a different order; uniform continuity makes both converge to the double integral.
 
 ## Explain why
 #flashcards/oc/ch47/why

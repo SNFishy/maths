@@ -5,7 +5,7 @@ paper: "AP1-02"
 marks: 100
 type: "paper"
 markscheme: "AP1-02 Mark Scheme"
-chapters: [1, 4, 5, 7, 9, 10, 12, 13, 17, 19]
+chapters: [1, 4, 5, 7, 8, 9, 10, 12, 13, 17, 19]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-02
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-02 Paper.md", "code": "AP1-02", "mins": 120, "qs": [[1, 6], [2, 9], [3, 9], [4, 9], [5, 10], [6, 11], [7, 11], [8, 11], [9, 11], [10, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-02 Paper.md", "code": "AP1-02", "mins": 120, "qs": [[1, 6], [2, 6], [3, 9], [4, 9], [5, 9], [6, 10], [7, 11], [8, 11], [9, 11], [10, 13], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-02", "paper": "06 Exam Prep/Practice Papers/AP1-02 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-02", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-02 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,24 +55,36 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-02 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP1-02 Mark Scheme.md", "code": "AP1-02", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **trigonometry**.
+<span class="xq">1</span> This question is about **equations and inequalities**.
 
-<span class="xp">(a)</span> In triangle $ABC$, $a = 6$ cm, $A = 62°$ and $B = 69°$. Find $b$ to 3 significant figures. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Solve $\sin x = 2\cos x$ for $0° \le x < 360°$, to 1 d.p. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find the points where the line $y = x + 3$ meets the curve $y = x^{2} + 2 x - 3$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find the exact value of $\sin\,225°$. <span class="xm">[1]</span>
+<span class="xp">(b)</span> Solve $- x < 6 x - 3$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **straight lines and circles**.
+<span class="xq">2</span> This question is about **exponentials and logarithms**.
+
+<span class="xp">(a)</span> Solve $\ln(5x + 3) = 4$, giving the exact answer. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Solve $1.5^x = 46$, giving $x$ to 3 significant figures. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> $N = 20e^{kt}$. When $t = 5$, $N = 12$. Find $k$ to 3 significant figures. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **straight lines and circles**.
 
 <span class="xp">(a)</span> Find the exact distance between $A(5, -8)$ and $B(3, 0)$. <span class="xm">[2]</span>
 
@@ -79,41 +101,46 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-02 P
 > [!answerlines|4]
 >
 
-<span class="xq">3</span> This question is about **equations and inequalities**.
+<span class="xq">4</span> This question is about **proof**.
 
-<span class="xp">(a)</span> Find the points where the line $y = x + 3$ meets the curve $y = x^{2} + 2 x - 3$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $- x < 6 x - 3$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> A student claims that $n^{2} + n + 17$ is prime for every positive integer $n$. Find the smallest positive integer $n$ that is a counterexample. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Solve $\dfrac{4}{x} > 2$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the largest integer that divides $n^{2} \left(n - 1\right) \left(n + 1\right)$ for every integer $n$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **polynomials and the factor theorem**.
-
-<span class="xp">(a)</span> Find the remainder when $2 x^{3} - 5 x^{2} - x + 3$ is divided by $(x - 2)$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find the sum of the first $29$ positive even numbers. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Solve $x^{3} + 3 x^{2} - x - 3 = 0$. <span class="xm">[4]</span>
+<span class="xp">(d)</span> List every possible remainder when the square of an odd integer is divided by $3$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">5</span> This question is about **parametric equations and numerical methods**.
+
+<span class="xp">(a)</span> Use one iteration of the Newton–Raphson method with $x_0 = -1$ to find an approximation to a root of $x^{3} - 2 x^{2} = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Factorise fully $x^{3} + 2 x^{2} - 25 x - 50$. (It has $(x - 5)$ as a factor.) <span class="xm">[3]</span>
+<span class="xp">(b)</span> $f(x) = x^{3} + 4 x + 1$. Calculate $f(-0.3) \times f(-0.2)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **vectors**.
+<span class="xp">(c)</span> Find the Cartesian equation of the curve $x = 2\cos t$, $y = 4\sin t$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **vectors**.
 
 <span class="xp">(a)</span> $\mathbf{p} = 3\mathbf{i}  + 1\mathbf{j}$ and $\mathbf{q} = -9\mathbf{i} + k\mathbf{j}$ are parallel. Find $k$. <span class="xm">[2]</span>
 
@@ -140,7 +167,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-02 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **integration**.
+<span class="xq">7</span> This question is about **integration**.
 
 <span class="xp">(a)</span> Find $\displaystyle\int \left(2 \sqrt{x} - 6 x^{4} - 5 x^{3}\right)\,dx$. <span class="xm">[3]</span>
 
@@ -152,39 +179,39 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-02 P
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> A curve has $\dfrac{dy}{dx} = 2 x^{2} - 1$ and passes through $(-2, 1)$. Find $y$ in terms of $x$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> A curve has $\dfrac{dy}{dx} = 2 x^{2} + 6 x + 4$ and passes through $(-2, 1)$. Find $y$ in terms of $x$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **proof**.
+<span class="xq">8</span> This question is about **trigonometry**.
 
-<span class="xp">(a)</span> A student claims that $n^{2} + n + 17$ is prime for every positive integer $n$. Find the smallest positive integer $n$ that is a counterexample. <span class="xm">[2]</span>
+<span class="xp">(a)</span> In triangle $ABC$, $a = 6$ cm, $A = 62°$ and $B = 69°$. Find $b$ to 3 significant figures. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the largest integer that divides $n^{2} \left(n - 1\right) \left(n + 1\right)$ for every integer $n$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Solve $\sin x = 2\cos x$ for $0° \le x < 360°$, to 1 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find the sum of the first $29$ positive even numbers. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find the exact value of $\sin\,225°$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> List every possible remainder when the square of an odd integer is divided by $3$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Find the area of a triangle with sides $12$ cm and $10$ cm enclosing an angle of $131°$. Give 3 s.f. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Find the sum of the first $15$ positive odd numbers. <span class="xm">[2]</span>
+<span class="xp">(e)</span> A triangle has sides $8$, $8$ and $12$. Find its largest angle in degrees, to 1 decimal place. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **further differentiation**.
+<span class="xq">9</span> This question is about **further differentiation**.
 
 <span class="xp">(a)</span> The side of a cube increases at $26$ mm s⁻¹. Find the rate of increase of the volume when the side is $7$ mm. <span class="xm">[3]</span>
 
@@ -206,58 +233,38 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-02 P
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **exponentials and logarithms**.
+<span class="xq">10</span> This question is about **polynomials and the factor theorem**.
 
-<span class="xp">(a)</span> Solve $\ln(5x + 3) = 4$, giving the exact answer. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Solve $1.5^x = 46$, giving $x$ to 3 significant figures. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find the remainder when $2 x^{3} - 5 x^{2} - x + 3$ is divided by $(x - 2)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> $N = 20e^{kt}$. When $t = 5$, $N = 12$. Find $k$ to 3 significant figures. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Solve $x^{3} + 3 x^{2} - x - 3 = 0$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Factorise fully $x^{3} + 2 x^{2} - 25 x - 50$. (It has $(x - 5)$ as a factor.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> $(x - 4)$ is a factor of $f(x) = x^{3} - 6 x^{2} - 3 x + k$. Find $k$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Evaluate $\log_{5} 500 - \log_{5} 4 + 3\log_{5} 5$. <span class="xm">[2]</span>
+<span class="xp">(e)</span> Simplify $\dfrac{x^{2} - 4 x}{x^{2} + x - 20}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> A quantity is modelled by $P = 500e^{-0.15t}$. Find the value of $t$ when $P = 250$. Give 3 s.f. <span class="xm">[3]</span>
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|4]
->
+<span class="xp">(a)</span> The expansion of $(1 + 4x)^{-1/2}$ is used to approximate $\dfrac{1}{\sqrt{1.2}}$. Explain which value of $x$ you would use, why the expansion is valid for it, and how to judge the accuracy. <span class="xm">[5]</span>
 
-<span class="xq">10</span> This question is about **parametric equations and numerical methods**.
-
-<span class="xp">(a)</span> Use one iteration of the Newton–Raphson method with $x_0 = -1$ to find an approximation to a root of $x^{3} - 2 x^{2} = 0$. Give $x_1$ to 4 decimal places. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $f(x) = x^{3} + 4 x + 1$. Calculate $f(-0.3) \times f(-0.2)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of the curve $x = 2\cos t$, $y = 4\sin t$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> A curve has parametric equations $x = t^{3}$, $y = 4 - t$. Find the coordinates of the point where $t = -2$. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Use the iteration $x_{n+1} = \sqrt[3]{4x_n + 4}$ with $x_0 = 1$ to find $x_3$, to 4 decimal places. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

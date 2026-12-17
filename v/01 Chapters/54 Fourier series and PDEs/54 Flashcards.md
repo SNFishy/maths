@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 54 · Flashcards
 
 > [!lede]
-> 46 flashcards for chapter 54. Rate each card and it comes back when it is due.
+> 56 flashcards for chapter 54. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -70,6 +70,19 @@ Separation ansatz?::$u = X(x)T(t)$.
 Heat equation modes decay like?::$e^{-kn^2\pi^2t/L^2}$.
 Laplace's equation?::$u_{xx} + u_{yy} = 0$.
 Gibbs overshoot?::About 9% of the jump.
+
+## Theorems
+#flashcards/oc/ch54/theorems
+State the theorem: Fourier convergence (Dirichlet)::If $f$ is $2\pi$-periodic and piecewise smooth, its Fourier series converges at every $x$ to $\tfrac12\big(f(x^-) + f(x^+)\big)$.
+Proof idea: Fourier convergence (Dirichlet)::Write the partial sum as a convolution with the Dirichlet kernel, then use the Riemann–Lebesgue lemma on the difference quotient, which is piecewise continuous because $f$ is piecewise smooth.
+State the theorem: Parseval's identity::For a square-integrable $2\pi$-periodic $f$: $\dfrac{1}{\pi}\int_{-\pi}^{\pi} f^2\,dx = \dfrac{a_0^2}{2} + \sum_{n\ge1}(a_n^2 + b_n^2)$.
+Proof idea: Parseval's identity::The functions $1, \cos nx, \sin nx$ are orthogonal; expand $\int f^2 = \int f\cdot(\text{its series})$ and use orthogonality, with completeness of the trigonometric system for equality.
+State the theorem: Orthogonality of the trigonometric system::For integers $m, n \ge 1$: $\int_{-\pi}^{\pi}\cos mx\cos nx\,dx = \pi\delta_{mn}$, $\int\sin mx\sin nx\,dx = \pi\delta_{mn}$, $\int\sin mx\cos nx\,dx = 0$.
+Proof idea: Orthogonality of the trigonometric system::Use product-to-sum formulas: each integrand becomes cosines of $(m \pm n)x$, which integrate to zero over a full period unless the frequency is zero.
+State the theorem: Uniqueness for the heat equation::The heat equation $u_t = ku_{xx}$ on $[0, L]$ with given initial and boundary values has at most one solution.
+Proof idea: Uniqueness for the heat equation::For the difference $w$ of two solutions, $E(t) = \int_0^L w^2\,dx$ has $E' = -2k\int w_x^2\,dx \le 0$ and $E(0) = 0$, so $E \equiv 0$.
+State the theorem: d'Alembert's solution::The solution of $u_{tt} = c^2u_{xx}$ on the whole line with $u(x, 0) = f$, $u_t(x, 0) = g$ is $u = \tfrac12[f(x - ct) + f(x + ct)] + \dfrac{1}{2c}\int_{x-ct}^{x+ct} g(s)\,ds$.
+Proof idea: d'Alembert's solution::Change to $\xi = x - ct$, $\eta = x + ct$: the equation becomes $u_{\xi\eta} = 0$, so $u = F(\xi) + G(\eta)$; fit $F, G$ to the initial data.
 
 ## Explain why
 #flashcards/oc/ch54/why

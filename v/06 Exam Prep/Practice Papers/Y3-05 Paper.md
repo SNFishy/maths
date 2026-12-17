@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-05 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Paper.md", "code": "Y3-05", "mins": 120, "qs": [[1, 5], [2, 6], [3, 8], [4, 9], [5, 9], [6, 9], [7, 10], [8, 12], [9, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Paper.md", "code": "Y3-05", "mins": 120, "qs": [[1, 8], [2, 9], [3, 9], [4, 9], [5, 9], [6, 9], [7, 10], [8, 12], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-05", "paper": "06 Exam Prep/Practice Papers/Y3-05 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-05", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-05 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -46,35 +56,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 ```
 
 <span class="xq">1</span> This question is about **galois theory**.
-
-<span class="xp">(a)</span> Find the order of the Galois group of the splitting field of $x^2 - 2$ over $\mathbb Q$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Does Eisenstein's criterion at $p = 7$ apply directly to $x^{3} + 14 x^{2} - 21 x + 14$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> For a full-rank design matrix $X$ ($n = 28$, $3$ columns), find $\mathrm{tr}(H)$ where $H = X(X^TX)^{-1}X^T$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> A regression has total sum of squares $110$ and residual sum of squares $67$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> In simple linear regression, $\hat\beta_1 = 0.32$, $s = 3.76$ and $S_{xx} = 207$. Find the $t$-statistic for $H_0: \beta_1 = 0$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find the minimal polynomial of $1 + \sqrt{2}$ over $\mathbb Q$. <span class="xm">[3]</span>
 
@@ -91,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **markov chains and stochastic processes**.
+<span class="xq">2</span> This question is about **markov chains and stochastic processes**.
 
 <span class="xp">(a)</span> A gambler starts with £$3$ and bets £1 at a time, winning each bet with probability $\frac{4}{5}$. Find the probability of reaching £$10$ before £0 (3 s.f. if not exact). <span class="xm">[3]</span>
 
@@ -108,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **metric spaces and topology**.
+<span class="xq">3</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> The interior of $S = [1, 5)$ is an open interval $(p, q)$. Find $p + q$. <span class="xm">[2]</span>
 
@@ -130,7 +111,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **bayesian statistics**.
+<span class="xq">4</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> Prior $p \sim \mathrm{Beta}(4, 4)$, data $6$ successes in $7$ trials. Find the posterior predictive probability that the next trial is a success. <span class="xm">[3]</span>
 
@@ -147,7 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **measure and integration**.
+<span class="xq">5</span> This question is about **measure and integration**.
 
 <span class="xp">(a)</span> Find the Lebesgue measure of $[-8, -4] \cup (0, 6)$. <span class="xm">[2]</span>
 
@@ -159,17 +140,56 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> After $2$ steps of the middle-thirds Cantor construction on $[0, 1]$, how many closed intervals remain? <span class="xm">[1]</span>
+<span class="xp">(c)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = -2\,\mathbf 1_{[0, 3)} - 3\,\mathbf 1_{[3, 4)} - 2\,\mathbf 1_{[4, 7)}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = -2\,\mathbf 1_{[0, 3)} - 3\,\mathbf 1_{[3, 4)} - 2\,\mathbf 1_{[4, 7)}$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^\pi \sin^n x\,dx$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **galois theory**.
+
+<span class="xp">(a)</span> Find the order of the Galois group of the splitting field of $x^3 - 2$ over $\mathbb Q$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Does Eisenstein's criterion at $p = 7$ apply directly to $x^{4} - 21 x^{3} + 7 x^{2} - 14 x - 7$? <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^\pi \sin^n x\,dx$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> Find $[\mathbb Q(\sqrt{11}, \sqrt[3]{2}) : \mathbb Q]$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> How many subfields does $\mathbb F_{3^{12}}$ have? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **linear models**.
+
+<span class="xp">(a)</span> For a full-rank design matrix $X$ ($n = 28$, $3$ columns), find $\mathrm{tr}(H)$ where $H = X(X^TX)^{-1}X^T$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> A regression has total sum of squares $110$ and residual sum of squares $67$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> In simple linear regression, $\hat\beta_1 = 0.32$, $s = 3.76$ and $S_{xx} = 207$. Find the $t$-statistic for $H_0: \beta_1 = 0$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (1, 6), (3, 3), (6, 2), (7, -2), (8, -2), (9, -4). Find $\hat\beta_1$ (3 s.f.). <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
@@ -201,31 +221,11 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **galois theory**.
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-<span class="xp">(a)</span> Find the order of the Galois group of the splitting field of $x^3 - 2$ over $\mathbb Q$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A regression of exam score on hours of revision gives slope $3.2$ and $R^2 = 0.45$. Interpret both numbers and explain why this does not prove that revising causes higher scores. <span class="xm">[5]</span>
 
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Does Eisenstein's criterion at $p = 7$ apply directly to $x^{4} - 21 x^{3} + 7 x^{2} - 14 x - 7$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find $[\mathbb Q(\sqrt{11}, \sqrt[3]{2}) : \mathbb Q]$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> How many subfields does $\mathbb F_{3^{12}}$ have? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find the minimal polynomial of $\sqrt{7} + 3$ over $\mathbb Q$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
+> [!answerlines|6]
 >
 
 > [!pagefoot]

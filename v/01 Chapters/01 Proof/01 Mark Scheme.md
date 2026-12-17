@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Proof/01 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH01", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH01 Mark Scheme · Chapter 1: Proof
-> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/01 Proof/01 Exam Paper.
 | 5 (c) | $= 22^2$ ✓ <br> Answer: $484$ ✓ | 2 | M1 A1 | Final answer $484$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Write the integer as one of the 5 cases modulo $5$ and square it. ✓ <br> Answer: $0, 1, 4$ ✓ | 2 | M1 A1 | Final answer $0, 1, 4$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $= 53^2$ ✓ <br> Answer: $2809$ ✓ | 2 | M1 A1 | Final answer $2809$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Checking examples does not prove a statement for all $n$ ✓ <br> A proof must cover every case, or one counterexample disproves it ✓ <br> Try $n = 40$: $40^2 + 40 + 41 = 41^2$ ✓ <br> $41^2 = 1681$ is not prime ✓ <br> So the claim is false (disproved by counterexample) ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

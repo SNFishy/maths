@@ -131,6 +131,7 @@ def flashcard_sections(C):
             eq.append((f"When do you use: {e['name']}?", e["use"]))
     S.append(("Equations", "equations", eq))
     S.append(("Key facts", "facts", C["cards"]))
+    S.append(("Theorems", "theorems", [x for t in C.get("thm", []) for x in ((f"State the theorem: {t['name']}", t["stmt"]), (f"Proof idea: {t['name']}", t["proof"]))]))
     S.append(("Explain why", "why", [(w["q"], w["a"]) for w in C["why"]]))
     S.append(("True or false", "truefalse", [(f"True or false: {t['s']}", ("True. " if t["t"] else "False. ") + t["ex"]) for t in C["tf"]]))
     S.append(("Quick questions", "mcq", [(m["q"], m["opts"][m["ans"]] + (f" ({m['ex']})" if m["ex"] else "")) for m in C["mcq"]]))

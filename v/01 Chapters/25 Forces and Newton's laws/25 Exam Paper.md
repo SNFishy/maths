@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 25
 page: "paper"
 paper: "CH25"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "25 Mark Scheme"
 chapters: [25]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/25 Forces and Newton's 
 
 > [!paper] CH25 · Chapter paper
 > **Chapter 25: Forces and Newton's laws**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/25 Forces and Newton's 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "code": "CH25", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "code": "CH25", "mins": 60, "qs": [[1, 11], [2, 11], [3, 10], [4, 11], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "ms": "01 Chapters/25 Forces and Newton's laws/25 Mark Scheme.md", "code": "CH25", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH25", "paper": "01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 25})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH25", "where": "paper", "marks": 58, "ms": "01 Chapters/25 Forces and Newton's laws/25 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/25 Forces and Newton's laws/25 Exam Paper.md", "ms": "01 Chapters/25 Forces and Newton's laws/25 Mark Scheme.md", "code": "CH25", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **resolving forces**.
@@ -177,6 +187,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/25 Forces and Newton's la
 <span class="xp">(e)</span> A lift of mass $529$ kg accelerates upwards at $0.5$ m s⁻². Find the tension in the cable ($g = 9.8$). <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> In the pulley problem the string is "light and inextensible" and the pulley "smooth". Explain how each assumption is used in the solution. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

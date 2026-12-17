@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 53
 page: "paper"
 paper: "CH53"
-marks: 50
+marks: 54
 type: "paper"
 markscheme: "53 Mark Scheme"
 chapters: [53]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/53 Statistical inferenc
 
 > [!paper] CH53 · Chapter paper
 > **Chapter 53: Statistical inference**
-> Time allowed: **1 hour** · Total: **50 marks**
+> Time allowed: **1 hour** · Total: **54 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/53 Statistical inferenc
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/53 Statistical inference/53 Exam Paper.md", "code": "CH53", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/53 Statistical inference/53 Exam Paper.md", "code": "CH53", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/53 Statistical inference/53 Exam Paper.md", "ms": "01 Chapters/53 Statistical inference/53 Mark Scheme.md", "code": "CH53", "marks": 50})
+await dv.view("_Scripts/grades", {"code": "CH53", "paper": "01 Chapters/53 Statistical inference/53 Exam Paper.md", "marks": 54, "mins": 60, "chapter": 53})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH53", "where": "paper", "marks": 54, "ms": "01 Chapters/53 Statistical inference/53 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/53 Statistical inference/53 Exam Paper.md", "ms": "01 Chapters/53 Statistical inference/53 Mark Scheme.md", "code": "CH53", "marks": 54})
 ```
 
 <span class="xq">1</span> This question is about **t-intervals**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/53 Statistical inference/
 <span class="xp">(d)</span> An estimator has bias $-2$ and variance $0.5$. Find its mean squared error. <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A researcher reports a 95% confidence interval $(50.2, 54.4)$ and says "there is a 95% probability that $\mu$ lies in this interval". Explain why this is not correct and give the right interpretation. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

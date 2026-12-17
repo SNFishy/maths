@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 42
 page: "paper"
 paper: "CH42"
-marks: 55
+marks: 60
 type: "paper"
 markscheme: "42 Mark Scheme"
 chapters: [42]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/42 Linear systems and v
 
 > [!paper] CH42 · Chapter paper
 > **Chapter 42: Linear systems and vector spaces**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **60 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/42 Linear systems and v
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "code": "CH42", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "code": "CH42", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "ms": "01 Chapters/42 Linear systems and vector spaces/42 Mark Scheme.md", "code": "CH42", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH42", "paper": "01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 42})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH42", "where": "paper", "marks": 60, "ms": "01 Chapters/42 Linear systems and vector spaces/42 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/42 Linear systems and vector spaces/42 Exam Paper.md", "ms": "01 Chapters/42 Linear systems and vector spaces/42 Mark Scheme.md", "code": "CH42", "marks": 60})
 ```
 
 <span class="xq">1</span> This question is about **determinant of a 3×3 matrix**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/42 Linear systems and vec
 <span class="xp">(e)</span> Find the coordinates of $\begin{pmatrix}3 \\ -4\end{pmatrix}$ with respect to the basis $\left\{\begin{pmatrix}1 \\ 0\end{pmatrix}, \begin{pmatrix}3 \\ -2\end{pmatrix}\right\}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A system $A\mathbf x = \mathbf b$ has $A$ of size $3 \times 5$ with rank $3$. Explain what the rank–nullity theorem tells you about the solutions. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -1,0 +1,10 @@
+.wk-top { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; } .wk-pick { flex: 1 1 260px; max-width: 100%; }
+.wk-card { padding: 16px 18px; border-radius: 16px; background: var(--background-secondary); border: 1px solid var(--background-modifier-border); }
+.wk-ch { font-size: .78em; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; } .wk-name { margin: 4px 0 8px; }
+.wk-q { font-size: 1.05em; padding: 10px 12px; border-radius: 12px; background: var(--background-primary); margin-bottom: 12px; }
+.wk-steps { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; }
+.wk-steps li { opacity: .45; } .wk-steps li.is-on, .wk-steps li.is-next { opacity: 1; } .wk-p { font-weight: 600; }
+.wk-w { margin-top: 4px; padding: 6px 10px; border-left: 3px solid var(--interactive-accent); background: rgba(124,156,255,.07); border-radius: 0 8px 8px 0; }
+.wk-steps .wk-show { margin-top: 6px; }
+.wk-ans { margin-top: 14px; padding: 10px 12px; border-radius: 12px; background: rgba(45,212,191,.1); border: 1px solid rgba(45,212,191,.4); }
+.wk-rate, .wk-acts { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 12px; } .wk-foot { margin-top: 8px; font-size: .8em; }

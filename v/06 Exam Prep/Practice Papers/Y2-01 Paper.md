@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-01 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-01 Paper.md", "code": "Y2-01", "mins": 120, "qs": [[1, 6], [2, 11], [3, 12], [4, 12], [5, 13], [6, 13], [7, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-01 Paper.md", "code": "Y2-01", "mins": 120, "qs": [[1, 6], [2, 10], [3, 11], [4, 11], [5, 12], [6, 13], [7, 13], [8, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-01", "paper": "06 Exam Prep/Practice Papers/Y2-01 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-01", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-01 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,19 +55,41 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-01 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-01 Mark Scheme.md", "code": "Y2-01", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **statistical inference**.
+<span class="xq">1</span> This question is about **vector calculus**.
 
-<span class="xp">(a)</span> A sample of $25$ from $N(\mu, 3^2)$ has mean $62.7$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A sample of $12$ has $\bar x = 40.67$ and $s = 2.08$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+<span class="xp">(a)</span> Evaluate $\displaystyle\oint_C - y\,dx + - 2 x\,dy$ anticlockwise round the circle $x^2 + y^2 = 9$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **joint distributions and limit theorems**.
+<span class="xp">(b)</span> $\mathbf F = (- 6 x y - z, - 3 x^{2} - 2 z^{2}, - x - 4 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **rings and fields**.
+
+<span class="xp">(a)</span> Is $x^{2} + 5 x + 1$ irreducible over $\mathbb F_{7}$? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the monic gcd of $x^{3} + x^{2} - 16 x - 16$ and $x^{3} + 4 x^{2} - x - 4$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the smallest non-negative $x$ with $x \equiv 5 \pmod{7}$ and $x \equiv 1 \pmod{9}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Solve $2x \equiv 12 \pmod{13}$, giving $x$ with $0 \le x < 13$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">3</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $\mathrm{Var}(X) = 36$, $\mathrm{Var}(Y) = 4$, $\mathrm{Cov}(X, Y) = -7.2$. Find $\mathrm{Var}(2 X - 2 Y)$. <span class="xm">[2]</span>
 
@@ -84,100 +116,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-01 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\oint_C - y\,dx + - 2 x\,dy$ anticlockwise round the circle $x^2 + y^2 = 9$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $\mathbf F = (- 6 x y - z, - 3 x^{2} - 2 z^{2}, - x - 4 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x^{2}, - 2 y^{2}, - 3 z^{2})$ through the surface of the cube $[0, 3]^3$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find $\nabla\cdot\mathbf F$ for $\mathbf F = (x^{2} y, - 2 y z, x z^{2})$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">4</span> This question is about **rings and fields**.
-
-<span class="xp">(a)</span> Is $x^{2} + 5 x + 1$ irreducible over $\mathbb F_{7}$? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the monic gcd of $x^{3} + x^{2} - 16 x - 16$ and $x^{3} + 4 x^{2} - x - 4$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the smallest non-negative $x$ with $x \equiv 5 \pmod{7}$ and $x \equiv 1 \pmod{9}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Solve $2x \equiv 12 \pmod{13}$, giving $x$ with $0 \le x < 13$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> How many units does $\mathbb Z_{13}$ have? <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **complex analysis**.
-
-<span class="xp">(a)</span> Find the principal value of $i^i$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 4)^2}$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(c)</span> Find the residue of $f(z) = \frac{1}{z^{2} \left(z - 1\right)}$ at $z = 0$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{2}}$ about $z = 0$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">6</span> This question is about **fourier series and pdes**.
-
-<span class="xp">(a)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{1\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> For $f(x) = x^2$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $a_{2}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 16u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(2, 2)$ (4 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **multivariable calculus**.
+<span class="xq">4</span> This question is about **multivariable calculus**.
 
 <span class="xp">(a)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = x^{3} y^{2} - 2 x$. <span class="xm">[2]</span>
 
@@ -199,9 +138,77 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-01 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(r, \theta)}$ for polar coordinates $x = r\cos\theta$, $y = r\sin\theta$. <span class="xm">[2]</span>
+<span class="xq">5</span> This question is about **statistical inference**.
+
+<span class="xp">(a)</span> A sample of $25$ from $N(\mu, 3^2)$ has mean $62.7$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> A sample of $12$ has $\bar x = 40.67$ and $s = 2.08$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> A die-like experiment with $5$ equally likely outcomes gives observed counts 11, 11, 16, 15, 27. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the maximum likelihood estimate of the normal mean $\mu$ from the data 4.5, 4.0, 0.4, 2.9, 3.8. (3 s.f.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **complex analysis**.
+
+<span class="xp">(a)</span> Find the principal value of $i^i$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 4)^2}$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(c)</span> Find the residue of $f(z) = \frac{1}{z^{2} \left(z - 1\right)}$ at $z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{2}}$ about $z = 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">7</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> For $u_t = u_{xx}$ on $0 < x < \pi$ with $u = 0$ at both ends, the mode $\sin\dfrac{1\pi x}{\pi}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> For $f(x) = x^2$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $a_{2}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 16u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(2, 2)$ (4 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A researcher reports a 95% confidence interval $(50.2, 54.4)$ and says "there is a 95% probability that $\mu$ lies in this interval". Explain why this is not correct and give the right interpretation. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

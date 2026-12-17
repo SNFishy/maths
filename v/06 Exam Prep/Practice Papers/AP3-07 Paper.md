@@ -2,10 +2,10 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "AP3-07"
-marks: 105
+marks: 100
 type: "paper"
 markscheme: "AP3-07 Mark Scheme"
-chapters: [4, 5, 11, 16, 17, 24, 25, 26, 27]
+chapters: [4, 5, 11, 12, 16, 17, 24, 25, 26, 27]
 tags: ["oc/paper"]
 ---
 
@@ -24,7 +24,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP3-07
 
 > [!paper] AP3-07 · A-level Mathematics practice paper (OCR style)
 > **A-level Paper 3 · Pure Mathematics and Mechanics · Paper 7**
-> Time allowed: **2 hours** · Total: **105 marks**
+> Time allowed: **2 hours** · Total: **100 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -37,78 +37,25 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP3-07
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-07 Paper.md", "code": "AP3-07", "mins": 120, "qs": [[1, 6], [2, 6], [3, 10], [4, 10], [5, 11], [6, 12], [7, 12], [8, 12], [9, 13], [10, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP3-07 Paper.md", "code": "AP3-07", "mins": 120, "qs": [[1, 5], [2, 6], [3, 10], [4, 11], [5, 12], [6, 12], [7, 13], [8, 13], [9, 13], [10, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP3-07 Mark Scheme.md", "code": "AP3-07", "marks": 105})
+await dv.view("_Scripts/grades", {"code": "AP3-07", "paper": "06 Exam Prep/Practice Papers/AP3-07 Paper.md", "marks": 100, "mins": 120})
 ```
 
-<span class="xq">1</span> This question is about **forces and newton's laws**.
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP3-07", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP3-07 Mark Scheme.md"})
+```
 
-<span class="xp">(a)</span> A weight of $36$ N hangs from two strings, each making $50°$ with the vertical. Find the tension in each string (3 s.f.). <span class="xm">[2]</span>
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP3-07 Mark Scheme.md", "code": "AP3-07", "marks": 100})
+```
 
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Particles of mass $6$ kg and $5$ kg hang on either side of a smooth pulley and are released from rest. Find the tension in the string ($g = 9.8$), to 3 s.f. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **projectiles**.
-
-<span class="xp">(a)</span> A stone is thrown horizontally at $25$ m s⁻¹ from a cliff $60$ m high. How far from the foot of the cliff does it land ($g = 9.8$)? Give 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> A projectile is launched at $29$ m s⁻¹ at $60°$ above the horizontal. Find its speed after $2$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **differentiation**.
-
-<span class="xp">(a)</span> A rectangle has perimeter $24$ m. Find the maximum possible area. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the gradient of $y = 2 x^{3} - 2 x^{2} + 7 x - 4$ at the point where $x = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the coordinates of the stationary points on $y = - x^{3} + 3 x^{2} - 6$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **moments and friction**.
-
-<span class="xp">(a)</span> Find the centre of mass of: 7 kg at $x = -3$, 5 kg at $x = 8$, 5 kg at $x = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> A block is on the point of slipping down a rough slope inclined at $30°$. Find the coefficient of friction (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A particle slides down a smooth slope inclined at $30°$ to the horizontal. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> A $4$ kg block is pulled across rough horizontal ground ($\mu = 0.5$) by a horizontal force of $43.6$ N. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">5</span> This question is about **kinematics**.
+<span class="xq">1</span> This question is about **kinematics**.
 
 <span class="xp">(a)</span> A train accelerates uniformly from rest to $22$ m s⁻¹ in $8$ s, travels at that speed for $12$ s, then decelerates uniformly to rest in $5$ s. Find the total distance. <span class="xm">[2]</span>
 
@@ -120,44 +67,41 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 P
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> A stone is thrown vertically downwards at $2$ m s⁻¹ from a height of $20$ m. Find its speed when it hits the ground ($g = 9.8$ m s⁻²). <span class="xm">[2]</span>
+<span class="xq">2</span> This question is about **differentiation**.
 
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> A particle's displacement is $s = 3 t^{3} + 2 t^{2} - t$ m at time $t$ s. Find its velocity when $t = 3$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> A particle has initial speed $4$ m s⁻¹ and constant acceleration $-1.5$ m s⁻². Find its displacement after $10$ s. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">6</span> This question is about **equations and inequalities**.
-
-<span class="xp">(a)</span> Solve $x^{2} - x - 42 < 0$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> A rectangle has perimeter $24$ m. Find the maximum possible area. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Solve the simultaneous equations $- 2 x - 3 y = -8$ and $4 x + 5 y = 14$. Give $(x, y)$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the points where the line $y = - 3 x - 2$ meets the curve $y = x^{2} - x - 2$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Solve $3 x < x - 1$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find the gradient of $y = 2 x^{3} - 2 x^{2} + 7 x - 4$ at the point where $x = 0$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **radians and trigonometric identities**.
+<span class="xq">3</span> This question is about **forces and newton's laws**.
+
+<span class="xp">(a)</span> A weight of $36$ N hangs from two strings, each making $50°$ with the vertical. Find the tension in each string (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Particles of mass $6$ kg and $5$ kg hang on either side of a smooth pulley and are released from rest. Find the tension in the string ($g = 9.8$), to 3 s.f. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> A box of mass $30$ kg is pulled along a horizontal floor by a horizontal force of $115$ N against a resistance of $40$ N. Find its acceleration. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> A lift of mass $615$ kg accelerates upwards at $0.5$ m s⁻². Find the tension in the cable ($g = 9.8$). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **radians and trigonometric identities**.
 
 <span class="xp">(a)</span> A sector has radius $9$ cm and angle $0.6$ radians. Find its perimeter. <span class="xm">[2]</span>
 
@@ -179,12 +123,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 P
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Convert $240°$ to radians, as an exact multiple of $\pi$. <span class="xm">[1]</span>
+<span class="xq">5</span> This question is about **equations and inequalities**.
+
+<span class="xp">(a)</span> Solve $x^{2} - x - 42 < 0$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Solve the simultaneous equations $- 2 x - 3 y = -8$ and $4 x + 5 y = 14$. Give $(x, y)$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the points where the line $y = - 3 x - 2$ meets the curve $y = x^{2} - x - 2$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Solve $3 x < x - 1$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **projectiles**.
+<span class="xq">6</span> This question is about **projectiles**.
 
 <span class="xp">(a)</span> A projectile is launched at $11$ m s⁻¹ at $45°$ above the horizontal. Find its speed after $1$ s ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
 
@@ -206,7 +167,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 P
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **polynomials and the factor theorem**.
+<span class="xq">7</span> This question is about **polynomials and the factor theorem**.
 
 <span class="xp">(a)</span> Divide $2 x^{3} + 3 x^{2} - 10 x + 2$ by $(x - 1)$. Give the quotient. <span class="xm">[3]</span>
 
@@ -228,12 +189,12 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 P
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Solve $x^{3} - 3 x^{2} - 13 x + 15 = 0$. <span class="xm">[4]</span>
+<span class="xp">(e)</span> Solve $x^{3} - 6 x^{2} + 11 x - 6 = 0$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **further differentiation**.
+<span class="xq">8</span> This question is about **further differentiation**.
 
 <span class="xp">(a)</span> Differentiate $y = \tan{\left(4 x \right)}$. <span class="xm">[2]</span>
 
@@ -258,6 +219,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP3-07 P
 <span class="xp">(e)</span> Find the gradient of $y = \sqrt{2 x^{2} + 10}$ when $x = 2$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">9</span> This question is about **moments and friction**.
+
+<span class="xp">(a)</span> Find the centre of mass of: 7 kg at $x = -3$, 5 kg at $x = 8$, 5 kg at $x = 0$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> A block is on the point of slipping down a rough slope inclined at $30°$. Find the coefficient of friction (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> A particle slides down a smooth slope inclined at $30°$ to the horizontal. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> A $4$ kg block is pulled across rough horizontal ground ($\mu = 0.5$) by a horizontal force of $43.6$ N. Find its acceleration ($g = 9.8$), to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> A uniform beam of length $4$ m and weight $42$ N rests on supports at its ends $A$ and $B$. A load of $82$ N sits $2$ m from $A$. Find the reaction at $B$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\displaystyle\int_{-1}^{2} x^3\,dx$ does not give the area between $y = x^3$ and the $x$-axis from $x = -1$ to $x = 2$, and find the correct area. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-13 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Paper.md", "code": "Y1-13", "mins": 120, "qs": [[1, 6], [2, 7], [3, 7], [4, 8], [5, 8], [6, 8], [7, 11], [8, 12], [9, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Paper.md", "code": "Y1-13", "mins": 120, "qs": [[1, 3], [2, 6], [3, 7], [4, 8], [5, 8], [6, 8], [7, 11], [8, 12], [9, 13], [10, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-13", "paper": "06 Exam Prep/Practice Papers/Y1-13 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-13", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-13 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,7 +55,14 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-13 Mark Scheme.md", "code": "Y1-13", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **probability and random variables**.
+<span class="xq">1</span> This question is about **integration techniques and applications**.
+
+<span class="xp">(a)</span> Use Simpson's rule with $2$ strips to estimate $\displaystyle\int_0^{2} e^{- x^{2}}\,dx$, to 4 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">2</span> This question is about **probability and random variables**.
 
 <span class="xp">(a)</span> $T \sim \mathrm{Exp}(3)$. Find $P(T < 3)$ to 4 d.p. <span class="xm">[2]</span>
 
@@ -62,7 +79,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **logic, sets and proof**.
+<span class="xq">3</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> How many relations are there on a set of size $2$? <span class="xm">[1]</span>
 
@@ -85,23 +102,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Pa
 >
 
 <span class="xp">(e)</span> Use Euclid's algorithm to find $\gcd(777, 420)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **integration techniques and applications**.
-
-<span class="xp">(a)</span> Use Simpson's rule with $2$ strips to estimate $\displaystyle\int_0^{2} e^{- x^{2}}\,dx$, to 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Does $\displaystyle\int_1^\infty \frac{dx}{x^{\frac{3}{2}}}$ converge? If so give its value; otherwise type diverges. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Does $\displaystyle\int_1^\infty \frac{dx}{x^{2}}$ converge? If so give its value; otherwise type diverges. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
@@ -234,6 +234,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-13 Pa
 >
 
 <span class="xp">(d)</span> By Newton's law of cooling, $\dfrac{dT}{dt} = -k(T - 22)$. A drink cools from $96$°C to $79$°C in $20$ minutes. How long from the start until it reaches $55$°C? (3 s.f.) <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why a group of prime order $p$ must be cyclic. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

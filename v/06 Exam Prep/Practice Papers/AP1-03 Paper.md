@@ -5,7 +5,7 @@ paper: "AP1-03"
 marks: 100
 type: "paper"
 markscheme: "AP1-03 Mark Scheme"
-chapters: [2, 4, 5, 6, 7, 9, 10, 12, 13, 14, 19]
+chapters: [2, 4, 5, 6, 7, 9, 12, 13, 14, 18, 19]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP1-03
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-03 Paper.md", "code": "AP1-03", "mins": 120, "qs": [[1, 6], [2, 6], [3, 7], [4, 8], [5, 9], [6, 9], [7, 10], [8, 11], [9, 11], [10, 11], [11, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP1-03 Paper.md", "code": "AP1-03", "mins": 120, "qs": [[1, 6], [2, 7], [3, 8], [4, 9], [5, 9], [6, 10], [7, 11], [8, 11], [9, 11], [10, 12], [11, 6]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP1-03", "paper": "06 Exam Prep/Practice Papers/AP1-03 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP1-03", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP1-03 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -62,19 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **polynomials and the factor theorem**.
-
-<span class="xp">(a)</span> $(x - 1)$ is a factor of $f(x) = x^{3} + 5 x^{2} - 8 x + k$. Find $k$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Solve $x^{3} - 2 x^{2} - 8 x = 0$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **trigonometry**.
+<span class="xq">2</span> This question is about **trigonometry**.
 
 <span class="xp">(a)</span> Solve $\tan\,x = \sqrt{3}$ for $0° \le x < 360°$. Give answers to 1 decimal place where not exact. <span class="xm">[3]</span>
 
@@ -91,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **integration**.
+<span class="xq">3</span> This question is about **integration**.
 
 <span class="xp">(a)</span> Find $\displaystyle\int \left(5 \sqrt{x} + 6 x^{4} + 4 x\right)\,dx$. <span class="xm">[3]</span>
 
@@ -103,7 +101,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|6]
 >
 
-<span class="xq">5</span> This question is about **graphs and transformations**.
+<span class="xq">4</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> $y \propto x^3$, and $y = 8$ when $x = 3$. Find $y$ when $x = 4$. <span class="xm">[3]</span>
 
@@ -130,7 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **equations and inequalities**.
+<span class="xq">5</span> This question is about **equations and inequalities**.
 
 <span class="xp">(a)</span> Find the points where the line $y = 2 - x$ meets the curve $y = x^{2} + 2 x + 2$. <span class="xm">[4]</span>
 
@@ -147,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **parametric equations and numerical methods**.
+<span class="xq">6</span> This question is about **parametric equations and numerical methods**.
 
 <span class="xp">(a)</span> $f(x) = x^{3} + 3 x + 3$. Calculate $f(-0.9) \times f(-0.8)$ to 3 s.f., and so say whether there is a root between them. <span class="xm">[3]</span>
 
@@ -169,7 +167,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **functions and modulus**.
+<span class="xq">7</span> This question is about **functions and modulus**.
 
 <span class="xp">(a)</span> $f(x) = x^{2} + 2 x + 5$ for $x \in \mathbb{R}$. Find the least value of $f(x)$, which gives the range $f(x) \ge$ this value. <span class="xm">[2]</span>
 
@@ -196,7 +194,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **indices and surds**.
+<span class="xq">8</span> This question is about **indices and surds**.
 
 <span class="xp">(a)</span> Expand and simplify $(1 + 4\sqrt{2})(4 - 3\sqrt{2})$. <span class="xm">[2]</span>
 
@@ -223,34 +221,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 > [!answerlines|4]
 >
 
-<span class="xq">10</span> This question is about **exponentials and logarithms**.
+<span class="xq">9</span> This question is about **polynomials and the factor theorem**.
 
-<span class="xp">(a)</span> $N = 300e^{kt}$. When $t = 5$, $N = 180$. Find $k$ to 3 significant figures. <span class="xm">[2]</span>
+<span class="xp">(a)</span> $(x - 1)$ is a factor of $f(x) = x^{3} + 5 x^{2} - 8 x + k$. Find $k$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Solve $\log_{3}(x + 3) - \log_{3} x = \log_{3} 2$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Solve $x^{3} - 2 x^{2} - 8 x = 0$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Evaluate $\log_{3} 18 - \log_{3} 2 + 2\log_{3} 3$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> Divide $x^{3} - 17 x - 3$ by $(x + 4)$. Give the quotient. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Simplify $\dfrac{x^{2} - x}{x^{2} + 3 x - 4}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> Solve $\ln(x + 1) = 3$, giving the exact answer. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Solve $1.5^x = 188$, giving $x$ to 3 significant figures. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">11</span> This question is about **straight lines and circles**.
+<span class="xq">10</span> This question is about **straight lines and circles**.
 
 <span class="xp">(a)</span> The circle $(x  + 1)^2 + (y  + 4)^2 = 10$ passes through $P(-2, -1)$. Find the equation of the tangent at $P$. <span class="xm">[4]</span>
 
@@ -270,6 +263,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP1-03 P
 <span class="xp">(d)</span> Find the exact distance between $A(6, 5)$ and $B(3, 5)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A tank drains so that $\dfrac{dh}{dt} = -k\sqrt h$. Explain how to solve this, interpret the constant $k$, and say what the solution predicts about when the tank empties. <span class="xm">[6]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 45
 page: "paper"
 paper: "CH45"
-marks: 56
+marks: 61
 type: "paper"
 markscheme: "45 Mark Scheme"
 chapters: [45]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/45 Probability and rand
 
 > [!paper] CH45 · Chapter paper
 > **Chapter 45: Probability and random variables**
-> Time allowed: **1 hour** · Total: **56 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/45 Probability and rand
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/45 Probability and random variables/45 Exam Paper.md", "code": "CH45", "mins": 60, "qs": [[1, 10], [2, 12], [3, 11], [4, 12], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/45 Probability and random variables/45 Exam Paper.md", "code": "CH45", "mins": 60, "qs": [[1, 10], [2, 12], [3, 11], [4, 12], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/45 Probability and random variables/45 Exam Paper.md", "ms": "01 Chapters/45 Probability and random variables/45 Mark Scheme.md", "code": "CH45", "marks": 56})
+await dv.view("_Scripts/grades", {"code": "CH45", "paper": "01 Chapters/45 Probability and random variables/45 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 45})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH45", "where": "paper", "marks": 61, "ms": "01 Chapters/45 Probability and random variables/45 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/45 Probability and random variables/45 Exam Paper.md", "ms": "01 Chapters/45 Probability and random variables/45 Mark Scheme.md", "code": "CH45", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **discrete expectation and variance**.
@@ -172,6 +182,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/45 Probability and random
 <span class="xp">(d)</span> $P(X = -2) = \frac{1}{3}$, $P(X = 1) = \frac{2}{15}$, $P(X = 5) = \frac{1}{5}$, $P(X = 6) = \frac{1}{3}$. Find $\mathrm{Var}(X)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the memoryless property of the exponential distribution and interpret it for the lifetime of a light bulb. Is it realistic? <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 48
 page: "paper"
 paper: "CH48"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "48 Mark Scheme"
 chapters: [48]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Vector calculus/48 M
 
 > [!paper] CH48 · Chapter paper
 > **Chapter 48: Vector calculus**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/48 Vector calculus/48 M
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/48 Vector calculus/48 Exam Paper.md", "code": "CH48", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/48 Vector calculus/48 Exam Paper.md", "code": "CH48", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/48 Vector calculus/48 Exam Paper.md", "ms": "01 Chapters/48 Vector calculus/48 Mark Scheme.md", "code": "CH48", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH48", "paper": "01 Chapters/48 Vector calculus/48 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 48})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH48", "where": "paper", "marks": 58, "ms": "01 Chapters/48 Vector calculus/48 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/48 Vector calculus/48 Exam Paper.md", "ms": "01 Chapters/48 Vector calculus/48 Mark Scheme.md", "code": "CH48", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **curl**.
@@ -150,6 +160,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/48 Vector calculus/48 Exa
 >
 
 <span class="xp">(c)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (y z, x z, x y)$ through the surface of the cube $[0, 1]^3$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> For a fluid with velocity field $\mathbf v$, interpret $\nabla\cdot\mathbf v$ and $\nabla\times\mathbf v$ physically, and say what $\nabla\cdot\mathbf v = 0$ means. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

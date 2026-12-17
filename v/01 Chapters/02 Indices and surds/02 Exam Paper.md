@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 2
 page: "paper"
 paper: "CH02"
-marks: 53
+marks: 57
 type: "paper"
 markscheme: "02 Mark Scheme"
 chapters: [2]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Indices and surds/02
 
 > [!paper] CH02 · Chapter paper
 > **Chapter 2: Indices and surds**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/02 Indices and surds/02
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Indices and surds/02 Exam Paper.md", "code": "CH02", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/02 Indices and surds/02 Exam Paper.md", "code": "CH02", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Indices and surds/02 Exam Paper.md", "ms": "01 Chapters/02 Indices and surds/02 Mark Scheme.md", "code": "CH02", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH02", "paper": "01 Chapters/02 Indices and surds/02 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 2})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH02", "where": "paper", "marks": 57, "ms": "01 Chapters/02 Indices and surds/02 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Indices and surds/02 Exam Paper.md", "ms": "01 Chapters/02 Indices and surds/02 Mark Scheme.md", "code": "CH02", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **fractional and negative indices**.
@@ -170,6 +180,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/02 Indices and surds/02 E
 >
 
 <span class="xp">(d)</span> Solve $5^{3 x - 1} = 625^{x - 2}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\sqrt{a} + \sqrt{b} \ne \sqrt{a + b}$ in general, using a numerical example, and state the correct rule for combining surds. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

@@ -1,4 +1,4 @@
-"""The 40 trainers: 10 for each way of revising. k = activity kind logged to _Data/activity.json."""
+"""The 43 trainers: at least 10 for each way of revising. k = activity kind logged to _Data/activity.json."""
 
 GROUPS = [
     ("Recall", "Get definitions, formulae, standard results and notation to come back instantly."),
@@ -32,6 +32,8 @@ TRAINERS = [
     ("t-method", "Pick the Method", "🧭", "Which technique solves it?", "Understanding", "trainer"),
     ("t-derive", "Build the Proof", "✍️", "Put each proof's steps in order", "Understanding", "trainer"),
     ("t-teach", "Teach It Back", "🗣️", "Explain a topic in your own words", "Understanding", "trainer"),
+    ("t-gaps", "Proof Gaps", "🕳️", "Fill the missing steps of each proof", "Understanding", "trainer"),
+    ("walk", "Step-by-Step Walkthroughs", "👣", "One worked example per chapter, a step at a time", "Understanding", "walk"),
     # ---- Calculation
     ("t-drill", "Question Drill", "🔢", "Every question type, all chapters", "Calculation", "trainer"),
     ("t-pure", "A-level Pure Drill", "📐", "Chapters 1–19", "Calculation", "trainer"),
@@ -54,6 +56,7 @@ TRAINERS = [
     ("redo", "Redo Mistakes", "♻️", "Everything you got wrong", "Exam Practice", "redo"),
     ("t-command", "Command Words", "🗝️", "Show that, hence, exact, prove…", "Exam Practice", "trainer"),
     ("t-examiner", "Mark It Yourself", "🖊️", "Be the examiner: mark an answer", "Exam Practice", "trainer"),
+    ("t-explain", "Explain and Interpret", "📝", "Long exam-style written answers, auto-marked", "Exam Practice", "trainer"),
 ]
 
 # chapter groups for the calculation drills
@@ -66,4 +69,4 @@ DRILL_SETS = {
     "t-prob": [20, 21, 22, 23, 45, 52, 53, 59, 60, 61, 62],
 }
 
-assert len(TRAINERS) == 40 and all(sum(1 for t in TRAINERS if t[4] == g) == 10 for g, _ in GROUPS)
+assert len(TRAINERS) == 43 and all(sum(1 for t in TRAINERS if t[4] == g) >= 10 for g, _ in GROUPS)

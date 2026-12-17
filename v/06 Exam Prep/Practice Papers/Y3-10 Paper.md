@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-10 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Paper.md", "code": "Y3-10", "mins": 120, "qs": [[1, 5], [2, 7], [3, 7], [4, 8], [5, 9], [6, 9], [7, 10], [8, 11], [9, 14]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Paper.md", "code": "Y3-10", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 9], [5, 9], [6, 10], [7, 11], [8, 14], [9, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-10", "paper": "06 Exam Prep/Practice Papers/Y3-10 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-10", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-10 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -46,18 +56,6 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 ```
 
 <span class="xq">1</span> This question is about **galois theory**.
-
-<span class="xp">(a)</span> Find the minimal polynomial of $1 + \sqrt[3]{2}$ over $\mathbb Q$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find $[\mathbb Q(\zeta_{9}) : \mathbb Q]$, where $\zeta_{9}$ is a primitive 9th root of unity. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find the order of the Galois group of the splitting field of $x^3 - 2$ over $\mathbb Q$. <span class="xm">[3]</span>
 
@@ -74,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **metric spaces and topology**.
+<span class="xq">2</span> This question is about **metric spaces and topology**.
 
 <span class="xp">(a)</span> Find the length (Lebesgue measure) of the closure of $S = (-3, 0]$ in $\mathbb R$. <span class="xm">[2]</span>
 
@@ -91,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **linear models**.
+<span class="xq">3</span> This question is about **linear models**.
 
 <span class="xp">(a)</span> A regression has total sum of squares $459$ and residual sum of squares $220$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
 
@@ -108,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **measure and integration**.
+<span class="xq">4</span> This question is about **measure and integration**.
 
 <span class="xp">(a)</span> Find the Lebesgue measure of $[-5, -2] \cup (0, 2)$. <span class="xm">[2]</span>
 
@@ -130,7 +128,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **likelihood theory**.
+<span class="xq">5</span> This question is about **likelihood theory**.
 
 <span class="xp">(a)</span> Geometric data (number of trials to first success, parameter $p$): 5, 6, 1, 1, 6. Find the MLE $\hat p$ (3 s.f.). <span class="xm">[3]</span>
 
@@ -147,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **galois theory**.
+<span class="xq">6</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> Find $[\mathbb Q(\sqrt{5}, \sqrt{20}) : \mathbb Q]$. <span class="xm">[2]</span>
 
@@ -169,7 +167,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **markov chains and stochastic processes**.
+<span class="xq">7</span> This question is about **markov chains and stochastic processes**.
 
 <span class="xp">(a)</span> Find the stationary distribution $(\pi_1, \pi_2)$ of the Markov chain with transition matrix $P = \left(\begin{matrix}\frac{9}{10} & \frac{1}{10}\\\frac{2}{5} & \frac{3}{5}\end{matrix}\right)$. <span class="xm">[3]</span>
 
@@ -191,7 +189,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">9</span> This question is about **bayesian statistics**.
+<span class="xq">8</span> This question is about **bayesian statistics**.
 
 <span class="xp">(a)</span> A condition has prevalence $\frac{1}{1000}$. A test has sensitivity $\frac{19}{20}$ and specificity $\frac{19}{20}$. Find $P(\text{condition} \mid +)$ (3 s.f.). <span class="xm">[3]</span>
 
@@ -216,6 +214,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-10 Pa
 <span class="xp">(e)</span> Prior $\mu \sim N(7, 16)$; data: $n = 5$ observations from $N(\mu, 25)$ with $\bar x = 4$. Find the posterior mean of $\mu$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A regression of exam score on hours of revision gives slope $3.2$ and $R^2 = 0.45$. Interpret both numbers and explain why this does not prove that revising causes higher scores. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

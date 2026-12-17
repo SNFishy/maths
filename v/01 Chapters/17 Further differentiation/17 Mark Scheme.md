@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Further differentiation/17 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH17", "where": "ms", "marks": 59})
+```
+
 > [!ms] CH17 Mark Scheme · Chapter 17: Further differentiation
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **59**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -65,6 +70,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/17 Further differentiat
 | 5 (b) | $V = \tfrac43\pi r^3$, $\dfrac{dV}{dr} = 4\pi r^2$ ✓ <br> $\dfrac{dr}{dt} = \dfrac{dV/dt}{4\pi r^2} = \dfrac{12}{4\pi(3)^2}$ ✓ <br> Correct method ✓ <br> Answer: $0.106$ ✓ | 4 | M1 M1 M1 A1 | Final answer $0.106$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Chain rule: $\dfrac{dy}{dx} = \dfrac{dy}{du}\times\dfrac{du}{dx}$ ✓ <br> Answer: $\frac{6 x - 1}{2 \sqrt{x \left(3 x - 1\right)}}$ ✓ | 2 | M1 A1 | Final answer $\frac{6 x - 1}{2 \sqrt{x \left(3 x - 1\right)}}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Standard result. ✓ <br> Answer: $- \cot^{2}{\left(x \right)} - 1$ ✓ | 2 | M1 A1 | Final answer $- \cot^{2}{\left(x \right)} - 1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\frac{dr}{dt} = \frac{dr}{dV} \times \frac{dV}{dt}$ (chain rule) ✓ <br> $V = \frac43\pi r^3$ so $\frac{dV}{dr} = 4\pi r^2$ ✓ <br> $\frac{dr}{dt} = \frac{10}{4\pi r^2}$ ✓ <br> As $r$ grows, $\frac{dr}{dt}$ falls (inverse square) ✓ <br> The same volume is spread over a larger surface area ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -5,7 +5,7 @@ paper: "Y2-05"
 marks: 80
 type: "paper"
 markscheme: "Y2-05 Mark Scheme"
-chapters: [47, 48, 49, 50, 51, 52, 53, 54, 55]
+chapters: [47, 48, 49, 50, 52, 53, 54, 55]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-05 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Paper.md", "code": "Y2-05", "mins": 120, "qs": [[1, 3], [2, 6], [3, 8], [4, 8], [5, 10], [6, 10], [7, 11], [8, 11], [9, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Paper.md", "code": "Y2-05", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 9], [5, 10], [6, 10], [7, 12], [8, 13], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-05", "paper": "06 Exam Prep/Practice Papers/Y2-05 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-05", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-05 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,23 +55,38 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-05 Mark Scheme.md", "code": "Y2-05", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **rings and fields**.
+<span class="xq">1</span> This question is about **multivariable calculus**.
 
-<span class="xp">(a)</span> Find the monic gcd of $x^{3} - 8 x^{2} + 19 x - 12$ and $x^{3} - 10 x^{2} + 29 x - 20$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = e^{3 x} \sin{\left(4 y \right)}$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> $f(x, y) = x^{2} + 2 y^{2} - 4 y$ has one stationary point, at $(0, 1)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **fourier series and pdes**.
+<span class="xp">(c)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = u + 4 v$, $y = 2 u - 4 v$. <span class="xm">[2]</span>
 
-<span class="xp">(a)</span> For $u_t = 2u_{xx}$ on $0 < x < 1$ with $u = 0$ at both ends, the mode $\sin\dfrac{1\pi x}{1}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **numerical analysis**.
+
+<span class="xp">(a)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Use d'Alembert's formula for $u_{tt} = 4u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(2, 2)$ (4 s.f.). <span class="xm">[3]</span>
+<span class="xp">(b)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 2y = 4$, $-2x + 6y = 9$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
 
-> [!answerlines|4]
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> How many bisection steps guarantee an interval of width at most $0.001$ starting from $[0, 1]$? <span class="xm">[2]</span>
+
+> [!answerlines|2]
 >
 
 <span class="xq">3</span> This question is about **complex analysis**.
@@ -76,24 +101,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Evaluate $\displaystyle\oint_{|z| = 3.5} \frac{dz}{(z - 3)(z - 5)}$ (anticlockwise). <span class="xm">[3]</span>
+<span class="xp">(c)</span> Evaluate $\displaystyle\oint_{|z| = 3.5} \frac{dz}{(z - 3)(z - 7)}$ (anticlockwise). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">4</span> This question is about **numerical analysis**.
+<span class="xq">4</span> This question is about **joint distributions and limit theorems**.
 
-<span class="xp">(a)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 1$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> One Jacobi iteration from $(0, 0)$ for $4x  + 2y = 4$, $-2x + 6y = 9$. Find $(x_1, y_1)$. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Chebyshev's inequality gives an upper bound for $P(|X - \mu| \ge 3\sigma)$. Find it. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the value at $x = 5$ of the quadratic interpolating $(-2, 1)$, $(1, 8)$, $(3, -3)$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> $X_1, \ldots, X_{64}$ are iid with mean $15$ and SD $6$. Use the CLT to estimate $P(\bar X < 16.5)$, to 3 s.f. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> $X$ has MGF $M(t) = \frac{2}{2 - t}$. Find $E(X)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> $X \sim N(30, 4)$ and $Y \sim N(18, 49)$ are independent. Find $P(X + Y < 51)$ to 4 d.p. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -115,7 +145,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> A die-like experiment with $5$ equally likely outcomes gives observed counts 33, 21, 33, 28, 30. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
+<span class="xp">(d)</span> A die-like experiment with $4$ equally likely outcomes gives observed counts 10, 20, 16, 26. Find the $\chi^2$ test statistic (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
@@ -142,7 +172,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **inner product spaces**.
+<span class="xq">7</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> For $u_t = 2u_{xx}$ on $0 < x < 1$ with $u = 0$ at both ends, the mode $\sin\dfrac{1\pi x}{1}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Use d'Alembert's formula for $u_{tt} = 4u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(2, 2)$ (4 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> For $f(x) = \operatorname{sgn}(x)$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{4}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Use d'Alembert's formula for $u_{tt} = 9u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(0, 0.5)$ (4 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">8</span> This question is about **inner product spaces**.
 
 <span class="xp">(a)</span> $W$ is a subspace of $\mathbb R^{7}$ with $\dim W = 5$. Find $\dim W^\perp$. <span class="xm">[1]</span>
 
@@ -164,51 +216,14 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-05 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **joint distributions and limit theorems**.
-
-<span class="xp">(a)</span> Chebyshev's inequality gives an upper bound for $P(|X - \mu| \ge 3\sigma)$. Find it. <span class="xm">[1]</span>
+<span class="xp">(e)</span> With $\langle f, g\rangle = \displaystyle\int_0^1 f(x)g(x)\,dx$, find $\langle x^{2}, x^{2}\rangle$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> $X_1, \ldots, X_{64}$ are iid with mean $15$ and SD $6$. Use the CLT to estimate $P(\bar X < 16.5)$, to 3 s.f. <span class="xm">[3]</span>
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
 
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> $X$ has MGF $M(t) = \frac{2}{2 - t}$. Find $E(X)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> $X \sim N(30, 4)$ and $Y \sim N(18, 49)$ are independent. Find $P(X + Y < 51)$ to 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> $\mathrm{Var}(X) = 16$, $\mathrm{Var}(Y) = 16$, $\mathrm{Cov}(X, Y) = -4.8$. Find $\mathrm{Var}(X - Y)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">9</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = e^{3 x} \sin{\left(4 y \right)}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> $f(x, y) = x^{2} + 2 y^{2} - 4 y$ has one stationary point, at $(0, 1)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Find the maximum of $f = xy$ subject to $x + y = 9$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(d)</span> Evaluate $\displaystyle\iint_R x y\,dA$ where $R$ is the triangle $0 \le y \le x \le 3$. <span class="xm">[4]</span>
+<span class="xp">(a)</span> Explain what the Fourier series of the square wave converges to at $x = 0$, and describe the Gibbs phenomenon. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

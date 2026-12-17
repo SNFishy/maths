@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 14
 page: "paper"
 paper: "CH14"
-marks: 51
+marks: 55
 type: "paper"
 markscheme: "14 Mark Scheme"
 chapters: [14]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 Functions and modulu
 
 > [!paper] CH14 · Chapter paper
 > **Chapter 14: Functions and modulus**
-> Time allowed: **1 hour** · Total: **51 marks**
+> Time allowed: **1 hour** · Total: **55 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/14 Functions and modulu
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 Functions and modulus/14 Exam Paper.md", "code": "CH14", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/14 Functions and modulus/14 Exam Paper.md", "code": "CH14", "mins": 60, "qs": [[1, 10], [2, 11], [3, 10], [4, 10], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 Functions and modulus/14 Exam Paper.md", "ms": "01 Chapters/14 Functions and modulus/14 Mark Scheme.md", "code": "CH14", "marks": 51})
+await dv.view("_Scripts/grades", {"code": "CH14", "paper": "01 Chapters/14 Functions and modulus/14 Exam Paper.md", "marks": 55, "mins": 60, "chapter": 14})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH14", "where": "paper", "marks": 55, "ms": "01 Chapters/14 Functions and modulus/14 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 Functions and modulus/14 Exam Paper.md", "ms": "01 Chapters/14 Functions and modulus/14 Mark Scheme.md", "code": "CH14", "marks": 55})
 ```
 
 <span class="xq">1</span> This question is about **modulus inequalities**.
@@ -160,6 +170,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/14 Functions and modulus/
 >
 
 <span class="xp">(d)</span> Solve $|3 x - 6| < 3$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $f(x) = x^2$ with domain $\mathbb R$ has no inverse function, and how restricting the domain fixes this. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

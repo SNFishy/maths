@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/34 Hyperbolic functions/34 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH34", "where": "ms", "marks": 56})
+```
+
 > [!ms] CH34 Mark Scheme · Chapter 34: Hyperbolic functions
-> Maximum mark **52**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **56**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/34 Hyperbolic functions
 | 5 (c) | $\operatorname{arsinh}\,x = \ln\left(x + \sqrt{x^2 + 1}\right)$ ✓ <br> Answer: $\ln{\left(3 + \sqrt{10} \right)}$ ✓ | 2 | M1 A1 | Final answer $\ln{\left(3 + \sqrt{10} \right)}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\tanh x = \dfrac{e^{2x} - 1}{e^{2x} + 1}$ ✓ <br> Answer: $\frac{12}{13}$ ✓ | 2 | M1 A1 | Final answer $\frac{12}{13}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $x = \pm\operatorname{arcosh}$ of the value ✓ <br> Correct method ✓ <br> Answer: $\ln{\left(3 \right)}, - \ln{\left(3 \right)}$ ✓ | 3 | M1 M1 A1 | Final answer $\ln{\left(3 \right)}, - \ln{\left(3 \right)}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $\cosh$ involves exponentials, so it grows faster than any quadratic far from the centre ✓ <br> Maclaurin: $a\cosh\frac{x}{a} = a + \frac{x^2}{2a} + \frac{x^4}{24a^3} + \cdots$ ✓ <br> Near $x = 0$ the $x^4$ term is tiny, so it is close to a parabola ✓ <br> A parabola is the shape when the load is spread evenly horizontally (a bridge deck), not along the cable ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

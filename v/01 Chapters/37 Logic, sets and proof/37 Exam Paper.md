@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 37
 page: "paper"
 paper: "CH37"
-marks: 35
+marks: 39
 type: "paper"
 markscheme: "37 Mark Scheme"
 chapters: [37]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/37 Logic, sets and proo
 
 > [!paper] CH37 · Chapter paper
 > **Chapter 37: Logic, sets and proof**
-> Time allowed: **1 hour** · Total: **35 marks**
+> Time allowed: **1 hour** · Total: **39 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/37 Logic, sets and proo
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/37 Logic, sets and proof/37 Exam Paper.md", "code": "CH37", "mins": 60, "qs": [[1, 7], [2, 7], [3, 7], [4, 7], [5, 7]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/37 Logic, sets and proof/37 Exam Paper.md", "code": "CH37", "mins": 60, "qs": [[1, 7], [2, 7], [3, 7], [4, 7], [5, 7], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/37 Logic, sets and proof/37 Exam Paper.md", "ms": "01 Chapters/37 Logic, sets and proof/37 Mark Scheme.md", "code": "CH37", "marks": 35})
+await dv.view("_Scripts/grades", {"code": "CH37", "paper": "01 Chapters/37 Logic, sets and proof/37 Exam Paper.md", "marks": 39, "mins": 60, "chapter": 37})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH37", "where": "paper", "marks": 39, "ms": "01 Chapters/37 Logic, sets and proof/37 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/37 Logic, sets and proof/37 Exam Paper.md", "ms": "01 Chapters/37 Logic, sets and proof/37 Mark Scheme.md", "code": "CH37", "marks": 39})
 ```
 
 <span class="xq">1</span> This question is about **modular inverses**.
@@ -182,6 +192,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/37 Logic, sets and proof/
 <span class="xp">(e)</span> In how many of the four rows of its truth table is $P \wedge \neg Q$ true? <span class="xm">[1]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain the difference between the statements $\forall x\,\exists y: y > x$ and $\exists y\,\forall x: y > x$ over the real numbers, and say which is true. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

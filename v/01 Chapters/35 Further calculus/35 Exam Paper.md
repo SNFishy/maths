@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 35
 page: "paper"
 paper: "CH35"
-marks: 54
+marks: 58
 type: "paper"
 markscheme: "35 Mark Scheme"
 chapters: [35]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/35 Further calculus/35 
 
 > [!paper] CH35 · Chapter paper
 > **Chapter 35: Further calculus**
-> Time allowed: **1 hour** · Total: **54 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/35 Further calculus/35 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/35 Further calculus/35 Exam Paper.md", "code": "CH35", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 13], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/35 Further calculus/35 Exam Paper.md", "code": "CH35", "mins": 60, "qs": [[1, 10], [2, 10], [3, 11], [4, 13], [5, 10], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/35 Further calculus/35 Exam Paper.md", "ms": "01 Chapters/35 Further calculus/35 Mark Scheme.md", "code": "CH35", "marks": 54})
+await dv.view("_Scripts/grades", {"code": "CH35", "paper": "01 Chapters/35 Further calculus/35 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 35})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH35", "where": "paper", "marks": 58, "ms": "01 Chapters/35 Further calculus/35 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/35 Further calculus/35 Exam Paper.md", "ms": "01 Chapters/35 Further calculus/35 Mark Scheme.md", "code": "CH35", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **mean value of a function**.
@@ -147,6 +157,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/35 Further calculus/35 Ex
 <span class="xp">(d)</span> Find $\displaystyle\int \frac{1}{x^{2} + 25}\,dx$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $\displaystyle\int_1^\infty\frac{1}{x^2}\,dx$ is finite but $\displaystyle\int_1^\infty\frac1x\,dx$ is not, even though both integrands tend to zero. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

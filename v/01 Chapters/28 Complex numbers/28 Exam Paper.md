@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 28
 page: "paper"
 paper: "CH28"
-marks: 53
+marks: 58
 type: "paper"
 markscheme: "28 Mark Scheme"
 chapters: [28]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 Complex numbers/28 M
 
 > [!paper] CH28 · Chapter paper
 > **Chapter 28: Complex numbers**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **58 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/28 Complex numbers/28 M
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/28 Complex numbers/28 Exam Paper.md", "code": "CH28", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/28 Complex numbers/28 Exam Paper.md", "code": "CH28", "mins": 60, "qs": [[1, 11], [2, 10], [3, 11], [4, 10], [5, 11], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/28 Complex numbers/28 Exam Paper.md", "ms": "01 Chapters/28 Complex numbers/28 Mark Scheme.md", "code": "CH28", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH28", "paper": "01 Chapters/28 Complex numbers/28 Exam Paper.md", "marks": 58, "mins": 60, "chapter": 28})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH28", "where": "paper", "marks": 58, "ms": "01 Chapters/28 Complex numbers/28 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/28 Complex numbers/28 Exam Paper.md", "ms": "01 Chapters/28 Complex numbers/28 Mark Scheme.md", "code": "CH28", "marks": 58})
 ```
 
 <span class="xq">1</span> This question is about **square roots of a complex number**.
@@ -157,6 +167,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/28 Complex numbers/28 Exa
 <span class="xp">(d)</span> Use de Moivre's theorem to write $\left[1\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)\right]^{4}$ in the form $a + bi$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the non-real roots of a polynomial with real coefficients come in conjugate pairs, and use this to explain why every cubic with real coefficients has a real root. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

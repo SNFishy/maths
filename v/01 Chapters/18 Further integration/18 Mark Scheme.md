@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Further integration/18 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH18", "where": "ms", "marks": 61})
+```
+
 > [!ms] CH18 Mark Scheme · Chapter 18: Further integration
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **61**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -62,6 +67,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Further integration/
 | 5 (a) | Reverse the chain rule: divide by the coefficient of $x$. ✓ <br> Answer: $\frac{\sin{\left(2 x \right)}}{2} + c$ ✓ | 2 | M1 A1 | Final answer $\frac{\sin{\left(2 x \right)}}{2} + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $\displaystyle\int y\,dy = \int 1x\,dx$ ✓ <br> $\tfrac12 y^2 = \frac{1}{2}x^2 + c$, $c = \frac{9}{2}$ ✓ <br> Correct method ✓ <br> Answer: $y = \sqrt{x^{2} + 9}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = \sqrt{x^{2} + 9}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $du = 2x\,dx$ ✓ <br> Limits: $u = 2$ to $u = 6$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $\frac{3872}{5}$ ✓ | 5 | M1 M1 M1 M1 A1 | Final answer $\frac{3872}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Separate the variables: $\int h^{-1/2}\,dh = -\int k\,dt$ ✓ <br> $2\sqrt h = -kt + c$ ✓ <br> Use the initial height to find $c$: $c = 2\sqrt{h_0}$ ✓ <br> $k$ measures how fast it drains (depends on the hole size) ✓ <br> Empty when $h = 0$: $t = \frac{2\sqrt{h_0}}{k}$ ✓ <br> It empties in finite time, unlike exponential decay ✓ | 6 | B1 B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

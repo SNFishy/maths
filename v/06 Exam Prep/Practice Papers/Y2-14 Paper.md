@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-14 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-14 Paper.md", "code": "Y2-14", "mins": 120, "qs": [[1, 6], [2, 7], [3, 10], [4, 10], [5, 11], [6, 12], [7, 12], [8, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-14 Paper.md", "code": "Y2-14", "mins": 120, "qs": [[1, 5], [2, 6], [3, 7], [4, 9], [5, 11], [6, 12], [7, 13], [8, 13], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-14", "paper": "06 Exam Prep/Practice Papers/Y2-14 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-14", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-14 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -57,12 +67,19 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-14 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Chebyshev's inequality gives an upper bound for $P(|X - \mu| \ge 2\sigma)$. Find it. <span class="xm">[1]</span>
+<span class="xq">2</span> This question is about **statistical inference**.
 
-> [!answerlines|2]
+<span class="xp">(a)</span> A sample of $12$ has $\bar x = 8.05$ and $s = 7.45$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
 >
 
-<span class="xq">2</span> This question is about **numerical analysis**.
+<span class="xp">(b)</span> Find the maximum likelihood estimate of the Poisson rate $\lambda$ from the data 5, 5, 2, 1, 3, 6. (3 s.f.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">3</span> This question is about **numerical analysis**.
 
 <span class="xp">(a)</span> How many bisection steps guarantee an interval of width at most $0.01$ starting from $[0, 4]$? <span class="xm">[2]</span>
 
@@ -79,43 +96,21 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-14 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **fourier series and pdes**.
+<span class="xq">4</span> This question is about **vector calculus**.
 
-<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> For $u_t = 2u_{xx}$ on $0 < x < 1$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{1}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+<span class="xp">(a)</span> Evaluate $\displaystyle\int_C 2 y\,dx + - 2 x\,dy$ along the straight line from $(-2, -3)$ to $(-3, -3)$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> For $f(x) = x$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{2}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Find the directional derivative of $f = x^{2} + 2 x y - y^{2}$ at $(0, 0)$ in the direction of $\begin{pmatrix}4 \\ 3\end{pmatrix}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = 4 u + 3 v$, $y = 2 u - 2 v$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find $\nabla^2 f$ for $f = x^{3} - 3 x y^{2}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> $f(x, y) = x^{2} + 2 x - y^{2} - 4 y$ has one stationary point, at $(-1, -2)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
+<span class="xp">(c)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x y, y z, x z)$ through the surface of the cube $[0, 2]^3$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
->
-
-<span class="xp">(d)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = x^{3} y^{2} + 4 x$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
 >
 
 <span class="xq">5</span> This question is about **rings and fields**.
@@ -167,46 +162,58 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-14 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">7</span> This question is about **statistical inference**.
+<span class="xq">7</span> This question is about **fourier series and pdes**.
 
-<span class="xp">(a)</span> A sample of $12$ has $\bar x = 8.05$ and $s = 7.45$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the maximum likelihood estimate of the Poisson rate $\lambda$ from the data 5, 5, 2, 1, 3, 6. (3 s.f.) <span class="xm">[3]</span>
+<span class="xp">(a)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> How large a sample is needed so that a $95\%$ confidence interval for $\mu$ has half-width at most $0.5$, when $\sigma = 7$? <span class="xm">[3]</span>
+<span class="xp">(b)</span> For $u_t = 2u_{xx}$ on $0 < x < 1$ with $u = 0$ at both ends, the mode $\sin\dfrac{3\pi x}{1}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> A sample of $25$ from $N(\mu, 2^2)$ has mean $46.2$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
+<span class="xp">(c)</span> For $f(x) = x$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{4}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\int_C 2 y\,dx + - 2 x\,dy$ along the straight line from $(-2, -3)$ to $(-3, -3)$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> Use d'Alembert's formula for $u_{tt} = 4u_{xx}$ with $u(x, 0) = \frac{1}{x^{2} + 1}$ and $u_t(x, 0) = 0$ to find $u(2, 1)$ (4 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(b)</span> Find $\nabla^2 f$ for $f = x^{3} - 3 x y^{2}$. <span class="xm">[2]</span>
+<span class="xq">8</span> This question is about **multivariable calculus**.
+
+<span class="xp">(a)</span> Find the directional derivative of $f = x^{2} + 2 x y - y^{2}$ at $(0, 0)$ in the direction of $\begin{pmatrix}4 \\ 3\end{pmatrix}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Find the Jacobian $\dfrac{\partial(x, y)}{\partial(u, v)}$ for $x = 4 u + 3 v$, $y = 2 u - 2 v$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x y, y z, x z)$ through the surface of the cube $[0, 2]^3$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> $f(x, y) = x^{2} + 2 x - y^{2} - 4 y$ has one stationary point, at $(-1, -2)$. Is it a minimum, maximum or saddle point? <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find $\nabla\times\mathbf F$ at $(-1, 2, -1)$ for $\mathbf F = (x^{2} y, - 2 y z, x z^{2})$. (Type three components.) <span class="xm">[3]</span>
+<span class="xp">(d)</span> Find $\dfrac{\partial f}{\partial y}$ for $f(x, y) = x^{3} y^{2} + 4 x$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Find the directional derivative of $f = x^{2} + 3 x y + 3 y^{2}$ at $(0, -2)$ in the direction of $\begin{pmatrix}5 \\ 12\end{pmatrix}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the arc integral vanishes in the residue calculation of $\int_{-\infty}^\infty\frac{dx}{x^2 + 4}$, and why the method would need changing for $\int\frac{\cos x}{x^2 + 4}\,dx$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

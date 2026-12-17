@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 53 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 53. Rate each card and it comes back when it is due.
+> 58 flashcards for chapter 53. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,19 @@ Power?::$1 - \beta$.
 df for a $3\times4$ contingency table?::6.
 95% $z$ value?::1.96.
 MSE decomposition?::Variance + bias².
+
+## Theorems
+#flashcards/oc/ch53/theorems
+State the theorem: Neyman–Pearson lemma::For testing simple $H_0: \theta_0$ against simple $H_1: \theta_1$, the test that rejects when $L(\theta_1)/L(\theta_0) > k$ is the most powerful test of its size.
+Proof idea: Neyman–Pearson lemma::Compare with any other test $\phi$ of the same size: $\int(\phi_{NP} - \phi)(f_1 - kf_0) \ge 0$ pointwise, which rearranges to power($\phi_{NP}$) $\ge$ power($\phi$).
+State the theorem: Sampling distribution of the mean (normal)::If $X_1, \dots, X_n$ are i.i.d. $N(\mu, \sigma^2)$ then $\bar X \sim N(\mu, \sigma^2/n)$.
+Proof idea: Sampling distribution of the mean (normal)::A linear combination of independent normals is normal (mgfs multiply); the mean and variance follow from linearity and independence.
+State the theorem: Student's t result::For a normal sample, $\dfrac{\bar X - \mu}{S/\sqrt n} \sim t_{n-1}$.
+Proof idea: Student's t result::$\bar X$ and $S^2$ are independent with $(n-1)S^2/\sigma^2 \sim \chi^2_{n-1}$, and a $N(0, 1)$ divided by $\sqrt{\chi^2_{\nu}/\nu}$ independent of it is $t_\nu$ by definition.
+State the theorem: Unbiasedness of $S^2$::$S^2 = \dfrac{1}{n-1}\sum(X_i - \bar X)^2$ has $E(S^2) = \sigma^2$.
+Proof idea: Unbiasedness of $S^2$::$\sum(X_i - \bar X)^2 = \sum X_i^2 - n\bar X^2$; take expectations using $E(X_i^2) = \sigma^2 + \mu^2$ and $E(\bar X^2) = \sigma^2/n + \mu^2$ to get $(n - 1)\sigma^2$.
+State the theorem: Confidence interval duality::A $100(1-\alpha)\%$ confidence interval contains exactly the values $\theta_0$ that a size-$\alpha$ test would not reject.
+Proof idea: Confidence interval duality::Define the interval as the set of non-rejected $\theta_0$; then $P(\theta \in CI) = P(\text{test at the true }\theta\text{ does not reject}) = 1 - \alpha$.
 
 ## Explain why
 #flashcards/oc/ch53/why

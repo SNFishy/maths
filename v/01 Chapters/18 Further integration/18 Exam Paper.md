@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 18
 page: "paper"
 paper: "CH18"
-marks: 55
+marks: 61
 type: "paper"
 markscheme: "18 Mark Scheme"
 chapters: [18]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Further integration/
 
 > [!paper] CH18 · Chapter paper
 > **Chapter 18: Further integration**
-> Time allowed: **1 hour** · Total: **55 marks**
+> Time allowed: **1 hour** · Total: **61 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/18 Further integration/
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Further integration/18 Exam Paper.md", "code": "CH18", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/18 Further integration/18 Exam Paper.md", "code": "CH18", "mins": 60, "qs": [[1, 11], [2, 11], [3, 11], [4, 11], [5, 11], [6, 6]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Further integration/18 Exam Paper.md", "ms": "01 Chapters/18 Further integration/18 Mark Scheme.md", "code": "CH18", "marks": 55})
+await dv.view("_Scripts/grades", {"code": "CH18", "paper": "01 Chapters/18 Further integration/18 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 18})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH18", "where": "paper", "marks": 61, "ms": "01 Chapters/18 Further integration/18 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Further integration/18 Exam Paper.md", "ms": "01 Chapters/18 Further integration/18 Mark Scheme.md", "code": "CH18", "marks": 61})
 ```
 
 <span class="xq">1</span> This question is about **integration by parts**.
@@ -130,6 +140,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/18 Further integration/18
 >
 
 <span class="xp">(c)</span> Use the substitution $u = x^2 + 2$ to evaluate $\displaystyle\int_0^{2} x(x^2 + 2)^{4}\,dx$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A tank drains so that $\dfrac{dh}{dt} = -k\sqrt h$. Explain how to solve this, interpret the constant $k$, and say what the solution predicts about when the tank empties. <span class="xm">[6]</span>
 
 > [!answerlines|6]
 >

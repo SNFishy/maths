@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/51 Rings and fields/51 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH51", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH51 Mark Scheme · Chapter 51: Rings and fields
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -71,6 +76,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/51 Rings and fields/51 
 | 5 (c) | Answer: $7$ ✓ | 1 | B1 | Final answer $7$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | The moduli are coprime, so there is a unique solution mod 36. ✓ <br> Correct method ✓ <br> Answer: $9$ ✓ | 3 | M1 M1 A1 | Final answer $9$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | Euclidean algorithm for polynomials (or factorise). ✓ <br> Correct method ✓ <br> Answer: $x^{2} + 7 x + 12$ ✓ | 3 | M1 M1 A1 | Final answer $x^{2} + 7 x + 12$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | In $\mathbb Z_6$, $2 \times 3 = 0$ with $2, 3 \ne 0$: zero divisors ✓ <br> So it is not an integral domain ✓ <br> $7$ is prime, so every non-zero $a$ has $\gcd(a, 7) = 1$ and an inverse (Bézout) ✓ <br> Composite $n$ gives zero divisors; prime $n$ gives a field ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

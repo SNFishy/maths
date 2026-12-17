@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/58 Galois theory/58 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH58", "where": "ms", "marks": 55})
+```
+
 > [!ms] CH58 Mark Scheme · Chapter 58: Galois theory
-> Maximum mark **50**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -69,6 +74,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/58 Galois theory/58 Exa
 | 5 (b) | Let $x = \sqrt{2} + \sqrt{7}$ and isolate/square the surds ✓ <br> Correct method ✓ <br> Answer: $x^{4} - 18 x^{2} + 25$ ✓ | 3 | M1 M1 A1 | Final answer $x^{4} - 18 x^{2} + 25$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Constant term $21$ is not divisible by $49$ ✓ <br> Answer: yes ✓ | 2 | M1 A1 | Final answer $\text{yes}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | $\sqrt{8} = 2\sqrt{2}$ ✓ <br> Answer: $2$ ✓ | 2 | M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Trisecting $60°$ means constructing $\cos20°$ ✓ <br> $\cos3\theta = 4\cos^3\theta - 3\cos\theta$ gives $8c^3 - 6c - 1 = 0$ for $c = \cos20°$ ✓ <br> This cubic is irreducible over $\mathbb Q$ (no rational roots) ✓ <br> So $[\mathbb Q(c) : \mathbb Q] = 3$ ✓ <br> Constructible numbers have degree a power of 2, and 3 is not ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

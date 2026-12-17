@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/AP2-06
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-06 Paper.md", "code": "AP2-06", "mins": 120, "qs": [[1, 5], [2, 7], [3, 7], [4, 8], [5, 8], [6, 10], [7, 10], [8, 11], [9, 11], [10, 11], [11, 12]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/AP2-06 Paper.md", "code": "AP2-06", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 8], [5, 10], [6, 10], [7, 11], [8, 11], [9, 11], [10, 12], [11, 5]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "AP2-06", "paper": "06 Exam Prep/Practice Papers/AP2-06 Paper.md", "marks": 100, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "AP2-06", "where": "paper", "marks": 100, "ms": "06 Exam Prep/Practice Papers/AP2-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,19 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 Paper.md", "ms": "06 Exam Prep/Practice Papers/AP2-06 Mark Scheme.md", "code": "AP2-06", "marks": 100})
 ```
 
-<span class="xq">1</span> This question is about **the binomial distribution and hypothesis testing**.
-
-<span class="xp">(a)</span> $X \sim B(25, p)$. Find the critical region for a test of $H_0: p = 0.25$ against $H_1: p < 0.25$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $X \sim B(21, 0.2)$. Find $P(X \ge 7)$, to 4 decimal places. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **proof**.
+<span class="xq">1</span> This question is about **proof**.
 
 <span class="xp">(a)</span> Find the largest integer that divides $n \left(n^{2} + 2\right)$ for every integer $n$. <span class="xm">[3]</span>
 
@@ -74,7 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **probability**.
+<span class="xq">2</span> This question is about **probability**.
 
 <span class="xp">(a)</span> Of 129 students, 39 are left-handed and study maths, 32 are left-handed and do not, 21 are right-handed and study maths, and 37 are right-handed and do not. A maths student is chosen at random. Find the probability that they are left-handed. <span class="xm">[2]</span>
 
@@ -91,7 +89,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **differentiation**.
+<span class="xq">3</span> This question is about **differentiation**.
 
 <span class="xp">(a)</span> Find the gradient of $y = 2 x^{3} - x^{2} - 7 x - 9$ at the point where $x = 2$. <span class="xm">[2]</span>
 
@@ -108,7 +106,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">5</span> This question is about **the normal distribution**.
+<span class="xq">4</span> This question is about **the normal distribution**.
 
 <span class="xp">(a)</span> $H_0: \mu = 40$, $\sigma = 5$. A sample of $16$ has mean $38.94$. Find the test statistic $z$ to 3 s.f. <span class="xm">[3]</span>
 
@@ -125,7 +123,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **graphs and transformations**.
+<span class="xq">5</span> This question is about **graphs and transformations**.
 
 <span class="xp">(a)</span> The curve $y = f(x)$ has a maximum at $(3, 0)$. Write down the coordinates of the maximum point on $y = f(-x)$. <span class="xm">[2]</span>
 
@@ -152,7 +150,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **trigonometry**.
+<span class="xq">6</span> This question is about **trigonometry**.
 
 <span class="xp">(a)</span> In triangle $ABC$, $b = 3$, $c = 15$ and $A = 34°$. Find $a$ to 3 significant figures. <span class="xm">[3]</span>
 
@@ -174,7 +172,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **sampling and data**.
+<span class="xq">7</span> This question is about **sampling and data**.
 
 <span class="xp">(a)</span> Data are coded with $y = \dfrac{x  - 44}{2}$. The coded data have mean $-4$ and standard deviation $9$. Find the mean of $x$. <span class="xm">[2]</span>
 
@@ -201,7 +199,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **the binomial distribution and hypothesis testing**.
+<span class="xq">8</span> This question is about **the binomial distribution and hypothesis testing**.
 
 <span class="xp">(a)</span> $X \sim B(6, 0.4)$. Find $P(X \ge 5)$, to 4 decimal places. <span class="xm">[2]</span>
 
@@ -228,34 +226,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 > [!answerlines|2]
 >
 
-<span class="xq">10</span> This question is about **probability**.
+<span class="xq">9</span> This question is about **the binomial distribution and hypothesis testing**.
 
-<span class="xp">(a)</span> A bag holds $2$ red and $9$ blue counters. Two are taken without replacement. Find the probability of getting both red. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Of 142 students, 40 are left-handed and study maths, 39 are left-handed and do not, 35 are right-handed and study maths, and 28 are right-handed and do not. A maths student is chosen at random. Find the probability that they are left-handed. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> $P(A) = 0.6$, $P(B \mid A) = 0.5$ and $P(B \mid A') = 0.3$. Find $P(A \mid B)$ to 3 s.f. <span class="xm">[3]</span>
+<span class="xp">(a)</span> $X \sim B(25, p)$. Find the critical region for a test of $H_0: p = 0.25$ against $H_1: p < 0.25$ at the $5\%$ level. (Type it using x, e.g. x <= 3.) <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> $A$ and $B$ are independent with $P(A) = 0.5$ and $P(B) = 0.1$. Find the probability that both of $A$ and $B$ occur. <span class="xm">[2]</span>
+<span class="xp">(b)</span> $X \sim B(21, 0.2)$. Find $P(X \ge 7)$, to 4 decimal places. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> $P(A) = 0.45$, $P(B) = 0.5$ and $P(A \cap B) = 0.33$. Find $P(A \cup B)$. <span class="xm">[2]</span>
+<span class="xp">(c)</span> A test of $H_0: p = 0.4$ against $H_1: p > 0.4$ uses $n = 10$ trials and $5\%$ significance. $8$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
 
-> [!answerlines|2]
+> [!answerlines|4]
 >
 
-<span class="xq">11</span> This question is about **functions and modulus**.
+<span class="xp">(d)</span> A test of $H_0: p = 0.4$ against $H_1: p > 0.4$ uses $n = 20$ trials and $5\%$ significance. $11$ successes are seen. Find the $p$-value to 4 d.p. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">10</span> This question is about **functions and modulus**.
 
 <span class="xp">(a)</span> $f(x) = - 5 x - 5$ and $g(x) = x^{2} + 3$. Find $fg(-2)$. <span class="xm">[2]</span>
 
@@ -280,6 +273,13 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/AP2-06 P
 <span class="xp">(e)</span> Find $f^{-1}(x)$ for $f(x) = \ln{\left(x + 7 \right)}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">11</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Using the result that P(condition | positive) is only about $0.16$ when the test is 95% accurate, explain to a non-mathematician why a positive result is not as worrying as it seems. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

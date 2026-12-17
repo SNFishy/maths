@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y3-06 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Paper.md", "code": "Y3-06", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 10], [5, 11], [6, 12], [7, 12], [8, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Paper.md", "code": "Y3-06", "mins": 120, "qs": [[1, 4], [2, 6], [3, 8], [4, 10], [5, 10], [6, 11], [7, 13], [8, 14], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y3-06", "paper": "06 Exam Prep/Practice Papers/Y3-06 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y3-06", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y3-06 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -47,56 +57,17 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Pa
 
 <span class="xq">1</span> This question is about **metric spaces and topology**.
 
-<span class="xp">(a)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x$ and $g(x) = x^{2}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> $T(x) = \frac{3 x}{5} + 2$ is a contraction on $\mathbb R$. Find its unique fixed point. <span class="xm">[2]</span>
+<span class="xp">(a)</span> Find $d_\infty(\mathbf p, \mathbf q)$ (the sup metric) for $\mathbf p = (-2, 0)$ and $\mathbf q = (5, 5)$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> The interior of $S = [-4, 0)$ is an open interval $(p, q)$. Find $p + q$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find the length (Lebesgue measure) of the closure of $S = [1, 5)$ in $\mathbb R$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">2</span> This question is about **measure and integration**.
-
-<span class="xp">(a)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^1 x^n\,dx$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = -3\,\mathbf 1_{[0, 1)} + 0\,\mathbf 1_{[1, 5)} + 0\,\mathbf 1_{[5, 9)}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find $\|f\|_{2}$ on $[0, 1]$ for $f(x) = x^{4}$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **bayesian statistics**.
-
-<span class="xp">(a)</span> Prior $\mu \sim N(17, 1)$; data: $n = 5$ observations from $N(\mu, 9)$ with $\bar x = 13$. Find the posterior variance of $\mu$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Prior $p \sim \mathrm{Beta}(4, 5)$. You observe $3$ successes in $20$ trials. Find the posterior mean of $p$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Data: $4$ successes in $7$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{1}{2}$ against $H_0: p = \frac{1}{3}$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **galois theory**.
+<span class="xq">2</span> This question is about **galois theory**.
 
 <span class="xp">(a)</span> What is the order of the multiplicative group $\mathbb F_{3^{12}}^\times$? <span class="xm">[1]</span>
 
@@ -113,44 +84,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find $[\mathbb Q(\sqrt[3]{2}) : \mathbb Q]$. <span class="xm">[2]</span>
+<span class="xq">3</span> This question is about **measure and integration**.
 
-> [!answerlines|2]
->
-
-<span class="xp">(e)</span> Find $[\mathbb Q(\zeta_{8}) : \mathbb Q]$, where $\zeta_{8}$ is a primitive 8th root of unity. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **linear models**.
-
-<span class="xp">(a)</span> In simple linear regression, $\hat\beta_1 = 1.46$, $s = 2.96$ and $S_{xx} = 76$. Find the standard error of $\hat\beta_1$ (3 s.f.). <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> A linear model with $3$ parameters (including the intercept) is fitted to $n = 34$ observations. How many residual degrees of freedom are there? <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (0, 6), (4, 19), (5, 17), (6, 20), (8, 31), (10, 31), (12, 43). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
+<span class="xp">(a)</span> Find $\displaystyle\lim_{n \to \infty} \int_0^1 x^n\,dx$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> The fitted line is $\hat y = 4 - 2x$. Find the fitted value at $x = 9$. <span class="xm">[2]</span>
+<span class="xp">(b)</span> Find $\displaystyle\int \phi\,d\lambda$ for the simple function $\phi = -3\,\mathbf 1_{[0, 1)} + 0\,\mathbf 1_{[1, 5)} + 0\,\mathbf 1_{[5, 9)}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> A regression has total sum of squares $146$ and residual sum of squares $129$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
+<span class="xp">(c)</span> Find $\|f\|_{2}$ on $[0, 1]$ for $f(x) = x^{4}$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **likelihood theory**.
+<span class="xp">(d)</span> After $3$ steps of the middle-thirds Cantor construction on $[0, 1]$, how many closed intervals remain? <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">4</span> This question is about **likelihood theory**.
 
 <span class="xp">(a)</span> Find the Fisher information $I_n$ in a sample of $n = 1$ from $N(\mu, 4)$ (for $\mu$, variance known). <span class="xm">[2]</span>
 
@@ -172,39 +128,56 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> $n = 5$ Poisson observations have $\sum x_i = 22$. Evaluate the score $U(\lambda) = \ell'(\lambda)$ at $\lambda = 4$. <span class="xm">[2]</span>
+<span class="xq">5</span> This question is about **linear models**.
+
+<span class="xp">(a)</span> In simple linear regression, $\hat\beta_1 = 1.46$, $s = 2.96$ and $S_{xx} = 76$. Find the standard error of $\hat\beta_1$ (3 s.f.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **metric spaces and topology**.
-
-<span class="xp">(a)</span> Find $d_\infty(\mathbf p, \mathbf q)$ (the sup metric) for $\mathbf p = (-2, 0)$ and $\mathbf q = (5, 5)$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(b)</span> Find the length (Lebesgue measure) of the closure of $S = [1, 5)$ in $\mathbb R$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x^{2}$ and $g(x) = 4 x^{3}$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Fit $y = \beta_0 + \beta_1 x$ by least squares to (0, 6), (4, 19), (5, 17), (6, 20), (8, 31), (10, 31), (12, 43). Find $\hat\beta_0$ (3 s.f.). <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> $T(x) = \frac{x}{4} + 1$ is a contraction on $\mathbb R$. Find its unique fixed point. <span class="xm">[2]</span>
+<span class="xp">(c)</span> The fitted line is $\hat y = 4 - 2x$. Find the fitted value at $x = 9$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(e)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = 3 x$ and $g(x) = x^{2}$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> A regression has total sum of squares $146$ and residual sum of squares $129$. Find $R^2$ (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">6</span> This question is about **metric spaces and topology**.
+
+<span class="xp">(a)</span> Find $d_\infty(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$ for $f(x) = x$ and $g(x) = x^{2}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">8</span> This question is about **markov chains and stochastic processes**.
+<span class="xp">(b)</span> $T(x) = \frac{3 x}{5} + 2$ is a contraction on $\mathbb R$. Find its unique fixed point. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> The interior of $S = [-4, 0)$ is an open interval $(p, q)$. Find $p + q$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find $d_\infty(\mathbf p, \mathbf q)$ (the sup metric) for $\mathbf p = (4, 3)$ and $\mathbf q = (1, -4)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Find $d_\infty(\mathbf p, \mathbf q)$ (the sup metric) for $\mathbf p = (0, 5, -5)$ and $\mathbf q = (-5, -4, -4)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">7</span> This question is about **markov chains and stochastic processes**.
 
 <span class="xp">(a)</span> For the irreducible chain with $P = \left(\begin{matrix}\frac{1}{2} & \frac{1}{2}\\\frac{3}{5} & \frac{2}{5}\end{matrix}\right)$, find the mean return time to state $1$. <span class="xm">[3]</span>
 
@@ -229,6 +202,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y3-06 Pa
 <span class="xp">(e)</span> Events occur as a Poisson process of rate $0.5$ per hour. Find the probability that the first event happens after time $2$ hours (3 s.f.). <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">8</span> This question is about **bayesian statistics**.
+
+<span class="xp">(a)</span> Prior $\mu \sim N(17, 1)$; data: $n = 5$ observations from $N(\mu, 9)$ with $\bar x = 13$. Find the posterior variance of $\mu$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Prior $p \sim \mathrm{Beta}(4, 5)$. You observe $3$ successes in $20$ trials. Find the posterior mean of $p$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Data: $4$ successes in $7$ Bernoulli trials. Find the Bayes factor $B_{10}$ for $H_1: p = \frac{1}{2}$ against $H_0: p = \frac{1}{3}$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> Prior $\lambda \sim \mathrm{Gamma}(2, 2)$ (shape, rate). Poisson data: $n = 4$, $\sum x_i = 18$. Find the posterior mean of $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(e)</span> A condition has prevalence $\frac{1}{100}$. A test has sensitivity $\frac{99}{100}$ and specificity $\frac{9}{10}$. Find $P(\text{condition} \mid +)$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why $[0, 1]$ is compact but $(0, 1)$ is not, using open covers. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

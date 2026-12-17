@@ -5,7 +5,7 @@ paper: "Y1-20"
 marks: 80
 type: "paper"
 markscheme: "Y1-20 Mark Scheme"
-chapters: [37, 38, 39, 41, 42, 43, 44, 45, 46]
+chapters: [37, 38, 39, 41, 42, 43, 45, 46]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-20 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Paper.md", "code": "Y1-20", "mins": 120, "qs": [[1, 3], [2, 7], [3, 7], [4, 8], [5, 9], [6, 10], [7, 11], [8, 12], [9, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Paper.md", "code": "Y1-20", "mins": 120, "qs": [[1, 7], [2, 7], [3, 8], [4, 9], [5, 10], [6, 11], [7, 12], [8, 12], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y1-20", "paper": "06 Exam Prep/Practice Papers/Y1-20 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-20", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y1-20 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,14 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y1-20 Mark Scheme.md", "code": "Y1-20", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **ordinary differential equations**.
-
-<span class="xp">(a)</span> Use Euler's method with step $h = 0.2$ to estimate $y(0.4)$ for $y' = x y$, $y(0) = 3$. Give 4 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **logic, sets and proof**.
+<span class="xq">1</span> This question is about **logic, sets and proof**.
 
 <span class="xp">(a)</span> How many injective functions are there from a set of size $3$ to a set of size $5$? <span class="xm">[1]</span>
 
@@ -79,7 +82,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">3</span> This question is about **probability and random variables**.
+<span class="xq">2</span> This question is about **probability and random variables**.
 
 <span class="xp">(a)</span> $T \sim \mathrm{Exp}(2)$. Find $P(T > 1)$ to 4 d.p. <span class="xm">[2]</span>
 
@@ -96,7 +99,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">4</span> This question is about **integration techniques and applications**.
+<span class="xq">3</span> This question is about **integration techniques and applications**.
 
 <span class="xp">(a)</span> Express $\dfrac{- x^{2} + 8 x - 1}{(x - 1)(x^2 + 1)}$ in partial fractions. <span class="xm">[4]</span>
 
@@ -108,7 +111,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">5</span> This question is about **linear systems and vector spaces**.
+<span class="xq">4</span> This question is about **linear systems and vector spaces**.
 
 <span class="xp">(a)</span> Find the rank of $\left(\begin{matrix}0 & 0 & 0 & 0\\-3 & -2 & 0 & 1\\-9 & -6 & 0 & 3\end{matrix}\right)$. <span class="xm">[2]</span>
 
@@ -130,7 +133,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">6</span> This question is about **groups**.
+<span class="xq">5</span> This question is about **groups**.
 
 <span class="xp">(a)</span> Find the order of $15$ in the group $(\mathbb Z_{23}, +)$. <span class="xm">[2]</span>
 
@@ -157,7 +160,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **sequences and limits**.
+<span class="xq">6</span> This question is about **sequences and limits**.
 
 <span class="xp">(a)</span> Find $\displaystyle\lim_{n\to\infty} \frac{- 3 n^{2} - 7}{3 n^{2} + 2 n}$. <span class="xm">[2]</span>
 
@@ -184,7 +187,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **series and convergence**.
+<span class="xq">7</span> This question is about **series and convergence**.
 
 <span class="xp">(a)</span> Find the radius of convergence of $\displaystyle\sum_{n\ge1} \dfrac{5^n x^n}{n^1}$. <span class="xm">[3]</span>
 
@@ -211,7 +214,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **eigenvalues and diagonalisation**.
+<span class="xq">8</span> This question is about **eigenvalues and diagonalisation**.
 
 <span class="xp">(a)</span> Find an eigenvector of $\left(\begin{matrix}-5 & 2\\-4 & 1\end{matrix}\right)$ for the eigenvalue $\lambda = -3$. (Any non-zero multiple is fine.) <span class="xm">[3]</span>
 
@@ -223,19 +226,21 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y1-20 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> A $3\times3$ matrix has eigenvalues $-5, 4, 1$. Find its trace. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(d)</span> $\mathbf A = \left(\begin{matrix}-11 & 8\\-16 & 13\end{matrix}\right)$. Use diagonalisation to find the $(2, 2)$ entry of $\mathbf A^{4}$. <span class="xm">[4]</span>
+<span class="xp">(c)</span> $\mathbf A = \left(\begin{matrix}-11 & 8\\-16 & 13\end{matrix}\right)$. Use diagonalisation to find the $(2, 2)$ entry of $\mathbf A^{4}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(e)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}5 & 3\\-4 & -2\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
+<span class="xp">(d)</span> Find the characteristic polynomial $\det(\mathbf A - \lambda\mathbf I)$ of $\mathbf A = \left(\begin{matrix}5 & 3\\-4 & -2\end{matrix}\right)$, in terms of $\lambda$. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why a group of prime order $p$ must be cyclic. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

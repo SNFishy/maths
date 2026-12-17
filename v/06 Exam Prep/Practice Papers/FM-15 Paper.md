@@ -2,7 +2,7 @@
 cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 page: "paper"
 paper: "FM-15"
-marks: 75
+marks: 76
 type: "paper"
 markscheme: "FM-15 Mark Scheme"
 chapters: [28, 29, 30, 32, 34, 35, 36]
@@ -24,7 +24,7 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-15 
 
 > [!paper] FM-15 · A-level Further Mathematics practice paper (OCR style)
 > **Further Mathematics · Core Pure · Paper 15**
-> Time allowed: **1 hour 30 minutes** · Total: **75 marks**
+> Time allowed: **1 hour 30 minutes** · Total: **76 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -37,61 +37,25 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-15 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "code": "FM-15", "mins": 90, "qs": [[1, 7], [2, 8], [3, 11], [4, 12], [5, 12], [6, 12], [7, 13]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "code": "FM-15", "mins": 90, "qs": [[1, 10], [2, 12], [3, 12], [4, 12], [5, 13], [6, 13], [7, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md", "code": "FM-15", "marks": 75})
+await dv.view("_Scripts/grades", {"code": "FM-15", "paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "marks": 76, "mins": 90})
 ```
 
-<span class="xq">1</span> This question is about **hyperbolic functions**.
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "FM-15", "where": "paper", "marks": 76, "ms": "06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md"})
+```
 
-<span class="xp">(a)</span> Solve $\cosh x = \frac{13}{12}$, giving exact answers. <span class="xm">[3]</span>
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md", "code": "FM-15", "marks": 76})
+```
 
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the exact value of $\cosh(\ln{\left(5 \right)})$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find $\operatorname{arcosh}\,\frac{5}{4}$ in logarithmic form. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">2</span> This question is about **complex numbers**.
-
-<span class="xp">(a)</span> Find the square roots of $7 + 24 i$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Solve $x^{2} + 1 = 0$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> Find the Cartesian equation of the locus $|z - 2 - 3i| = 6$, with $z = x + iy$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">3</span> This question is about **differential equations**.
-
-<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + y = 4$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
->
-
-<span class="xp">(b)</span> Solve $\dfrac{d^2y}{dx^2}  - 2\dfrac{dy}{dx}  + 1y = 0$ given $y(0) = -1$ and $y'(0) = 0$. <span class="xm">[6]</span>
-
-> [!answerlines|6]
->
-
-<span class="xq">4</span> This question is about **further calculus**.
+<span class="xq">1</span> This question is about **further calculus**.
 
 <span class="xp">(a)</span> Find the mean value of $\sin{\left(x \right)}$ over $[0, \pi]$. <span class="xm">[3]</span>
 
@@ -108,12 +72,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Find $\displaystyle\int \frac{1}{\sqrt{9 - x^{2}}}\,dx$. <span class="xm">[2]</span>
-
-> [!answerlines|2]
->
-
-<span class="xq">5</span> This question is about **maclaurin series and limits**.
+<span class="xq">2</span> This question is about **maclaurin series and limits**.
 
 <span class="xp">(a)</span> Find the Maclaurin series of $\frac{1}{1 - 3 x}$ up to and including the $x^3$ term. <span class="xm">[4]</span>
 
@@ -135,7 +94,24 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Pa
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **matrices**.
+<span class="xq">3</span> This question is about **differential equations**.
+
+<span class="xp">(a)</span> Solve $\dfrac{dy}{dx} + y = 4$ with $y = 2$ when $x = 0$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xp">(b)</span> A particle moves with $\ddot x = -4x$ and amplitude $7$ m. Find its maximum acceleration (3 s.f.). <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Solve $\dfrac{dy}{dx} + y = 3$ with $y = 1$ when $x = 0$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
+>
+
+<span class="xq">4</span> This question is about **matrices**.
 
 <span class="xp">(a)</span> Find $k$ such that $\begin{pmatrix} 1 & 4 \\ -2 & k \end{pmatrix}$ is singular. <span class="xm">[2]</span>
 
@@ -162,7 +138,7 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Pa
 > [!answerlines|2]
 >
 
-<span class="xq">7</span> This question is about **induction, series and roots of polynomials**.
+<span class="xq">5</span> This question is about **induction, series and roots of polynomials**.
 
 <span class="xp">(a)</span> Prove by induction that $3^n - 1$ is divisible by $2$ for all positive integers $n$. As a check, find $(3^{6} - 1) \div 2$. <span class="xm">[5]</span>
 
@@ -180,6 +156,40 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Pa
 >
 
 <span class="xp">(d)</span> Use the method of differences, with $\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}$, to find $\displaystyle\sum_{r=1}^{48} \dfrac{1}{r(r+1)}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **complex numbers**.
+
+<span class="xp">(a)</span> Find the square roots of $7 + 24 i$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Solve $x^{2} + 1 = 0$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(c)</span> Find the Cartesian equation of the locus $|z - 2 - 3i| = 6$, with $z = x + iy$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Write $(-5 + 4 i)(-3 - 5 i)$ in the form $a + bi$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Use de Moivre's theorem to write $\left[\sqrt{2}\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right)\right]^{4}$ in the form $a + bi$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">7</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> A hanging cable takes the shape $y = a\cosh\frac{x}{a}$. Explain why this is not a parabola, and why the two are similar near the lowest point. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

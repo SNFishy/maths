@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 43
 page: "paper"
 paper: "CH43"
-marks: 51
+marks: 56
 type: "paper"
 markscheme: "43 Mark Scheme"
 chapters: [43]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/43 Eigenvalues and diag
 
 > [!paper] CH43 · Chapter paper
 > **Chapter 43: Eigenvalues and diagonalisation**
-> Time allowed: **1 hour** · Total: **51 marks**
+> Time allowed: **1 hour** · Total: **56 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/43 Eigenvalues and diag
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "code": "CH43", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 11], [5, 10]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "code": "CH43", "mins": 60, "qs": [[1, 10], [2, 10], [3, 10], [4, 11], [5, 10], [6, 5]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "ms": "01 Chapters/43 Eigenvalues and diagonalisation/43 Mark Scheme.md", "code": "CH43", "marks": 51})
+await dv.view("_Scripts/grades", {"code": "CH43", "paper": "01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "marks": 56, "mins": 60, "chapter": 43})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH43", "where": "paper", "marks": 56, "ms": "01 Chapters/43 Eigenvalues and diagonalisation/43 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/43 Eigenvalues and diagonalisation/43 Exam Paper.md", "ms": "01 Chapters/43 Eigenvalues and diagonalisation/43 Mark Scheme.md", "code": "CH43", "marks": 56})
 ```
 
 <span class="xq">1</span> This question is about **eigenvalues**.
@@ -152,6 +162,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/43 Eigenvalues and diagon
 <span class="xp">(c)</span> $\mathbf A = \left(\begin{matrix}1 & 4\\-2 & -5\end{matrix}\right)$. Use diagonalisation to find the $(2, 1)$ entry of $\mathbf A^{8}$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain how diagonalisation makes it easy to compute $A^{100}$, and what the eigenvalues tell you about the long-term behaviour of $A^n\mathbf x$. <span class="xm">[5]</span>
+
+> [!answerlines|6]
 >
 
 > [!pagefoot]

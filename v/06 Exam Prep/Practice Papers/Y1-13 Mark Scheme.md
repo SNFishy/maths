@@ -19,6 +19,11 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-13 Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y1-13", "where": "ms", "marks": 80})
+```
+
 > [!ms] Y1-13 Mark Scheme · University Year 1 examination · Paper 13
 > Maximum mark **80**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
@@ -27,25 +32,23 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-13 
 ### Question 1
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 1 (a) | $P(T > t) = e^{-\lambda t}$ ✓ <br> Answer: $0.9999$ ✓ | 2 | M1 A1 | Final answer $0.9999$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (b) | $\displaystyle\int f(x)\,dx = 1$ ✓ <br> Answer: $\frac{1}{8}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{8}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 1 (c) | $P(X = k) = \dfrac{e^{-\lambda}\lambda^k}{k!}$ ✓ <br> Answer: $0.2707$ ✓ | 2 | M1 A1 | Final answer $0.2707$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 1 (a) | $h = 1$ ✓ <br> $\dfrac h3[y_0 + 4(y_1 + y_3 + \cdots) + 2(y_2 + \cdots) + y_n]$ ✓ <br> Answer: $0.8299$ ✓ | 3 | M1 M1 A1 | Final answer $0.8299$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 2
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 2 (a) | Answer: $16$ ✓ | 1 | B1 | Final answer $16$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (b) | Answer: $2$ ✓ | 1 | B1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (c) | Answer: $26$ ✓ | 1 | B1 | Final answer $26$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (d) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $12$ ✓ | 2 | M1 A1 | Final answer $12$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 2 (e) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $21$ ✓ | 2 | M1 A1 | Final answer $21$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (a) | $P(T > t) = e^{-\lambda t}$ ✓ <br> Answer: $0.9999$ ✓ | 2 | M1 A1 | Final answer $0.9999$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (b) | $\displaystyle\int f(x)\,dx = 1$ ✓ <br> Answer: $\frac{1}{8}$ ✓ | 2 | M1 A1 | Final answer $\frac{1}{8}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 2 (c) | $P(X = k) = \dfrac{e^{-\lambda}\lambda^k}{k!}$ ✓ <br> Answer: $0.2707$ ✓ | 2 | M1 A1 | Final answer $0.2707$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 3
 | Question | Answer | Marks | AO | Guidance |
 |---|---|---|---|---|
-| 3 (a) | $h = 1$ ✓ <br> $\dfrac h3[y_0 + 4(y_1 + y_3 + \cdots) + 2(y_2 + \cdots) + y_n]$ ✓ <br> Answer: $0.8299$ ✓ | 3 | M1 M1 A1 | Final answer $0.8299$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (b) | $p = \frac{3}{2} > 1$ ✓ <br> Answer: $2$ ✓ | 2 | M1 A1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
-| 3 (c) | $p = 2 > 1$ ✓ <br> Answer: $1$ ✓ | 2 | M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (a) | Answer: $16$ ✓ | 1 | B1 | Final answer $16$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (b) | Answer: $2$ ✓ | 1 | B1 | Final answer $2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (c) | Answer: $26$ ✓ | 1 | B1 | Final answer $26$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (d) | Use the extended Euclidean algorithm (or trial). ✓ <br> Answer: $12$ ✓ | 2 | M1 A1 | Final answer $12$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+| 3 (e) | Repeatedly replace the larger number by its remainder on division by the smaller. ✓ <br> Answer: $21$ ✓ | 2 | M1 A1 | Final answer $21$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 
 ### Question 4
 | Question | Answer | Marks | AO | Guidance |
@@ -94,6 +97,11 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y1-13 
 | 9 (b) | Integrating factor $x$ ✓ <br> $(xy)' = 4x^2$ ✓ <br> Correct method ✓ <br> Answer: $y = \frac{4 \left(x^{3} + 2\right)}{3 x}$ ✓ | 4 | M1 M1 M1 A1 | Final answer $y = \frac{4 \left(x^{3} + 2\right)}{3 x}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (c) | $y_{n+1} = y_n + h f(x_n, y_n)$ ✓ <br> Correct method ✓ <br> Answer: $2.5000$ ✓ | 3 | M1 M1 A1 | Final answer $2.5000$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 9 (d) | $T = 22 + 74e^{-kt}$ ✓ <br> $k = 0.01305$ ✓ <br> Correct method ✓ <br> Answer: $61.9$ ✓ | 4 | M1 M1 M1 A1 | Final answer $61.9$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 10
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 10 (a) | Take any non-identity element $g$ ✓ <br> The order of $g$ divides $p$ (Lagrange) ✓ <br> It is not $1$, so it is $p$ ✓ <br> So $\langle g\rangle$ is the whole group: cyclic ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 61 · Flashcards
 
 > [!lede]
-> 51 flashcards for chapter 61. Rate each card and it comes back when it is due.
+> 61 flashcards for chapter 61. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -75,6 +75,19 @@ Trace of the hat matrix?::$p$.
 Link for logistic regression?::Logit.
 Residuals are orthogonal to?::The columns of $X$.
 $R^2 = 0.8$ means?::80% of variation in $y$ explained.
+
+## Theorems
+#flashcards/oc/ch61/theorems
+State the theorem: Least squares estimator::In $\mathbf Y = X\boldsymbol\beta + \boldsymbol\varepsilon$ with $X$ of full column rank, the least squares estimate is $\hat{\boldsymbol\beta} = (X^TX)^{-1}X^T\mathbf Y$.
+Proof idea: Least squares estimator::Minimise $\lVert\mathbf Y - X\boldsymbol\beta\rVert^2$: the residual must be orthogonal to the column space of $X$, giving the normal equations $X^TX\hat{\boldsymbol\beta} = X^T\mathbf Y$.
+State the theorem: Gauss–Markov theorem::If the errors have mean $0$, equal variance and are uncorrelated, the least squares estimator is the best linear unbiased estimator (BLUE).
+Proof idea: Gauss–Markov theorem::Write another linear unbiased estimator as $(A + D)\mathbf Y$ with $DX = 0$; its variance is $\sigma^2\big((X^TX)^{-1} + DD^T\big)$, and $DD^T$ is positive semidefinite.
+State the theorem: Distribution of $\hat{\boldsymbol\beta}$::With normal errors $\boldsymbol\varepsilon \sim N(\mathbf 0, \sigma^2I)$: $\hat{\boldsymbol\beta} \sim N\big(\boldsymbol\beta, \sigma^2(X^TX)^{-1}\big)$.
+Proof idea: Distribution of $\hat{\boldsymbol\beta}$::$\hat{\boldsymbol\beta}$ is a linear map of the normal vector $\mathbf Y$; its mean is $\boldsymbol\beta$ and its covariance is $A(\sigma^2I)A^T$ with $A = (X^TX)^{-1}X^T$.
+State the theorem: Unbiased error variance::$\hat\sigma^2 = \dfrac{\text{RSS}}{n - p}$ is unbiased for $\sigma^2$.
+Proof idea: Unbiased error variance::$\text{RSS} = \boldsymbol\varepsilon^T(I - H)\boldsymbol\varepsilon$ with $H$ the hat matrix; $E(\text{RSS}) = \sigma^2\operatorname{tr}(I - H) = \sigma^2(n - p)$.
+State the theorem: Hat matrix is a projection::$H = X(X^TX)^{-1}X^T$ is symmetric and idempotent, and $\operatorname{tr}H = p$.
+Proof idea: Hat matrix is a projection::$H^2 = H$ by direct multiplication; the trace is $\operatorname{tr}\big((X^TX)^{-1}X^TX\big) = \operatorname{tr}I_p = p$ by cycling.
 
 ## Explain why
 #flashcards/oc/ch61/why

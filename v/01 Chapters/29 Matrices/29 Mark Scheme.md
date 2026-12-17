@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/29 Matrices/29 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH29", "where": "ms", "marks": 59})
+```
+
 > [!ms] CH29 Mark Scheme · Chapter 29: Matrices
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **59**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -67,6 +72,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/29 Matrices/29 Exam Pap
 | 5 (b) | $\det = 21$ ✓ <br> Correct method ✓ <br> Answer: $\left(\begin{matrix}- \frac{1}{7} & - \frac{2}{21}\\\frac{1}{7} & - \frac{5}{21}\end{matrix}\right)$ ✓ | 3 | M1 M1 A1 | Final answer $\left(\begin{matrix}- \frac{1}{7} & - \frac{2}{21}\\\frac{1}{7} & - \frac{5}{21}\end{matrix}\right)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | $\det = -5k - (4)(3) = 0$ ✓ <br> Answer: $- \frac{12}{5}$ ✓ | 2 | M1 A1 | Final answer $- \frac{12}{5}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Find the images of $(1, 0)$ and $(0, 1)$; they are the columns. ✓ <br> Answer: $\left(\begin{matrix}0 & 1\\1 & 0\end{matrix}\right)$ ✓ | 2 | M1 A1 | Final answer $\left(\begin{matrix}0 & 1\\1 & 0\end{matrix}\right)$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Areas are multiplied by $\lvert{-3}\rvert = 3$ ✓ <br> The negative sign means orientation is reversed (a reflection is involved) ✓ <br> Determinant $0$: the plane is squashed onto a line or point ✓ <br> The matrix has no inverse ✓ <br> The equations have no solution or infinitely many ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

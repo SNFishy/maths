@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/35 Further calculus/35 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH35", "where": "ms", "marks": 58})
+```
+
 > [!ms] CH35 Mark Scheme · Chapter 35: Further calculus
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **58**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -65,6 +70,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/35 Further calculus/35 
 | 5 (b) | Replace the problem limit by $t$ and let $t$ tend to it. ✓ <br> Correct method ✓ <br> Answer: $1$ ✓ | 3 | M1 M1 A1 | Final answer $1$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Standard integral (formula book). ✓ <br> Answer: $\frac{\arctan{\left(\frac{x}{4} \right)}}{4} + c$ ✓ | 2 | M1 A1 | Final answer $\frac{\arctan{\left(\frac{x}{4} \right)}}{4} + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Standard integral (formula book). ✓ <br> Answer: $\frac{\arctan{\left(\frac{x}{5} \right)}}{5} + c$ ✓ | 2 | M1 A1 | Final answer $\frac{\arctan{\left(\frac{x}{5} \right)}}{5} + c$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | Write each as a limit as $b \to \infty$ ✓ <br> $\int_1^b x^{-2}\,dx = 1 - \frac1b \to 1$ ✓ <br> $\int_1^b x^{-1}\,dx = \ln b \to \infty$ ✓ <br> Tending to zero is not enough: $\frac1x$ decays too slowly ✓ | 4 | B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -3,7 +3,7 @@ cssclasses: ["oc-paper", "oc-site", "oc-exam", "oc-xpaper"]
 chapter: 16
 page: "paper"
 paper: "CH16"
-marks: 53
+marks: 57
 type: "paper"
 markscheme: "16 Mark Scheme"
 chapters: [16]
@@ -28,7 +28,7 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Radians and trigonom
 
 > [!paper] CH16 · Chapter paper
 > **Chapter 16: Radians and trigonometric identities**
-> Time allowed: **1 hour** · Total: **53 marks**
+> Time allowed: **1 hour** · Total: **57 marks**
 >
 > **Instructions**
 > - Answer **all** the questions. The number of marks for each part is shown in brackets [ ].
@@ -41,12 +41,22 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/16 Radians and trigonom
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "code": "CH16", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 10], [5, 11]]})
+await dv.view("_Scripts/timer", {"paper": "01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "code": "CH16", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 10], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "ms": "01 Chapters/16 Radians and trigonometric identities/16 Mark Scheme.md", "code": "CH16", "marks": 53})
+await dv.view("_Scripts/grades", {"code": "CH16", "paper": "01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "marks": 57, "mins": 60, "chapter": 16})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH16", "where": "paper", "marks": 57, "ms": "01 Chapters/16 Radians and trigonometric identities/16 Mark Scheme.md"})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Radians and trigonometric identities/16 Exam Paper.md", "ms": "01 Chapters/16 Radians and trigonometric identities/16 Mark Scheme.md", "code": "CH16", "marks": 57})
 ```
 
 <span class="xq">1</span> This question is about **compound angle formulae**.
@@ -162,6 +172,13 @@ await dv.view("_Scripts/xmark", {"paper": "01 Chapters/16 Radians and trigonomet
 <span class="xp">(e)</span> A sector has radius $16$ cm and angle $0.4$ radians. Find its arc length. <span class="xm">[2]</span>
 
 > [!answerlines|2]
+>
+
+<span class="xq">6</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> Explain why the small-angle approximation $\sin\theta \approx \theta$ only works when $\theta$ is in radians, and how accurate it is for $\theta = 0.1$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
 >
 
 > [!pagefoot]

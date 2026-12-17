@@ -5,7 +5,7 @@ paper: "Y2-17"
 marks: 80
 type: "paper"
 markscheme: "Y2-17 Mark Scheme"
-chapters: [47, 48, 49, 50, 51, 52, 53, 54, 55]
+chapters: [47, 48, 50, 51, 52, 53, 54, 55]
 tags: ["oc/paper"]
 ---
 
@@ -37,7 +37,17 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/Y2-17 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Paper.md", "code": "Y2-17", "mins": 120, "qs": [[1, 7], [2, 7], [3, 7], [4, 8], [5, 8], [6, 10], [7, 11], [8, 11], [9, 11]]})
+await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Paper.md", "code": "Y2-17", "mins": 120, "qs": [[1, 6], [2, 7], [3, 8], [4, 8], [5, 10], [6, 12], [7, 12], [8, 13], [9, 4]]})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/grades", {"code": "Y2-17", "paper": "06 Exam Prep/Practice Papers/Y2-17 Paper.md", "marks": 80, "mins": 120})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "Y2-17", "where": "paper", "marks": 80, "ms": "06 Exam Prep/Practice Papers/Y2-17 Mark Scheme.md"})
 ```
 
 ```dataviewjs
@@ -45,48 +55,7 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Paper.md", "ms": "06 Exam Prep/Practice Papers/Y2-17 Mark Scheme.md", "code": "Y2-17", "marks": 80})
 ```
 
-<span class="xq">1</span> This question is about **multivariable calculus**.
-
-<span class="xp">(a)</span> Evaluate $\displaystyle\iint_D x^{2} + y^{2}\,dA$ where $D$ is the disc $x^2 + y^2 \le 1$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Find the directional derivative of $f = x^{2} - 2 x y + y^{2}$ at $(0, -2)$ in the direction of $\begin{pmatrix}1 \\ 1\end{pmatrix}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">2</span> This question is about **statistical inference**.
-
-<span class="xp">(a)</span> A sample of $10$ has $\bar x = 41.69$ and $s = 5.66$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> An estimator has bias $-2$ and variance $0.5$. Find its mean squared error. <span class="xm">[1]</span>
-
-> [!answerlines|2]
->
-
-<span class="xp">(c)</span> A sample of $50$ from $N(\mu, 5^2)$ has mean $11.8$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">3</span> This question is about **vector calculus**.
-
-<span class="xp">(a)</span> $\mathbf F = (- 6 x y + z, - 3 x^{2} + z^{2}, x + 2 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x + y, y - z, - z)$ through the surface of the cube $[0, 3]^3$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">4</span> This question is about **inner product spaces**.
+<span class="xq">1</span> This question is about **inner product spaces**.
 
 <span class="xp">(a)</span> Apply Gram–Schmidt to $\mathbf v_1 = \begin{pmatrix}-2 \\ 2 \\ 1\end{pmatrix}$, $\mathbf v_2 = \begin{pmatrix}-1 \\ 2 \\ 1\end{pmatrix}$. Find the second orthogonal vector $\mathbf w_2$ (before normalising; any non-zero multiple is fine). <span class="xm">[3]</span>
 
@@ -98,46 +67,29 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(c)</span> Find the gradient of the least-squares line through the points $(2, 10)$, $(3, 11)$, $(6, 18)$, $(8, 22)$. Give 3 s.f. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">5</span> This question is about **rings and fields**.
-
-<span class="xp">(a)</span> Is $x^{2} + x + 2$ irreducible over $\mathbb F_{3}$? <span class="xm">[2]</span>
+<span class="xp">(c)</span> $W$ is a subspace of $\mathbb R^{5}$ with $\dim W = 1$. Find $\dim W^\perp$. <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the smallest non-negative $x$ with $x \equiv 0 \pmod{5}$ and $x \equiv 4 \pmod{11}$. <span class="xm">[3]</span>
+<span class="xp">(d)</span> $W$ is a subspace of $\mathbb R^{5}$ with $\dim W = 4$. Find $\dim W^\perp$. <span class="xm">[1]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">2</span> This question is about **multivariable calculus**.
+
+<span class="xp">(a)</span> Evaluate $\displaystyle\iint_D x^{2} + y^{2}\,dA$ where $D$ is the disc $x^2 + y^2 \le 1$. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Find the monic gcd of $x^{3} - 3 x^{2} - 4 x$ and $x^{3} - 5 x^{2} + 4 x$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+<span class="xp">(b)</span> Find the directional derivative of $f = x^{2} - 2 x y + y^{2}$ at $(0, -2)$ in the direction of $\begin{pmatrix}1 \\ 1\end{pmatrix}$. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">6</span> This question is about **fourier series and pdes**.
-
-<span class="xp">(a)</span> For $f(x) = \operatorname{sgn}(x)$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{4}$. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(b)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$. <span class="xm">[4]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 9u_{xx}$ with $u(x, 0) = e^{- x^{2}}$ and $u_t(x, 0) = 0$ to find $u(1, 2)$ (4 s.f.). <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xq">7</span> This question is about **numerical analysis**.
+<span class="xq">3</span> This question is about **numerical analysis**.
 
 <span class="xp">(a)</span> How many bisection steps guarantee an interval of width at most $0.001$ starting from $[0, 1]$? <span class="xm">[2]</span>
 
@@ -154,17 +106,12 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Pa
 > [!answerlines|4]
 >
 
-<span class="xp">(d)</span> Use one step of Heun's method (RK2) with $h = 0.2$ on $y' = - x^{2} + y$, $y(0) = 2$. Give $y_1$ to 5 d.p. <span class="xm">[3]</span>
-
-> [!answerlines|4]
->
-
-<span class="xp">(e)</span> For the composite trapezium rule (error $O(h^2)$), by what factor does the error shrink when $h$ is divided by $10$? <span class="xm">[1]</span>
+<span class="xp">(d)</span> For Euler's method (global error $O(h)$), by what factor does the error shrink when $h$ is divided by $10$? <span class="xm">[1]</span>
 
 > [!answerlines|2]
 >
 
-<span class="xq">8</span> This question is about **joint distributions and limit theorems**.
+<span class="xq">4</span> This question is about **joint distributions and limit theorems**.
 
 <span class="xp">(a)</span> $X \sim N(18, 64)$ and $Y \sim N(43, 4)$ are independent. Find $P(X + Y < 59)$ to 4 d.p. <span class="xm">[3]</span>
 
@@ -181,24 +128,102 @@ await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/Y2-17 Pa
 > [!answerlines|2]
 >
 
-<span class="xp">(d)</span> $X_1, \ldots, X_{64}$ are iid with mean $21$ and SD $7$. Use the CLT to estimate $P(\bar X < 20.562)$, to 3 s.f. <span class="xm">[3]</span>
+<span class="xq">5</span> This question is about **statistical inference**.
+
+<span class="xp">(a)</span> A sample of $10$ has $\bar x = 41.69$ and $s = 5.66$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xq">9</span> This question is about **complex analysis**.
+<span class="xp">(b)</span> An estimator has bias $-2$ and variance $0.5$. Find its mean squared error. <span class="xm">[1]</span>
 
-<span class="xp">(a)</span> Evaluate $\displaystyle\int_{-\infty}^{\infty} \frac{dx}{(x^2 + 25)^2}$. <span class="xm">[5]</span>
-
-> [!answerlines|6]
+> [!answerlines|2]
 >
 
-<span class="xp">(b)</span> Find the coefficient of $z^{-1}$ in the Laurent series of $\frac{\sin{\left(z \right)}}{z^{6}}$ about $z = 0$. <span class="xm">[3]</span>
+<span class="xp">(c)</span> A sample of $50$ from $N(\mu, 5^2)$ has mean $11.8$. Find a $95\%$ confidence interval for $\mu$ (3 s.f.). Type lower, upper. <span class="xm">[3]</span>
 
 > [!answerlines|4]
 >
 
-<span class="xp">(c)</span> Evaluate $\displaystyle\oint_{|z| = 3.5} \frac{dz}{(z - 3)(z - 6)}$ (anticlockwise). <span class="xm">[3]</span>
+<span class="xp">(d)</span> A sample of $12$ has $\bar x = 31.37$ and $s = 5.02$. Find the half-width of the $95\%$ $t$-interval for $\mu$ (3 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">6</span> This question is about **vector calculus**.
+
+<span class="xp">(a)</span> $\mathbf F = (- 6 x y + z, - 3 x^{2} + z^{2}, x + 2 y z)$ is conservative. Find a potential $\phi$ with $\nabla\phi = \mathbf F$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Use the divergence theorem to find the outward flux of $\mathbf F = (x + y, y - z, - z)$ through the surface of the cube $[0, 3]^3$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find $\nabla\cdot\mathbf F$ for $\mathbf F = (x + y, y - z, - 3 z)$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(d)</span> Find $\nabla\times\mathbf F$ at $(-2, 2, -1)$ for $\mathbf F = (x + y, y - z, 3 z)$. (Type three components.) <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">7</span> This question is about **rings and fields**.
+
+<span class="xp">(a)</span> Is $x^{2} + x + 2$ irreducible over $\mathbb F_{3}$? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(b)</span> Find the smallest non-negative $x$ with $x \equiv 0 \pmod{5}$ and $x \equiv 4 \pmod{11}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Find the monic gcd of $x^{3} - 3 x^{2} - 4 x$ and $x^{3} - 5 x^{2} + 4 x$ in $\mathbb Q[x]$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> How many units does $\mathbb Z_{20}$ have? <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xp">(e)</span> Solve $6x \equiv 8 \pmod{11}$, giving $x$ with $0 \le x < 11$. <span class="xm">[2]</span>
+
+> [!answerlines|2]
+>
+
+<span class="xq">8</span> This question is about **fourier series and pdes**.
+
+<span class="xp">(a)</span> For $f(x) = \operatorname{sgn}(x)$ on $(-\pi, \pi)$ extended $2\pi$-periodically, find the Fourier coefficient $b_{4}$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(b)</span> Use Fourier series to find the exact value of $\displaystyle\sum_{n=1}^\infty \frac{1}{n^4}$. <span class="xm">[4]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(c)</span> Use d'Alembert's formula for $u_{tt} = 16u_{xx}$ with $u(x, 0) = \sin{\left(x \right)}$ and $u_t(x, 0) = 0$ to find $u(0, 2)$ (4 s.f.). <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xp">(d)</span> For $u_t = \frac{1}{2}u_{xx}$ on $0 < x < 2$ with $u = 0$ at both ends, the mode $\sin\dfrac{4\pi x}{2}$ decays like $e^{-\lambda t}$. Find $\lambda$. <span class="xm">[3]</span>
+
+> [!answerlines|4]
+>
+
+<span class="xq">9</span> This question asks you to **explain and interpret**. Write in full sentences.
+
+<span class="xp">(a)</span> For a fluid with velocity field $\mathbf v$, interpret $\nabla\cdot\mathbf v$ and $\nabla\times\mathbf v$ physically, and say what $\nabla\cdot\mathbf v = 0$ means. <span class="xm">[4]</span>
 
 > [!answerlines|4]
 >

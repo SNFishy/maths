@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 Probability/21 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH21", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH21 Mark Scheme · Chapter 21: Probability
-> Maximum mark **55**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -72,6 +77,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/21 Probability/21 Exam 
 | 5 (c) | $P(A\cup B) = P(A) + P(B) - P(A\cap B)$ ✓ <br> Answer: $0.64$ ✓ | 2 | M1 A1 | Final answer $0.64$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (d) | Maths students: $32$ ✓ <br> Answer: $\frac{25}{32}$ ✓ | 2 | M1 A1 | Final answer $\frac{25}{32}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (e) | $P(B) = 0.4(0.1) + 0.6(0.2) = 0.16$ ✓ <br> Correct method ✓ <br> Answer: $0.25$ ✓ | 3 | M1 M1 A1 | Final answer $0.25$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | The condition is rare (only 2%) ✓ <br> Most people tested do not have it ✓ <br> 10% of this large group still test positive ✓ <br> So false positives (0.098) outnumber true positives (0.019) ✓ <br> A positive result should be followed by a second test ✓ | 5 | B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

@@ -36,3 +36,4 @@
 .tr-mi { font-family: var(--font-monospace, monospace); }
 .tr-help summary { cursor: pointer; } .tr-help code { font-size: .92em; }
 .tr-hintbox { padding: 8px 12px; border-radius: 10px; background: rgba(96,165,250,.08); }
+.tr-opt { min-width: 0; overflow-x: auto; } .tr-opt .katex-html { white-space: normal; }

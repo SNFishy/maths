@@ -23,8 +23,13 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Ordinary differential equations/44 Exam Paper.md", "Paper", "📄"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/photo", {"code": "CH44", "where": "ms", "marks": 60})
+```
+
 > [!ms] CH44 Mark Scheme · Chapter 44: Ordinary differential equations
-> Maximum mark **54**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
+> Maximum mark **60**. **M** = method mark (a correct method applied to the right numbers), **A** = accuracy mark (depends on the M mark before it), **B** = independent mark.
 > **ft / ecf** = follow through an earlier error · **cao** = correct answer only · **isw** = ignore subsequent working · **oe** = or equivalent · **awrt** = anything which rounds to.
 > A correct final answer with no wrong working implies the method marks. Equivalent forms (other exact forms, decimals to 3 s.f. where not asked for exact) are accepted.
 
@@ -63,6 +68,11 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/44 Ordinary differentia
 | 5 (a) | Integrating factor $e^{1x}$ ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Correct method ✓ <br> Answer: $y = 4 x - 4 + 6 e^{- x}$ ✓ | 5 | M1 M1 M1 M1 A1 | Final answer $y = 4 x - 4 + 6 e^{- x}$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (b) | $y_{n+1} = y_n + h f(x_n, y_n)$ ✓ <br> Correct method ✓ <br> Answer: $4.2500$ ✓ | 3 | M1 M1 A1 | Final answer $4.2500$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
 | 5 (c) | Try $y = k$: $-2k = 4$ ✓ <br> Answer: $y = -2$ ✓ | 2 | M1 A1 | Final answer $y = -2$. Correct answer from correct working implies earlier M marks. ecf for later parts. |
+
+### Question 6
+| Question | Answer | Marks | AO | Guidance |
+|---|---|---|---|---|
+| 6 (a) | $r$ is the growth rate when the population is small ✓ <br> $K$ is the carrying capacity ✓ <br> Equilibria $P = 0$ and $P = K$ ✓ <br> $P = 0$ is unstable (small populations grow) ✓ <br> $P = K$ is stable (above it $P$ falls, below it rises) ✓ <br> Any positive start tends to $K$ ✓ | 6 | B1 B1 B1 B1 B1 B1 | Award one mark for each point made, in any order and in any wording that means the same. Do not give marks for an answer copied from the question. |
 
 > [!pagefoot]
 > [[Practice Papers|← Back to Practice Papers]] [[00 Home|⌂ Home]]

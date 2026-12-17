@@ -19,7 +19,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 # 51 · Flashcards
 
 > [!lede]
-> 48 flashcards for chapter 51. Rate each card and it comes back when it is due.
+> 60 flashcards for chapter 51. Rate each card and it comes back when it is due.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -72,6 +72,21 @@ Units of $\mathbb Z$?::$\pm1$.
 $\mathbb R[x]/(x^2 + 1) \cong$?::$\mathbb C$.
 Inverse of 3 mod 7?::5.
 Is $x^2 + 1$ irreducible over $\mathbb Z_2$?::No, $(x + 1)^2$.
+
+## Theorems
+#flashcards/oc/ch51/theorems
+State the theorem: First isomorphism theorem (rings)::If $\varphi: R \to S$ is a ring homomorphism, then $\ker\varphi$ is an ideal and $R/\ker\varphi \cong \operatorname{im}\varphi$.
+Proof idea: First isomorphism theorem (rings)::The map $r + \ker\varphi \mapsto \varphi(r)$ is well defined and injective exactly because cosets are equal when the difference lies in the kernel; it is clearly surjective onto the image and a homomorphism.
+State the theorem: Maximal ideals give fields::In a commutative ring with $1$, $R/I$ is a field if and only if $I$ is maximal.
+Proof idea: Maximal ideals give fields::Ideals of $R/I$ correspond to ideals of $R$ containing $I$; a commutative ring is a field exactly when its only ideals are $0$ and itself.
+State the theorem: Prime ideals give integral domains::$R/I$ is an integral domain if and only if $I$ is prime.
+Proof idea: Prime ideals give integral domains::$(a + I)(b + I) = 0$ in $R/I$ means $ab \in I$; no zero divisors means this forces $a \in I$ or $b \in I$, which is the definition of prime.
+State the theorem: Every Euclidean domain is a PID::If $R$ has a Euclidean function then every ideal is principal.
+Proof idea: Every Euclidean domain is a PID::Given a non-zero ideal $I$, pick $d \in I$ of smallest size. For $a \in I$ write $a = qd + r$; then $r \in I$ is smaller than $d$, so $r = 0$ and $I = (d)$.
+State the theorem: $\mathbb Z_n$ is a field iff $n$ is prime::$\mathbb Z/n\mathbb Z$ is a field exactly when $n$ is prime.
+Proof idea: $\mathbb Z_n$ is a field iff $n$ is prime::If $n = ab$ with $1 < a, b < n$ then $a\cdot b = 0$ gives zero divisors. If $n = p$ is prime and $p \nmid a$, Bézout gives $ax + py = 1$, so $x$ is an inverse of $a$.
+State the theorem: Eisenstein's criterion::If a prime $p$ divides every coefficient of $f \in \mathbb Z[x]$ except the leading one, and $p^2$ does not divide the constant term, then $f$ is irreducible over $\mathbb Q$.
+Proof idea: Eisenstein's criterion::Suppose $f = gh$ and reduce mod $p$: $\bar f = \bar a x^n$, so $\bar g, \bar h$ are monomials and both constant terms of $g, h$ are divisible by $p$, making the constant of $f$ divisible by $p^2$.
 
 ## Explain why
 #flashcards/oc/ch51/why
