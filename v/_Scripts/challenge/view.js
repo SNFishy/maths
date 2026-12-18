@@ -30,7 +30,7 @@ if (typeof dv !== "undefined") {
     let h = `<div class="ot-stats"><div class="ot-stat"><b>${sol.toLocaleString()}<small>/${tot.toLocaleString()}</small></b><span>solved</span></div><div class="ot-stat"><b>${tri.toLocaleString()}</b><span>tried</span></div>
       <div class="ot-stat"><b>${top ? chEsc(top.title.split(" ")[0]) : "–"}</b><span>most solved topic</span></div><div class="ot-stat"><b>${hardest && hardest.l ? "Level " + hardest.l : "–"}</b><span>highest level cracked</span></div></div>`;
     h += `<div class="chg-lvkey">${CH_LV.map(([n, nm, d]) => `<span class="chg-lk chg-l${n}" title="${chEsc(d)}"><b>${n}</b> ${nm}</span>`).join("")}</div>`;
-    h += `<div class="chg-grid">${T.map(t => `<a class="chg-topic" data-l="${chEsc(t.page)}"><div class="chg-ti"><span class="chg-ic">${t.icon}</span><b>${chEsc(t.title)}</b></div><div class="ot-muted chg-bl">${chEsc(t.blurb)}</div>
+    h += `<div class="chg-grid">${T.map(t => `<a class="chg-topic" data-l="${chEsc(t.page)}"><div class="chg-ti"><span class="chg-ic">${String(T.indexOf(t) + 1).padStart(2, "0")}</span><b>${chEsc(t.title)}</b></div><div class="ot-muted chg-bl">${chEsc(t.blurb)}</div>
         <div class="chg-lvs">${[1, 2, 3, 4, 5].map(l => `<i class="chg-l${l}" title="Level ${l}: ${t.lv[l]}/100 solved"><s style="height:${t.lv[l]}%"></s></i>`).join("")}</div><div class="chg-ct"><b>${t.solved}</b>/${t.n} solved</div></a>`).join("")}</div>`;
     root.innerHTML = h; wire(root);
   } else {

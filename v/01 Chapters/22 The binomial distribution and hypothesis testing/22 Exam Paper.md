@@ -11,10 +11,11 @@ tags: ["oc/paper", "oc/ch22"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 22"]]})
 ```
 
@@ -23,6 +24,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md", "Mark scheme", "✅"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
@@ -41,21 +43,25 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/22 The binomial distrib
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/timer", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "code": "CH22", "mins": 60, "qs": [[1, 12], [2, 10], [3, 12], [4, 11], [5, 12], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/grades", {"code": "CH22", "paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "marks": 61, "mins": 60, "chapter": 22})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/photo", {"code": "CH22", "where": "paper", "marks": 61, "ms": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md"})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Exam Paper.md", "ms": "01 Chapters/22 The binomial distribution and hypothesis testing/22 Mark Scheme.md", "code": "CH22", "marks": 61})
 ```
 

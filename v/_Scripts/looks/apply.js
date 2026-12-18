@@ -3,8 +3,8 @@
 window.ocLooksApply = function () {
   let s = {}; try { s = JSON.parse(localStorage.getItem("oc-looks") || "{}") || {}; } catch (e) {}
   const b = document.body, st = b.style;
-  const acc = s.acc || "#f5c542", h = acc.replace("#", ""), rgb = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(", ");
-  if (s.acc && s.acc !== "#f5c542") {
+  const acc = s.acc || "#6c5ce7", h = acc.replace("#", ""), rgb = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(", ");
+  if (s.acc && s.acc !== "#6c5ce7") {
     for (const [k, v] of [["--oc-accent", acc], ["--oc-gold", acc], ["--oc-accent-rgb", rgb], ["--oc-gold-rgb", rgb], ["--oc-accent-soft", `rgba(${rgb}, .12)`], ["--s-chip", `rgba(${rgb}, .10)`]]) st.setProperty(k, v);
   } else for (const k of ["--oc-accent", "--oc-gold", "--oc-accent-rgb", "--oc-gold-rgb", "--oc-accent-soft", "--s-chip"]) st.removeProperty(k);
   const FONTS = { inter: null, system: 'system-ui, -apple-system, "Segoe UI", sans-serif', serif: 'Georgia, "Iowan Old Style", "Times New Roman", serif', round: '"Nunito", "Varela Round", "Segoe UI", system-ui, sans-serif' };

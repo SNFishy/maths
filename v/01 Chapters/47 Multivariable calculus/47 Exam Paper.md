@@ -11,10 +11,11 @@ tags: ["oc/paper", "oc/ch47"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Chapter 47"]]})
 ```
 
@@ -23,6 +24,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calculus/47 Mark Scheme.md", "Mark scheme", "✅"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
@@ -41,21 +43,25 @@ await dv.view("_Scripts/openx", {"items": [["01 Chapters/47 Multivariable calcul
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/timer", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "code": "CH47", "mins": 60, "qs": [[1, 10], [2, 11], [3, 11], [4, 13], [5, 11], [6, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/grades", {"code": "CH47", "paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "marks": 60, "mins": 60, "chapter": 47})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/photo", {"code": "CH47", "where": "paper", "marks": 60, "ms": "01 Chapters/47 Multivariable calculus/47 Mark Scheme.md"})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "01 Chapters/47 Multivariable calculus/47 Exam Paper.md", "ms": "01 Chapters/47 Multivariable calculus/47 Mark Scheme.md", "code": "CH47", "marks": 60})
 ```
 

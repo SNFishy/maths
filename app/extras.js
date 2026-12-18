@@ -142,26 +142,26 @@
   const progressCard = async () => {
     const G = await gameData(); const act = await rj("_Data/activity.json", []), days = new Set(act.map(a => new Date(a.t).toDateString())).size;
     const W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
-    const acc = (looks().acc) || "#f5c542";
-    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#151a26"); g.addColorStop(1, "#0b0d14"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    const acc = (looks().acc) || "#6c5ce7";
+    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#f5f4fb"); g.addColorStop(1, "#f4f2fb"); x.fillStyle = g; x.fillRect(0, 0, W, H);
     x.strokeStyle = acc; x.lineWidth = 3; x.globalAlpha = 0.12; for (let i = 0; i < 7; i++) { const cx = 860 + (i % 3) * 70, cy = 180 + i * 60, r = 46; x.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 6 + k * Math.PI / 3; x.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); } x.closePath(); x.stroke(); } x.globalAlpha = 1;
     const font = (w, s) => `${w} ${s}px Inter, system-ui, sans-serif`;
     x.fillStyle = acc; x.font = font(900, 54); x.fillText("∑ Maths", 80, 130);
-    x.fillStyle = "#8b93a7"; x.font = font(600, 30); x.fillText("A-level to university maths", 80, 178);
+    x.fillStyle = "#77738f"; x.font = font(600, 30); x.fillText("A-level to university maths", 80, 178);
     const L = G ? G.lv : { L: 0, title: "Apprentice", pct: 0 }, xp = G ? G.xp : 0;
     x.fillStyle = acc; x.beginPath(); x.roundRect ? x.roundRect(80, 250, 220, 220, 36) : x.rect(80, 250, 220, 220); x.fill();
-    x.fillStyle = "#14171f"; x.textAlign = "center"; x.font = font(900, 120); x.fillText(String(L.L), 190, 395); x.font = font(800, 26); x.fillText("LEVEL", 190, 440);
+    x.fillStyle = "#ffffff"; x.textAlign = "center"; x.font = font(900, 120); x.fillText(String(L.L), 190, 395); x.font = font(800, 26); x.fillText("LEVEL", 190, 440);
     x.textAlign = "left"; x.fillStyle = "#fff"; x.font = font(800, 64); x.fillText(L.title || "", 340, 330);
-    x.fillStyle = "#c3c8d4"; x.font = font(600, 34); x.fillText(`${xp.toLocaleString("en-GB")} XP`, 340, 385);
-    x.fillStyle = "#222733"; x.fillRect(340, 420, 640, 22); x.fillStyle = acc; x.fillRect(340, 420, 640 * Math.max(0, Math.min(1, L.pct || 0)), 22);
+    x.fillStyle = "#312b50"; x.font = font(600, 34); x.fillText(`${xp.toLocaleString("en-GB")} XP`, 340, 385);
+    x.fillStyle = "#ebe7f8"; x.fillRect(340, 420, 640, 22); x.fillStyle = acc; x.fillRect(340, 420, 640 * Math.max(0, Math.min(1, L.pct || 0)), 22);
     const stats = [["🔥", G && G.cur ? `${G.cur} day${G.cur > 1 ? "s" : ""}` : "–", "current streak"], ["📆", String(days), "days studied"], ["✍️", act.length.toLocaleString("en-GB"), "answers and reviews"], ["⏱️", G && G.hours ? `${Math.round(G.hours)} h` : "–", "focused study"]];
-    stats.forEach(([ic, v, l], i) => { const cx = 80 + (i % 2) * 470, cy = 540 + Math.floor(i / 2) * 250; x.fillStyle = "#1a1f2b"; x.beginPath(); x.roundRect ? x.roundRect(cx, cy, 450, 220, 30) : x.rect(cx, cy, 450, 220); x.fill();
-      x.font = font(400, 54); x.fillText(ic, cx + 34, cy + 80); x.fillStyle = "#fff"; x.font = font(900, 64); x.fillText(v, cx + 34, cy + 160); x.fillStyle = "#8b93a7"; x.font = font(600, 28); x.fillText(l, cx + 34, cy + 200); });
+    stats.forEach(([ic, v, l], i) => { const cx = 80 + (i % 2) * 470, cy = 540 + Math.floor(i / 2) * 250; x.fillStyle = "#f3f2fb"; x.beginPath(); x.roundRect ? x.roundRect(cx, cy, 450, 220, 30) : x.rect(cx, cy, 450, 220); x.fill();
+      x.font = font(400, 54); x.fillText(ic, cx + 34, cy + 80); x.fillStyle = "#fff"; x.font = font(900, 64); x.fillText(v, cx + 34, cy + 160); x.fillStyle = "#77738f"; x.font = font(600, 28); x.fillText(l, cx + 34, cy + 200); });
     const pb = G && G.pbs ? G.pbs.filter(p => p[2] && p[2] !== "–" && p[2] !== "0" && !/^0\b/.test(p[2])).slice(0, 3) : [];
-    x.fillStyle = "#8b93a7"; x.font = font(800, 26); x.fillText("PERSONAL BESTS", 80, 1090);
+    x.fillStyle = "#77738f"; x.font = font(800, 26); x.fillText("PERSONAL BESTS", 80, 1090);
     pb.forEach((p, i) => { x.fillStyle = "#fff"; x.font = font(700, 32); x.fillText(`${p[0]} ${p[1]}: ${p[2]}`, 80, 1145 + i * 50); });
-    if (!pb.length) { x.fillStyle = "#c3c8d4"; x.font = font(600, 30); x.fillText("Just getting started. Watch this space!", 80, 1145); }
-    x.fillStyle = "#64748b"; x.font = font(600, 26); x.fillText(new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), 80, 1290);
+    if (!pb.length) { x.fillStyle = "#312b50"; x.font = font(600, 30); x.fillText("Just getting started. Watch this space!", 80, 1145); }
+    x.fillStyle = "#8f8ba6"; x.font = font(600, 26); x.fillText(new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), 80, 1290);
     const blob = await new Promise(r => c.toBlob(r, "image/png")); const url = URL.createObjectURL(blob);
     let sh = $(".oc-sheet"); if (sh) sh.remove(); sh = document.createElement("div"); sh.className = "oc-sheet";
     sh.innerHTML = `<div class="oc-sheet-in oc-pc" role="dialog" aria-label="Progress card"><div class="oc-sheet-h"><b>Your progress card</b><button class="oc-sheet-x" aria-label="Close">✕</button></div><img src="${url}" alt="Progress card"><div class="oc-sheet-f"><button class="oc-btn is-quiet oc-pc-dl">Save image</button><button class="oc-btn oc-pc-sh">Share</button></div></div>`;
@@ -176,7 +176,7 @@
   OC.progressCard = progressCard;
   const progressBtn = () => {
     if (OC.current !== "Progress.md") return; const card1 = $("#oc-page .gm-card"); if (!card1 || $("#oc-page .oc-pcbtn")) return;
-    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "📸 Share my progress card"; b.onclick = progressCard;
+    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "Share my progress card"; b.onclick = progressCard;
     card1.parentNode.insertBefore(b, card1.nextSibling);
   };
 

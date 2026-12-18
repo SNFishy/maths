@@ -36,7 +36,7 @@ const inside = (root, rel) => { const f = path.normalize(path.join(root, rel)); 
 function createWindow() {
   const win = new BrowserWindow({
     width: 1440, height: 920, minWidth: 380, minHeight: 600,
-    backgroundColor: "#0f1117", title: "Maths", show: false, autoHideMenuBar: true,
+    backgroundColor: "#f4f2fb", title: "Maths", show: false, autoHideMenuBar: true,
     icon: path.join(__dirname, "icon.png"),
     webPreferences: { contextIsolation: true, sandbox: true },
   });

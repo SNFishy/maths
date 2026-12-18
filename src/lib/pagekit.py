@@ -2,7 +2,7 @@
 import json
 
 SITE_NAME = "Maths"
-LOGO = "∑ Maths"
+LOGO = "Maths"
 SEARCH_PH = "Search chapters, definitions, formulae…"
 NAV = [("Chapters", "Chapters"), ("Trainers", "Trainers"), ("Challenges", "Challenges"), ("Exam Prep", "Exams"), ("Look Up", "Look Up"),
        ("Explore", "Explore"), ("Progress", "Progress")]
@@ -36,7 +36,7 @@ def dv(script, args=None, raw=None):
         call = f'await dv.view("_Scripts/{script}")'
     else:
         call = f'await dv.view("_Scripts/{script}", {j(args)})'
-    return ("```dataviewjs\nif (!window.ocMathObs) { try { await dv.view(\"_Scripts/math\"); } catch (e) {} }\n"
+    return ("```dataviewjs\nif (!window.ocMathObs) { try { await dv.view(\"_Scripts/math\"); } catch (e) {} }\nif (!window.ocEmojiObs) { try { await dv.view(\"_Scripts/icons\"); } catch (e) {} }\n"
             + call + "\n```\n")
 
 

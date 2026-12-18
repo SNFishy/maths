@@ -6,15 +6,15 @@
 const EP_FILE = "_Data/exam-prep.json";
 const EP_REDOS = 5;
 const EP_MODULES = [
-  { code: "AL", name: "A-level Mathematics papers", short: "A-level", icon: "📐", color: "#60a5fa", pre: ["AP"] },
-  { code: "FM", name: "Further Mathematics papers", short: "Further", icon: "➕", color: "#a78bfa", pre: ["FM"] },
-  { code: "U1", name: "University Year 1 papers", short: "Year 1", icon: "🎓", color: "#34d399", pre: ["Y1"] },
-  { code: "U2", name: "University Year 2 papers", short: "Year 2", icon: "🎓", color: "#2dd4bf", pre: ["Y2"] },
-  { code: "U3", name: "University Year 3 papers", short: "Year 3", icon: "🎓", color: "#f472b6", pre: ["Y3"] },
-  { code: "CA", name: "Chapter papers · A-level (ch 1–27)", short: "Ch 1–27", icon: "📄", color: "#f5c542", ch: [1, 27] },
-  { code: "CF", name: "Chapter papers · Further (ch 28–36)", short: "Ch 28–36", icon: "📄", color: "#fb923c", ch: [28, 36] },
-  { code: "CU", name: "Chapter papers · University (ch 37–62)", short: "Ch 37–62", icon: "📄", color: "#fb7185", ch: [37, 62] },
-  { code: "SYN", name: "Other papers", short: "Other", icon: "🧩", color: "#94a3b8" },
+  { code: "AL", name: "A-level Mathematics papers", short: "A-level", icon: "AL", color: "#3b82f6", pre: ["AP"] },
+  { code: "FM", name: "Further Mathematics papers", short: "Further", icon: "FM", color: "#7c5cf0", pre: ["FM"] },
+  { code: "U1", name: "University Year 1 papers", short: "Year 1", icon: "Y1", color: "#10b981", pre: ["Y1"] },
+  { code: "U2", name: "University Year 2 papers", short: "Year 2", icon: "Y2", color: "#0f9f8f", pre: ["Y2"] },
+  { code: "U3", name: "University Year 3 papers", short: "Year 3", icon: "Y3", color: "#db2777", pre: ["Y3"] },
+  { code: "CA", name: "Chapter papers · A-level (ch 1–27)", short: "Ch 1–27", icon: "A", color: "#6c5ce7", ch: [1, 27] },
+  { code: "CF", name: "Chapter papers · Further (ch 28–36)", short: "Ch 28–36", icon: "F", color: "#ea7a1e", ch: [28, 36] },
+  { code: "CU", name: "Chapter papers · University (ch 37–62)", short: "Ch 37–62", icon: "U", color: "#e5484d", ch: [37, 62] },
+  { code: "SYN", name: "Other papers", short: "Other", icon: "…", color: "#77738f" },
 ];
 const epEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -39,8 +39,8 @@ const epBtns = (p, label, icon) => typeof window !== "undefined" && window.ocOpe
 function epRenderPapers(rowsBy, data, tab, fixed) {
   const R = data.papers || {};
   const mods = EP_MODULES.filter(m => (fixed ? m.code === fixed : tab === "all" ? rowsBy[m.code].length : m.code === tab));
-  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: "🗂️", c: "#f5c542" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: m.icon, c: m.color })));
-  const c = fixed || tab !== "all" ? (EP_MODULES.find(m => m.code === (fixed || tab)) || {}).color || "#f5c542" : "#f5c542";
+  const tabs = fixed ? [] : [{ id: "all", label: "All papers", icon: "🗂️", c: "#6c5ce7" }].concat(EP_MODULES.filter(m => rowsBy[m.code].length).map(m => ({ id: m.code, label: m.short, icon: m.icon, c: m.color })));
+  const c = fixed || tab !== "all" ? (EP_MODULES.find(m => m.code === (fixed || tab)) || {}).color || "#6c5ce7" : "#6c5ce7";
   let n = 0, done = 0, sat = 0, scores = [];
   for (const m of mods) for (const r of rowsBy[m.code]) { n++; const t = R[r.key] || {}; const k = Object.keys(t).length; done += k; if (k) sat++; for (const i in t) { const v = epScoreNum(t[i].s); if (v != null) scores.push(v); } }
   const avg = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : null;
@@ -74,7 +74,7 @@ function epRenderPapers(rowsBy, data, tab, fixed) {
 
 // rows: [id, title, links markdown]
 function epRenderTopics(code, cols, rows, data) {
-  const m = EP_MODULES.find(x => x.code === code) || { color: "#f5c542", short: code };
+  const m = EP_MODULES.find(x => x.code === code) || { color: "#6c5ce7", short: code };
   const T = (data.topics || {})[code] || {};
   const n = rows.length * cols.length, done = rows.reduce((s, r) => s + cols.filter(c => T[`${r[0]}|${c}`]).length, 0);
   const link = md => epEsc(md).replace(/\[\[([^\]|]+)(?:\\?\|([^\]]+))?\]\]/g, (a, t, l) => `<a class="ep-link" data-link="${epEsc(t)}">${l || t}</a>`);

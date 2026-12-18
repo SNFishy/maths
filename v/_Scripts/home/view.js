@@ -45,7 +45,7 @@ if (typeof dv !== "undefined") {
     else if (nextCh) pick = { label: `Chapter ${nextCh}: ${HM_PAGE[nextCol]}`, why: `Next unticked step in ${chapters[nextCh].title}.`, link: `${hmNN(nextCh)} ${HM_PAGE[nextCol]}` };
     else if (st.due) pick = { label: `Review ${st.due} due flashcards`, why: "Everything is ticked – keep the cards fresh.", run: () => app.commands.executeCommandById("obsidian-spaced-repetition:srs-review-flashcards") };
     else pick = { label: "Weekly interleaved deck", why: "All done – mixed review keeps it all linked.", path: "06 Exam Prep/Weekly Interleaved Deck.md" };
-    const c = "#f5c542";
+    const c = "#6c5ce7";
     let h = `<div class="hm-hero"><div class="hm-ring">${hmRing(pct / 100, c, 128, 13)}<div><b>${pct}%</b><span>complete</span></div></div>
       <div class="hm-stats">
         <div class="hm-stat"><b>${st.due}</b><span>cards due</span></div>
@@ -55,7 +55,7 @@ if (typeof dv !== "undefined") {
         <div class="hm-stat"><b>${qDone}<small>/${qTot}</small></b><span>questions done</span></div>
         <div class="hm-stat"><b>${avg == null ? "–" : avg + "%"}</b><span>paper average</span></div>
       </div>
-      <div class="hm-go"><button class="hm-study">▶ Study session</button><div class="hm-pick"><b>${hmEsc(pick.label)}</b><span>${hmEsc(pick.why)}</span></div>
+      <div class="hm-go"><button class="hm-study">Start a study session</button><div class="hm-pick"><b>${hmEsc(pick.label)}</b><span>${hmEsc(pick.why)}</span></div>
         <div class="hm-target"><i style="width:${todo ? Math.min(100, (100 * st.done) / todo) : 0}%"></i></div><div class="hm-tsub">${left ? `${left} more card${left === 1 ? "" : "s"} to hit today's target of ${opts.target}` : "Daily card target met ✓"}</div></div></div>`;
     h += `<div class="hm-row">`;
     if (nextCh) {

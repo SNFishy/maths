@@ -10,15 +10,17 @@ tags: ["oc/paper"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] [[Trainers|Trainers]] [[Challenges|Challenges]] **[[Exam Prep|Exams]]** [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] [[Trainers|Trainers]] [[Challenges|Challenges]] **[[Exam Prep|Exams]]** [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep", "Exams"], ["Practice Papers", "Practice Papers"], [null, "FM-15"]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md", "Mark scheme", "✅"], ["06 Exam Prep/Mistake Log.md", "Log mistakes", "✍️"]], "lead": "Open"})
 ```
 
@@ -37,21 +39,25 @@ await dv.view("_Scripts/openx", {"items": [["06 Exam Prep/Practice Papers/FM-15 
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/timer", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "code": "FM-15", "mins": 90, "qs": [[1, 10], [2, 12], [3, 12], [4, 12], [5, 13], [6, 13], [7, 4]]})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/grades", {"code": "FM-15", "paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "marks": 76, "mins": 90})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/photo", {"code": "FM-15", "where": "paper", "marks": 76, "ms": "06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md"})
 ```
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {"paper": "06 Exam Prep/Practice Papers/FM-15 Paper.md", "ms": "06 Exam Prep/Practice Papers/FM-15 Mark Scheme.md", "code": "FM-15", "marks": 76})
 ```
 

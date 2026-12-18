@@ -61,7 +61,7 @@ if (typeof dv !== "undefined") {
     : `<div class="ot-muted">Answer some questions in the Question Drill or a level drill and the question types you find hardest show up here.</div>`}</div>`;
   const untested = rows.filter(r => r.overall == null);
   h += `<div class="ot-panel"><div class="ot-k">By chapter</div><table class="hx-t"><thead><tr><th>Chapter</th><th>Drills</th><th>Trainers</th><th>Q bank</th><th>Mocks</th><th>Papers</th><th>Recall</th><th>Mistakes</th><th>Overall</th></tr></thead><tbody>
-    ${rows.map(r => `<tr><td><a class="hx-ch" data-l="${notes(r.n)}"><span>${r.n}</span>${hxEsc(r.title)}</a></td>${cell(r.drill)}${cell(r.train)}${cell(r.qb)}${cell(r.mock)}${cell(r.paper)}${cell(r.recall)}<td class="hx-c" style="background:${r.mist ? `rgba(251,113,133,${Math.min(0.85, 0.2 + r.mist * 0.08)})` : "transparent"}">${r.mist || "·"}</td>${cell(r.overall)}</tr>`).join("")}</tbody></table>
+    ${rows.map(r => `<tr><td><a class="hx-ch" data-l="${notes(r.n)}"><span>${r.n}</span>${hxEsc(r.title)}</a></td>${cell(r.drill)}${cell(r.train)}${cell(r.qb)}${cell(r.mock)}${cell(r.paper)}${cell(r.recall)}<td class="hx-c" style="background:${r.mist ? `rgba(229,72,77,${Math.min(0.85, 0.2 + r.mist * 0.08)})` : "transparent"}">${r.mist || "·"}</td>${cell(r.overall)}</tr>`).join("")}</tbody></table>
     <div class="ot-muted" style="margin-top:6px">${untested.length} of ${rows.length} chapters not tested yet. Overall weights each source by how many questions you have done; each logged mistake takes off 2%.</div></div>`;
   const box = dv.container.createDiv({ cls: "ot hx" }); box.innerHTML = h;
   box.querySelectorAll("[data-l]").forEach(a => a.onclick = e => { e.preventDefault(); app.workspace.openLinkText(a.dataset.l, "", false); });

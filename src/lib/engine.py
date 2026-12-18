@@ -54,7 +54,16 @@ def build(dst, counts):
     P.rep("chapters/view.js", 'const CP_COLS = ["Source", "Simple", "Mechs", "Cards", "Questions", "Paper"];', 'const CP_COLS = ["Source", "Simple", "Derivs", "Cards", "Questions", "Paper"];')
     P.rep("chapters/view.js", 'Mechs: "Mechanisms"', 'Derivs: "Proofs"')
     P.rep("chapters/view.js", "${c.mechanisms} mechanisms", "${c.mechanisms} proofs")
+    # chapter parts may list their chapters explicitly (Pure / Mechanics / Statistics tabs)
+    P.rep("chapters/view.js", "const all = Object.keys(chapters).map(Number).sort((a, b) => a - b);\n    const done", "const all = Object.keys(chapters).map(Number).sort((a, b) => a - b);\n    const mine = (input && input.parts) ? all.filter(n => parts.some(([, a, b, only]) => only ? only.includes(n) : n >= a && n <= b)) : all;\n    const done")
+    P.rep("chapters/view.js", "const tot = all.reduce((s, n) => s + done(n), 0), max = all.length * CP_COLS.length;", "const tot = mine.reduce((s, n) => s + done(n), 0), max = mine.length * CP_COLS.length;")
+    P.rep("chapters/view.js", "<span>of all chapter steps ticked</span>", "<span>${mine.length === all.length ? \"of all chapter steps ticked\" : `of the steps in these ${mine.length} chapters ticked`}</span>")
+    P.rep("chapters/view.js", '${T[`${nn(n)}|${col}`] ? "✓ " : ""}${col}</a>', '${T[`${nn(n)}|${col}`] ? "✓ " : ""}${({ Simple: "Summary", Derivs: "Proofs", Questions: "Qs" })[col] || col}</a>')
+    P.rep("chapters/view.js", "for (const [name, a, b] of parts) {", "for (const [name, a, b, only] of parts) {")
+    P.rep("chapters/view.js", "const ns = all.filter(n => n >= a && n <= b)", "const ns = all.filter(n => only ? only.includes(n) : n >= a && n <= b)")
+    P.rep("chapters/view.js", "<em>Chapters ${a}–${Math.min(b, all[all.length - 1])}</em>", "<em>${only ? (only.length > 1 ? `${only.length} chapters` : `Chapter ${only[0]}`) : `Chapters ${a}–${Math.min(b, all[all.length - 1])}`}</em>")
     P.rep("home/view.js", 'Mechs: "Mechanisms"', 'Derivs: "Proofs"')
+    P.rep("home/view.js", '<button class="hm-study">▶ Study session</button>', '<button class="hm-study">Start a study session</button>')
     P.rep("home/view.js", '"Mechs"', '"Derivs"', count=0)
     P.rep("home/view.js", "${ch.mechanisms} mechanisms", "${ch.mechanisms} proofs")
     P.rep("home/view.js", '[["Chapters", chs.length], ["Mechanisms", hs.mechs || 0], ["3D molecules", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Data Book tables", `${tablesOk}/${tables}`],',
@@ -134,6 +143,8 @@ const GM_QUESTS = [
     P.rep("game/view.js", '["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 5, 10, 20, 31], "", "Chapters"]', '["mastery", "👑", "Chapters at gold or better", CH.filter(c => c.met >= 3).length, [1, 10, 25, 40, 62], "", "Chapters"]')
     P.rep("game/view.js", '["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 5, 10, 20, 31], "", "Exams"]', '["teach", "🗣️", "Teach-backs written", Object.keys(V.teachback).length, [1, 10, 25, 40, 62], "", "Exams"]')
     P.rep("game/view.js", 'name: "Advent of Organic"', 'name: "Advent of Maths"')
+    P.rep("game/view.js", 'icon: "🎄", name: "Advent', 'icon: "24", name: "Advent')
+    P.rep("icons/view.js", "[⏰-⏺⚖⚗✅✍✨⚡⭐]", "[⏰-⏺⚖⚗✅✍✨⚡⭐❓❗\\u{1F0CF}]")
     P.rep("game/view.js", '["synoptic", "🧬", "Synoptic", "Score a synoptic paper", paperEntries.some(x => /Synoptic/.test(x.p))]', '["synoptic", "🧩", "Full paper", "Score a full practice paper", paperEntries.some(x => /Practice Papers\\//.test(x.p))]')
     # ---------- daily 10: question bank, glossary, true/false and concept checks
     P.rep("daily/view.js", '["qbank", "glossary", "stereo", "tests", "predict", "synth", "named"].map(n => rj(`_Data/${n}.json`, []))', '["qbank", "glossary", "tr/t-tf", "tr/t-concept", "tr/t-exact", "synth", "named"].map(n => rj(`_Data/${n}.json`, []))')
@@ -180,15 +191,15 @@ const GM_QUESTS = [
     # ---------- landing, exam prep, spec, chapter questions, mini papers
     P.rep("landing/view.js", "OCR A-level · Organic Chemistry", "Maths · A-level to university Year 3")
     P.rep("exam-prep/view.js", r"const EP_MODULES = \[.*?\];", """const EP_MODULES = [
-  { code: "AL", name: "A-level Mathematics papers", short: "A-level", icon: "📐", color: "#60a5fa", pre: ["AP"] },
-  { code: "FM", name: "Further Mathematics papers", short: "Further", icon: "➕", color: "#a78bfa", pre: ["FM"] },
-  { code: "U1", name: "University Year 1 papers", short: "Year 1", icon: "🎓", color: "#34d399", pre: ["Y1"] },
-  { code: "U2", name: "University Year 2 papers", short: "Year 2", icon: "🎓", color: "#2dd4bf", pre: ["Y2"] },
-  { code: "U3", name: "University Year 3 papers", short: "Year 3", icon: "🎓", color: "#f472b6", pre: ["Y3"] },
-  { code: "CA", name: "Chapter papers · A-level (ch 1–27)", short: "Ch 1–27", icon: "📄", color: "#f5c542", ch: [1, 27] },
-  { code: "CF", name: "Chapter papers · Further (ch 28–36)", short: "Ch 28–36", icon: "📄", color: "#fb923c", ch: [28, 36] },
-  { code: "CU", name: "Chapter papers · University (ch 37–62)", short: "Ch 37–62", icon: "📄", color: "#fb7185", ch: [37, 62] },
-  { code: "SYN", name: "Other papers", short: "Other", icon: "🧩", color: "#94a3b8" },
+  { code: "AL", name: "A-level Mathematics papers", short: "A-level", icon: "AL", color: "#60a5fa", pre: ["AP"] },
+  { code: "FM", name: "Further Mathematics papers", short: "Further", icon: "FM", color: "#a78bfa", pre: ["FM"] },
+  { code: "U1", name: "University Year 1 papers", short: "Year 1", icon: "Y1", color: "#34d399", pre: ["Y1"] },
+  { code: "U2", name: "University Year 2 papers", short: "Year 2", icon: "Y2", color: "#2dd4bf", pre: ["Y2"] },
+  { code: "U3", name: "University Year 3 papers", short: "Year 3", icon: "Y3", color: "#f472b6", pre: ["Y3"] },
+  { code: "CA", name: "Chapter papers · A-level (ch 1–27)", short: "Ch 1–27", icon: "A", color: "#f5c542", ch: [1, 27] },
+  { code: "CF", name: "Chapter papers · Further (ch 28–36)", short: "Ch 28–36", icon: "F", color: "#fb923c", ch: [28, 36] },
+  { code: "CU", name: "Chapter papers · University (ch 37–62)", short: "Ch 37–62", icon: "U", color: "#fb7185", ch: [37, 62] },
+  { code: "SYN", name: "Other papers", short: "Other", icon: "…", color: "#94a3b8" },
 ];""", regex=True)
     P.rep("exam-prep/view.js", 'EP_MODULES.find(m => m.code === "SYN");\n    if (!g) continue;', 'EP_MODULES.find(m => m.pre && m.pre.some(x => p.code.startsWith(x))) || EP_MODULES.find(m => m.code === "SYN");\n    if (!g) continue;')
     P.rep("exam-prep/view.js", "// Exam prep trackers for the Organic Chemistry vault", "// Exam prep trackers for the Maths vault")

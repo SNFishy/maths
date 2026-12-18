@@ -3,7 +3,7 @@
 //   await dv.view("_Scripts/game", {strip: true})      -> one-line level + quests strip
 //   await dv.view("_Scripts/game", {panel: "overview" | "quests"})
 // Reads progress files only. Writes _Data/badges.json (unlock history + prestige) and daily PBs are derived.
-const GM_TIERS = [["Bronze", "#cd7f32", "#8a5523"], ["Silver", "#d9dde3", "#8e96a3"], ["Gold", "#f5c542", "#b8860b"], ["Platinum", "#a5f3fc", "#5aa9b8"], ["Diamond", "#f5c542", "#7c3aed"]];
+const GM_TIERS = [["Bronze", "#cd7f32", "#8a5523"], ["Silver", "#282342", "#716b90"], ["Gold", "#6c5ce7", "#b8860b"], ["Platinum", "#a5f3fc", "#5aa9b8"], ["Diamond", "#6c5ce7", "#7c3aed"]];
 const GM_TITLES = [[0, "Apprentice"], [5, "Problem Solver"], [10, "Mathematician"], [15, "Analyst"], [20, "Professor"], [30, "Fields Medallist"]];
 const GM_PRESTIGE = new Set(["time", "focus", "days", "qbank", "recallg", "underg", "calcg", "examg", "recall", "papers", "daily", "perfect", "quests", "srs", "derive", "mocks", "glossary", "cards"]);
 const GM_GROUPS = {"Recall": ["t-flip", "glossary", "t-define", "t-eqrecall", "t-symbols", "t-results", "t-exact", "t-cloze", "t-tf", "t-speed"], "Understanding": ["t-why", "t-concept", "t-oddone", "t-classify", "t-order", "t-cause", "t-mistake", "t-method", "t-derive", "t-teach", "t-gaps", "walk"], "Calculation": ["t-drill", "t-pure", "t-applied", "t-further", "t-y1", "t-y2", "t-y3", "t-calculus", "t-algebra", "t-prob"], "Exam Practice": ["qbank", "chq", "daily", "mini", "mock", "paper", "srs", "redo", "t-command", "t-examiner", "t-explain"]};
@@ -57,7 +57,7 @@ async function gmCompute() {
   let questWeeks = 0, questsDone = 0; for (let m = gmMonday(first); m <= thisMon; m += 7 * 864e5) { const ws = weekStats(m), q = gmQuestsFor(m).map(([, , , f, g]) => f(ws) >= g); questsDone += q.filter(Boolean).length; if (q.every(Boolean)) questWeeks++; }
   // seasonal: monthly challenge + exam sprint
   const now = new Date(), y = now.getFullYear(), mo = now.getMonth(), monthDays = Object.keys(V.daily).filter(k => V.daily[k].done && k.startsWith(`${y}-${String(mo + 1).padStart(2, "0")}`));
-  const season = mo === 11 ? { id: `advent-${y}`, icon: "🎄", name: "Advent of Maths", text: "Finish the Daily 10 on 20 of the days from 1 to 24 December.", v: monthDays.filter(k => Number(k.slice(8)) <= 24).length, goal: 20, ends: `24 December` }
+  const season = mo === 11 ? { id: `advent-${y}`, icon: "24", name: "Advent of Maths", text: "Finish the Daily 10 on 20 of the days from 1 to 24 December.", v: monthDays.filter(k => Number(k.slice(8)) <= 24).length, goal: 20, ends: `24 December` }
     : { id: `month-${y}-${mo + 1}`, icon: "📅", name: `${now.toLocaleString(undefined, { month: "long" })} challenge`, text: "Finish 20 Daily 10s this month.", v: monthDays.length, goal: 20, ends: "the end of the month" };
   season.done = season.v >= season.goal;
   const seasonsWon = (H.__seasons || []).length + (season.done && !(H.__seasons || []).includes(season.id) ? 1 : 0);

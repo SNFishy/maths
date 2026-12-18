@@ -4,15 +4,16 @@ tags: ["oc/derivations"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters", "Chapters"], [null, "Proof Index"]]})
 ```
 
 > [!subnav]
-> [[Chapters|Overview]] [[All Definitions|Definitions]] [[All Equations|Formulae]] **Proofs**
+> [[Chapters|All]] [[Pure Chapters|Pure]] [[Mechanics Chapters|Mechanics]] [[Statistics Chapters|Statistics]] [[All Definitions|Definitions]] [[All Equations|Formulae]] **Proofs**
 
 # Proof Index
 

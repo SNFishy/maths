@@ -11,7 +11,7 @@ if (typeof window !== "undefined") {
       "📈": "activity", "🧫": "test-tube", "🔤": "type", "🧠": "zap", "⏱": "clock", "🏅": "award", "✨": "sparkles", "📅": "calendar", "🗓": "calendar", "📄": "file-text", "✅": "check", "✍": "pen", "🗂": "layers",
       "🧱": "layers", "🔬": "search", "🧪": "test-tube", "🧬": "activity", "🔁": "rotate", "🔥": "flame", "📚": "library", "🏆": "trophy", "📊": "bar-chart", "🗺": "map", "⚗": "flask", "🧊": "box", "🏷": "tag",
       "📋": "clipboard", "🧮": "calculator", "⚖": "scale", "📐": "trending", "🏠": "home", "⚡": "zap", "📌": "tag", "💡": "zap", "🧰": "list", "📆": "calendar", "⏰": "clock", "🎓": "award", "📦": "box" };
-    const RE = /(?:[\u{1F300}-\u{1FAFF}]|[⏰-⏺⚖⚗✅✍✨⚡⭐])️?(?:‍[\u{1F300}-\u{1FAFF}]️?)*/gu;
+    const RE = /(?:[\u{1F300}-\u{1FAFF}]|[⏰-⏺⚖⚗✅✍✨⚡⭐❓❗\u{1F0CF}])️?(?:‍[\u{1F300}-\u{1FAFF}]️?)*/gu;
     const SKIP = ".gm-m, .gm-medal, .bg, .bg-card, .ld-tr, .ld-shelf, .ld-s, .gm-season, code, pre, textarea, input, .cm-editor, svg, .callout[data-callout='site'] a:first-child";
     const swap = root => {
       if (!root || !root.closest || !root.closest(".markdown-preview-view, .markdown-reading-view")) return;

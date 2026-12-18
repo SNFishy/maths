@@ -59,7 +59,7 @@ if (typeof dv !== "undefined") {
         ${shown ? `<div class="dy-ex ${a === x.ans ? "" : "is-bad"}"><b>${a === x.ans ? "✓ Correct." : "✗ Not quite."}</b> ${x.explain}</div><div class="ot-row"><button class="ot-btn is-main dy-next" style="margin-left:auto">${i >= items.length - 1 || finished ? "See results ▶" : "Next ▶"}</button></div>` : ""}</div>`;
     }
     root.innerHTML = h;
-    const m3el = root.querySelector(".dy-m3"); if (m3el) (async () => { try { await dv.view("_Scripts/m3lib"); const x = items[i]; await window.ocM3.mini(m3el, x.m3.sdf, { style: "ball", hl: x.m3.hl, hlCol: "#f5c542", h: 300, z: 1.45 }); } catch (e) { m3el.textContent = "3D viewer could not load."; } })();
+    const m3el = root.querySelector(".dy-m3"); if (m3el) (async () => { try { await dv.view("_Scripts/m3lib"); const x = items[i]; await window.ocM3.mini(m3el, x.m3.sdf, { style: "ball", hl: x.m3.hl, hlCol: "#6c5ce7", h: 300, z: 1.45 }); } catch (e) { m3el.textContent = "3D viewer could not load."; } })();
     root.querySelectorAll(".dy-dot").forEach(b => b.onclick = () => { i = Number(b.dataset.j); draw(); });
     root.querySelectorAll(".dy-o").forEach(b => b.onclick = async () => {
       const x = items[i], j = Number(b.dataset.o); D = await rj(DY_FILE, {}); const t = D[today] = D[today] || { ans: {}, n: items.length }; t.ans[i] = j; T.ans = t.ans;

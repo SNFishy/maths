@@ -3,8 +3,8 @@
 // Put it on an "All" page. It reads every chapter page in the same folder
 // (e.g. "08 Definitions.md"), takes the "## <kind> this chapter" section and shows
 // each "### item" as a card, with chapter filters and a search box.
-const RF_GROUP = n => n <= 8 ? "#f5c542" : n <= 14 ? "#f5c542" : n <= 20 ? "#f5c542" : n <= 24 ? "#f5c542" : n <= 29 ? "#4ade80" : "#f5c542";
-const RF_COLORS = { PHAS0019: "#f5c542", PHAS0021: "#f5c542", PHAS0022: "#f5c542", PHAS0025: "#f5c542", StatPhys: "#f87171", MathsPA: "#22d3ee", PracAstro: "#4ade80", AstroProc: "#f5c542" };
+const RF_GROUP = n => n <= 8 ? "#6c5ce7" : n <= 14 ? "#6c5ce7" : n <= 20 ? "#6c5ce7" : n <= 24 ? "#6c5ce7" : n <= 29 ? "#16a34a" : "#6c5ce7";
+const RF_COLORS = { PHAS0019: "#6c5ce7", PHAS0021: "#6c5ce7", PHAS0022: "#6c5ce7", PHAS0025: "#6c5ce7", StatPhys: "#e5484d", MathsPA: "#0ea5c6", PracAstro: "#16a34a", AstroProc: "#6c5ce7" };
 const RF_ICON = { Definitions: "📖", Equations: "🧮", Derivations: "✍️" };
 
 function rfParse(text, kind) {
@@ -27,7 +27,7 @@ if (typeof dv !== "undefined") {
   const kind = opts.kind, cur = dv.current(), here = cur.file.path, folder = here.split("/").slice(0, -1).join("/");
   const fm = cur.file.frontmatter || {}, cls = [].concat(fm.cssclasses || []).join(" ");
   const code = (cls.match(/m-(\w+)/) || [])[1] || "";
-  const color = RF_COLORS[code] || "#f5c542";
+  const color = RF_COLORS[code] || "#6c5ce7";
   const one = !!opts.chapter;                           // chapter page: just this page's items, as cards
   const files = one ? [app.vault.getAbstractFileByPath(here)] : app.vault.getMarkdownFiles().filter(f => f.parent && f.parent.path === folder && f.path !== here && new RegExp(`^\\d+ ${kind}$`).test(f.basename))
     .sort((x, y) => x.basename.localeCompare(y.basename, undefined, { numeric: true }));
@@ -73,7 +73,7 @@ if (typeof dv !== "undefined") {
     const old = document.querySelector(".oc-cardov"); if (old) old.remove();
     const id = kid(w, it), ov = document.createElement("div"); ov.className = "oc-cardov";
     const c = ov.createDiv ? null : null;
-    ov.innerHTML = `<div class="oc-mcard rf-mcard" style="--c:${kind === "Equations" ? "#a78bfa" : "#22d3ee"}"><button class="oc-mc-x" aria-label="Close">✕</button>
+    ov.innerHTML = `<div class="oc-mcard rf-mcard" style="--c:${kind === "Equations" ? "#7c5cf0" : "#0ea5c6"}"><button class="oc-mc-x" aria-label="Close">✕</button>
       <div class="oc-mc-top"><div class="oc-mc-k">${kind === "Equations" ? "🧮 Equation card" : "📖 Definition card"} · Chapter ${w.id}</div><div class="oc-mc-n">${nice(it.name).replace(/[&<>]/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[s]))}</div></div>
       <div class="rf-mbody"></div>
       <div class="oc-mc-act"><button class="oc-mc-3d rf-collect"></button><button class="oc-mc-open rf-open">Open in chapter →</button></div></div>`;

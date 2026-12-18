@@ -117,7 +117,7 @@
         $(".oc-rv-bar i").style.width = `${Math.round(i / queue.length * 100)}%`;
         const body = $(".oc-rv-body"), foot = $(".oc-rv-foot");
         if (i >= queue.length) {
-          body.innerHTML = `<div class="oc-rv-empty"><div class="oc-rv-big">🎉</div><h2>Session done</h2><p>You reviewed ${done} card${done === 1 ? "" : "s"}. They'll come back when they're due.</p></div>`;
+          body.innerHTML = `<div class="oc-rv-empty"><div class="oc-rv-big">✓</div><h2>Session done</h2><p>You reviewed ${done} card${done === 1 ? "" : "s"}. They'll come back when they're due.</p></div>`;
           foot.innerHTML = `<button class="oc-btn" data-a="close">Finish</button>`; foot.querySelector("button").onclick = close; return;
         }
         const cur = it();

@@ -2,7 +2,7 @@
 // Settings in _Data/plan.json {exam, days:[0-6]}. Rebuilt from progress (_Data/exam-prep.json ticks + scores) every time.
 const PL_FILE = "_Data/plan.json";
 const PL_COLS = [["Source", "Source Notes", 2], ["Simple", "Simple Notes", 1], ["Derivs", "Proofs", 2], ["Cards", "Flashcards", 1], ["Questions", "Practice Questions", 2], ["Paper", "Exam Paper", 2]];
-const PL_GC = n => n <= 8 ? "#f5c542" : n <= 14 ? "#f5c542" : n <= 20 ? "#f5c542" : n <= 24 ? "#f5c542" : n <= 29 ? "#4ade80" : "#f5c542";
+const PL_GC = n => n <= 8 ? "#6c5ce7" : n <= 14 ? "#6c5ce7" : n <= 20 ? "#6c5ce7" : n <= 24 ? "#6c5ce7" : n <= 29 ? "#16a34a" : "#6c5ce7";
 const plEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const plNum = s => { if (s == null || s === "") return null; const t = String(s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/); if (f) return (100 * Number(f[1])) / Number(f[2]); const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
 if (typeof dv !== "undefined") {
@@ -24,8 +24,8 @@ if (typeof dv !== "undefined") {
     const chs = Object.keys(chapters).map(Number).sort((a, b) => a - b);
     for (const n of chs) for (const [col, pg, w] of PL_COLS) if (!T[`${String(n).padStart(2, "0")}|${col}`]) tasks.push({ label: `${n} · ${col === "Paper" ? "Paper" : pg}`, link: `${String(n).padStart(2, "0")} ${pg}`, w: col === "Mechs" ? Math.max(1, Math.min(3, Math.round(chapters[n].mechanisms / 8))) : w, c: PL_GC(n), ch: n });
     const best = p => { const sc = Object.values(P[p.paper] || {}).map(x => plNum(x.s)).filter(v => v != null); return sc.length ? Math.max(...sc) : null; };
-    const redo = papers.filter(p => p.chapter && best(p) != null && best(p) < 60).map(p => ({ label: `Redo ${p.code} (${Math.round(best(p))}%)`, path: p.paper, w: 2, c: "#fb7185", ch: p.chapter }));
-    const syn = papers.filter(p => !p.chapter && !Object.keys(P[p.paper] || {}).length).map(p => ({ label: p.title.replace(/:.*/, ""), path: p.paper, w: 2, c: "#2dd4bf" }));
+    const redo = papers.filter(p => p.chapter && best(p) != null && best(p) < 60).map(p => ({ label: `Redo ${p.code} (${Math.round(best(p))}%)`, path: p.paper, w: 2, c: "#e5484d", ch: p.chapter }));
+    const syn = papers.filter(p => !p.chapter && !Object.keys(P[p.paper] || {}).length).map(p => ({ label: p.title.replace(/:.*/, ""), path: p.paper, w: 2, c: "#0f9f8f" }));
     // study days
     const studyDays = [];
     for (let i = 0; i < left; i++) { const d = new Date(today); d.setDate(d.getDate() + i); if (days.includes(d.getDay())) studyDays.push(d); }
@@ -34,7 +34,7 @@ if (typeof dv !== "undefined") {
     const plan = {};
     const spread = (list, ds) => { if (!ds.length) return list.length; const tot = list.reduce((s, t) => s + t.w, 0), per = tot / ds.length; let i = 0, acc = 0; for (const t of list) { const k = ymd(ds[Math.min(ds.length - 1, i)]); (plan[k] = plan[k] || []).push(t); acc += t.w; while (acc >= per * (i + 1) - 1e-9 && i < ds.length - 1) i++; } return 0; };
     const mainList = tasks.concat(fin.length ? [] : redo.concat(syn)); const over = spread(mainList, main.length ? main : studyDays);
-    if (fin.length) spread(syn.concat(redo).concat(Array.from({ length: Math.max(0, fin.length - syn.length - redo.length) }, () => ({ label: "Weak spots + mixed deck", link: "Weak Spots", w: 1, c: "#f5c542" }))), fin);
+    if (fin.length) spread(syn.concat(redo).concat(Array.from({ length: Math.max(0, fin.length - syn.length - redo.length) }, () => ({ label: "Weak spots + mixed deck", link: "Weak Spots", w: 1, c: "#6c5ce7" }))), fin);
     const totW = mainList.reduce((s, t) => s + t.w, 0), perDay = main.length ? totW / main.length : 0;
     const todays = plan[ymd(today)] || [];
     h += `<div class="pl-top"><div class="ot-panel pl-count"><b>${left}</b><span>days to the exam</span><div class="ot-muted">${studyDays.length} study days · ${tasks.length} chapter steps left</div></div>

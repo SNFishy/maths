@@ -176,7 +176,7 @@
   OC.progressCard = progressCard;
   const progressBtn = () => {
     if (OC.current !== "Progress.md") return; const card1 = $("#oc-page .gm-card"); if (!card1 || $("#oc-page .oc-pcbtn")) return;
-    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "📸 Share my progress card"; b.onclick = progressCard;
+    const b = document.createElement("button"); b.className = "oc-btn oc-pcbtn"; b.textContent = "Share my progress card"; b.onclick = progressCard;
     card1.parentNode.insertBefore(b, card1.nextSibling);
   };
 

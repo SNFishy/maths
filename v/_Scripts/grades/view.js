@@ -13,7 +13,7 @@ const GR_SCALES = {
 const grScale = (code, chapter) => { code = String(code || ""); if (/^FM/.test(code)) return GR_SCALES.further; if (/^Y\d/.test(code)) return GR_SCALES.degree;
   const m = code.match(/^CH(\d+)/); const n = chapter || (m ? Number(m[1]) : 0); return n >= 37 ? GR_SCALES.degree : n >= 28 ? GR_SCALES.further : GR_SCALES.alevel; };
 const grGrade = (sc, pc) => { for (const [g, b] of sc.g) if (pc >= b) return g; return sc.low; };
-const grCol = (sc, g) => { const i = sc.g.findIndex(x => x[0] === g); const n = sc.g.length; return i < 0 ? "#fb7185" : `hsl(${Math.round(150 - 150 * i / Math.max(1, n - 1))}, 75%, 62%)`; };
+const grCol = (sc, g) => { const i = sc.g.findIndex(x => x[0] === g); const n = sc.g.length; return i < 0 ? "#e5484d" : `hsl(${Math.round(150 - 150 * i / Math.max(1, n - 1))}, 75%, 62%)`; };
 const grT = s => { if (s == null) return "–"; const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} h ${String(m).padStart(2, "0")} min` : `${m} min`; };
 const grD = t => new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "2-digit" });
 if (typeof dv !== "undefined") {

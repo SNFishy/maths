@@ -10,7 +10,7 @@ SUB = {
     "Progress": [("Progress", "Overview"), ("All-Time Stats", "All Time"), ("Progress Report", "This Week"), ("Quests and Records", "Quests"), ("Badges", "Badges"), ("Weak Spots", "Weak Spots")],
     "Look Up": [("Look Up", "Overview"), ("Formula Book", "Formula Book"), ("Statistical Tables", "Tables"), ("Spec Checklist", "Spec"), ("All Equations", "Formulae"), ("All Definitions", "Definitions")],
     "Explore": [("Explore", "Overview"), ("Chapter Mind Maps", "Mind Maps"), ("Course Map", "Course Map"), ("Study Ambience", "Ambience")],
-    "Chapters": [("Chapters", "Overview"), ("All Definitions", "Definitions"), ("All Equations", "Formulae"), ("Proof Index", "Proofs")],
+    "Chapters": [("Chapters", "All"), ("Pure Chapters", "Pure"), ("Mechanics Chapters", "Mechanics"), ("Statistics Chapters", "Statistics"), ("All Definitions", "Definitions"), ("All Equations", "Formulae"), ("Proof Index", "Proofs")],
 }
 HUB_LABEL = {"Challenges": "Challenges", "Trainers": "Trainers", "Exam Prep": "Exams", "Progress": "Progress", "Look Up": "Look Up", "Explore": "Explore", "Chapters": "Chapters"}
 
@@ -37,11 +37,24 @@ def hub_page(name, lede_txt, blocks, css=("oc-hub",)):
         fm(["oc-wide", "oc-site"] + list(css), ["oc/hub"]),
         site(name),
         back([["00 Home", "⌂ Home"], [None, name]]),
-        subnav(sub_items, "Overview") if sub_items else "",
+        subnav(sub_items, sub_items[0][1]) if sub_items else "",
         f"# {name}",
         lede(lede_txt),
         *blocks,
         pagefoot([("00 Home", "⌂ Home")]))
+
+
+def hub_page_tab(hub, label, title, lede_txt, blocks):
+    sub_items = SUB.get(hub)
+    return join(
+        fm(["oc-wide", "oc-site", "oc-hub"], ["oc/hub"]),
+        site(hub),
+        back([["00 Home", "⌂ Home"], [hub, HUB_LABEL.get(hub, hub)], [None, title]]),
+        subnav(sub_items, label),
+        f"# {title}",
+        lede(lede_txt),
+        *blocks,
+        pagefoot([(hub, f"← All chapters"), ("00 Home", "⌂ Home")]))
 
 
 def trainer_cards(group):
@@ -55,17 +68,29 @@ def pages(S):
     out["00 Home.md"] = join(
         fm(["oc-dash", "oc-site", "oc-home"], ["oc/home"]),
         site(None),
-        dv("countdown"), dv("continue"), dv("decks", raw="{silent: true}"), dv("landing"),
-        "## Today\n" + dv("home", {"target": 40}),
-        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers · {S['drill']:,} drill questions"], ["Challenges", "🏔️", f"{S['n_chal']:,} new questions, levels 1–5"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
+        dv("decks", raw="{silent: true}"), dv("zhome"),
+        "## Exam countdown and weak spots\n" + dv("countdown"),
+        "## Everything in Maths\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers · {S['drill']:,} drill questions"], ["Challenges", "🏔️", f"{S['n_chal']:,} new questions, levels 1–5"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
                                 ["Look Up", "🔎", "Formula book, tables, spec"], ["Explore", "🧭", "Mind maps and the course map"], ["Progress", "🏆", "Level, badges, quests"]]))
     out["Chapters.md"] = hub_page("Chapters", f"All {nch} chapters, from A-level Pure Mathematics through Statistics, Mechanics and Further Maths to the first, second and third years of a university maths degree. Open one to read its notes, work through its proofs and test yourself.", [
         dv("chapters", {"parts": S["parts"]}),
         "## Across all chapters\n" + cards([["All Definitions", "📖", f"{S['defs']:,} definitions"], ["All Equations", "🧮", f"{S['eqns']} formulae"], ["Proof Index", "✍️", f"{S['derivs']} proofs and derivations"],
                                            ["Formula Book", "📒", "Every formula you're given"]])])
+    BR = {
+        "Pure": ("Pure mathematics from AS to the third year: algebra, functions, calculus, proof, complex numbers, linear algebra and analysis.",
+                 [["A-level Pure", 1, 19], ["Further Maths", 28, 36], ["University Year 1", 37, 44, [37, 38, 39, 40, 41, 42, 43, 44, 46]],
+                  ["University Year 2", 47, 55, [47, 48, 49, 50, 51, 54, 55]], ["University Year 3", 56, 58]]),
+        "Mechanics": ("Kinematics, forces, projectiles and moments, then the maths that mechanics runs on: vectors and differential equations.",
+                      [["A-level Mechanics", 24, 27], ["Tools for mechanics", 0, 0, [13, 31, 36, 44, 48]]]),
+        "Statistics": ("Data, probability and inference from AS to the third year: distributions, hypothesis tests, estimation, Bayesian methods and stochastic processes.",
+                       [["A-level Statistics", 20, 23], ["University Year 1", 45, 45], ["University Year 2", 52, 53], ["University Year 3", 59, 62]]),
+    }
+    for name, (txt, parts) in BR.items():
+        out[f"{name} Chapters.md"] = hub_page_tab("Chapters", name, f"{name}", txt, [dv("chapters", {"parts": parts})])
     out["Trainers.md"] = hub_page("Trainers", f"{len(TRAINERS)} trainers, at least ten for each way of revising, plus the question banks. The calculation drills hold {S['drill']:,} questions: type the answer as you'd write it and it is checked properly (fractions, surds, expressions, equations, sets, vectors, matrices).", [
-        dv("game", raw="{strip: true}"),
-        "## Start here\n" + cards([["Question Drill", "🔢", f"{S['drill']:,} questions, every chapter"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"],
+        dv("zbig", {"items": [["Spaced Review", "cards", "Flashcards", f"{S['cards']:,} cards with spaced review"], ["Question Bank", "target", "Question bank", f"{S['qbank']:,} exam-style questions, auto-marked"],
+                               ["Question Drill", "calc", "Calculations", f"{S['drill']:,} questions, checked properly"], ["Practice Papers", "paper", "Papers", f"{S['papers']} papers, {S['minis']} mini papers"]]}),
+        "## More ways in\n" + cards([["Question Drill", "🔢", f"{S['drill']:,} questions, every chapter"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"],
                               ["Build the Proof", "✍️", "Put each proof in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]]),
         *[f"## {g}\n> [!lede]\n> {d}\n\n" + trainer_cards(g) for g, d in GROUPS]])
     out["Challenges.md"] = hub_page("Challenges", f"{S['n_chal']:,} new questions: 500 for each of {len(S['challenges'])} topics, 100 at each difficulty from 1 (warm-up) to 5 (extreme). None of them appears anywhere else on the site. Type the answer and it is marked straight away; hints come one step at a time.", [
@@ -86,7 +111,8 @@ def pages(S):
         "## Your space\n" + cards([["Study Ambience", "🌙", "Calm full-screen focus mode"], ["Look and Feel", "🎨", "Accent colour, text size, width"]])],
         css=("oc-hub", "oc-explore"))
     out["Progress.md"] = hub_page("Progress", "Your level, quests, badges and the numbers behind them.", [
-        dv("syncnote"), dv("decks", raw="{silent: true}"), dv("game", raw='{panel: "overview"}'),
+        dv("syncnote"), dv("decks", raw="{silent: true}"), dv("zprog"),
+        "## Level, quests and trophies\n" + dv("game", raw='{panel: "overview"}'),
         "## Revision tools\n" + dv("revstats"), dv("xmark", raw="{summary: true}"),
         "## Challenges\n" + dv("challenge", {"hub": True}),
         cards([["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"],

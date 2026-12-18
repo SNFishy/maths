@@ -35,10 +35,10 @@ if (typeof dv !== "undefined") {
       ctx.translate(cx, cy); ctx.rotate(tilt);
       const bands = p.bands || [p.color || "#999"], bh = 2 * R0 / bands.length;
       bands.forEach((c, k) => { ctx.fillStyle = c; ctx.fillRect(-R0 * 1.5, -R0 + k * bh - 1, R0 * 3, bh + 2); });
-      if (p.spots) for (let k = 0; k < 6; k++) { const ph = rot + k * 1.05; if (Math.cos(ph) < 0) continue; ctx.fillStyle = "rgba(0,0,0,.18)"; ctx.beginPath(); ctx.arc(Math.sin(ph) * R0 * 0.8, (k - 2.5) * R0 * 0.22, R0 * 0.08, 0, 7); ctx.fill(); }
+      if (p.spots) for (let k = 0; k < 6; k++) { const ph = rot + k * 1.05; if (Math.cos(ph) < 0) continue; ctx.fillStyle = "rgba(45, 35, 110, 0.063)"; ctx.beginPath(); ctx.arc(Math.sin(ph) * R0 * 0.8, (k - 2.5) * R0 * 0.22, R0 * 0.08, 0, 7); ctx.fill(); }
       ctx.rotate(-tilt);
       const g = ctx.createRadialGradient(-R0 * .35, -R0 * .35, R0 * .1, 0, 0, R0 * 1.05);
-      g.addColorStop(0, "rgba(255,255,255,.18)"); g.addColorStop(.6, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,.65)");
+      g.addColorStop(0, "rgba(60,45,150,.18)"); g.addColorStop(.6, "rgba(45, 35, 110, 0.0)"); g.addColorStop(1, "rgba(45, 35, 110, 0.227)");
       ctx.fillStyle = g; ctx.fillRect(-R0, -R0, 2 * R0, 2 * R0); ctx.restore();
       ring(true);
     }

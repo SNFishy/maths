@@ -5,7 +5,7 @@ Shell: shell-app/ + shell-root/. Output: a static site (index.html, app/, v/ vau
 import sys, os, json, hashlib, shutil, re, time, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "lib"))
-import content, challenges, chapters as CH, engine, hubs, trdata, papers, refpages, drills, texfix
+import theme, content, challenges, chapters as CH, engine, hubs, trdata, papers, refpages, drills, texfix
 import mgen
 from mgen.core import make_from
 from registry import TRAINERS
@@ -147,7 +147,7 @@ putj("_Data/home.json", {"mechs": n_derivs, "mols": n_drill, "tables": 0, "table
 putj("_Data/explore.json", refpages.explore_json(CHS))
 
 # ------------------------------------------------------------------ hubs, tools, reference pages
-S = {"chapters": N, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
+S = {"chapters": N, "cards": n_cards, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
      "papers": len(PAPERS), "minis": len(minis), "spec": sum(len(m["points"]) for m in spec_modules), "tr_counts": tr_counts, "tr_about": {k: t["about"] for k, t in TR.items()},
      "paper_list": papers.list_block(PAPERS), "drill": n_drill, "challenges": CH_IDX, "n_chal": n_chal, "course_map": course_map()}
 for rel, txt in hubs.pages(S).items():
@@ -191,7 +191,7 @@ def fm_of(text):
 
 files, hashes, fms = [], {}, {}
 for rel in sorted(FILES):
-    data = FILES[rel]
+    data = theme.remap_bytes(rel, FILES[rel])
     dst = os.path.join(V, rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     open(dst, "wb").write(data)
@@ -202,6 +202,13 @@ for rel in sorted(FILES):
         if f:
             fms[rel] = f
 shutil.copytree(os.path.join(HERE, "shell-app"), os.path.join(OUT, "app"))
+for r_, d_, fs_ in os.walk(os.path.join(OUT, "app")):
+    for f_ in fs_:
+        p_ = os.path.join(r_, f_)
+        rel_ = os.path.relpath(p_, OUT).replace(os.sep, "/")
+        b_ = open(p_, "rb").read(); nb_ = theme.remap_bytes(rel_, b_)
+        if nb_ != b_:
+            open(p_, "wb").write(nb_)
 ver = hashlib.sha1(json.dumps(hashes, sort_keys=True).encode()).hexdigest()[:10]
 appver = hashlib.sha1(b"".join(open(os.path.join(r, f), "rb").read() for r, d, fs in sorted(os.walk(os.path.join(OUT, "app"))) for f in sorted(fs))).hexdigest()[:10]
 man = {"v": ver, "app": appver, "built": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "files": files, "h": [hashes[f] for f in files], "fm": fms}
@@ -209,7 +216,7 @@ open(os.path.join(V, "_manifest.json"), "w", encoding="utf-8").write(json.dumps(
 for top in ("index.html", "sw.js", "manifest.webmanifest", "404.html"):
     p = os.path.join(HERE, "shell-root", top)
     if os.path.exists(p):
-        open(os.path.join(OUT, top), "w", encoding="utf-8").write(open(p, encoding="utf-8").read().replace("__VER__", ver + "-" + appver))
+        open(os.path.join(OUT, top), "w", encoding="utf-8").write(open(p, encoding="utf-8").read().replace("__VER__", ver + "-" + appver) if not top.endswith((".html", ".webmanifest")) else theme.remap(open(p, encoding="utf-8").read().replace("__VER__", ver + "-" + appver)))
 shutil.copytree(os.path.join(HERE, "shell-root", "icons"), os.path.join(OUT, "icons"))
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 print(f"challenges {n_chal} in {len(CH_IDX)} topics")

@@ -42,7 +42,7 @@ if (typeof dv !== "undefined") {
   const byCh = {}; for (const e of ev) if (inW(e, wk0) && e.c && e.s != null) { const x = byCh[e.c] = byCh[e.c] || { n: 0, s: 0 }; x.n++; x.s += e.s; }
   const chRows = Object.entries(byCh).filter(([, x]) => x.n >= 3).map(([c, x]) => [Number(c), x.s / x.n, x.n]).sort((a, b) => a[1] - b[1]);
   const touched = new Set(Object.keys(byCh).map(Number)), untouched = Object.keys(chapters).map(Number).filter(c => !touched.has(c));
-  h += `<div class="pr-two"><div class="ot-panel"><div class="ot-k">Chapters this week (3+ answers)</div>${chRows.length ? chRows.map(([c, v, n]) => `<a class="pr-ch" data-l="${String(c).padStart(2, "0")} Simple Notes"><span>${c}</span><em>${prEsc((chapters[c] || {}).title || "")}</em><div class="ot-bar"><i style="width:${Math.round(100 * v)}%;background:${v >= .75 ? "#2dd4bf" : v >= .5 ? "#f5c542" : "#fb7185"}"></i></div><b>${pc(v)}</b><small>${n}</small></a>`).join("") : `<div class="ot-muted">Nothing scored this week yet.</div>`}</div>
+  h += `<div class="pr-two"><div class="ot-panel"><div class="ot-k">Chapters this week (3+ answers)</div>${chRows.length ? chRows.map(([c, v, n]) => `<a class="pr-ch" data-l="${String(c).padStart(2, "0")} Simple Notes"><span>${c}</span><em>${prEsc((chapters[c] || {}).title || "")}</em><div class="ot-bar"><i style="width:${Math.round(100 * v)}%;background:${v >= .75 ? "#0f9f8f" : v >= .5 ? "#6c5ce7" : "#e5484d"}"></i></div><b>${pc(v)}</b><small>${n}</small></a>`).join("") : `<div class="ot-muted">Nothing scored this week yet.</div>`}</div>
     <div class="ot-panel"><div class="ot-k">For next week</div><ul class="pr-todo">${[
       chRows.length ? `Revisit <b>chapter ${chRows[0][0]}</b> (${pc(chRows[0][1])} this week): redo its drills and question bank items.` : "",
       cardStat.due ? `Clear <b>${cardStat.due}</b> due flashcards (about ${Math.ceil(cardStat.due * 8 / 60)} min).` : "",
@@ -53,7 +53,7 @@ if (typeof dv !== "undefined") {
       Object.keys(tb).length < Object.keys(chapters).length ? "Write a teach-back for one chapter you finished." : ""].filter(Boolean).slice(0, 5).map(x => `<li>${x}</li>`).join("")}</ul></div></div>`;
   // 12-week calendar
   const start = today - (7 * 12 - 1) * DAY, mx = Math.max(1, ...Object.values(per));
-  h += `<div class="ot-panel"><div class="ot-k">Last 12 weeks</div><div class="pr-cal">${Array.from({ length: 84 }, (_, i) => { const d = start + i * DAY, n = per[d] || 0; return `<i title="${fmtD(d)}: ${n}" style="background:${n ? `rgba(45,212,191,${0.2 + 0.8 * n / mx})` : "var(--background-modifier-border)"}"></i>`; }).join("")}</div></div>`;
+  h += `<div class="ot-panel"><div class="ot-k">Last 12 weeks</div><div class="pr-cal">${Array.from({ length: 84 }, (_, i) => { const d = start + i * DAY, n = per[d] || 0; return `<i title="${fmtD(d)}: ${n}" style="background:${n ? `rgba(15,159,143,${0.2 + 0.8 * n / mx})` : "var(--background-modifier-border)"}"></i>`; }).join("")}</div></div>`;
   const box = dv.container.createDiv({ cls: "ot pr" }); box.innerHTML = h;
   box.querySelectorAll("[data-l]").forEach(a => a.onclick = () => app.workspace.openLinkText(a.dataset.l, "", false));
 }

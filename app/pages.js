@@ -17,7 +17,7 @@
   };
   const header = (el, title, crumb) => {
     el.innerHTML = `<div class="el-div"><div class="callout" data-callout="site"><div class="callout-content"><p>
-      <a class="internal-link" data-href="00 Home" href="#/00 Home">∑ Maths</a>
+      <a class="internal-link" data-href="00 Home" href="#/00 Home">Maths</a>
       <a class="internal-link" data-href="Search" href="#/Search">Search chapters, definitions, formulae…</a>
       <a class="internal-link" data-href="Chapters" href="#/Chapters">Chapters</a>
       <a class="internal-link" data-href="Trainers" href="#/Trainers">Trainers</a>
@@ -174,11 +174,11 @@
     title: "More",
     async render(el, comp) {
       header(el, "More");
-      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Formula book, tables, definitions"], ["Challenges", "🏔️", "500 new questions per topic, difficulty 1 to 5"], ["Explore", "🧭", "Graph Lab, mind maps, course map"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Trainers", "🎯", "Every practice tool"], ["Revision Planner", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
+      const items = [["!bookmarks", "bookmark", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "search", "Formula book, tables, definitions"], ["Challenges", "mountain", "500 new questions per topic, difficulty 1 to 5"], ["Explore", "compass", "Graph Lab, mind maps, course map"], ["Exam Prep", "exam", "Papers, spec, plan"], ["Trainers", "target", "Every practice tool"], ["Revision Planner", "calendar", "Your plan to the exam"], ["Badges", "award", "Badges and trophies"], ["Look and Feel", "palette", "Colours, fonts and width"]];
       const g = el.createDiv({ cls: "oc-more-grid" });
       for (const [p, ic, d, nm] of items) {
         const isApp = p.startsWith("!"), a = g.createEl("a", { cls: "oc-more-item" + (isApp ? "" : " internal-link"), href: isApp ? "#" + p : "#/" + p, attr: isApp ? {} : { "data-href": p } });
-        a.createSpan({ cls: "oc-more-ic", text: ic }); const t = a.createDiv(); t.createEl("b", { text: nm || p }); t.createEl("small", { text: d });
+        { const sp = a.createSpan({ cls: "oc-more-ic" }); sp.innerHTML = window.ZI ? window.ZI(ic, 22) : ""; } const t = a.createDiv(); t.createEl("b", { text: nm || p }); t.createEl("small", { text: d });
       }
       await settings.render(el.createDiv({ cls: "oc-more-settings" }), comp);
       const h = el.querySelector(".oc-more-settings .el-div"); if (h) h.remove();

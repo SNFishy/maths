@@ -9,15 +9,15 @@ if (typeof dv !== "undefined") {
   const keys = Object.keys(M).map(Number).sort((a, b) => a - b).map(String);
   let ch = String((input && input.ch) || localStorage.getItem("oc-mm-ch") || keys[0]);
   if (!M[ch]) ch = keys[0];
-  const COLS = ["#60a5fa", "#34d399", "#f472b6", "#a78bfa", "#f5c542", "#fb923c", "#22d3ee", "#2dd4bf", "#f87171", "#c084fc", "#a3e635", "#fbbf24"];
+  const COLS = ["#3b82f6", "#10b981", "#db2777", "#7c5cf0", "#6c5ce7", "#ea7a1e", "#0ea5c6", "#0f9f8f", "#e5484d", "#9333ea", "#a3e635", "#d97706"];
   const wrap = (t, n, max = 3) => { const w = String(t).split(" "), out = []; let cur = ""; for (const x of w) { if ((cur + " " + x).trim().length > n && cur) { out.push(cur); cur = x; } else cur = (cur + " " + x).trim(); } if (cur) out.push(cur); if (out.length > max) { out.length = max; out[max - 1] = out[max - 1].replace(/.?$/, "…"); } return out; };
   const tw = (s, px) => s.length * px;                       // rough text width
   const cut = (s, n) => s.length > n ? s.slice(0, n - 1) + "…" : s;
 
   const map = (m) => {
     const W = 1420, H = 920, cx = W / 2, cy = H / 2, B = m.branches, n = B.length;
-    const defs = [`<radialGradient id="mm-bg" cx="50%" cy="50%" r="65%"><stop offset="0" stop-color="#1b2236"/><stop offset="1" stop-color="#0c0f17"/></radialGradient>`,
-      `<radialGradient id="mm-core" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#155e75"/><stop offset="1" stop-color="#0b1220"/></radialGradient>`,
+    const defs = [`<radialGradient id="mm-bg" cx="50%" cy="50%" r="65%"><stop offset="0" stop-color="#1b2236"/><stop offset="1" stop-color="#f9f8fd"/></radialGradient>`,
+      `<radialGradient id="mm-core" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#155e75"/><stop offset="1" stop-color="#f8f7fc"/></radialGradient>`,
       `<filter id="mm-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`,
       `<pattern id="mm-dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".05"/></pattern>`];
     let back = `<rect width="${W}" height="${H}" fill="url(#mm-bg)"/><rect width="${W}" height="${H}" fill="url(#mm-dots)"/>`;
@@ -27,7 +27,7 @@ if (typeof dv !== "undefined") {
       const a = -Math.PI / 2 + (k + 0.5) * 2 * Math.PI / n, c = COLS[k % COLS.length];
       const st = n > 7 ? (k % 2 ? 1.1 : 0.92) : 1, bx = cx + Math.cos(a) * 330 * st, by = cy + Math.sin(a) * 250 * st;
       const link = X.esc(m.page + "#" + b.h);
-      defs.push(`<linearGradient id="mm-g${k}" gradientUnits="userSpaceOnUse" x1="${cx}" y1="${cy}" x2="${bx}" y2="${by}"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="${c}"/></linearGradient>`);
+      defs.push(`<linearGradient id="mm-g${k}" gradientUnits="userSpaceOnUse" x1="${cx}" y1="${cy}" x2="${bx}" y2="${by}"><stop offset="0" stop-color="#0ea5c6" stop-opacity=".35"/><stop offset="1" stop-color="${c}"/></linearGradient>`);
       let g = `<g class="mm-g" style="--c:${c}">`;
       const mx = cx + Math.cos(a + 0.35) * 160, my = cy + Math.sin(a + 0.35) * 125;
       g += `<path class="mm-trunk" d="M${cx},${cy} Q${mx},${my} ${bx},${by}" stroke="url(#mm-g${k})"/>`;

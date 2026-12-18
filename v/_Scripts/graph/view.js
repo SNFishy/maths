@@ -94,7 +94,7 @@ if (typeof dv !== "undefined") {
         if (prev != null) area += 0.5 * (r * r + prev * prev) / 2 * (tm / n); prev = r;
         const x = T.X(r * Math.cos(t)), y = T.Y(r * Math.sin(t)); if (on) g.lineTo(x, y); else { g.moveTo(x, y); on = true; } }
       g.stroke();
-      const r = f({ theta: tm, a: S.a, b: S.b }); if (isFinite(r)) { g.fillStyle = "#f5c542"; g.beginPath(); g.arc(T.X(r * Math.cos(tm)), T.Y(r * Math.sin(tm)), 5, 0, 7); g.fill(); g.strokeStyle = "rgba(245,197,66,.5)"; g.lineWidth = 1; g.beginPath(); g.moveTo(T.X(0), T.Y(0)); g.lineTo(T.X(r * Math.cos(tm)), T.Y(r * Math.sin(tm))); g.stroke(); }
+      const r = f({ theta: tm, a: S.a, b: S.b }); if (isFinite(r)) { g.fillStyle = "#6c5ce7"; g.beginPath(); g.arc(T.X(r * Math.cos(tm)), T.Y(r * Math.sin(tm)), 5, 0, 7); g.fill(); g.strokeStyle = "rgba(108,92,231,.5)"; g.lineWidth = 1; g.beginPath(); g.moveTo(T.X(0), T.Y(0)); g.lineTo(T.X(r * Math.cos(tm)), T.Y(r * Math.sin(tm))); g.stroke(); }
       box.querySelector(".gl-say").innerHTML = `θ = ${fmtN(tm / Math.PI, 2)}π · r = ${isFinite(r) ? fmtN(r) : "undefined"} · area swept ½∫r² dθ ≈ <b>${fmtN(area, 4)}</b>`;
     } });
     bindSliders(box, S, () => P.draw());
@@ -126,7 +126,7 @@ if (typeof dv !== "undefined") {
       if (!S.sys) { // eigenvector lines for real eigenvalues
         const tr = S.a + S.d, det = S.a * S.d - S.b * S.c, disc = tr * tr - 4 * det;
         if (disc > 1e-9) for (const l of [(tr + Math.sqrt(disc)) / 2, (tr - Math.sqrt(disc)) / 2]) { let v = Math.abs(S.b) > 1e-9 ? [S.b, l - S.a] : Math.abs(S.c) > 1e-9 ? [l - S.d, S.c] : (Math.abs(l - S.a) < 1e-9 ? [1, 0] : [0, 1]); const m = Math.hypot(...v); v = v.map(x => x / m * 100);
-          g.strokeStyle = l > 0 ? "rgba(251,113,133,.7)" : "rgba(45,212,191,.7)"; g.setLineDash([6, 5]); g.lineWidth = 1.5; g.beginPath(); g.moveTo(T.X(-v[0]), T.Y(-v[1])); g.lineTo(T.X(v[0]), T.Y(v[1])); g.stroke(); g.setLineDash([]); }
+          g.strokeStyle = l > 0 ? "rgba(229,72,77,.7)" : "rgba(15,159,143,.7)"; g.setLineDash([6, 5]); g.lineWidth = 1.5; g.beginPath(); g.moveTo(T.X(-v[0]), T.Y(-v[1])); g.lineTo(T.X(v[0]), T.Y(v[1])); g.stroke(); g.setLineDash([]); }
       }
     } });
     const info = () => {
