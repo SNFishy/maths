@@ -14,7 +14,8 @@ const GM_QUESTS = [
   ["or10", "🔢", "Put 10 sequences in order", w => w.ok("t-order"), 10], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
   ["dv8", "✍️", "Build 8 proofs", w => w.cnt("t-derive"), 8], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
   ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["mn2", "⏱️", "Mark 2 mini papers", w => w.cnt("mini"), 2], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1],
-  ["rg50", "🃏", "Answer 50 recall-trainer questions", w => GM_GROUPS.Recall.reduce((s, k) => s + w.cnt(k), 0), 50], ["cg25", "🧮", "Get 25 calculations right", w => GM_GROUPS.Calculation.reduce((s, k) => s + w.ok(k), 0), 25]];
+  ["rg50", "🃏", "Answer 50 recall-trainer questions", w => GM_GROUPS.Recall.reduce((s, k) => s + w.cnt(k), 0), 50], ["cg25", "🧮", "Get 25 calculations right", w => GM_GROUPS.Calculation.reduce((s, k) => s + w.ok(k), 0), 25],
+  ["chl10", "🏔️", "Solve 10 Challenges", w => w.ok("challenge"), 10], ["wk3", "👣", "Finish 3 walkthroughs", w => w.cnt("walk"), 3]];
 const gmEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const gmNum = s => { const t = String(s == null ? "" : s).trim(), f = t.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/); if (f) return 100 * f[1] / f[2]; const p = t.match(/^(\d+(?:\.\d+)?)\s*%?$/); return p ? Number(p[1]) : null; };
 const gmYMD = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -88,6 +89,7 @@ async function gmCompute() {
     ["calcg", "🧮", "Calculations right", GM_GROUPS.Calculation.reduce((s, k) => s + okc(k), 0), [10, 50, 150, 400, 800], "", "Skills"], ["examg", "📝", "Exam-practice answers", GM_GROUPS["Exam Practice"].reduce((s, k) => s + cnt(k), 0), [25, 100, 300, 600, 1000], "", "Skills"],
     ["glossary", "🔤", "Glossary terms known", vals(V["glossary-results"]).filter(r => r.last_s === 1).length, [25, 100, 200, 300, 400], "", "Skills"],
     ["derive", "✍️", "Proofs built", okc("t-derive"), [3, 10, 25, 50, 100], "", "Skills"], ["speed", "⚡", "Speed-round answers right", okc("t-speed"), [10, 50, 150, 300, 600], "", "Skills"],
+    ["chal", "🏔️", "Challenges solved", okc("challenge"), [10, 50, 200, 600, 1500], "", "Skills"], ["chal5", "🌋", "Level 5 challenges solved", act.filter(a => a.k === "challenge" && a.lvl === 5 && a.s === 1).length, [1, 10, 30, 75, 150], "", "Skills"],
     ["cards", "🃏", "Flashcards learned", learned, [50, 250, 750, 1500, 3000], "", "Skills"], ["recall", "🧠", "Recall checks answered", recallN, [10, 50, 150, 300, 600], "", "Skills"],
     ["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"],
     ["mocks", "⏱️", "Mock exams sat", cnt("mock"), [1, 3, 8, 15, 30], "", "Exams"], ["papers", "📝", "Papers sat", paperEntries.length, [1, 3, 8, 15, 25], "", "Exams"], ["paperbest", "🏆", "Best paper score", papersBest, [40, 55, 70, 80, 90], "%", "Exams"],

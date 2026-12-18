@@ -58,7 +58,7 @@ def build(dst, counts):
     P.rep("home/view.js", '"Mechs"', '"Derivs"', count=0)
     P.rep("home/view.js", "${ch.mechanisms} mechanisms", "${ch.mechanisms} proofs")
     P.rep("home/view.js", '[["Chapters", chs.length], ["Mechanisms", hs.mechs || 0], ["3D molecules", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Data Book tables", `${tablesOk}/${tables}`],',
-          '[["Chapters", chs.length], ["Proofs", hs.mechs || 0], ["Drill questions", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Papers", papers.length], ["Trainers", 43],')
+          '[["Chapters", chs.length], ["Proofs", hs.mechs || 0], ["Drill questions", hs.mols || 0], ["Flashcards", st.total], ["Questions", qTot], ["Challenges", (hs.chal || 0).toLocaleString()], ["Papers", papers.length], ["Trainers", hs.trainers || 43],')
     P.rep("home/view.js", "// Home dashboard for the Organic Chemistry vault.", "// Home dashboard for the Maths vault.")
     P.rep("readtrack/view.js", '["Mechs", "Mechanisms", "⚗️"]', '["Derivs", "Proofs", "✍️"]')
     P.rep("plan/view.js", '["Mechs", "Mechanisms", 2]', '["Derivs", "Proofs", 2]')
@@ -87,8 +87,8 @@ def build(dst, counts):
     # ---------- reference: no molecule card overlay in this vault
     P.rep("reference/view.js", '  try { await dv.view("_Scripts/molcard"); } catch (e) {}   // card overlay styles\n', '')
     # ---------- progress tool lists
-    P.rep("alltime/view.js", r"const AT_TOOLS = \[.*?\]\];", "const AT_TOOLS = " + tools_js([["cards", "🃏", "Flashcard reviews"], ["recall", "🧠", "Recall checks"]]) + ";", regex=True)
-    P.rep("progress/view.js", r"const PR_TOOLS = \[.*?\]\];", "const PR_TOOLS = " + tools_js([["cards", "🃏", "Flashcards reviewed"], ["recall", "🧠", "Recall checks"]]) + ";", regex=True)
+    P.rep("alltime/view.js", r"const AT_TOOLS = \[.*?\]\];", "const AT_TOOLS = " + tools_js([["cards", "🃏", "Flashcard reviews"], ["recall", "🧠", "Recall checks"], ["challenge", "🏔️", "Challenges"]]) + ";", regex=True)
+    P.rep("progress/view.js", r"const PR_TOOLS = \[.*?\]\];", "const PR_TOOLS = " + tools_js([["cards", "🃏", "Flashcards reviewed"], ["recall", "🧠", "Recall checks"], ["challenge", "🏔️", "Challenges"]]) + ";", regex=True)
     P.rep("progress/view.js", '!sum("errors", wk0).n && !sum("drills", wk0).n ? "Do 15 minutes of mechanism drills or arrow-error spotting." : ""', '!sum("t-drill", wk0).n ? "Do 15 minutes of the Question Drill." : ""')
     kinds = {t[0]: [t[1], t[1].lower()] for t in TRAINERS}
     P.rep("continue/view.js", r"const KIND = \{.*?\};", "const KIND = " + json.dumps(kinds, ensure_ascii=False) + ";", regex=True)
@@ -102,9 +102,11 @@ def build(dst, counts):
       const a = tool(tr.k), x = past.filter(e => e.k === tr.k), R = (V["tr-results.json"] || {})[tr.k] || {};
       B.push({ i: tr.i, t: tr.t, p: tr.p, d: tr.n ? `${tr.n.toLocaleString()} in the pool · ${tr.g}` : tr.d, tried: tr.n ? Object.keys(R).length : a.n, tot: tr.n || null, unit: "answered", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) });
     }
+    { const a = tool("challenge"), x = past.filter(e => e.k === "challenge"), CR = V["challenge-results.json"] || {}, sol = Object.values(CR).filter(r => r.last_s >= 1 || r.ok > 0).length;
+      B.push({ i: "🏔️", t: "Challenges", p: "Challenges", d: `${sol.toLocaleString()} solved · 25 topics, levels 1–5`, tried: Object.keys(CR).length, tot: 12500, unit: "tried", acc: a.acc, n: a.n, last: last(x.map(e => e.t)) }); }
 \1""", regex=True)
     P.rep("alltime/view.js", '"papers.json", "unipapers.json", "drills.json", "predict.json", "synth.json", "stereo.json", "errors.json", "spectro.json", "tests.json", "glossary.json"]',
-          '"papers.json", "glossary.json", "trainers.json", "tr-results.json"]')
+          '"papers.json", "glossary.json", "trainers.json", "tr-results.json", "challenge-results.json"]')
     P.rep("alltime/view.js", "for synthesis and spectroscopy problems Got it = 100%, Partly = 50%; ", "for sorting and ordering trainers a partly right answer counts 50%; ")
     # ---------- game layer: titles, quests, badges, season
     P.rep("game/view.js", 'const GM_TITLES = [[0, "Apprentice"], [5, "Lab Technician"], [10, "Synthetic Chemist"], [15, "Mechanism Master"], [20, "Professor"], [30, "Nobel Laureate"]];',
@@ -119,11 +121,13 @@ const GM_QUESTS = [
   ["or10", "🔢", "Put 10 sequences in order", w => w.ok("t-order"), 10], ["d5", "📆", "Study on 5 different days", w => w.days, 5], ["sp20", "✅", "Rate 20 spec points", w => w.spec, 20],
   ["dv8", "✍️", "Build 8 proofs", w => w.cnt("t-derive"), 8], ["rc15", "🧠", "Answer 15 recall checks", w => w.cnt("recall"), 15],
   ["sr30", "🔁", "Review 30 spaced-review cards", w => w.cnt("srs"), 30], ["mn2", "⏱️", "Mark 2 mini papers", w => w.cnt("mini"), 2], ["mk1", "⏱️", "Sit a mock exam", w => w.cnt("mock"), 1],
-  ["rg50", "🃏", "Answer 50 recall-trainer questions", w => GM_GROUPS.Recall.reduce((s, k) => s + w.cnt(k), 0), 50], ["cg25", "🧮", "Get 25 calculations right", w => GM_GROUPS.Calculation.reduce((s, k) => s + w.ok(k), 0), 25]];""", regex=True)
+  ["rg50", "🃏", "Answer 50 recall-trainer questions", w => GM_GROUPS.Recall.reduce((s, k) => s + w.cnt(k), 0), 50], ["cg25", "🧮", "Get 25 calculations right", w => GM_GROUPS.Calculation.reduce((s, k) => s + w.ok(k), 0), 25],
+  ["chl10", "🏔️", "Solve 10 Challenges", w => w.ok("challenge"), 10], ["wk3", "👣", "Finish 3 walkthroughs", w => w.cnt("walk"), 3]];""", regex=True)
     P.rep("game/view.js", r'    \["errors", "🔍", "Arrow errors judged right".*?\["cards", "🃏", "Flashcards learned"', """    ["recallg", "🃏", "Recall trainer answers", GM_GROUPS.Recall.reduce((s, k) => s + cnt(k), 0), [25, 100, 300, 700, 1500], "", "Skills"], ["underg", "💡", "Understanding answers right", GM_GROUPS.Understanding.reduce((s, k) => s + okc(k), 0), [10, 50, 150, 400, 800], "", "Skills"],
     ["calcg", "🧮", "Calculations right", GM_GROUPS.Calculation.reduce((s, k) => s + okc(k), 0), [10, 50, 150, 400, 800], "", "Skills"], ["examg", "📝", "Exam-practice answers", GM_GROUPS["Exam Practice"].reduce((s, k) => s + cnt(k), 0), [25, 100, 300, 600, 1000], "", "Skills"],
     ["glossary", "🔤", "Glossary terms known", vals(V["glossary-results"]).filter(r => r.last_s === 1).length, [25, 100, 200, 300, 400], "", "Skills"],
     ["derive", "✍️", "Proofs built", okc("t-derive"), [3, 10, 25, 50, 100], "", "Skills"], ["speed", "⚡", "Speed-round answers right", okc("t-speed"), [10, 50, 150, 300, 600], "", "Skills"],
+    ["chal", "🏔️", "Challenges solved", okc("challenge"), [10, 50, 200, 600, 1500], "", "Skills"], ["chal5", "🌋", "Level 5 challenges solved", act.filter(a => a.k === "challenge" && a.lvl === 5 && a.s === 1).length, [1, 10, 30, 75, 150], "", "Skills"],
     ["cards", "🃏", "Flashcards learned\"""", regex=True)
     P.rep("game/view.js", '["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"], ["drawmech", "✍️", "Mechanism steps drawn", cnt("drawmech"), [10, 50, 150, 400, 800], "", "Skills"],',
           '["srs", "🔁", "Spaced reviews done", cnt("srs"), [25, 100, 300, 700, 1500], "", "Skills"],')

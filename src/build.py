@@ -143,7 +143,7 @@ putj("_Data/challenge.json", CH_IDX)
 n_chal = sum(t["n"] for t in CH_IDX)
 pool = {"walk": len(WALK), "qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
 putj("_Data/trainers.json", [{"k": k, "i": i, "t": page, "p": page, "d": d, "g": g, "n": tr_counts.get(k, pool.get(k))} for k, page, i, d, g, s in TRAINERS])
-putj("_Data/home.json", {"mechs": n_derivs, "mols": n_drill, "tables": 0, "tablesOk": 0})
+putj("_Data/home.json", {"mechs": n_derivs, "mols": n_drill, "tables": 0, "tablesOk": 0, "chal": n_chal, "trainers": len(TRAINERS)})
 putj("_Data/explore.json", refpages.explore_json(CHS))
 
 # ------------------------------------------------------------------ hubs, tools, reference pages

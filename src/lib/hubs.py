@@ -88,8 +88,9 @@ def pages(S):
     out["Progress.md"] = hub_page("Progress", "Your level, quests, badges and the numbers behind them.", [
         dv("syncnote"), dv("decks", raw="{silent: true}"), dv("game", raw='{panel: "overview"}'),
         "## Revision tools\n" + dv("revstats"), dv("xmark", raw="{summary: true}"),
+        "## Challenges\n" + dv("challenge", {"hub": True}),
         cards([["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"],
-               ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"]])])
+               ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"], ["Challenges", "🏔️", "Your progress on all 25 topics"]])])
     out["Practise.md"] = join(fm(["oc-wide", "oc-site", "oc-hub"], ["oc/hub"]), site("Trainers"), back([["00 Home", "⌂ Home"], [None, "Practise"]]), "# Practise", lede("Moved: everything is on the Trainers page."), cards([["Trainers", "🎯", "Open Trainers"]]))
 
     T = "08 Study Tools/"

@@ -45,9 +45,15 @@ if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 await dv.view("_Scripts/xmark", {summary: true})
 ```
 
+## Challenges
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
-await dv.view("_Scripts/cards", {"items": [["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"], ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"]]})
+await dv.view("_Scripts/challenge", {"hub": true})
+```
+
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+await dv.view("_Scripts/cards", {"items": [["All-Time Stats", "📈", "Everything, all time"], ["Quests and Records", "🗺️", "Quests and bests"], ["Badges", "🏅", "Bronze to diamond"], ["Weak Spots", "🔥", "Where marks are lost"], ["Progress Report", "📊", "This week vs last"], ["Focus Timer", "⏱️", "Timed sessions"], ["Challenges", "🏔️", "Your progress on all 25 topics"]]})
 ```
 
 > [!pagefoot]
