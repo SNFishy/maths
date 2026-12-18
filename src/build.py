@@ -94,7 +94,8 @@ for n, C in sorted(CHS.items()):
     n_q += len(Q)
     n_derivs += len(C["derivs"])
     chapters_json[str(n)] = {"title": C["title"], "folder": folder, "mechanisms": len(C["derivs"]), "cards": cnt, "questions": len(Q), "book_answers": 0, "my_solutions": len(Q),
-                             "definitions": len(C["defs"]), "equations": len(C["eqns"]), "paper": True, "simple": True, "built": BUILT}
+                             "definitions": len(C["defs"]), "equations": len(C["eqns"]), "paper": True, "simple": True, "built": BUILT,
+                             "sections": len(re.findall(r"^## \d+\.\d+ ", C["source"], flags=re.M))}
     for t, d in C["defs"]:
         glossary.append({"id": f"{nn}-{re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')}", "chapter": n, "term": t, "def": d, "full": d, "link": f"{nn} Definitions#{t}"})
     for e in C["eqns"]:

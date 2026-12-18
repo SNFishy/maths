@@ -52,3 +52,4 @@ html.z-dark .zp-bars i { background: linear-gradient(180deg, #3a3470, #262150); 
   .zt-seg { width: 100%; } .zt-sum { gap: 18px; }
 }
 @media (max-width: 600px) { .zp-tot { grid-template-columns: repeat(2, 1fr); } }
+.zp-all .zp-top { margin-top: 6px; }

@@ -35,6 +35,13 @@ await dv.view("_Scripts/game", {silent: true})
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
 if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
+await dv.view("_Scripts/zprog", {"all": true})
+```
+
+## Your year, bests and chapters
+```dataviewjs
+if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
+if (!window.ocEmojiObs) { try { await dv.view("_Scripts/icons"); } catch (e) {} }
 await dv.view("_Scripts/alltime")
 ```
 

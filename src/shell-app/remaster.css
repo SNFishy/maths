@@ -240,3 +240,16 @@ html body .oc-site .rt { border: 0 !important; }
 }
 html body .oc-site .callout .oc-appbtns .z-avatar.z-avatar { background: var(--g1) !important; color: #fff !important; }
 html body .oc-site .callout:not([data-callout="site"]):not([data-callout="subnav"]):not([data-callout="tabs"]):not([data-callout="crumbs"]):not([data-callout="lede"]):not([data-callout="pagefoot"]) { padding: 16px 20px !important; }
+
+/* All Time: the old overview keeps only what the new stats block does not show (year, bests, months, chapters), restyled */
+.at2 .at2-hero, .at2 .at2-ms, .at2 .at2-two > .at2-card:first-child { display: none !important; }
+.at2 .at2-two { grid-template-columns: 1fr !important; }
+.at2 .at2-two .at2-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.at2 .at2-card { background: var(--z-card) !important; border: 0 !important; border-radius: 26px !important; padding: 22px !important; box-shadow: var(--z-shadow) !important; }
+.at2 .at2-h b { font-size: 19px; font-weight: 700; color: var(--z-ink); }
+.at2 .at2-h span { color: var(--z-muted); }
+.at2 .at2-pb { background: var(--z-card2) !important; border: 0 !important; border-radius: 18px !important; }
+.at2 .at-tabs { display: inline-flex; padding: 6px; gap: 4px; border-radius: 999px; background: var(--z-card); box-shadow: var(--z-shadow); margin-bottom: 14px; }
+.at2 .at-tab { padding: 9px 20px !important; border-radius: 999px !important; border: 0 !important; background: none !important; color: var(--z-muted) !important; font-weight: 500 !important; box-shadow: none !important; }
+.at2 .at-tab.is-on { background: var(--z-acc) !important; color: #fff !important; }
+@media (max-width: 900px) { .at2 .at2-two .at2-col { grid-template-columns: 1fr; } }
