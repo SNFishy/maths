@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 33 · Source Notes
 > Written for this site from the OCR A-level Further Mathematics specification (H245), with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 2*, section 7.4 (area and arc length in polar coordinates)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 33})
 ```
 
 ## Contents
-[[#33.1 Polar coordinates|33.1]] · [[#33.2 Polar curves|33.2]] · [[#33.3 Area|33.3]] · [[#33.4 Tangents|33.4]]
+[[#33.1 Polar coordinates|33.1]] · [[#33.2 Polar curves|33.2]] · [[#33.3 Area|33.3]] · [[#33.4 Tangents|33.4]] · [[#33.5 Area in polar coordinates, step by step (after OpenStax 7.4)|33.5]]
 
 ## 33.1 Polar coordinates
 
@@ -83,6 +85,22 @@ await dv.view("_Scripts/recall", {chapter: 33})
 >
 > > [!example] Tangents of the cardioid parallel to the initial line
 > > $y = a(1 + \cos\theta)\sin\theta$, $\frac{dy}{d\theta} = a(\cos\theta + \cos2\theta) = a(2\cos^2\theta + \cos\theta - 1) = a(2\cos\theta - 1)(\cos\theta + 1) = 0$. So $\cos\theta = \frac12$ ($\theta = \pm\frac\pi3$, $r = \frac{3a}2$) or $\cos\theta = -1$ (the pole, a cusp).
+
+
+## 33.5 Area in polar coordinates, step by step (after OpenStax 7.4)
+
+> [!sec]- Read 33.5
+> OpenStax builds the polar area formula from thin **sectors** instead of rectangles. A sector of radius $r$ and angle $\Delta\theta$ has area $\frac12 r^2 \Delta\theta$, so adding them up and taking the limit gives
+> $$A = \frac12 \int_\alpha^\beta r^2 \, d\theta.$$
+> The hard part is almost never the integral. It is choosing $\alpha$ and $\beta$, so always **sketch the curve first** and find where $r = 0$ (where the curve passes through the pole).
+>
+> > [!example] The cardioid $r = 1 + \cos\theta$
+> > The curve is traced once for $0 \le \theta \le 2\pi$.
+> > $A = \frac12 \int_0^{2\pi} (1 + \cos\theta)^2 \, d\theta = \frac12 \int_0^{2\pi} \left(1 + 2\cos\theta + \tfrac12 + \tfrac12\cos 2\theta\right) d\theta = \frac12 \cdot 3\pi = \dfrac{3\pi}{2}$.
+>
+> > [!example] One petal of $r = \sin 2\theta$
+> > $r = 0$ at $\theta = 0$ and $\theta = \frac{\pi}{2}$, so one petal is $0 \le \theta \le \frac{\pi}{2}$.
+> > $A = \frac12 \int_0^{\pi/2} \sin^2 2\theta \, d\theta = \frac14 \int_0^{\pi/2} (1 - \cos 4\theta) \, d\theta = \dfrac{\pi}{8}$.
 
 ## Key Terms
 

@@ -15,6 +15,24 @@ SUB = {
 HUB_LABEL = {"Challenges": "Challenges", "Trainers": "Trainers", "Exam Prep": "Exams", "Progress": "Progress", "Look Up": "Look Up", "Explore": "Explore", "Chapters": "Chapters"}
 
 
+FREE_BOOKS = """Several chapters now have extra sections written alongside these books. Each of those sections starts with a **Read alongside** line that names the exact sections to open. The notes here are written in our own words; the books are free to read online.
+
+## Calculus
+| Book | Covers | Matches chapters |
+|---|---|---|
+| [OpenStax *Calculus Volume 1*](https://openstax.org/details/books/calculus-volume-1) | limits, derivatives, the Mean Value Theorem, integration | 11–12, 17–19, 40 |
+| [OpenStax *Calculus Volume 2*](https://openstax.org/details/books/calculus-volume-2) | integration techniques, improper integrals, differential equations, series, polar curves | 15, 18, 32–36, 39, 41, 44 |
+| [OpenStax *Calculus Volume 3*](https://openstax.org/details/books/calculus-volume-3) | vectors, partial derivatives, Lagrange multipliers, multiple integrals, vector calculus | 31, 47, 48 |
+| [Boelkins, *Active Calculus*](https://activecalculus.org/) | derivatives as rates, Riemann sums, numerical integration, slope fields | 11, 12, 19, 32, 36 |
+
+## Proof
+| Book | Covers | Matches chapters |
+|---|---|---|
+| [Hammack, *Book of Proof*](https://richardhammack.github.io/BookOfProof/) | logic, sets, direct proof, contrapositive, contradiction, induction | 1, 37 |
+
+OpenStax books are licensed CC BY-NC-SA 4.0, *Active Calculus* is CC BY-SA 4.0 and *Book of Proof* is CC BY-ND 4.0. Nothing from them is copied here: the sections they inspired are new writing that credits them."""
+
+
 def tool_page(title, hub, lede_txt, scripts, about_txt=None, extra_css=("oc-tool",), tags=("oc/study-tools",), sub=None, body_after=""):
     sub_items = SUB.get(sub or hub)
     label_for = dict(sub_items).get(title) if sub_items else None
@@ -104,7 +122,7 @@ def pages(S):
     out["Look Up.md"] = hub_page("Look Up", "Reference pages for when you need a formula, a value or a definition quickly.", [
         cards([["Formula Book", "📒", "Given formulae + key results"], ["Statistical Tables", "📊", "Normal distribution, critical values"], ["Spec Checklist", "✅", "Course spec + notes, red/yellow/green"],
                ["All Equations", "🧮", "Every formula, searchable"], ["All Definitions", "📖", "Every definition, searchable"], ["Proof Index", "✍️", "Every proof by chapter"],
-               ["Command Words", "🗝️", "What each exam word asks"], ["Search", "🔎", "Search the whole site"]])])
+               ["Command Words", "🗝️", "What each exam word asks"], ["Free Books", "📚", "Free textbooks to read alongside"], ["Search", "🔎", "Search the whole site"]])])
     out["Explore.md"] = hub_page("Explore", "The course as a whole: how the chapters connect, and somewhere calm to work.", [
         "## Big picture\n" + cards([["Chapter Mind Maps", "🕸️", "Each chapter on one page"], ["Course Map", "🗺️", "How the 62 chapters build on each other"]]),
         "## Play with it\n" + cards([["Graph Lab", "📈", "Transformations, polar curves, phase portraits, distributions"]]),
@@ -148,6 +166,7 @@ def pages(S):
                                          "Red is weakest, grey has no data yet. *Focus next* combines every measure, with buttons to practise that chapter or open its level drill. *Weakest question types* comes from the drills, so you can see exactly which kind of question costs you marks. Click any chapter to open its notes.")
     out[T + "Focus Timer.md"] = tool_page("Focus Timer", "Progress", "Timed focus sessions that count towards your level", [dv("focus")])
     out[T + "Study Plan.md"] = tool_page("Study Plan", "Exam Prep", "What to do next, chapter by chapter", [dv("plan")])
+    out[T + "Free Books.md"] = tool_page("Free Books", "Look Up", "Free, legal textbooks that go with these notes", [FREE_BOOKS])
     out[T + "Search.md"] = tool_page("Search", "Look Up", "Search chapters, definitions, formulae, trainers and papers", [dv("search")])
     out[T + "Study Tools.md"] = tool_page("Study Tools", "Trainers", "Every tool on one page", [cards([[t[1], t[2], t[3]] for t in TRAINERS])])
     E = "06 Exam Prep/"

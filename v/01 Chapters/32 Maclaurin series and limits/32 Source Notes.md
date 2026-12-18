@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 32 · Source Notes
 > Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
 >
-> **Read alongside:** CLP-2, sections 3.6 (Taylor series) and 3.7 (optional: computing with Taylor series); M103 notes (Edelstein-Keshet), the chapter on Taylor series.
+> **Read alongside:** CLP-2, sections 3.6 (Taylor series) and 3.7 (optional: computing with Taylor series); M103 notes (Edelstein-Keshet), the chapter on Taylor series.; OpenStax *Calculus Volume 2*, sections 6.3 (Taylor and Maclaurin series) and 6.4 (working with Taylor series); Boelkins, *Active Calculus*, section 8.5
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 32})
 ```
 
 ## Contents
-[[#32.1 Maclaurin series|32.1]] · [[#32.2 Standard series|32.2]] · [[#32.3 Combining series|32.3]] · [[#32.4 Limits|32.4]] · [[#32.5 Improper integrals|32.5]]
+[[#32.1 Maclaurin series|32.1]] · [[#32.2 Standard series|32.2]] · [[#32.3 Combining series|32.3]] · [[#32.4 Limits|32.4]] · [[#32.5 Improper integrals|32.5]] · [[#32.6 How accurate is a Taylor polynomial? (after OpenStax 6.3)|32.6]]
 
 ## 32.1 Maclaurin series
 
@@ -96,6 +96,21 @@ await dv.view("_Scripts/recall", {chapter: 32})
 > > $\int_t^1x^{-1/2}dx = 2 - 2\sqrt t \to 2$ as $t \to 0^+$: converges to $2$.
 > > $\int_0^t xe^{-x}dx = 1 - (t + 1)e^{-t} \to 1$ as $t \to \infty$.
 > > But $\int_1^\infty\frac{dx}{x} = \lim\ln t$ diverges. In general $\int_1^\infty x^{-p}dx$ converges iff $p > 1$, and $\int_0^1x^{-p}dx$ converges iff $p < 1$.
+
+
+## 32.6 How accurate is a Taylor polynomial? (after OpenStax 6.3)
+
+> [!sec]- Read 32.6
+> A Maclaurin polynomial is only useful if you know how far it is from the real function. OpenStax gives **Taylor's theorem with remainder**: if $p_n$ is the degree-$n$ Taylor polynomial of $f$ about $a$, then
+> $$f(x) - p_n(x) = R_n(x) = \frac{f^{(n+1)}(c)}{(n+1)!}(x - a)^{n+1}$$
+> for some $c$ between $a$ and $x$. You never find $c$; you bound $|f^{(n+1)}|$ on the interval instead, which gives
+> $$|R_n(x)| \le \frac{M}{(n+1)!}|x - a|^{n+1}, \qquad M = \max |f^{(n+1)}|.$$
+> The factorial in the denominator is why Taylor polynomials get good so quickly.
+>
+> > [!example] Estimating $\sqrt{e}$
+> > Take $p_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6}$ for $e^x$. Then $p_3(0.5) = 1 + 0.5 + 0.125 + 0.0208\overline{3} = 1.6458\overline{3}$.
+> > Every derivative of $e^x$ is $e^x$, which is at most $e^{0.5} < 2$ on $[0, 0.5]$, so $|R_3(0.5)| \le \dfrac{2}{4!}(0.5)^4 \approx 0.0052$.
+> > The true value is $e^{0.5} = 1.64872\ldots$, an error of about $0.0029$, inside the bound. ✓
 
 ## Key Terms
 

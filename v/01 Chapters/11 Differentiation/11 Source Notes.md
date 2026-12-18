@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 11 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
 >
-> **Read alongside:** Edexcel Pure Year 1, chapter 12; Cambridge Pure Mathematics 1, chapter 5.
+> **Read alongside:** Edexcel Pure Year 1, chapter 12; Cambridge Pure Mathematics 1, chapter 5.; Boelkins, *Active Calculus*, sections 1.1–1.5 and 2.1; OpenStax *Calculus Volume 1*, sections 3.1–3.4
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 11})
 ```
 
 ## Contents
-[[#11.1 The gradient of a curve|11.1]] · [[#11.2 Differentiating powers|11.2]] · [[#11.3 Tangents and normals|11.3]] · [[#11.4 Increasing, decreasing and stationary points|11.4]] · [[#11.5 Optimisation|11.5]]
+[[#11.1 The gradient of a curve|11.1]] · [[#11.2 Differentiating powers|11.2]] · [[#11.3 Tangents and normals|11.3]] · [[#11.4 Increasing, decreasing and stationary points|11.4]] · [[#11.5 Optimisation|11.5]] · [[#11.6 The derivative as a rate of change (after *Active Calculus* and OpenStax)|11.6]]
 
 ## 11.1 The gradient of a curve
 
@@ -103,6 +103,26 @@ await dv.view("_Scripts/recall", {chapter: 11})
 >
 > > [!example] Least surface area of a closed cylinder of volume $500$ cm³
 > > $\pi r^2h = 500$, so $h = \frac{500}{\pi r^2}$ and $A = 2\pi r^2 + 2\pi rh = 2\pi r^2 + \frac{1000}r$. $A' = 4\pi r - \frac{1000}{r^2} = 0 \Rightarrow r^3 = \frac{250}{\pi}$, $r = 4.30$ cm; $A'' > 0$ so minimum, $A = 349$ cm². At the optimum $h = 2r$: the height equals the diameter.
+
+
+## 11.6 The derivative as a rate of change (after *Active Calculus* and OpenStax)
+
+> [!sec]- Read 11.6
+> *Active Calculus* starts not with rules but with a ball thrown upwards. If its height is $s(t)$ metres after $t$ seconds, the **average velocity** on $[a, a + h]$ is
+> $$\frac{s(a + h) - s(a)}{h},$$
+> the gradient of the chord. Shrinking $h$ towards $0$ gives the **instantaneous velocity** $s'(a)$: the gradient of the tangent. That limit is the definition of the derivative, and every rule in this chapter is a shortcut for it.
+>
+> Two readings of the same number are worth keeping apart. **Graphically**, $f'(a)$ is the gradient of the tangent at $x = a$. **In context**, it is a rate with units: if $C(x)$ is the cost in pounds of $x$ kilograms, then $C'(10) = 3.5$ means that at $10$ kg the cost is rising by about £$3.50$ per extra kilogram. OpenStax calls this the derivative "as a rate of change" and uses it for marginal cost and population growth.
+>
+> The second derivative tells you how the rate itself is changing: for motion, $s''(t)$ is acceleration; on a graph, $f'' > 0$ means the curve bends upwards (concave up).
+>
+> > [!example] Average and instantaneous velocity
+> > A ball's height is $s(t) = 20t - 5t^2$. Average velocity on $[1, 1 + h]$:
+> > $\dfrac{s(1 + h) - s(1)}{h} = \dfrac{20(1 + h) - 5(1 + h)^2 - 15}{h} = \dfrac{10h - 5h^2}{h} = 10 - 5h$.
+> > As $h \to 0$ this tends to $10$, so the velocity at $t = 1$ is $10$ m/s. Check with the rule: $s'(t) = 20 - 10t$, $s'(1) = 10$. ✓
+>
+> > [!example] Reading a derivative with units
+> > The temperature of a cup of tea is $T(t)$ °C after $t$ minutes, and $T'(5) = -2.4$. This says that at $t = 5$ the tea is cooling at $2.4$ °C per minute. Estimate the temperature at $t = 5.5$ if $T(5) = 71$: $T(5.5) \approx 71 + 0.5 \times (-2.4) = 69.8$ °C. This "rate × small change" estimate is the tangent-line approximation of *Active Calculus* 1.8.
 
 ## Key Terms
 

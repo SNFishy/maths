@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 1 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
 >
-> **Read alongside:** Edexcel Pure Year 1, chapter 7 (proof); Siklos, *Advanced Problems in Mathematics*, the early STEP problems on proof and the "how to do mathematics" advice in the introduction.
+> **Read alongside:** Edexcel Pure Year 1, chapter 7 (proof); Siklos, *Advanced Problems in Mathematics*, the early STEP problems on proof and the "how to do mathematics" advice in the introduction.; Hammack, *Book of Proof* (3rd ed.), chapters 4 (direct proof), 5 (contrapositive) and 6 (contradiction)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 1})
 ```
 
 ## Contents
-[[#1.1 Statements, implication and equivalence|1.1]] · [[#1.2 Proof by deduction|1.2]] · [[#1.3 Proof by exhaustion|1.3]] · [[#1.4 Disproof by counter-example|1.4]] · [[#1.5 Proof by contradiction|1.5]] · [[#1.6 Writing proofs well|1.6]]
+[[#1.1 Statements, implication and equivalence|1.1]] · [[#1.2 Proof by deduction|1.2]] · [[#1.3 Proof by exhaustion|1.3]] · [[#1.4 Disproof by counter-example|1.4]] · [[#1.5 Proof by contradiction|1.5]] · [[#1.6 Writing proofs well|1.6]] · [[#1.7 Choosing a method (after *Book of Proof*)|1.7]]
 
 ## 1.1 Statements, implication and equivalence
 
@@ -167,6 +167,27 @@ await dv.view("_Scripts/recall", {chapter: 1})
 >
 > > [!example] Prove that $a^2 + b^2 \ge 2ab$ for all real $a, b$
 > > For all real $a, b$, $(a - b)^2 \ge 0$, since a square is never negative. Expanding, $a^2 - 2ab + b^2 \ge 0$, so $a^2 + b^2 \ge 2ab$, with equality exactly when $a = b$. ∎
+
+
+## 1.7 Choosing a method (after *Book of Proof*)
+
+> [!sec]- Read 1.7
+> Hammack's advice is to decide the method **before** you start writing, by looking at the shape of the statement.
+>
+> - **Direct proof** of $P \Rightarrow Q$: assume $P$, use definitions, arrive at $Q$. Best when $P$ gives you something to work with, such as "$n$ is odd", which you can rewrite as $n = 2k + 1$.
+> - **Contrapositive**: prove $\lnot Q \Rightarrow \lnot P$ instead. It is logically the same statement. Use it when $\lnot Q$ is easier to work with than $P$, typically when $Q$ says something *is not* true ("$n$ is not divisible by 3") or when $P$ involves a square or product.
+> - **Contradiction**: assume the statement is false and reach something impossible. Use it for statements with no obvious "if" part, like "$\sqrt2$ is irrational" or "there are infinitely many primes".
+>
+> The most useful habit from the book: **write the definitions out in symbols before you start.** "Even" means $n = 2k$ for some integer $k$; "$a \mid b$" means $b = ak$ for some integer $k$. Most short proofs are just definitions joined together.
+>
+> > [!example] Contrapositive: if $n^2$ is even then $n$ is even
+> > A direct proof stalls, because $n^2 = 2k$ tells you nothing obvious about $n$. The contrapositive is "if $n$ is odd then $n^2$ is odd". Let $n = 2k + 1$. Then $n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1$, which is odd. Since the contrapositive is true, so is the original. ∎
+>
+> > [!example] Direct proof with divisibility: if $a \mid b$ and $b \mid c$ then $a \mid c$
+> > Write out the definitions: $b = ak$ and $c = bm$ for integers $k, m$. Then $c = (ak)m = a(km)$, and $km$ is an integer, so $a \mid c$. ∎
+>
+> > [!example] Contradiction: no integers $a, b$ satisfy $18a + 6b = 1$
+> > Suppose they did. The left side is $6(3a + b)$, a multiple of $6$, but $1$ is not a multiple of $6$. Contradiction, so no such integers exist. ∎
 
 ## Key Terms
 

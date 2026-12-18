@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 48 · Source Notes
 > Written for this site from standard second-year vector calculus courses, with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 3*, section 6.4 (Green's theorem)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 48})
 ```
 
 ## Contents
-[[#48.1 Vector fields and operators|48.1]] · [[#48.2 Line integrals|48.2]] · [[#48.3 Surface integrals|48.3]] · [[#48.4 The big theorems|48.4]] · [[#48.5 Applications|48.5]]
+[[#48.1 Vector fields and operators|48.1]] · [[#48.2 Line integrals|48.2]] · [[#48.3 Surface integrals|48.3]] · [[#48.4 The big theorems|48.4]] · [[#48.5 Applications|48.5]] · [[#48.6 Green's theorem as a shortcut (after OpenStax 6.4)|48.6]]
 
 ## 48.1 Vector fields and operators
 
@@ -96,6 +98,19 @@ await dv.view("_Scripts/recall", {chapter: 48})
 > Green gives areas: $A = \frac12\oint(x\,dy - y\,dx)$. Gauss gives conservation laws (continuity equation) and Gauss's law in electrostatics. Stokes underlies circulation and Faraday's law.
 >
 > Physics in vector calculus: Gauss's law $\nabla\cdot\mathbf E = \frac{\rho}{\varepsilon_0}$; conservation of mass $\frac{\partial\rho}{\partial t} + \nabla\cdot(\rho\mathbf u) = 0$ (derived from the divergence theorem applied to any fixed volume); heat flow $\frac{\partial T}{\partial t} = k\nabla^2T$, where $\nabla^2 = \nabla\cdot\nabla$ is the Laplacian.
+
+
+## 48.6 Green's theorem as a shortcut (after OpenStax 6.4)
+
+> [!sec]- Read 48.6
+> For a simple closed curve $C$ traced anticlockwise around a region $D$,
+> $$\oint_C P\,dx + Q\,dy = \iint_D \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) dA.$$
+> OpenStax uses it both ways: to turn a hard line integral into an easy double integral, and to find **areas** from a boundary alone, since choosing $P = -\frac{y}{2}$, $Q = \frac{x}{2}$ gives
+> $$\text{Area}(D) = \frac12 \oint_C x\,dy - y\,dx.$$
+>
+> > [!example] Area of an ellipse from its boundary
+> > Parametrise $x = a\cos t$, $y = b\sin t$, $0 \le t \le 2\pi$. Then $x\,dy - y\,dx = ab\cos^2 t\,dt + ab\sin^2 t\,dt = ab\,dt$.
+> > Area $= \frac12 \int_0^{2\pi} ab\,dt = \pi ab$.
 
 ## Key Terms
 

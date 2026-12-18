@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 40 · Source Notes
 > Written for this site from the Open University M103 text, the CLP-2 text and standard first-year analysis courses, with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 1*, section 4.4 (the Mean Value Theorem)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 40})
 ```
 
 ## Contents
-[[#40.1 Limits of functions and continuity|40.1]] · [[#40.2 Big theorems on continuity|40.2]] · [[#40.3 Differentiability|40.3]] · [[#40.4 Rolle and the mean value theorem|40.4]] · [[#40.5 L'Hôpital and Taylor|40.5]]
+[[#40.1 Limits of functions and continuity|40.1]] · [[#40.2 Big theorems on continuity|40.2]] · [[#40.3 Differentiability|40.3]] · [[#40.4 Rolle and the mean value theorem|40.4]] · [[#40.5 L'Hôpital and Taylor|40.5]] · [[#40.6 The Mean Value Theorem in pictures (after OpenStax 4.4)|40.6]]
 
 ## 40.1 Limits of functions and continuity
 
@@ -101,6 +103,17 @@ await dv.view("_Scripts/recall", {chapter: 40})
 > > The next derivative term is the $x^5$ one (the $x^4$ coefficient is $0$), so the error is at most $\frac{|x|^5}{5!} \le \frac{0.5^5}{120} = 2.6\times10^{-4}$.
 >
 > **L'Hôpital**: for $\frac00$ or $\frac\infty\infty$ forms, $\lim\frac fg = \lim\frac{f'}{g'}$ if the latter exists. Check the form before using it every time.
+
+
+## 40.6 The Mean Value Theorem in pictures (after OpenStax 4.4)
+
+> [!sec]- Read 40.6
+> OpenStax states the theorem first as a picture: if $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$, then somewhere the tangent is **parallel to the chord**:
+> $$f'(c) = \frac{f(b) - f(a)}{b - a} \quad \text{for some } c \in (a, b).$$
+> In motion terms, if your average speed on a journey was 50 mph, at some instant your speedometer read exactly 50 mph. The theorem's real power is its consequences: if $f' = 0$ everywhere then $f$ is constant, and if $f' > 0$ then $f$ is increasing.
+>
+> > [!example] Finding $c$
+> > $f(x) = x^3$ on $[0, 2]$. Chord gradient $= \dfrac{8 - 0}{2} = 4$. Solve $3c^2 = 4$: $c = \dfrac{2}{\sqrt3} \approx 1.155$, which is inside $(0, 2)$. ✓
 
 ## Key Terms
 

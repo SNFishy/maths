@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 37 · Source Notes
 > Written for this site from the Open University M103 text, the Siklos advanced problems collection and standard first-year analysis courses, with worked examples and exam links.
+>
+> **Read alongside:** Hammack, *Book of Proof* (3rd ed.), chapters 1 (sets), 2 (logic) and 10 (induction)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 37})
 ```
 
 ## Contents
-[[#37.1 Propositions and connectives|37.1]] · [[#37.2 Quantifiers|37.2]] · [[#37.3 Sets|37.3]] · [[#37.4 Functions|37.4]] · [[#37.5 Relations|37.5]] · [[#37.6 Proof techniques|37.6]]
+[[#37.1 Propositions and connectives|37.1]] · [[#37.2 Quantifiers|37.2]] · [[#37.3 Sets|37.3]] · [[#37.4 Functions|37.4]] · [[#37.5 Relations|37.5]] · [[#37.6 Proof techniques|37.6]] · [[#37.7 Writing proofs that read well (after *Book of Proof*)|37.7]]
 
 ## 37.1 Propositions and connectives
 
@@ -111,6 +113,27 @@ await dv.view("_Scripts/recall", {chapter: 37})
 >
 > > [!example] Pigeonhole principle
 > > Among any $5$ points in a unit square, two are within $\frac{\sqrt2}{2}$ of each other: split the square into four $\frac12 \times \frac12$ squares; two points share one, and the diagonal of a small square is $\frac{\sqrt2}2$.
+
+
+## 37.7 Writing proofs that read well (after *Book of Proof*)
+
+> [!sec]- Read 37.7
+> *Book of Proof* is as much about **writing** as about logic. Its main rules, in short:
+>
+> - Start each proof by saying what you assume and what you will show. "Suppose $n$ is odd. We show $n^2$ is odd."
+> - Introduce every letter before you use it: "Let $k \in \mathbb{Z}$ with $n = 2k + 1$."
+> - Write in sentences. Symbols like $\Rightarrow$ and $\therefore$ are not a substitute for "so" and "therefore".
+> - For set equality $A = B$, prove **two** inclusions: $A \subseteq B$ and $B \subseteq A$.
+> - For induction, state the statement $P(n)$ clearly, then the base case, then the inductive step, and say where you used the hypothesis.
+>
+> > [!example] Induction: $1 + 3 + 5 + \dots + (2n - 1) = n^2$
+> > Let $P(n)$ be the statement. $P(1)$: $1 = 1^2$. ✓
+> > Assume $P(k)$, that is $1 + 3 + \dots + (2k - 1) = k^2$. Adding the next odd number, $1 + 3 + \dots + (2k - 1) + (2k + 1) = k^2 + 2k + 1 = (k + 1)^2$, which is $P(k + 1)$.
+> > By induction, $P(n)$ holds for every $n \ge 1$. ∎
+>
+> > [!example] Set equality by two inclusions: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$
+> > If $x$ is in the left side then $x \in A$ and $x$ is in $B$ or $C$; in the first case $x \in A \cap B$, in the second $x \in A \cap C$. So the left side is inside the right side.
+> > If $x$ is in the right side then $x \in A$ in both cases, and $x \in B$ or $x \in C$, so $x \in B \cup C$. So the right side is inside the left side. ∎
 
 ## Key Terms
 

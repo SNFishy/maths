@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 39 · Source Notes
 > Written for this site from the CLP-2 integral calculus text, the Open University M103 text and standard first-year analysis courses, with worked examples and exam links.
 >
-> **Read alongside:** CLP-2, sections 3.2–3.5 (series, convergence tests, absolute and conditional convergence, power series).
+> **Read alongside:** CLP-2, sections 3.2–3.5 (series, convergence tests, absolute and conditional convergence, power series).; OpenStax *Calculus Volume 2*, sections 5.3–5.6 (divergence, integral, comparison, alternating, ratio and root tests)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 39})
 ```
 
 ## Contents
-[[#39.1 Partial sums|39.1]] · [[#39.2 Positive series|39.2]] · [[#39.3 Ratio and root tests|39.3]] · [[#39.4 Alternating series and absolute convergence|39.4]] · [[#39.5 Power series|39.5]]
+[[#39.1 Partial sums|39.1]] · [[#39.2 Positive series|39.2]] · [[#39.3 Ratio and root tests|39.3]] · [[#39.4 Alternating series and absolute convergence|39.4]] · [[#39.5 Power series|39.5]] · [[#39.6 Choosing a convergence test (after OpenStax 5.6)|39.6]]
 
 ## 39.1 Partial sums
 
@@ -104,6 +104,22 @@ await dv.view("_Scripts/recall", {chapter: 39})
 >
 > > [!example] Sum $\sum_{n\ge1}nx^n$
 > > Differentiate $\sum x^n = \frac{1}{1 - x}$: $\sum nx^{n-1} = \frac1{(1 - x)^2}$, so $\sum nx^n = \frac{x}{(1 - x)^2}$ for $|x| < 1$. With $x = \frac12$: $\sum\frac{n}{2^n} = 2$.
+
+
+## 39.6 Choosing a convergence test (after OpenStax 5.6)
+
+> [!sec]- Read 39.6
+> OpenStax ends its series chapter with a strategy. Ask in this order:
+>
+> 1. Do the terms tend to $0$? If not, the series **diverges** (the divergence test). If they do, you learn nothing yet.
+> 2. Is it a known type? Geometric $\sum r^n$ converges when $|r| < 1$; a $p$-series $\sum \frac{1}{n^p}$ when $p > 1$.
+> 3. Does it look like a known type? Use **comparison** or **limit comparison**.
+> 4. Factorials or $n$th powers? Use the **ratio test**: $L = \lim \left|\frac{a_{n+1}}{a_n}\right|$; $L < 1$ converges, $L > 1$ diverges, $L = 1$ tells you nothing.
+> 5. Signs alternate? Use the **alternating series test**.
+>
+> > [!example] Two ratio tests
+> > $\sum \dfrac{n}{2^n}$: $\dfrac{a_{n+1}}{a_n} = \dfrac{n + 1}{2n} \to \dfrac12 < 1$, so it converges (its sum is in fact $2$).
+> > $\sum \dfrac{n!}{n^n}$: $\dfrac{a_{n+1}}{a_n} = \left(\dfrac{n}{n + 1}\right)^n \to \dfrac1e < 1$, so it converges too.
 
 ## Key Terms
 

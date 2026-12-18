@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 12 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
 >
-> **Read alongside:** Edexcel Pure Year 1, chapter 13; Cambridge Pure Mathematics 1, chapter 6; M103 notes (Edelstein-Keshet), chapters 1–3 on areas and the definite integral; CLP-2, section 1.1.
+> **Read alongside:** Edexcel Pure Year 1, chapter 13; Cambridge Pure Mathematics 1, chapter 6; M103 notes (Edelstein-Keshet), chapters 1–3 on areas and the definite integral; CLP-2, section 1.1.; Boelkins, *Active Calculus*, sections 4.1–4.4; OpenStax *Calculus Volume 1*, sections 5.1–5.3
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 12})
 ```
 
 ## Contents
-[[#12.1 Integration as anti-differentiation|12.1]] · [[#12.2 Finding the constant|12.2]] · [[#12.3 Definite integrals|12.3]] · [[#12.4 Areas|12.4]]
+[[#12.1 Integration as anti-differentiation|12.1]] · [[#12.2 Finding the constant|12.2]] · [[#12.3 Definite integrals|12.3]] · [[#12.4 Areas|12.4]] · [[#12.5 Riemann sums and the Fundamental Theorem (after *Active Calculus*)|12.5]]
 
 ## 12.1 Integration as anti-differentiation
 
@@ -88,6 +88,26 @@ await dv.view("_Scripts/recall", {chapter: 12})
 >
 > > [!example] Area between a curve and a line
 > > The region between $y = 6 + x - x^2$ and $y = x + 2$: they meet where $x^2 = 4$, $x = \pm 2$. Area $= \int_{-2}^2 (4 - x^2)\,dx = [4x - \frac{x^3}3]_{-2}^2 = \frac{32}{3}$.
+
+
+## 12.5 Riemann sums and the Fundamental Theorem (after *Active Calculus*)
+
+> [!sec]- Read 12.5
+> *Active Calculus* introduces integration through distance travelled. If a car's velocity is constant, distance is velocity × time: the area of a rectangle under the velocity graph. If velocity changes, cut the time into small pieces, treat velocity as constant on each and add up the rectangles. That sum is a **Riemann sum**:
+> $$\sum_{i=1}^{n} f(x_i)\,\Delta x, \qquad \Delta x = \frac{b - a}{n}.$$
+> Using left ends, right ends or midpoints gives slightly different totals; as $n \to \infty$ they all approach the same number, $\displaystyle\int_a^b f(x)\,dx$.
+>
+> The **Fundamental Theorem of Calculus** says that this limit can be found without any sums: if $F' = f$ then
+> $$\int_a^b f(x)\,dx = F(b) - F(a).$$
+> In the velocity picture, $F$ is position and $F(b) - F(a)$ is the change in position, which is exactly the area under the velocity graph. Areas below the axis count as negative (moving backwards).
+>
+> > [!example] Left and right sums for $\int_0^2 x^2\,dx$ with $n = 4$
+> > $\Delta x = 0.5$, points $0, 0.5, 1, 1.5, 2$, values $0, 0.25, 1, 2.25, 4$.
+> > Left sum: $0.5(0 + 0.25 + 1 + 2.25) = 1.75$. Right sum: $0.5(0.25 + 1 + 2.25 + 4) = 3.75$.
+> > Exact: $\left[\frac{x^3}{3}\right]_0^2 = \frac83 \approx 2.667$, between the two, as it must be for an increasing function.
+>
+> > [!example] Displacement and distance
+> > A particle has velocity $v(t) = t^2 - 4t + 3$ m/s for $0 \le t \le 3$. Displacement: $\int_0^3 v\,dt = [\tfrac{t^3}{3} - 2t^2 + 3t]_0^3 = 9 - 18 + 9 = 0$: it ends where it started. But $v < 0$ on $(1, 3)$, so the **distance** is $\int_0^1 v\,dt - \int_1^3 v\,dt = \frac43 + \frac43 = \frac83$ m.
 
 ## Key Terms
 

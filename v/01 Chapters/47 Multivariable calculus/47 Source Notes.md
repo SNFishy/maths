@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 47 · Source Notes
 > Written for this site from standard second-year calculus courses and the CLP-2 text, with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 3*, section 4.8 (Lagrange multipliers)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 47})
 ```
 
 ## Contents
-[[#47.1 Partial derivatives|47.1]] · [[#47.2 Chain rule and tangent planes|47.2]] · [[#47.3 Critical points|47.3]] · [[#47.4 Lagrange multipliers|47.4]] · [[#47.5 Multiple integrals|47.5]]
+[[#47.1 Partial derivatives|47.1]] · [[#47.2 Chain rule and tangent planes|47.2]] · [[#47.3 Critical points|47.3]] · [[#47.4 Lagrange multipliers|47.4]] · [[#47.5 Multiple integrals|47.5]] · [[#47.6 Lagrange multipliers (after OpenStax 4.8)|47.6]]
 
 ## 47.1 Partial derivatives
 
@@ -96,6 +98,19 @@ await dv.view("_Scripts/recall", {chapter: 47})
 >
 > > [!example] Swap the order: $\displaystyle\int_0^1\int_y^1 e^{x^2}\,dx\,dy$
 > > The inner integral is impossible as it stands. The region is $0 \le y \le x \le 1$, so it equals $\int_0^1\int_0^x e^{x^2}dy\,dx = \int_0^1xe^{x^2}dx = \frac{e - 1}{2}$.
+
+
+## 47.6 Lagrange multipliers (after OpenStax 4.8)
+
+> [!sec]- Read 47.6
+> To find the largest or smallest value of $f(x, y)$ on a curve $g(x, y) = k$, OpenStax uses the picture of level curves: at the best point the level curve of $f$ just touches the constraint, so the two gradients are parallel:
+> $$\nabla f = \lambda \nabla g, \qquad g(x, y) = k.$$
+> That is three equations in $x$, $y$ and $\lambda$. Solve them, then compare $f$ at every point you find.
+>
+> > [!example] Biggest rectangle with a fixed fence
+> > Maximise $f = xy$ subject to $x + 2y = 10$ (a field against a wall, so one long side needs no fence).
+> > $\nabla f = (y, x)$ and $\nabla g = (1, 2)$, so $y = \lambda$ and $x = 2\lambda$, giving $x = 2y$.
+> > Then $4y = 10$, so $y = 2.5$, $x = 5$ and the largest area is $12.5$.
 
 ## Key Terms
 

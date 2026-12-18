@@ -262,4 +262,4 @@ def merge_deep(C, D):
             assert title, f"new section {sid} needs a title"
             src = src.rstrip("\n") + f"\n\n## {sid} {title}\n" + body.strip() + "\n"
     C["source"] = src.rstrip("\n") + "\n"
-    C["reading"] = D["reading"]
+    C["reading"] = "; ".join(x for x in [C.get("reading", ""), D["reading"]] if x)

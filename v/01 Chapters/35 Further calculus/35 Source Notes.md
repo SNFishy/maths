@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 35 · Source Notes
 > Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
 >
-> **Read alongside:** CLP-2, sections 1.8–1.10 and 2.1–2.3 (trigonometric integrals and substitutions, partial fractions, areas, volumes, averages); M103 notes (Edelstein-Keshet), the chapters on volumes and arc length.
+> **Read alongside:** CLP-2, sections 1.8–1.10 and 2.1–2.3 (trigonometric integrals and substitutions, partial fractions, areas, volumes, averages); M103 notes (Edelstein-Keshet), the chapters on volumes and arc length.; OpenStax *Calculus Volume 2*, section 3.7 (improper integrals)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 35})
 ```
 
 ## Contents
-[[#35.1 Inverse trig integrals|35.1]] · [[#35.2 Partial fractions with quadratic factors|35.2]] · [[#35.3 Volumes and mean value|35.3]] · [[#35.4 Arc length and surface area|35.4]] · [[#35.5 Reduction formulae|35.5]]
+[[#35.1 Inverse trig integrals|35.1]] · [[#35.2 Partial fractions with quadratic factors|35.2]] · [[#35.3 Volumes and mean value|35.3]] · [[#35.4 Arc length and surface area|35.4]] · [[#35.5 Reduction formulae|35.5]] · [[#35.6 Improper integrals (after OpenStax 3.7)|35.6]]
 
 ## 35.1 Inverse trig integrals
 
@@ -101,6 +101,19 @@ await dv.view("_Scripts/recall", {chapter: 35})
 >
 > > [!example] Derive a reduction formula for $I_n = \int_0^1 x^ne^x\,dx$
 > > Parts with $u = x^n$: $I_n = [x^ne^x]_0^1 - n\int_0^1x^{n-1}e^xdx = e - nI_{n-1}$. With $I_0 = e - 1$: $I_1 = 1$, $I_2 = e - 2$, $I_3 = 6 - 2e$.
+
+
+## 35.6 Improper integrals (after OpenStax 3.7)
+
+> [!sec]- Read 35.6
+> An integral is **improper** when the interval is infinite or the integrand blows up inside it. OpenStax's rule is to replace the bad point with a letter and take a limit:
+> $$\int_1^\infty f(x)\,dx = \lim_{t \to \infty} \int_1^t f(x)\,dx, \qquad \int_0^1 f(x)\,dx = \lim_{t \to 0^+} \int_t^1 f(x)\,dx.$$
+> If the limit exists the integral **converges**; otherwise it **diverges**. The family to memorise is $\int_1^\infty \frac{1}{x^p}\,dx$, which converges exactly when $p > 1$.
+>
+> > [!example] Three quick cases
+> > $\int_1^\infty \frac{1}{x^2}\,dx = \lim_{t\to\infty}\left[-\frac1x\right]_1^t = \lim_{t\to\infty}\left(1 - \frac1t\right) = 1$.
+> > $\int_1^\infty \frac{1}{x}\,dx = \lim_{t\to\infty} \ln t$, which is infinite, so it diverges.
+> > $\int_0^1 \frac{1}{\sqrt{x}}\,dx = \lim_{t\to 0^+}\left[2\sqrt{x}\right]_t^1 = 2$, even though the integrand is unbounded.
 
 ## Key Terms
 

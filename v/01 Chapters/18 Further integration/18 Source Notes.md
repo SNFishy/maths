@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 18 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Pure Mathematics texts, with worked examples and exam links.
 >
-> **Read alongside:** CLP-2, chapter 1 (1.4 substitution, 1.7 integration by parts, 1.8 trigonometric integrals, 1.10 partial fractions) and chapter 2 (2.2 volumes, 2.4 separable equations); M103 notes (Edelstein-Keshet), the chapters on techniques of integration.
+> **Read alongside:** CLP-2, chapter 1 (1.4 substitution, 1.7 integration by parts, 1.8 trigonometric integrals, 1.10 partial fractions) and chapter 2 (2.2 volumes, 2.4 separable equations); M103 notes (Edelstein-Keshet), the chapters on techniques of integration.; *Active Calculus*, sections 5.3–5.5 and 6.1–6.2; OpenStax *Calculus Volume 2*, sections 2.1–2.3 and 3.1–3.4
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 18})
 ```
 
 ## Contents
-[[#18.1 Standard integrals|18.1]] · [[#18.2 Using identities|18.2]] · [[#18.3 Integration by substitution|18.3]] · [[#18.4 Integration by parts|18.4]] · [[#18.5 Partial fractions|18.5]] · [[#18.6 Volumes and differential equations|18.6]]
+[[#18.1 Standard integrals|18.1]] · [[#18.2 Using identities|18.2]] · [[#18.3 Integration by substitution|18.3]] · [[#18.4 Integration by parts|18.4]] · [[#18.5 Partial fractions|18.5]] · [[#18.6 Volumes and differential equations|18.6]] · [[#18.7 Which technique? (after *Active Calculus* 5.5)|18.7]]
 
 ## 18.1 Standard integrals
 
@@ -122,6 +122,26 @@ await dv.view("_Scripts/recall", {chapter: 18})
 >
 > > [!example] Newton's law of cooling
 > > $\frac{d\theta}{dt} = -k(\theta - 20)$, $\theta(0) = 90$. Separate: $\int\frac{d\theta}{\theta - 20} = -\int k\,dt$, so $\ln(\theta - 20) = -kt + c$, $\theta = 20 + 70e^{-kt}$. If $\theta(10) = 55$, then $e^{-10k} = \frac12$ and $k = \frac{\ln2}{10}$. The tea reaches $30°$ when $e^{-kt} = \frac17$, $t = \frac{10\ln7}{\ln2} = 28.1$ minutes.
+
+
+## 18.7 Which technique? (after *Active Calculus* 5.5)
+
+> [!sec]- Read 18.7
+> *Active Calculus* ends its techniques chapter with a decision list rather than a new method. Before integrating, ask in this order:
+>
+> 1. **Is it a standard integral**, or one after simplifying (expand brackets, split a fraction, use an identity)?
+> 2. **Is there a function and its derivative?** If the integrand looks like $g(f(x))f'(x)$, substitute $u = f(x)$.
+> 3. **Is it a product of unlike types** (polynomial × exponential, polynomial × trig, anything × $\ln x$)? Use parts, choosing $u$ as the factor that gets simpler when differentiated (with $\ln x$ always as $u$).
+> 4. **Is it a rational function?** Divide if the top's degree is at least the bottom's, then use partial fractions.
+>
+> > [!example] Sorting four integrals
+> > $\int x e^{x^2}dx$: the derivative of $x^2$ is there, so $u = x^2$ gives $\tfrac12 e^{x^2} + c$.
+> > $\int x e^{x}dx$: a product with no inner derivative, so parts: $xe^x - e^x + c$.
+> > $\int \dfrac{3}{(x - 1)(x + 2)}dx$: partial fractions $\dfrac{1}{x - 1} - \dfrac{1}{x + 2}$, giving $\ln\left|\dfrac{x - 1}{x + 2}\right| + c$.
+> > $\int \sin^2 x\,dx$: an identity first, $\sin^2 x = \tfrac12(1 - \cos 2x)$, giving $\tfrac{x}{2} - \tfrac{\sin 2x}{4} + c$.
+>
+> > [!example] Volume by slicing (OpenStax 2.2)
+> > Rotate $y = \sqrt{x}$, $0 \le x \le 4$, about the $x$-axis. Each slice is a disc of radius $\sqrt x$, so $V = \int_0^4 \pi x\,dx = \pi\left[\frac{x^2}{2}\right]_0^4 = 8\pi$.
 
 ## Key Terms
 

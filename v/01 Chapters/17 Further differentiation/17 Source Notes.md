@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 17 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Pure Mathematics texts, with worked examples and exam links.
 >
-> **Read alongside:** Cambridge Pure Mathematics 1, chapter 5 (the chain rule); CLP-2 appendix on derivatives; Siklos, the STEP problems on calculus.
+> **Read alongside:** Cambridge Pure Mathematics 1, chapter 5 (the chain rule); CLP-2 appendix on derivatives; Siklos, the STEP problems on calculus.; *Active Calculus*, sections 2.2–2.7, 3.1 and 3.5; OpenStax *Calculus Volume 1*, sections 3.5–3.9 and 4.1
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 17})
 ```
 
 ## Contents
-[[#17.1 Standard derivatives|17.1]] · [[#17.2 The chain rule|17.2]] · [[#17.3 Product and quotient rules|17.3]] · [[#17.4 Implicit differentiation|17.4]] · [[#17.5 Rates of change and concavity|17.5]]
+[[#17.1 Standard derivatives|17.1]] · [[#17.2 The chain rule|17.2]] · [[#17.3 Product and quotient rules|17.3]] · [[#17.4 Implicit differentiation|17.4]] · [[#17.5 Rates of change and concavity|17.5]] · [[#17.6 Related rates (after OpenStax and *Active Calculus*)|17.6]]
 
 ## 17.1 Standard derivatives
 
@@ -106,6 +106,20 @@ await dv.view("_Scripts/recall", {chapter: 17})
 >
 > > [!example] Find the points of inflection of $y = x^4 - 6x^2$
 > > $y'' = 12x^2 - 12 = 0$ at $x = \pm1$, and $y''$ changes sign at each (negative between, positive outside), so both are points of inflection: $(\pm1, -5)$. The curve is concave on $-1 < x < 1$ and convex elsewhere.
+
+
+## 17.6 Related rates (after OpenStax and *Active Calculus*)
+
+> [!sec]- Read 17.6
+> In a related-rates problem two quantities are linked by an equation and both change with time. Differentiate the equation **with respect to $t$** (chain rule on every variable), then substitute the values at the instant you care about. OpenStax's four-step method: draw and label a diagram; write an equation linking the variables; differentiate with respect to $t$; substitute and solve. Substitute numbers only **after** differentiating, otherwise you lose the variables you need.
+>
+> > [!example] A ladder sliding down a wall
+> > A $5$ m ladder leans on a wall. The foot slides away at $0.5$ m/s. How fast is the top sliding down when the foot is $3$ m from the wall?
+> > $x^2 + y^2 = 25$, so $2x\dfrac{dx}{dt} + 2y\dfrac{dy}{dt} = 0$. When $x = 3$, $y = 4$: $2(3)(0.5) + 2(4)\dfrac{dy}{dt} = 0$, so $\dfrac{dy}{dt} = -0.375$ m/s. The top slides down at $0.375$ m/s.
+>
+> > [!example] Filling a cone
+> > Water flows at $2$ cm³/s into an inverted cone with height $12$ cm and top radius $4$ cm. How fast is the depth rising when the depth is $6$ cm?
+> > Similar triangles give $r = \frac{h}{3}$, so $V = \frac13\pi r^2 h = \frac{\pi h^3}{27}$ and $\dfrac{dV}{dt} = \frac{\pi h^2}{9}\dfrac{dh}{dt}$. At $h = 6$: $2 = 4\pi\dfrac{dh}{dt}$, so $\dfrac{dh}{dt} = \dfrac{1}{2\pi} \approx 0.159$ cm/s.
 
 ## Key Terms
 

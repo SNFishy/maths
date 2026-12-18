@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 36 · Source Notes
 > Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 2*, sections 4.2 (direction fields and numerical methods) and 4.4 (the logistic equation); Boelkins, *Active Calculus*, sections 7.2–7.3
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 36})
 ```
 
 ## Contents
-[[#36.1 First-order linear equations|36.1]] · [[#36.2 Second-order homogeneous|36.2]] · [[#36.3 Non-homogeneous|36.3]] · [[#36.4 Oscillations|36.4]] · [[#36.5 Coupled systems|36.5]]
+[[#36.1 First-order linear equations|36.1]] · [[#36.2 Second-order homogeneous|36.2]] · [[#36.3 Non-homogeneous|36.3]] · [[#36.4 Oscillations|36.4]] · [[#36.5 Coupled systems|36.5]] · [[#36.6 Slope fields and Euler's method (after OpenStax 4.2 and *Active Calculus* 7.3)|36.6]]
 
 ## 36.1 First-order linear equations
 
@@ -97,6 +99,21 @@ await dv.view("_Scripts/recall", {chapter: 36})
 >
 > > [!example] A coupled linear system
 > > $\dot x = x + 2y$, $\dot y = 3x$. Differentiate the first: $\ddot x = \dot x + 2\dot y = \dot x + 6x$, so $\ddot x - \dot x - 6x = 0$, $m = 3, -2$: $x = Ae^{3t} + Be^{-2t}$. Then $y = \frac12(\dot x - x) = Ae^{3t} - \frac32Be^{-2t}$. Initial conditions fix $A$ and $B$. (The same system can be solved with eigenvalues: see chapter 43.)
+
+
+## 36.6 Slope fields and Euler's method (after OpenStax 4.2 and *Active Calculus* 7.3)
+
+> [!sec]- Read 36.6
+> A first-order equation $\frac{dy}{dx} = f(x, y)$ tells you the gradient of the solution at every point. Drawing a short line of that gradient at each grid point gives a **slope field**, and any solution curve follows the lines. This is how you see what solutions do before you can solve the equation.
+>
+> **Euler's method** turns the same idea into numbers: from $(x_n, y_n)$ step along the tangent,
+> $$x_{n+1} = x_n + h, \qquad y_{n+1} = y_n + h\,f(x_n, y_n).$$
+> Smaller $h$ gives a better answer, and halving $h$ roughly halves the error.
+>
+> > [!example] Two Euler steps
+> > $\frac{dy}{dx} = x + y$, $y(0) = 1$, $h = 0.1$.
+> > $y_1 = 1 + 0.1(0 + 1) = 1.1$, then $y_2 = 1.1 + 0.1(0.1 + 1.1) = 1.22$.
+> > The exact solution is $y = 2e^x - x - 1$, so $y(0.2) = 1.2428\ldots$. Euler is too low, because the solution curve bends upwards away from each tangent line.
 
 ## Key Terms
 

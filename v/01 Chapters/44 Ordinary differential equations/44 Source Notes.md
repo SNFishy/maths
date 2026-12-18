@@ -24,6 +24,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 44 · Source Notes
 > Written for this site from standard first-year differential equations courses and the CLP-2 text, with worked examples and exam links.
+>
+> **Read alongside:** OpenStax *Calculus Volume 2*, section 4.4 (the logistic equation)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -38,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 44})
 ```
 
 ## Contents
-[[#44.1 Classification and existence|44.1]] · [[#44.2 First-order techniques|44.2]] · [[#44.3 Variation of parameters and Wronskian|44.3]] · [[#44.4 Linear systems|44.4]] · [[#44.5 Phase plane and stability|44.5]]
+[[#44.1 Classification and existence|44.1]] · [[#44.2 First-order techniques|44.2]] · [[#44.3 Variation of parameters and Wronskian|44.3]] · [[#44.4 Linear systems|44.4]] · [[#44.5 Phase plane and stability|44.5]] · [[#44.6 The logistic equation (after OpenStax 4.4)|44.6]]
 
 ## 44.1 Classification and existence
 
@@ -96,6 +98,20 @@ await dv.view("_Scripts/recall", {chapter: 44})
 >
 > > [!example] Damped pendulum $\ddot\theta + 0.5\dot\theta + \sin\theta = 0$
 > > As a system $\dot\theta = \omega$, $\dot\omega = -\sin\theta - 0.5\omega$. Fixed points $(k\pi, 0)$. At $(0, 0)$ the Jacobian $\begin{pmatrix}0 & 1\\-1 & -0.5\end{pmatrix}$ has $\tau = -0.5$, $\Delta = 1$, $\tau^2 < 4\Delta$: a stable spiral (the pendulum swings and settles). At $(\pi, 0)$: $\begin{pmatrix}0 & 1\\1 & -0.5\end{pmatrix}$, $\Delta = -1$: a saddle (balanced upside down, unstable). Try it in the Graph Lab phase-portrait tab.
+
+
+## 44.6 The logistic equation (after OpenStax 4.4)
+
+> [!sec]- Read 44.6
+> Exponential growth $P' = kP$ ignores crowding. The **logistic** model adds a carrying capacity $K$:
+> $$\frac{dP}{dt} = kP\left(1 - \frac{P}{K}\right).$$
+> The equilibria are $P = 0$ (unstable) and $P = K$ (stable). Separating variables and using partial fractions gives
+> $$P(t) = \frac{K}{1 + A e^{-kt}}, \qquad A = \frac{K - P_0}{P_0}.$$
+> Growth is fastest when $P = \frac{K}{2}$, the point of inflection of the S-shaped curve.
+>
+> > [!example] When does the population reach half capacity?
+> > $k = 0.5$, $K = 1000$, $P(0) = 100$, so $A = 9$ and $P = \dfrac{1000}{1 + 9e^{-0.5t}}$.
+> > $P = 500$ when $9e^{-0.5t} = 1$, so $t = 2\ln 9 \approx 4.39$.
 
 ## Key Terms
 

@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 19 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Pure Mathematics texts, with worked examples and exam links.
 >
-> **Read alongside:** CLP-2, section 1.11 (numerical integration); Cambridge Pure Mathematics 1, chapter 2 (coordinate geometry of curves); Siklos, the STEP problems on parametric curves.
+> **Read alongside:** CLP-2, section 1.11 (numerical integration); Cambridge Pure Mathematics 1, chapter 2 (coordinate geometry of curves); Siklos, the STEP problems on parametric curves.; *Active Calculus*, section 5.6 (numerical integration); OpenStax *Calculus Volume 1*, section 4.9 (Newton's method), and *Volume 2*, section 3.6
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 19})
 ```
 
 ## Contents
-[[#19.1 Parametric equations|19.1]] · [[#19.2 Parametric calculus|19.2]] · [[#19.3 Locating roots|19.3]] · [[#19.4 Iteration|19.4]] · [[#19.5 Newton–Raphson|19.5]] · [[#19.6 The trapezium rule|19.6]]
+[[#19.1 Parametric equations|19.1]] · [[#19.2 Parametric calculus|19.2]] · [[#19.3 Locating roots|19.3]] · [[#19.4 Iteration|19.4]] · [[#19.5 Newton–Raphson|19.5]] · [[#19.6 The trapezium rule|19.6]] · [[#19.7 How good is the approximation? (after *Active Calculus* 5.6)|19.7]]
 
 ## 19.1 Parametric equations
 
@@ -109,6 +109,20 @@ await dv.view("_Scripts/recall", {chapter: 19})
 >
 > > [!example] $\int_0^1 e^{x^2}dx$ with $4$ strips
 > > $h = 0.25$; $y = 1, 1.0645, 1.2840, 1.7551, 2.7183$. Estimate $\frac{0.25}2[1 + 2.7183 + 2(4.1036)] = 1.4907$. True value $1.4627$; the curve is convex so the rule overestimates.
+
+
+## 19.7 How good is the approximation? (after *Active Calculus* 5.6)
+
+> [!sec]- Read 19.7
+> *Active Calculus* compares the left, right, midpoint and trapezium rules on the same integral and notices a pattern: the trapezium rule over-estimates when the curve is **concave up** (chords lie above the curve) and under-estimates when it is **concave down**. The midpoint rule does the opposite, and its error is roughly half the size. Doubling the number of strips cuts the trapezium error by about a factor of four.
+>
+> OpenStax's Newton's method section adds the matching warning for root-finding: the method converges very fast near a simple root, but can fail if the starting point is near a stationary point (the tangent is almost flat and sends you far away).
+>
+> > [!example] Trapezium versus midpoint
+> > $\int_1^2 \frac1x\,dx = \ln 2 \approx 0.693147$. With $2$ strips ($h = 0.5$):
+> > Trapezium: $\frac{0.5}{2}\left(1 + 2 \times \tfrac23 + 0.5\right) = 0.708333$ (too big: $\frac1x$ is concave up).
+> > Midpoint: $0.5\left(\tfrac{1}{1.25} + \tfrac{1}{1.75}\right) = 0.685714$ (too small).
+> > Errors: $+0.0152$ and $-0.0074$, about $2 : 1$, as the book predicts.
 
 ## Key Terms
 

@@ -25,7 +25,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 > [!hero] Chapter 15 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Cambridge Pure Mathematics 1 text, with worked examples and exam links.
 >
-> **Read alongside:** Cambridge Pure Mathematics 1, chapter 3 (sequences and series); Siklos, the STEP problems on sums and recurrences.
+> **Read alongside:** Cambridge Pure Mathematics 1, chapter 3 (sequences and series); Siklos, the STEP problems on sums and recurrences.; OpenStax *Calculus Volume 2*, sections 5.1–5.2; *Active Calculus*, section 8.3 (geometric series)
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -40,7 +40,7 @@ await dv.view("_Scripts/recall", {chapter: 15})
 ```
 
 ## Contents
-[[#15.1 Sequences|15.1]] · [[#15.2 Arithmetic sequences|15.2]] · [[#15.3 Geometric sequences|15.3]] · [[#15.4 Sigma notation|15.4]] · [[#15.5 Modelling|15.5]]
+[[#15.1 Sequences|15.1]] · [[#15.2 Arithmetic sequences|15.2]] · [[#15.3 Geometric sequences|15.3]] · [[#15.4 Sigma notation|15.4]] · [[#15.5 Modelling|15.5]] · [[#15.6 When does an infinite sum make sense? (after OpenStax)|15.6]]
 
 ## 15.1 Sequences
 
@@ -100,6 +100,22 @@ await dv.view("_Scripts/recall", {chapter: 15})
 >
 > > [!example] When does a savings account pass £10 000?
 > > £5000 is invested at 4% per year. After $n$ years it is $5000 \times 1.04^n > 10000 \Rightarrow n > \frac{\ln 2}{\ln 1.04} = 17.67$, so after $18$ years. In a modelling question also state the assumptions (constant rate, no withdrawals).
+
+
+## 15.6 When does an infinite sum make sense? (after OpenStax)
+
+> [!sec]- Read 15.6
+> OpenStax defines an infinite series $\sum a_n$ through its **partial sums** $S_N = a_1 + \dots + a_N$. The series **converges** to $S$ if $S_N \to S$; otherwise it **diverges**. For a geometric series with first term $a$ and ratio $r$,
+> $$S_N = a\,\frac{1 - r^N}{1 - r} \to \frac{a}{1 - r} \quad\text{exactly when } |r| < 1,$$
+> because $r^N \to 0$ only then. If $|r| \ge 1$ the terms do not shrink to zero and the sum cannot settle.
+>
+> *Active Calculus* uses this to explain recurring decimals and drug doses: a repeated dose with a fixed fraction remaining each time is a geometric series, and the long-run level is its sum to infinity.
+>
+> > [!example] Recurring decimal as a geometric series
+> > $0.\overline{36} = 0.36 + 0.0036 + \dots$, so $a = 0.36$, $r = 0.01$: sum $= \dfrac{0.36}{0.99} = \dfrac{4}{11}$.
+>
+> > [!example] Repeated doses
+> > A patient takes $100$ mg every day and $25\%$ of the drug in the body remains after each day. Just after the $n$th dose the amount is $100(1 + 0.25 + \dots + 0.25^{n-1})$. In the long run this tends to $\dfrac{100}{1 - 0.25} = 133\tfrac13$ mg.
 
 ## Key Terms
 
