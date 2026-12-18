@@ -18,7 +18,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Exam Prep"
 # Spec Checklist
 
 > [!lede]
-> Two checklists: the **Course spec** (189 learning outcomes) and the **Notes spec** (every section of the notes, with its key points)
+> Two checklists: the **Course spec** (250 learning outcomes) and the **Notes spec** (every section of the notes, with its key points)
 
 > [!about]- How this page works
 > Rate each line *Not yet*, *Shaky* or *Got it*. Open a block to see its points, use *read* to jump to that section of the notes, and *practise* to open the Question Bank on that chapter. Your ratings are saved separately for each tab.
