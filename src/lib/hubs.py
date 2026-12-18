@@ -12,7 +12,7 @@ SUB = {
     "Explore": [("Explore", "Overview"), ("Chapter Mind Maps", "Mind Maps"), ("Course Map", "Course Map"), ("Study Ambience", "Ambience")],
     "Chapters": [("Chapters", "Overview"), ("All Definitions", "Definitions"), ("All Equations", "Formulae"), ("Proof Index", "Proofs")],
 }
-HUB_LABEL = {"Trainers": "Trainers", "Exam Prep": "Exams", "Progress": "Progress", "Look Up": "Look Up", "Explore": "Explore", "Chapters": "Chapters"}
+HUB_LABEL = {"Challenges": "Challenges", "Trainers": "Trainers", "Exam Prep": "Exams", "Progress": "Progress", "Look Up": "Look Up", "Explore": "Explore", "Chapters": "Chapters"}
 
 
 def tool_page(title, hub, lede_txt, scripts, about_txt=None, extra_css=("oc-tool",), tags=("oc/study-tools",), sub=None, body_after=""):
@@ -57,17 +57,25 @@ def pages(S):
         site(None),
         dv("countdown"), dv("continue"), dv("decks", raw="{silent: true}"), dv("landing"),
         "## Today\n" + dv("home", {"target": 40}),
-        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers · {S['drill']:,} drill questions"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
+        "## Sections\n" + cards([["Chapters", "📚", f"{nch} chapters, A-level to Year 3"], ["Trainers", "🎯", f"{len(TRAINERS)} trainers · {S['drill']:,} drill questions"], ["Challenges", "🏔️", f"{S['n_chal']:,} new questions, levels 1–5"], ["Exam Prep", "📝", f"{S['papers']} papers, {S['minis']} mini papers"],
                                 ["Look Up", "🔎", "Formula book, tables, spec"], ["Explore", "🧭", "Mind maps and the course map"], ["Progress", "🏆", "Level, badges, quests"]]))
     out["Chapters.md"] = hub_page("Chapters", f"All {nch} chapters, from A-level Pure Mathematics through Statistics, Mechanics and Further Maths to the first, second and third years of a university maths degree. Open one to read its notes, work through its proofs and test yourself.", [
         dv("chapters", {"parts": S["parts"]}),
         "## Across all chapters\n" + cards([["All Definitions", "📖", f"{S['defs']:,} definitions"], ["All Equations", "🧮", f"{S['eqns']} formulae"], ["Proof Index", "✍️", f"{S['derivs']} proofs and derivations"],
                                            ["Formula Book", "📒", "Every formula you're given"]])])
-    out["Trainers.md"] = hub_page("Trainers", f"Forty trainers, ten for each way of revising, plus the question banks. The calculation drills hold {S['drill']:,} questions: type the answer as you'd write it and it is checked properly (fractions, surds, expressions, equations, sets, vectors, matrices).", [
+    out["Trainers.md"] = hub_page("Trainers", f"{len(TRAINERS)} trainers, at least ten for each way of revising, plus the question banks. The calculation drills hold {S['drill']:,} questions: type the answer as you'd write it and it is checked properly (fractions, surds, expressions, equations, sets, vectors, matrices).", [
         dv("game", raw="{strip: true}"),
         "## Start here\n" + cards([["Question Drill", "🔢", f"{S['drill']:,} questions, every chapter"], ["Spaced Review", "🔁", "Formulae, definitions and misses, spaced"], ["Mock Exams", "⏱️", "Timed, auto-marked, grade estimate"],
                               ["Build the Proof", "✍️", "Put each proof in order"], ["Redo Mistakes", "♻️", "Everything you got wrong, spaced out"]]),
         *[f"## {g}\n> [!lede]\n> {d}\n\n" + trainer_cards(g) for g, d in GROUPS]])
+    out["Challenges.md"] = hub_page("Challenges", f"{S['n_chal']:,} new questions: 500 for each of {len(S['challenges'])} topics, 100 at each difficulty from 1 (warm-up) to 5 (extreme). None of them appears anywhere else on the site. Type the answer and it is marked straight away; hints come one step at a time.", [
+        dv("challenge", {"hub": True}),
+        about("Each topic has five levels of 100 questions. **1 Warm-up**: one idea, one or two steps. **2 Standard**: a typical exam question. **3 Hard**: the hardest A-level parts and Further Maths. **4 Challenge**: several steps, in the style of STEP and MAT questions. **5 Extreme**: university and olympiad flavour.\n\nThe difficulty scale was set by comparing with published graded question banks (A-level topic tests, STEP and MAT papers, NRICH and university problem sheets); every question here is new, generated for this site and checked by computer algebra, and its model answer is run through the same marker you use. Every answer counts towards XP, Weak Spots (under the topic's main chapter) and Redo Mistakes.")],
+        css=("oc-hub", "oc-challenges"))
+    for t in S["challenges"]:
+        out[f"10 Challenges/{t['page']}.md"] = tool_page(t["page"], "Challenges", f"{t['n']} questions on {t['blurb'][0].lower() + t['blurb'][1:]}: 100 at each level from 1 to 5.", [dv("challenge", {"key": t["key"]})],
+                                                         "Pick a level, then a square (or press **Next unsolved**). Green squares are solved, red ones are wrong last time, amber ones were solved before but missed last time. **Hint** shows the worked solution one step at a time; **Show solution** gives up on the question (it comes back in Redo Mistakes).",
+                                                         extra_css=("oc-tool", "oc-challenges"), tags=("oc/challenges",))
     out["Look Up.md"] = hub_page("Look Up", "Reference pages for when you need a formula, a value or a definition quickly.", [
         cards([["Formula Book", "📒", "Given formulae + key results"], ["Statistical Tables", "📊", "Normal distribution, critical values"], ["Spec Checklist", "✅", "Course spec + notes, red/yellow/green"],
                ["All Equations", "🧮", "Every formula, searchable"], ["All Definitions", "📖", "Every definition, searchable"], ["Proof Index", "✍️", "Every proof by chapter"],

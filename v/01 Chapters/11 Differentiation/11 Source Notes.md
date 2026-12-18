@@ -6,7 +6,7 @@ tags: ["oc/ch11", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 11 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
+>
+> **Read alongside:** Edexcel Pure Year 1, chapter 12; Cambridge Pure Mathematics 1, chapter 5.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -44,18 +46,34 @@ await dv.view("_Scripts/recall", {chapter: 11})
 >
 > > [!example] First principles for $f(x) = x^2$
 > > $\frac{(x + h)^2 - x^2}{h} = \frac{2xh + h^2}{h} = 2x + h \to 2x$ as $h \to 0$.
+>
+> The notation $\frac{dy}{dx}$ reminds you it is a limit of $\frac{\delta y}{\delta x}$, a small change in $y$ over a small change in $x$. Differentiation from first principles is always: write the chord gradient, simplify so that $h$ cancels from the denominator, then let $h \to 0$.
+>
+> > [!example] First principles for $f(x) = x^3$
+> > $\dfrac{(x + h)^3 - x^3}{h} = \dfrac{3x^2h + 3xh^2 + h^3}{h} = 3x^2 + 3xh + h^2 \to 3x^2$.
+>
+> > [!example] First principles for $f(x) = \frac1x$
+> > $\dfrac{\frac1{x + h} - \frac1x}{h} = \dfrac{x - (x + h)}{hx(x + h)} = \dfrac{-1}{x(x + h)} \to -\dfrac1{x^2}$.
 
 
 ## 11.2 Differentiating powers
 
 > [!sec]- Read 11.2
 > For any real $n$, $\frac{d}{dx}x^n = nx^{n-1}$: multiply by the power, then reduce the power by one. Constants differentiate to 0, and sums are differentiated term by term: $\frac{d}{dx}(af + bg) = af' + bg'$. Rewrite roots and fractions as powers first: $\sqrt x = x^{1/2}$, $\frac{3}{x^2} = 3x^{-2}$.
+>
+> > [!example] Differentiate $y = \dfrac{(2x - 1)^2}{\sqrt x}$
+> > Expand and split first: $\dfrac{4x^2 - 4x + 1}{x^{1/2}} = 4x^{3/2} - 4x^{1/2} + x^{-1/2}$. Then $\dfrac{dy}{dx} = 6x^{1/2} - 2x^{-1/2} - \frac12x^{-3/2}$.
+>
+> You cannot differentiate a product or quotient term by term; at this stage, expand or divide first (the product and quotient rules come in chapter 17).
 
 
 ## 11.3 Tangents and normals
 
 > [!sec]- Read 11.3
 > At $x = a$ the tangent has gradient $m = f'(a)$ and the **normal** (perpendicular to the tangent) has gradient $-\frac1m$. Use $y - y_1 = m(x - x_1)$.
+>
+> > [!example] Find where the normal to $y = x^2 - 3x$ at $(1, -2)$ meets the curve again
+> > $y' = 2x - 3 = -1$ at $x = 1$, so the normal has gradient $1$: $y = x - 3$. Solve $x^2 - 3x = x - 3$: $x^2 - 4x + 3 = 0$, $x = 1$ or $3$. It meets the curve again at $(3, 0)$.
 
 
 ## 11.4 Increasing, decreasing and stationary points
@@ -65,12 +83,23 @@ await dv.view("_Scripts/recall", {chapter: 11})
 >
 > > [!example] Stationary points of $y = x^3 - 3x$
 > > $y' = 3x^2 - 3 = 0 \Rightarrow x = \pm 1$. $y'' = 6x$: at $x = 1$, $y'' = 6 > 0$, minimum $(1, -2)$; at $x = -1$, maximum $(-1, 2)$.
+>
+> If $f''(a) = 0$ the second derivative test fails; look at the sign of $f'$ just left and right of $a$. For $y = x^4$, $y'' = 0$ at $x = 0$ but $y'$ goes from negative to positive, so it is a minimum. For $y = x^3$, $y'$ is positive on both sides, so $(0,0)$ is a **point of inflection**.
+>
+> > [!example] Find the range of values of $x$ for which $f(x) = x^3 - 6x^2 + 9x$ is decreasing
+> > $f'(x) = 3x^2 - 12x + 9 = 3(x - 1)(x - 3) < 0$ for $1 < x < 3$.
 
 
 ## 11.5 Optimisation
 
 > [!sec]- Read 11.5
 > Write the quantity to maximise as a function of one variable, differentiate, set to zero, solve, and justify it is a max or min. Typical: maximise the volume of an open box cut from a square sheet.
+>
+> > [!example] The open box
+> > Squares of side $x$ are cut from a $30$ cm square sheet and the sides folded up. $V = x(30 - 2x)^2$, $0 < x < 15$. $V' = (30 - 2x)^2 - 4x(30 - 2x) = (30 - 2x)(30 - 6x) = 0$ gives $x = 5$ (as $x = 15$ gives no box). $V'' = 24x - 240 < 0$ at $x = 5$, so it is a maximum: $V = 5 \times 20^2 = 2000$ cm³.
+>
+> > [!example] Least surface area of a closed cylinder of volume $500$ cm³
+> > $\pi r^2h = 500$, so $h = \frac{500}{\pi r^2}$ and $A = 2\pi r^2 + 2\pi rh = 2\pi r^2 + \frac{1000}r$. $A' = 4\pi r - \frac{1000}{r^2} = 0 \Rightarrow r^3 = \frac{250}{\pi}$, $r = 4.30$ cm; $A'' > 0$ so minimum, $A = 349$ cm². At the optimum $h = 2r$: the height equals the diameter.
 
 ## Key Terms
 

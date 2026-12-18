@@ -6,7 +6,7 @@ tags: ["oc/ch07", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 7 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), the Cambridge Pure Mathematics 1 text and the Pearson Edexcel AS Pure Year 1 text, with worked examples and exam links.
+>
+> **Read alongside:** Edexcel Pure Year 1, chapters 5 and 6; Cambridge Pure Mathematics 1, chapter 2.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -45,6 +47,11 @@ await dv.view("_Scripts/recall", {chapter: 7})
 > Parallel lines have equal gradients. **Perpendicular** lines have $m_1m_2 = -1$: the gradient of a perpendicular is the negative reciprocal.
 >
 > The **midpoint** is $\left(\frac{x_1 + x_2}2, \frac{y_1 + y_2}2\right)$ and the distance is $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.
+>
+> Gradient $m = \frac{y_2 - y_1}{x_2 - x_1}$; equation $y - y_1 = m(x - x_1)$. Parallel lines have equal gradients; perpendicular lines have $m_1m_2 = -1$. Midpoint $\left(\frac{x_1 + x_2}2, \frac{y_1 + y_2}2\right)$, distance $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. The **perpendicular bisector** of $AB$ passes through the midpoint with gradient $-\frac1{m_{AB}}$; every point on it is equidistant from $A$ and $B$.
+>
+> > [!example] Find the perpendicular bisector of $A(1, 2)$, $B(7, 6)$
+> > Midpoint $(4, 4)$; $m_{AB} = \frac46 = \frac23$; perpendicular gradient $-\frac32$. $y - 4 = -\frac32(x - 4)$, i.e. $3x + 2y - 20 = 0$.
 
 
 ## 7.2 Circles
@@ -54,6 +61,13 @@ await dv.view("_Scripts/recall", {chapter: 7})
 >
 > > [!example] $x^2 + y^2 - 6x + 4y - 12 = 0$
 > > $(x - 3)^2 - 9 + (y + 2)^2 - 4 - 12 = 0$, so $(x - 3)^2 + (y + 2)^2 = 25$: centre $(3, -2)$, radius 5.
+>
+> A circle with centre $(a, b)$ and radius $r$ is $(x - a)^2 + (y - b)^2 = r^2$ (Pythagoras for each point). From the expanded form $x^2 + y^2 + 2gx + 2fy + c = 0$, **complete the square** in $x$ and $y$ to find the centre $(-g, -f)$ and radius $\sqrt{g^2 + f^2 - c}$ (which must be positive).
+>
+> > [!example] Find the centre and radius of $x^2 + y^2 - 6x + 10y + 9 = 0$
+> > $(x - 3)^2 - 9 + (y + 5)^2 - 25 + 9 = 0 \Rightarrow (x - 3)^2 + (y + 5)^2 = 25$. Centre $(3, -5)$, radius $5$.
+>
+> To find where a line meets a circle, substitute the line into the circle: the discriminant of the resulting quadratic tells you whether the line cuts (two points), touches (tangent) or misses.
 
 
 ## 7.3 Circle properties
@@ -66,6 +80,17 @@ await dv.view("_Scripts/recall", {chapter: 7})
 > To find the tangent at $P$: find the gradient of the radius $CP$, take the negative reciprocal, and use $y - y_1 = m(x - x_1)$.
 >
 > To find where a line meets a circle, substitute the line into the circle equation. Two roots: it cuts; one repeated root: tangent; none: misses.
+>
+> Three facts do most of the work:
+> - The **tangent** at a point is perpendicular to the radius there.
+> - The **perpendicular from the centre to a chord** bisects the chord.
+> - The **angle in a semicircle** is a right angle, so if $AB$ is a diameter and $P$ is on the circle, $AP \perp BP$.
+>
+> > [!example] Find the tangent to $(x - 2)^2 + (y + 1)^2 = 25$ at $(5, 3)$
+> > Radius gradient $\frac{3 - (-1)}{5 - 2} = \frac43$; tangent gradient $-\frac34$. $y - 3 = -\frac34(x - 5)$, i.e. $3x + 4y - 27 = 0$.
+>
+> > [!example] Find the circle through $A(0, 0)$, $B(8, 0)$, $C(0, 6)$
+> > $\angle BAC = 90°$, so $BC$ is a diameter. Centre = midpoint $(4, 3)$, radius $\frac12|BC| = 5$: $(x - 4)^2 + (y - 3)^2 = 25$.
 
 ## Key Terms
 

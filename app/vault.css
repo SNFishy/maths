@@ -1305,3 +1305,6 @@ body .markdown-rendered .callout[data-callout="pagefoot"] .callout-content a.int
 .pn-scope { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; flex-basis: 100%; } .pn-scope .ot-k { margin-right: 4px; }
 .pn-d.pn-sc { width: auto; height: 30px; border-radius: 99px; padding: 0 12px; font-size: .8em; }
 .pn-d.pn-sc.is-on, .pn-d.is-on { background: var(--interactive-accent); color: #fff; border-color: transparent; }
+
+/* maths inside uppercase callout titles keeps its case (x^2e^x, not X^2E^X) */
+.callout-title .katex, .callout-title .katex * { text-transform: none !important; letter-spacing: normal !important; }

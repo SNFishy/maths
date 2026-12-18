@@ -6,7 +6,7 @@ tags: ["oc/ch29", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,18 +41,33 @@ await dv.view("_Scripts/recall", {chapter: 29})
 
 > [!sec]- Read 29.1
 > An $m \times n$ matrix has $m$ rows and $n$ columns. Add entrywise (same size). The product $AB$ exists if $A$ is $m \times n$ and $B$ is $n \times p$; entry $(i, j)$ is row $i$ of $A$ dotted with column $j$ of $B$. Matrix multiplication is **associative** but **not commutative**: usually $AB \ne BA$. The **identity** $I$ has $AI = IA = A$.
+>
+> Matrix multiplication is **not commutative**: usually $AB \ne BA$. It is associative, $(AB)C = A(BC)$, and the identity $I$ satisfies $AI = IA = A$. The entry in row $i$, column $j$ of $AB$ is (row $i$ of $A$) · (column $j$ of $B$).
+>
+> > [!example] Find $AB$ and $BA$
+> > $A = \begin{pmatrix}1 & 2\\0 & 1\end{pmatrix}$, $B = \begin{pmatrix}0 & 1\\1 & 0\end{pmatrix}$. $AB = \begin{pmatrix}2 & 1\\1 & 0\end{pmatrix}$ but $BA = \begin{pmatrix}0 & 1\\1 & 2\end{pmatrix}$.
 
 
 ## 29.2 Determinants and inverses
 
 > [!sec]- Read 29.2
 > For $\begin{pmatrix}a & b\\c & d\end{pmatrix}$, $\det = ad - bc$ and the **inverse** is $\frac{1}{ad - bc}\begin{pmatrix}d & -b\\-c & a\end{pmatrix}$. A matrix with $\det = 0$ is **singular** (no inverse). For $3\times3$ expand along a row using cofactors. $(AB)^{-1} = B^{-1}A^{-1}$ and $\det(AB) = \det A\det B$.
+>
+> $\det$ is the area scale factor of the transformation (in 3D, the volume scale factor); a negative determinant means the orientation is reversed (a reflection is involved). A matrix with $\det = 0$ squashes the plane onto a line or point, so no inverse can undo it. For products, $\det(AB) = \det A\det B$ and $(AB)^{-1} = B^{-1}A^{-1}$ (reverse order: "socks and shoes").
+>
+> > [!example] $3 \times 3$ determinant
+> > $\det\begin{pmatrix}2 & 1 & 0\\1 & 3 & 1\\0 & 2 & 4\end{pmatrix} = 2(12 - 2) - 1(4 - 0) + 0 = 16$, expanding along the top row with signs $+ - +$.
 
 
 ## 29.3 Transformations
 
 > [!sec]- Read 29.3
 > A $2\times2$ matrix maps $\begin{pmatrix}x\\y\end{pmatrix}$ to a new point; its columns are the images of $\mathbf i$ and $\mathbf j$. Rotation by $\theta$: $\begin{pmatrix}\cos\theta & -\sin\theta\\\sin\theta & \cos\theta\end{pmatrix}$. Reflection in $y = x$: $\begin{pmatrix}0 & 1\\1 & 0\end{pmatrix}$. $|\det|$ is the **area scale factor**; a negative determinant reverses orientation. $BA$ means apply $A$ first. **Invariant points** satisfy $M\mathbf x = \mathbf x$; **invariant lines** map to themselves.
+>
+> To find the matrix of a transformation, ask where $\mathbf i$ and $\mathbf j$ go; those images are the columns. Rotation by $\theta$ anticlockwise: $\begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}$; reflection in $y = x\tan\theta$: $\begin{pmatrix}\cos2\theta & \sin2\theta\\ \sin2\theta & -\cos2\theta\end{pmatrix}$. "$A$ then $B$" is the matrix $BA$.
+>
+> > [!example] Invariant lines
+> > For $M = \begin{pmatrix}3 & 1\\2 & 2\end{pmatrix}$, a line $y = mx$ through the origin is invariant if $(x, mx)$ maps to a point on it: $(3 + m)x$ and $(2 + 2m)x$ with $2 + 2m = m(3 + m)$, i.e. $m^2 + m - 2 = 0$, $m = 1$ or $-2$. The lines $y = x$ and $y = -2x$ are invariant.
 
 
 ## 29.4 Simultaneous equations
@@ -62,6 +77,11 @@ await dv.view("_Scripts/recall", {chapter: 29})
 >
 > > [!example] $\begin{pmatrix}2 & 1\\5 & 3\end{pmatrix}\mathbf x = \begin{pmatrix}4\\11\end{pmatrix}$
 > > $\det = 1$, inverse $\begin{pmatrix}3 & -1\\-5 & 2\end{pmatrix}$, $\mathbf x = \begin{pmatrix}1\\2\end{pmatrix}$.
+>
+> Geometrically, three equations in three unknowns are three planes. With $\det \ne 0$ they meet at a single point. With $\det = 0$: they may form a **sheaf** (meeting in a common line, infinitely many solutions), a **prism** (each pair meets but no common point), or include parallel planes (no solutions). Use elimination to tell which.
+>
+> > [!example] Using the inverse
+> > $\begin{pmatrix}2 & 1\\5 & 3\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix} = \begin{pmatrix}4\\11\end{pmatrix}$. $\det = 1$, inverse $\begin{pmatrix}3 & -1\\-5 & 2\end{pmatrix}$, so $\begin{pmatrix}x\\y\end{pmatrix} = \begin{pmatrix}1\\2\end{pmatrix}$.
 
 ## Key Terms
 

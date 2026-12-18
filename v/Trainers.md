@@ -4,7 +4,7 @@ tags: ["oc/hub"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] **[[Trainers|Trainers]]** [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] **[[Trainers|Trainers]]** [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], [null, "Trai
 # Trainers
 
 > [!lede]
-> Forty trainers, ten for each way of revising, plus the question banks. The calculation drills hold 31,421 questions: type the answer as you'd write it and it is checked properly (fractions, surds, expressions, equations, sets, vectors, matrices).
+> 43 trainers, at least ten for each way of revising, plus the question banks. The calculation drills hold 31,421 questions: type the answer as you'd write it and it is checked properly (fractions, surds, expressions, equations, sets, vectors, matrices).
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }

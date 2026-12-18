@@ -70,7 +70,8 @@ def source_page(C, total):
         site("Chapters"), crumbs(C), tabs(C, "Source", total, "Source Notes"),
         f"# {n} · {C['title']}",
         lede(f"The full notes for chapter {n}, section by section. Open a section to read it, then tick it off."),
-        f"> [!hero] Chapter {n} · Source Notes\n> Written for this site from {C['meta'].get('sources', '')}, with worked examples and exam links.",
+        f"> [!hero] Chapter {n} · Source Notes\n> Written for this site from {C['meta'].get('sources', '')}, with worked examples and exam links."
+        + (f"\n>\n> **Read alongside:** {C['reading']}" if C.get("reading") else ""),
         dv("readtrack", raw=f'{{ch: {n}, page: "Source"}}'),
         dv("recall", raw=f'{{chapter: {n}}}'),
         "## Contents\n" + contents,

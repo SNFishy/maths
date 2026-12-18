@@ -6,7 +6,7 @@ tags: ["oc/ch19", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 19 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Pure Mathematics texts, with worked examples and exam links.
+>
+> **Read alongside:** CLP-2, section 1.11 (numerical integration); Cambridge Pure Mathematics 1, chapter 2 (coordinate geometry of curves); Siklos, the STEP problems on parametric curves.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,24 +43,44 @@ await dv.view("_Scripts/recall", {chapter: 19})
 
 > [!sec]- Read 19.1
 > A curve can be given as $x = f(t)$, $y = g(t)$. To get the Cartesian equation, eliminate $t$ (make $t$ the subject, or use an identity like $\cos^2t + \sin^2t = 1$). E.g. $x = 3\cos t$, $y = 3\sin t$ is the circle $x^2 + y^2 = 9$.
+>
+> > [!example] Find the Cartesian equation of $x = 1 + 2\cos t$, $y = 3\sin t - 2$
+> > $\cos t = \frac{x - 1}{2}$, $\sin t = \frac{y + 2}{3}$, so $\frac{(x - 1)^2}{4} + \frac{(y + 2)^2}{9} = 1$: an ellipse centred at $(1, -2)$.
+>
+> > [!example] $x = \frac{t}{1 + t}$, $y = \frac{t^2}{1 + t}$
+> > $x(1 + t) = t \Rightarrow t = \frac{x}{1 - x}$. Then $y = tx = \frac{x^2}{1 - x}$, for $x \ne 1$.
+>
+> Parametric form is natural in mechanics: a projectile is $x = ut\cos\alpha$, $y = ut\sin\alpha - \frac12gt^2$, and eliminating $t$ gives its parabolic path.
 
 
 ## 19.2 Parametric calculus
 
 > [!sec]- Read 19.2
 > $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$. Area under a parametric curve: $\int y\,dx = \int y\frac{dx}{dt}dt$ with $t$-limits.
+>
+> > [!example] Tangent and normal to $x = t^2$, $y = t^3 - 3t$ at $t = 2$
+> > $\frac{dy}{dx} = \frac{3t^2 - 3}{2t} = \frac94$ at $t = 2$; the point is $(4, 2)$. Tangent $y - 2 = \frac94(x - 4)$. Stationary points where $\frac{dy}{dt} = 0$: $t = \pm1$, at $(1, \mp2)$. Vertical tangents where $\frac{dx}{dt} = 0$: $t = 0$, at $(0, 0)$.
+>
+> > [!example] Area under $x = t^2$, $y = 2t$ for $0 \le t \le 2$
+> > $\int y\frac{dx}{dt}dt = \int_0^2 2t\cdot2t\,dt = \frac{4t^3}{3}\Big|_0^2 = \frac{32}{3}$.
 
 
 ## 19.3 Locating roots
 
 > [!sec]- Read 19.3
 > If $f$ is continuous on $[a, b]$ and $f(a)$, $f(b)$ have opposite signs, there is a root in $(a, b)$ (the **change of sign** method). It fails for discontinuities (e.g. $\frac1x$) and can miss repeated roots or pairs of roots close together.
+>
+> > [!example] Show $x^3 - 3x - 5 = 0$ has a root between $2$ and $3$, then narrow it
+> > $f(2) = -3 < 0$, $f(3) = 13 > 0$, and $f$ is continuous, so there is a root in $(2, 3)$. $f(2.2) = -0.952$, $f(2.3) = 0.267$: root in $(2.2, 2.3)$. To show the root is $2.28$ to 2 d.p., check the sign change between $2.275$ and $2.285$: $f(2.275) = -0.0505$, $f(2.285) = 0.0756$. ✓
 
 
 ## 19.4 Iteration
 
 > [!sec]- Read 19.4
 > Rearrange $f(x) = 0$ as $x = g(x)$ and iterate $x_{n+1} = g(x_n)$. It converges near a root $\alpha$ if $|g'(\alpha)| < 1$. Draw **staircase** (if $0 < g' < 1$) or **cobweb** (if $-1 < g' < 0$) diagrams.
+>
+> > [!example] Different rearrangements behave differently
+> > $x^3 - 3x - 5 = 0$ can be written $x = \sqrt[3]{3x + 5}$ or $x = \frac{x^3 - 5}{3}$. Near the root $\alpha \approx 2.279$: for the first $g'(\alpha) = \frac{1}{(3\alpha + 5)^{2/3}} \approx 0.19$, so it converges (staircase). For the second $g'(\alpha) = \alpha^2 \approx 5.2$, so it diverges, however close you start.
 
 
 ## 19.5 Newton–Raphson
@@ -68,12 +90,22 @@ await dv.view("_Scripts/recall", {chapter: 19})
 >
 > > [!example] $\sqrt2$ by Newton–Raphson
 > > $f(x) = x^2 - 2$, $x_0 = 1$: $x_1 = 1.5$, $x_2 = 1.41\dot6$, $x_3 = 1.414216$.
+>
+> **Derivation**: the tangent at $x_n$ is $y - f(x_n) = f'(x_n)(x - x_n)$; set $y = 0$ to find where it hits the axis. Near a simple root the error roughly squares each step (**quadratic convergence**), which is why the number of correct digits roughly doubles.
+>
+> > [!example] Newton–Raphson for $x^3 - 3x - 5 = 0$ from $x_0 = 2$
+> > $f'(x) = 3x^2 - 3$. $x_1 = 2 - \frac{-3}{9} = 2.3333$; $x_2 = 2.3333 - \frac{0.7037}{13.333} = 2.2806$; $x_3 = 2.2790$. Root $2.279$ (3 d.p.).
 
 
 ## 19.6 The trapezium rule
 
 > [!sec]- Read 19.6
 > $\int_a^bydx \approx \frac h2[y_0 + 2(y_1 + \cdots + y_{n-1}) + y_n]$ with $h = \frac{b - a}{n}$. It overestimates for convex curves and underestimates for concave ones. More strips give better accuracy.
+>
+> **Why it works and how wrong it is.** Each strip is replaced by a trapezium whose top is the chord. If the curve bends upwards (convex) the chords lie above it, so the estimate is too big. The error shrinks like $h^2$: halving $h$ roughly quarters the error, which is the idea behind Richardson extrapolation and Simpson's rule (see chapter 55).
+>
+> > [!example] $\int_0^1 e^{x^2}dx$ with $4$ strips
+> > $h = 0.25$; $y = 1, 1.0645, 1.2840, 1.7551, 2.7183$. Estimate $\frac{0.25}2[1 + 2.7183 + 2(4.1036)] = 1.4907$. True value $1.4627$; the curve is convex so the rule overestimates.
 
 ## Key Terms
 

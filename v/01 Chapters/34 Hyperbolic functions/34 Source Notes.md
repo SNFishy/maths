@@ -6,7 +6,7 @@ tags: ["oc/ch34", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,12 +41,19 @@ await dv.view("_Scripts/recall", {chapter: 34})
 
 > [!sec]- Read 34.1
 > $\sinh x = \frac{e^x - e^{-x}}{2}$, $\cosh x = \frac{e^x + e^{-x}}{2}$, $\tanh x = \frac{\sinh x}{\cosh x}$. $\cosh$ is even with minimum 1 at 0 (a catenary shape); $\sinh$ is odd and increasing; $\tanh$ lies between $-1$ and $1$ with asymptotes $y = \pm1$.
+>
+> The names come from the identity $\cosh^2 - \sinh^2 = 1$, which says $(\cosh t, \sinh t)$ lies on the hyperbola $x^2 - y^2 = 1$, just as $(\cos t, \sin t)$ lies on the circle. $\cosh x$ is the shape of a hanging chain (a **catenary**). $\tanh x$ rises from $-1$ to $1$ with asymptotes $y = \pm1$.
 
 
 ## 34.2 Identities
 
 > [!sec]- Read 34.2
 > $\cosh^2x - \sinh^2x = 1$, $\sinh2x = 2\sinh x\cosh x$, $\cosh2x = \cosh^2x + \sinh^2x$. **Osborn's rule**: convert a trig identity by replacing each trig function with its hyperbolic version and changing the sign of any product of two sines.
+>
+> **Osborn's rule** (replace $\cos$ by $\cosh$, $\sin$ by $\sinh$, and change sign wherever there is a product of two sinh terms, including inside $\tanh^2$) works because $\cosh x = \cos(ix)$ and $\sinh x = -i\sin(ix)$.
+>
+> > [!example] Prove $\cosh 2x = 1 + 2\sinh^2x$ from the definitions
+> > $1 + 2\cdot\frac{(e^x - e^{-x})^2}4 = 1 + \frac{e^{2x} - 2 + e^{-2x}}{2} = \frac{e^{2x} + e^{-2x}}{2} = \cosh2x$. ∎
 
 
 ## 34.3 Inverse functions
@@ -56,18 +63,32 @@ await dv.view("_Scripts/recall", {chapter: 34})
 >
 > > [!example] Solve $\cosh x = 2$
 > > $x = \pm\operatorname{arcosh}2 = \pm\ln(2 + \sqrt3)$.
+>
+> > [!example] Derive $\operatorname{arsinh}x = \ln(x + \sqrt{x^2 + 1})$
+> > $x = \sinh y = \frac{e^y - e^{-y}}2$, so $e^{2y} - 2xe^y - 1 = 0$, a quadratic in $e^y$: $e^y = x \pm\sqrt{x^2 + 1}$. Since $e^y > 0$ take the plus sign: $y = \ln(x + \sqrt{x^2 + 1})$.
 
 
 ## 34.4 Calculus
 
 > [!sec]- Read 34.4
 > $\frac{d}{dx}\sinh x = \cosh x$, $\frac{d}{dx}\cosh x = \sinh x$ (no minus sign), $\frac{d}{dx}\tanh x = \operatorname{sech}^2x$. $\frac{d}{dx}\operatorname{arsinh}x = \frac{1}{\sqrt{x^2 + 1}}$, $\frac{d}{dx}\operatorname{arcosh}x = \frac{1}{\sqrt{x^2 - 1}}$. Hence $\int\frac{dx}{\sqrt{x^2 + a^2}} = \operatorname{arsinh}\frac xa + c$ and $\int\frac{dx}{\sqrt{x^2 - a^2}} = \operatorname{arcosh}\frac xa + c$.
+>
+> The inverse hyperbolic functions give integrals that trig cannot: $\int\frac{dx}{\sqrt{x^2 + a^2}} = \operatorname{arsinh}\frac xa + c$ and $\int\frac{dx}{\sqrt{x^2 - a^2}} = \operatorname{arcosh}\frac xa + c$ ($x > a$).
+>
+> > [!example] $\displaystyle\int_0^3\frac{dx}{\sqrt{x^2 + 16}}$
+> > $= \operatorname{arsinh}\frac34 = \ln\left(\frac34 + \frac54\right) = \ln2$.
+>
+> > [!example] $\displaystyle\int\frac{dx}{\sqrt{x^2 + 4x + 13}}$
+> > Complete the square: $(x + 2)^2 + 9$. $= \operatorname{arsinh}\frac{x + 2}{3} + c$.
 
 
 ## 34.5 Equations
 
 > [!sec]- Read 34.5
 > Solve $a\cosh x + b\sinh x = c$ by writing in exponentials, multiplying by $e^x$ and solving the quadratic in $e^x$.
+>
+> > [!example] Solve $5\cosh x - 3\sinh x = 5$
+> > $\frac52(e^x + e^{-x}) - \frac32(e^x - e^{-x}) = 5 \Rightarrow e^x + 4e^{-x} = 5 \Rightarrow e^{2x} - 5e^x + 4 = 0$. $e^x = 1$ or $4$: $x = 0$ or $\ln4$.
 
 ## Key Terms
 

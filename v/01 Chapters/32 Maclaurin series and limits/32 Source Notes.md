@@ -6,7 +6,7 @@ tags: ["oc/ch32", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 32 · Source Notes
 > Written for this site from the OCR A-level Further Mathematics specification (H245) and the CLP-2 integral calculus text, with worked examples and exam links.
+>
+> **Read alongside:** CLP-2, sections 3.6 (Taylor series) and 3.7 (optional: computing with Taylor series); M103 notes (Edelstein-Keshet), the chapter on Taylor series.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,12 +43,19 @@ await dv.view("_Scripts/recall", {chapter: 32})
 
 > [!sec]- Read 32.1
 > If $f$ can be differentiated repeatedly at 0, $f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \cdots + \frac{f^{(r)}(0)}{r!}x^r + \cdots$, valid for $x$ in some **interval of convergence**. Truncating gives a polynomial approximation near $x = 0$.
+>
+> **Why the formula**: if $f(x) = a_0 + a_1x + a_2x^2 + \cdots$, differentiating $r$ times and putting $x = 0$ leaves $f^{(r)}(0) = r!\,a_r$. So the coefficients are forced. The first few terms give a polynomial that matches $f$'s value, slope, curvature, ... at $0$, so it is a good approximation near $0$.
+>
+> > [!example] Maclaurin series of $\ln(1 + x)$ from scratch
+> > $f = \ln(1 + x)$, $f' = (1 + x)^{-1}$, $f'' = -(1 + x)^{-2}$, $f''' = 2(1 + x)^{-3}$, $f^{(4)} = -6(1 + x)^{-4}$. At $0$: $0, 1, -1, 2, -6$. Series $x - \frac{x^2}2 + \frac{x^3}3 - \frac{x^4}4 + \cdots$, valid for $-1 < x \le 1$.
 
 
 ## 32.2 Standard series
 
 > [!sec]- Read 32.2
 > $e^x = \sum\frac{x^r}{r!}$ (all $x$); $\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots$; $\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots$ (all $x$); $\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots$ ($-1 < x \le 1$); $(1 + x)^n = 1 + nx + \frac{n(n - 1)}{2!}x^2 + \cdots$ ($|x| < 1$).
+>
+> The validity ranges matter: $e^x$, $\sin x$, $\cos x$ converge for every $x$; $\ln(1 + x)$ only for $-1 < x \le 1$; $(1 + x)^n$ for non-integer $n$ only for $|x| < 1$. Putting $x = 1$ in the log series gives the alternating harmonic sum $1 - \frac12 + \frac13 - \cdots = \ln2$.
 
 
 ## 32.3 Combining series
@@ -56,18 +65,34 @@ await dv.view("_Scripts/recall", {chapter: 32})
 >
 > > [!example] $e^x\cos x$ up to $x^3$
 > > $(1 + x + \frac{x^2}2 + \frac{x^3}6)(1 - \frac{x^2}2) = 1 + x - \frac{x^3}{3} + \cdots$.
+>
+> > [!example] Series for $e^x\cos x$ up to $x^4$
+> > $(1 + x + \frac{x^2}2 + \frac{x^3}6 + \frac{x^4}{24})(1 - \frac{x^2}2 + \frac{x^4}{24})$. Collect: $1 + x + (\frac12 - \frac12)x^2 + (\frac16 - \frac12)x^3 + (\frac1{24} - \frac14 + \frac1{24})x^4 = 1 + x - \frac{x^3}3 - \frac{x^4}6$.
+>
+> > [!example] Series for $\ln\left(\frac{1 + x}{1 - x}\right)$
+> > $\ln(1 + x) - \ln(1 - x) = 2\left(x + \frac{x^3}3 + \frac{x^5}5 + \cdots\right)$ for $|x| < 1$. With $x = \frac13$ this gives $\ln2 = 2(\frac13 + \frac1{81} + \frac{1}{1215} + \cdots) \approx 0.6930$, converging far faster than the series at $x = 1$.
 
 
 ## 32.4 Limits
 
 > [!sec]- Read 32.4
 > Series turn awkward limits into polynomials: $\frac{\sin x}{x} = 1 - \frac{x^2}{6} + \cdots \to 1$; $\frac{1 - \cos x}{x^2} \to \frac12$. Also know $x^ke^{-x} \to 0$ as $x \to \infty$ and $x^k\ln x \to 0$ as $x \to 0^+$ ($k > 0$).
+>
+> > [!example] $\displaystyle\lim_{x\to0}\frac{e^x - 1 - x}{x\sin x}$
+> > Top $= \frac{x^2}2 + \frac{x^3}6 + \cdots$, bottom $= x^2 - \frac{x^4}6 + \cdots$. Divide by $x^2$: $\frac{\frac12 + \frac x6 + \cdots}{1 - \cdots} \to \frac12$.
+>
+> Standard growth facts: $x^ke^{-x} \to 0$ as $x \to \infty$ (exponentials beat powers) and $x^k\ln x \to 0$ as $x \to 0^+$ for $k > 0$ (powers beat logs).
 
 
 ## 32.5 Improper integrals
 
 > [!sec]- Read 32.5
 > An integral with an infinite limit or an unbounded integrand is **improper**; evaluate it as a limit, e.g. $\int_1^\infty\frac{dx}{x^2} = \lim_{t\to\infty}\left(1 - \frac1t\right) = 1$. It **converges** if the limit exists.
+>
+> > [!example] $\displaystyle\int_0^1\frac{dx}{\sqrt x}$ and $\int_0^\infty xe^{-x}\,dx$
+> > $\int_t^1x^{-1/2}dx = 2 - 2\sqrt t \to 2$ as $t \to 0^+$: converges to $2$.
+> > $\int_0^t xe^{-x}dx = 1 - (t + 1)e^{-t} \to 1$ as $t \to \infty$.
+> > But $\int_1^\infty\frac{dx}{x} = \lim\ln t$ diverges. In general $\int_1^\infty x^{-p}dx$ converges iff $p > 1$, and $\int_0^1x^{-p}dx$ converges iff $p < 1$.
 
 ## Key Terms
 

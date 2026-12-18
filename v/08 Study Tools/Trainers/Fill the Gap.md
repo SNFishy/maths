@@ -4,7 +4,7 @@ tags: ["oc/study-tools"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] **[[Trainers|Trainers]]** [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] [[Chapters|Chapters]] **[[Trainers|Trainers]]** [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -17,7 +17,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Fill the Gap
 
 > [!lede]
-> Type the missing word · 234 in the pool · Recall
+> Type the missing word · 390 in the pool · Recall
 
 > [!about]- How this page works
 > A sentence from the notes with the key word missing. Type it: spelling slips are forgiven.

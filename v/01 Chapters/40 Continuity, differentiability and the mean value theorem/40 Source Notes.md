@@ -6,7 +6,7 @@ tags: ["oc/ch40", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,24 +41,47 @@ await dv.view("_Scripts/recall", {chapter: 40})
 
 > [!sec]- Read 40.1
 > $\lim_{x\to a}f(x) = L$ means: $\forall\varepsilon > 0\ \exists\delta > 0$: $0 < |x - a| < \delta \Rightarrow |f(x) - L| < \varepsilon$. $f$ is **continuous** at $a$ if $\lim_{x\to a}f(x) = f(a)$. Equivalently, $x_n \to a \Rightarrow f(x_n) \to f(a)$. Sums, products, quotients and compositions of continuous functions are continuous.
+>
+> $\lim_{x\to a}f(x) = L$ means: $\forall\varepsilon > 0\ \exists\delta > 0$ with $0 < |x - a| < \delta \Rightarrow |f(x) - L| < \varepsilon$. Equivalently (**sequential criterion**), $f(x_n) \to L$ for every sequence $x_n \to a$ with $x_n \ne a$. The sequential form is the easy way to show a limit **does not** exist.
+>
+> > [!example] $\sin\frac1x$ has no limit at $0$
+> > $x_n = \frac{1}{n\pi} \to 0$ gives $f(x_n) = 0$, but $x_n = \frac{1}{2n\pi + \pi/2}$ gives $f(x_n) = 1$. Different limits, so no limit. By contrast $x\sin\frac1x \to 0$ by squeezing between $\pm|x|$.
+>
+> > [!example] $\varepsilon$–$\delta$ for $x^2$ at $3$
+> > $|x^2 - 9| = |x - 3||x + 3|$. If $|x - 3| < 1$ then $|x + 3| < 7$, so take $\delta = \min(1, \frac\varepsilon7)$.
 
 
 ## 40.2 Big theorems on continuity
 
 > [!sec]- Read 40.2
 > **Intermediate value theorem (IVT)**: if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for some $c$. **Extreme value theorem**: a continuous function on a closed bounded interval is bounded and attains its max and min.
+>
+> **Intermediate value theorem**: continuous on $[a, b]$ and $k$ between $f(a)$ and $f(b)$ ⇒ some $c$ has $f(c) = k$. **Extreme value theorem**: continuous on a closed bounded interval ⇒ bounded and attains its max and min. Both fail without the hypotheses: $\frac1x$ on $(0, 1]$ is unbounded.
+>
+> > [!example] Fixed points
+> > Any continuous $f: [0, 1] \to [0, 1]$ has a fixed point: $g(x) = f(x) - x$ has $g(0) \ge 0 \ge g(1)$, so $g(c) = 0$ for some $c$ by the IVT.
 
 
 ## 40.3 Differentiability
 
 > [!sec]- Read 40.3
 > $f'(a) = \lim_{h\to0}\frac{f(a + h) - f(a)}{h}$ if it exists. Differentiable ⇒ continuous, but not conversely: $|x|$ is continuous but not differentiable at 0.
+>
+> Differentiable ⇒ continuous, but not conversely ($|x|$ at $0$). A derivative need not be continuous: $f(x) = x^2\sin\frac1x$ ($f(0) = 0$) has $f'(0) = \lim h\sin\frac1h = 0$, yet $f'(x) = 2x\sin\frac1x - \cos\frac1x$ has no limit at $0$.
 
 
 ## 40.4 Rolle and the mean value theorem
 
 > [!sec]- Read 40.4
 > **Rolle**: if $f$ is continuous on $[a, b]$, differentiable on $(a, b)$ and $f(a) = f(b)$, then $f'(c) = 0$ for some $c \in (a, b)$. **MVT**: under the same conditions without $f(a) = f(b)$, $f'(c) = \frac{f(b) - f(a)}{b - a}$. Consequences: $f' = 0$ ⇒ constant; $f' > 0$ ⇒ strictly increasing; inequalities like $|\sin x - \sin y| \le |x - y|$.
+>
+> **Rolle**: $f$ continuous on $[a, b]$, differentiable inside, $f(a) = f(b)$ ⇒ $f'(c) = 0$ somewhere. **MVT**: $f'(c) = \frac{f(b) - f(a)}{b - a}$ for some $c$. Consequences: $f' = 0$ on an interval ⇒ $f$ constant; $f' > 0$ ⇒ strictly increasing; $|f'| \le M$ ⇒ $|f(x) - f(y)| \le M|x - y|$.
+>
+> > [!example] $|\sin x - \sin y| \le |x - y|$
+> > By the MVT, $\sin x - \sin y = \cos c\,(x - y)$ and $|\cos c| \le 1$. ∎
+>
+> > [!example] $x^5 + x - 1 = 0$ has exactly one real root
+> > At least one by the IVT ($f(0) = -1$, $f(1) = 1$). If there were two, Rolle would give $f'(c) = 5c^4 + 1 = 0$, impossible. ∎
 
 
 ## 40.5 L'Hôpital and Taylor
@@ -68,6 +91,13 @@ await dv.view("_Scripts/recall", {chapter: 40})
 >
 > > [!example] Bound the error in $e^{0.1} \approx 1.105$
 > > Using terms to $x^2$, $R_2 = \frac{e^\xi}{6}(0.1)^3 < \frac{e^{0.1}}{6000} < 0.0002$.
+>
+> **Taylor's theorem with remainder**: $f(x) = \sum_{k=0}^{n}\frac{f^{(k)}(a)}{k!}(x - a)^k + \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x - a)^{n+1}$ for some $\xi$ between $a$ and $x$. This gives error bounds.
+>
+> > [!example] How accurate is $\sin x \approx x - \frac{x^3}{6}$ for $|x| \le 0.5$?
+> > The next derivative term is the $x^5$ one (the $x^4$ coefficient is $0$), so the error is at most $\frac{|x|^5}{5!} \le \frac{0.5^5}{120} = 2.6\times10^{-4}$.
+>
+> **L'Hôpital**: for $\frac00$ or $\frac\infty\infty$ forms, $\lim\frac fg = \lim\frac{f'}{g'}$ if the latter exists. Check the form before using it every time.
 
 ## Key Terms
 

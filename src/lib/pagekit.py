@@ -4,7 +4,7 @@ import json
 SITE_NAME = "Maths"
 LOGO = "∑ Maths"
 SEARCH_PH = "Search chapters, definitions, formulae…"
-NAV = [("Chapters", "Chapters"), ("Trainers", "Trainers"), ("Exam Prep", "Exams"), ("Look Up", "Look Up"),
+NAV = [("Chapters", "Chapters"), ("Trainers", "Trainers"), ("Challenges", "Challenges"), ("Exam Prep", "Exams"), ("Look Up", "Look Up"),
        ("Explore", "Explore"), ("Progress", "Progress")]
 
 

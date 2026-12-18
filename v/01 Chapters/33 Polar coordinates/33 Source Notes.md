@@ -6,7 +6,7 @@ tags: ["oc/ch33", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,12 +41,19 @@ await dv.view("_Scripts/recall", {chapter: 33})
 
 > [!sec]- Read 33.1
 > A point has polar coordinates $(r, \theta)$: distance $r$ from the **pole** $O$ and angle $\theta$ anticlockwise from the **initial line**. Convert with $x = r\cos\theta$, $y = r\sin\theta$, $r^2 = x^2 + y^2$, $\tan\theta = \frac yx$. At A-level usually $r \ge 0$.
+>
+> $x = r\cos\theta$, $y = r\sin\theta$, $r^2 = x^2 + y^2$. Converting a curve: replace and simplify. In Further Maths $r \ge 0$ is the usual convention, so parts of a curve where the formula gives $r < 0$ are simply not drawn.
+>
+> > [!example] Convert $r = 4\cos\theta$ to Cartesian
+> > Multiply by $r$: $r^2 = 4r\cos\theta$, so $x^2 + y^2 = 4x$, i.e. $(x - 2)^2 + y^2 = 4$, a circle centre $(2, 0)$, radius $2$.
 
 
 ## 33.2 Polar curves
 
 > [!sec]- Read 33.2
 > $r = a$ is a circle; $\theta = \alpha$ is a half-line; $r = a\theta$ is a spiral; $r = a(1 + \cos\theta)$ is a cardioid; $r = a\cos\theta$ is a circle through the pole; $r = a\sin n\theta$ is a rose with petals. Sketch by tabulating $r$ for key $\theta$ and noting where $r = 0$ (the curve meets the pole, tangent along that $\theta$).
+>
+> To sketch, tabulate $r$ for key angles ($0, \frac\pi6, \frac\pi4, \frac\pi2, \dots$), note where $r = 0$ (the curve passes through the pole and the tangent there is the line $\theta =$ that angle), and where $r$ is greatest. $r = a(1 + k\cos\theta)$ is a cardioid for $k = 1$, has a dimple for $\frac12 < k < 1$, and is convex for $k \le \frac12$.
 
 
 ## 33.3 Area
@@ -56,12 +63,23 @@ await dv.view("_Scripts/recall", {chapter: 33})
 >
 > > [!example] Area of the cardioid $r = a(1 + \cos\theta)$
 > > $\frac12\int_0^{2\pi}a^2(1 + 2\cos\theta + \cos^2\theta)\,d\theta = \frac{a^2}{2}(2\pi + 0 + \pi) = \frac{3\pi a^2}{2}$.
+>
+> **Why $\frac12\int r^2d\theta$**: a thin sector of angle $\delta\theta$ has area about $\frac12r^2\delta\theta$.
+>
+> > [!example] Area of the cardioid $r = a(1 + \cos\theta)$
+> > $\frac12\int_0^{2\pi}a^2(1 + 2\cos\theta + \cos^2\theta)\,d\theta = \frac{a^2}2\left[2\pi + 0 + \pi\right] = \frac{3\pi a^2}{2}$.
+>
+> > [!example] Area inside $r = 3\cos\theta$ and outside $r = 1 + \cos\theta$
+> > They meet where $3\cos\theta = 1 + \cos\theta$, $\cos\theta = \frac12$, $\theta = \pm\frac\pi3$. Area $= \frac12\int_{-\pi/3}^{\pi/3}(9\cos^2\theta - (1 + \cos\theta)^2)d\theta = \int_0^{\pi/3}(8\cos^2\theta - 2\cos\theta - 1)\,d\theta = \left[3\theta + 2\sin2\theta - 2\sin\theta\right]_0^{\pi/3} = \pi$.
 
 
 ## 33.4 Tangents
 
 > [!sec]- Read 33.4
 > Tangents parallel to the initial line: $\frac{dy}{d\theta} = 0$ where $y = r\sin\theta$. Perpendicular: $\frac{dx}{d\theta} = 0$ where $x = r\cos\theta$.
+>
+> > [!example] Tangents of the cardioid parallel to the initial line
+> > $y = a(1 + \cos\theta)\sin\theta$, $\frac{dy}{d\theta} = a(\cos\theta + \cos2\theta) = a(2\cos^2\theta + \cos\theta - 1) = a(2\cos\theta - 1)(\cos\theta + 1) = 0$. So $\cos\theta = \frac12$ ($\theta = \pm\frac\pi3$, $r = \frac{3a}2$) or $\cos\theta = -1$ (the pole, a cusp).
 
 ## Key Terms
 

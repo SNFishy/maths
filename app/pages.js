@@ -18,13 +18,13 @@
   const header = (el, title, crumb) => {
     el.innerHTML = `<div class="el-div"><div class="callout" data-callout="site"><div class="callout-content"><p>
       <a class="internal-link" data-href="00 Home" href="#/00 Home">∑ Maths</a>
-      <a class="internal-link" data-href="Search" href="#/Search">Search chapters, equations, objects…</a>
+      <a class="internal-link" data-href="Search" href="#/Search">Search chapters, definitions, formulae…</a>
       <a class="internal-link" data-href="Chapters" href="#/Chapters">Chapters</a>
       <a class="internal-link" data-href="Trainers" href="#/Trainers">Trainers</a>
-      <a class="internal-link" data-href="Look Up" href="#/Look Up">Look Up</a>
-      <a class="internal-link" data-href="3D Models" href="#/3D Models">3D</a>
-      <a class="internal-link" data-href="Explore" href="#/Explore">Explore</a>
+      <a class="internal-link" data-href="Challenges" href="#/Challenges">Challenges</a>
       <a class="internal-link" data-href="Exam Prep" href="#/Exam Prep">Exams</a>
+      <a class="internal-link" data-href="Look Up" href="#/Look Up">Look Up</a>
+      <a class="internal-link" data-href="Explore" href="#/Explore">Explore</a>
       <a class="internal-link" data-href="Progress" href="#/Progress">Progress</a></p></div></div></div>
       <div class="el-h1"><h1>${esc(title)}</h1></div>`;
   };
@@ -174,7 +174,7 @@
     title: "More",
     async render(el, comp) {
       header(el, "More");
-      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Reference pages and the Data Book"], ["3D Models", "🧊", "Orbits, stars and galaxies in 3D"], ["Explore", "🔭", "Labs and chapter mind maps"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Practise", "✍️", "Every practice tool"], ["Study Plan", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
+      const items = [["!bookmarks", "⭐", "Pages you starred and your own notes", "Bookmarks & notes"], ["Look Up", "🔎", "Formula book, tables, definitions"], ["Challenges", "🏔️", "500 new questions per topic, difficulty 1 to 5"], ["Explore", "🧭", "Graph Lab, mind maps, course map"], ["Exam Prep", "📝", "Papers, spec, plan"], ["Trainers", "🎯", "Every practice tool"], ["Revision Planner", "🗓️", "Your plan to the exam"], ["Badges", "🏅", "Badges and trophies"], ["Look and Feel", "🎨", "Colours, fonts and width"]];
       const g = el.createDiv({ cls: "oc-more-grid" });
       for (const [p, ic, d, nm] of items) {
         const isApp = p.startsWith("!"), a = g.createEl("a", { cls: "oc-more-item" + (isApp ? "" : " internal-link"), href: isApp ? "#" + p : "#/" + p, attr: isApp ? {} : { "data-href": p } });

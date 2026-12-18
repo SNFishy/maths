@@ -6,7 +6,7 @@ tags: ["oc/ch43", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -44,30 +44,52 @@ await dv.view("_Scripts/recall", {chapter: 43})
 >
 > > [!example] $A = \begin{pmatrix}4 & 1\\2 & 3\end{pmatrix}$
 > > $\lambda^2 - 7\lambda + 10 = 0$, $\lambda = 2, 5$. For $\lambda = 5$: $\mathbf v = (1, 1)$; for $\lambda = 2$: $\mathbf v = (1, -2)$.
+>
+> $A\mathbf v = \lambda\mathbf v$ with $\mathbf v \ne \mathbf 0$ means $A$ just stretches $\mathbf v$. Find eigenvalues from $\det(A - \lambda I) = 0$ (the **characteristic polynomial**), then eigenvectors by solving $(A - \lambda I)\mathbf v = \mathbf 0$.
+>
+> > [!example] $A = \begin{pmatrix}4 & 1\\2 & 3\end{pmatrix}$
+> > $(4 - \lambda)(3 - \lambda) - 2 = \lambda^2 - 7\lambda + 10 = 0$, $\lambda = 2, 5$. For $5$: $\begin{pmatrix}-1 & 1\\2 & -2\end{pmatrix}\mathbf v = 0$, $\mathbf v = (1, 1)$. For $2$: $\begin{pmatrix}2 & 1\\2 & 1\end{pmatrix}\mathbf v = 0$, $\mathbf v = (1, -2)$.
 
 
 ## 43.2 Useful facts
 
 > [!sec]- Read 43.2
 > The sum of the eigenvalues is the **trace** and the product is the **determinant**. Triangular matrices have their diagonal entries as eigenvalues. Eigenvectors for distinct eigenvalues are linearly independent. **Algebraic multiplicity** is the multiplicity as a root; **geometric multiplicity** is the dimension of the eigenspace, and is at most the algebraic one.
+>
+> Sum of eigenvalues = trace, product = determinant (check your answers with these). Eigenvectors for distinct eigenvalues are independent. Triangular matrices have their eigenvalues on the diagonal. $A$ is invertible iff $0$ is not an eigenvalue, and $A^{-1}$ has eigenvalues $\frac1\lambda$; $A^k$ has $\lambda^k$.
 
 
 ## 43.3 Diagonalisation
 
 > [!sec]- Read 43.3
 > If $A$ ($n\times n$) has $n$ independent eigenvectors, put them as columns of $P$: then $P^{-1}AP = D = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$. Then $A^k = PD^kP^{-1}$. A matrix fails to be diagonalisable exactly when some geometric multiplicity is less than the algebraic one, e.g. $\begin{pmatrix}1 & 1\\0 & 1\end{pmatrix}$.
+>
+> If $A$ has $n$ independent eigenvectors, put them as the columns of $P$: then $P^{-1}AP = D$ (diagonal), so $A^k = PD^kP^{-1}$. A matrix fails to be diagonalisable when a repeated eigenvalue has too few eigenvectors, like $\begin{pmatrix}1 & 1\\0 & 1\end{pmatrix}$.
+>
+> > [!example] $A^n$ for the matrix in 43.1
+> > $P = \begin{pmatrix}1 & 1\\1 & -2\end{pmatrix}$, $D = \operatorname{diag}(5, 2)$, $P^{-1} = \frac13\begin{pmatrix}2 & 1\\1 & -1\end{pmatrix}$. $A^n = \frac13\begin{pmatrix}2\cdot5^n + 2^n & 5^n - 2^n\\2\cdot5^n - 2^{n+1} & 5^n + 2^{n+1}\end{pmatrix}$. Check $n = 1$: $\frac13\begin{pmatrix}12 & 3\\6 & 9\end{pmatrix} = A$ ✓.
 
 
 ## 43.4 Symmetric matrices
 
 > [!sec]- Read 43.4
 > A real **symmetric** matrix has real eigenvalues and orthogonal eigenvectors for distinct eigenvalues, so it can be **orthogonally diagonalised**: $A = QDQ^T$ with $Q^TQ = I$. Used for quadratic forms and principal axes.
+>
+> A real symmetric matrix has real eigenvalues and an **orthonormal** basis of eigenvectors, so $A = QDQ^T$ with $Q$ orthogonal. This diagonalises quadratic forms: $\mathbf x^TA\mathbf x = \sum\lambda_iy_i^2$ in rotated coordinates, so the signs of the eigenvalues decide whether the form is positive definite.
+>
+> > [!example] Classify $5x^2 + 4xy + 2y^2 = 6$
+> > Matrix $\begin{pmatrix}5 & 2\\2 & 2\end{pmatrix}$, eigenvalues $6$ and $1$. In rotated axes $6u^2 + v^2 = 6$: an ellipse with semi-axes $1$ and $\sqrt6$.
 
 
 ## 43.5 Cayley–Hamilton and applications
 
 > [!sec]- Read 43.5
 > **Cayley–Hamilton**: every matrix satisfies its own characteristic equation, giving $A^{-1}$ and powers. Applications: Markov chains (eigenvalue 1), systems $\dot{\mathbf x} = A\mathbf x$ with solutions $\sum c_ie^{\lambda_it}\mathbf v_i$, Fibonacci numbers via $\begin{pmatrix}1 & 1\\1 & 0\end{pmatrix}^n$.
+>
+> **Cayley–Hamilton**: every matrix satisfies its own characteristic equation. For $A$ in 43.1, $A^2 - 7A + 10I = 0$, so $A^2 = 7A - 10I$ and $A^{-1} = \frac{1}{10}(7I - A)$.
+>
+> > [!example] Fibonacci numbers
+> > $\begin{pmatrix}F_{n+1}\\F_n\end{pmatrix} = \begin{pmatrix}1 & 1\\1 & 0\end{pmatrix}^n\begin{pmatrix}1\\0\end{pmatrix}$. Eigenvalues $\varphi = \frac{1 + \sqrt5}2$ and $\psi = \frac{1 - \sqrt5}{2}$; diagonalising gives Binet's formula $F_n = \frac{\varphi^n - \psi^n}{\sqrt5}$.
 
 ## Key Terms
 

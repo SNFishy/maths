@@ -6,7 +6,7 @@ tags: ["oc/ch15", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 15 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240) and the Cambridge Pure Mathematics 1 text, with worked examples and exam links.
+>
+> **Read alongside:** Cambridge Pure Mathematics 1, chapter 3 (sequences and series); Siklos, the STEP problems on sums and recurrences.
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,12 +43,25 @@ await dv.view("_Scripts/recall", {chapter: 15})
 
 > [!sec]- Read 15.1
 > A **sequence** is an ordered list $u_1, u_2, \ldots$ given by a formula for $u_n$ or by a **recurrence relation** $u_{n+1} = f(u_n)$ with a first term. A sequence is **increasing** if $u_{n+1} > u_n$ for all $n$, **decreasing** if $u_{n+1} < u_n$, and **periodic** if it repeats with period $k$: $u_{n+k} = u_n$.
+>
+> A recurrence can converge to a **limit** $L$: if $u_{n+1} = f(u_n)$ and $u_n \to L$, then $L = f(L)$. A periodic sequence repeats with period $k$: $u_{n+k} = u_n$.
+>
+> > [!example] $u_{n+1} = \frac{1}{1 - u_n}$, $u_1 = 2$
+> > $u_2 = -1$, $u_3 = \frac12$, $u_4 = 2$: period $3$. So $u_{100} = u_1 = 2$ (as $100 = 3\times33 + 1$), and $\sum_{n=1}^{99}u_n = 33(2 - 1 + \frac12) = 49.5$.
 
 
 ## 15.2 Arithmetic sequences
 
 > [!sec]- Read 15.2
 > An **arithmetic sequence** has common difference $d$: $u_n = a + (n - 1)d$. The sum of the first $n$ terms is $S_n = \frac n2(2a + (n - 1)d) = \frac n2(a + l)$ where $l$ is the last term. In particular $1 + 2 + \cdots + n = \frac12n(n + 1)$.
+>
+> **Why $S_n$ works** (Gauss's trick): write the sum forwards and backwards and add. Each pair of terms adds to $a + l$ and there are $n$ pairs, so $2S_n = n(a + l)$.
+>
+> > [!example] The 5th term of an arithmetic series is $23$ and the sum of the first $10$ terms is $235$. Find $a$ and $d$
+> > $a + 4d = 23$ and $5(2a + 9d) = 235 \Rightarrow 2a + 9d = 47$. Subtracting $2\times$ the first: $d = 1$, $a = 19$.
+>
+> > [!example] Sum of the multiples of $7$ between $100$ and $500$
+> > First $105 = 7\times15$, last $497 = 7\times71$: $57$ terms. $S = \frac{57}{2}(105 + 497) = 17157$.
 
 
 ## 15.3 Geometric sequences
@@ -56,18 +71,32 @@ await dv.view("_Scripts/recall", {chapter: 15})
 >
 > > [!example] $8 + 4 + 2 + \cdots$
 > > $a = 8$, $r = \frac12$: $S_\infty = \frac{8}{1/2} = 16$.
+>
+> **Why $S_n$ works**: $S_n - rS_n = a - ar^n$ (everything else cancels). The sum to infinity exists only if $|r| < 1$, because then $r^n \to 0$.
+>
+> > [!example] Recurring decimals
+> > $0.\overline{36} = 0.36 + 0.0036 + \cdots$, $a = 0.36$, $r = 0.01$: $S_\infty = \frac{0.36}{0.99} = \frac4{11}$.
+>
+> > [!example] A geometric series has $S_\infty = 27$ and second term $6$. Find $r$
+> > $\frac{a}{1 - r} = 27$ and $ar = 6 \Rightarrow \frac{6}{r(1 - r)} = 27 \Rightarrow 27r^2 - 27r + 6 = 0 \Rightarrow 9r^2 - 9r + 2 = 0$, $r = \frac13$ or $\frac23$. Both have $|r| < 1$, so both are valid ($a = 18$ or $9$).
 
 
 ## 15.4 Sigma notation
 
 > [!sec]- Read 15.4
 > $\sum_{r=1}^{n} u_r = u_1 + u_2 + \cdots + u_n$. Count terms carefully: $\sum_{r=3}^{10}$ has 8 terms. Use $\sum_{r=1}^n 1 = n$ and $\sum_{r=1}^n r = \frac12n(n+1)$.
+>
+> > [!example] Evaluate $\displaystyle\sum_{r=1}^{20}(3r - 2)$ and $\sum_{r=11}^{20} r$
+> > $3\cdot\frac{20\cdot21}2 - 2\cdot20 = 630 - 40 = 590$. $\sum_{11}^{20}r = \sum_1^{20} - \sum_1^{10} = 210 - 55 = 155$.
 
 
 ## 15.5 Modelling
 
 > [!sec]- Read 15.5
 > Arithmetic models: steady increases (savings with a fixed deposit). Geometric models: percentage growth and decay (interest, depreciation). To find when a geometric quantity passes a value, solve $ar^{n-1} > k$ using logarithms and round up.
+>
+> > [!example] When does a savings account pass £10 000?
+> > £5000 is invested at 4% per year. After $n$ years it is $5000 \times 1.04^n > 10000 \Rightarrow n > \frac{\ln 2}{\ln 1.04} = 17.67$, so after $18$ years. In a modelling question also state the assumptions (constant rate, no withdrawals).
 
 ## Key Terms
 

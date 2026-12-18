@@ -228,3 +228,38 @@ def parse_extras(path):
             d["marks"] = int(m.group(1))
             R["explain"].append(d)
     return res
+
+
+def parse_deep(path):
+    """Longer notes: '@@ N' starts chapter N; an optional '> reading: ...' line names book chapters to read alongside;
+    '## N.x' adds its body to the end of existing section N.x, '## N.x Title' with a new number adds a new section."""
+    out, n = {}, None
+    for block in re.split(r"^@@ (\d+)\s*$", open(path, encoding="utf-8").read(), flags=re.M)[1:]:
+        if n is None:
+            n = int(block); continue
+        D = out.setdefault(n, {"reading": "", "secs": []})
+        m = re.search(r"^> reading: (.+)$", block, flags=re.M)
+        if m:
+            D["reading"] = m.group(1).strip()
+            block = block.replace(m.group(0), "")
+        parts = re.split(r"^## (\d+\.\d+)(?: (.+))?$", block, flags=re.M)
+        for i in range(1, len(parts), 3):
+            D["secs"].append((parts[i], (parts[i + 1] or "").strip(), parts[i + 2].strip("\n")))
+        n = None
+    return out
+
+
+def merge_deep(C, D):
+    src = C["source"]
+    for sid, title, body in D["secs"]:
+        assert sid.split(".")[0] == str(C["n"]), (C["n"], sid)
+        m = re.search(rf"^## {re.escape(sid)} .+$", src, flags=re.M)
+        if m:
+            nxt = re.search(r"^## \d+\.\d+ ", src[m.end():], flags=re.M)
+            at = m.end() + nxt.start() if nxt else len(src)
+            src = src[:at].rstrip("\n") + "\n\n" + body.strip() + "\n\n" + src[at:]
+        else:
+            assert title, f"new section {sid} needs a title"
+            src = src.rstrip("\n") + f"\n\n## {sid} {title}\n" + body.strip() + "\n"
+    C["source"] = src.rstrip("\n") + "\n"
+    C["reading"] = D["reading"]

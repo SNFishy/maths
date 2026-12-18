@@ -6,7 +6,7 @@ tags: ["oc/ch48", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,6 +41,11 @@ await dv.view("_Scripts/recall", {chapter: 48})
 
 > [!sec]- Read 48.1
 > A **vector field** $\mathbf F(x, y, z)$ assigns a vector to each point. With $\nabla = (\partial_x, \partial_y, \partial_z)$: **divergence** $\nabla\cdot\mathbf F = \partial_xF_1 + \partial_yF_2 + \partial_zF_3$ (net outflow per unit volume) and **curl** $\nabla\times\mathbf F$ (local rotation). Identities: $\nabla\times(\nabla f) = \mathbf 0$, $\nabla\cdot(\nabla\times\mathbf F) = 0$, $\nabla\cdot\nabla f = \nabla^2f$ (the **Laplacian**).
+>
+> $\nabla f$ (gradient of a scalar), $\nabla\cdot\mathbf F$ (divergence: net outflow per unit volume), $\nabla\times\mathbf F$ (curl: rotation). Two identities: $\nabla\times(\nabla f) = \mathbf 0$ and $\nabla\cdot(\nabla\times\mathbf F) = 0$. On a simply connected region, $\nabla\times\mathbf F = \mathbf 0$ exactly when $\mathbf F = \nabla\phi$ for some potential $\phi$ (a **conservative** field).
+>
+> > [!example] Is $\mathbf F = (2xy + z, x^2, x)$ conservative?
+> > $\nabla\times\mathbf F = (0 - 0, 1 - 1, 2x - 2x) = \mathbf 0$. Potential: $\phi = x^2y + xz$.
 
 
 ## 48.2 Line integrals
@@ -50,24 +55,44 @@ await dv.view("_Scripts/recall", {chapter: 48})
 >
 > > [!example] $\mathbf F = (2xy, x^2)$ from $(0, 0)$ to $(1, 2)$
 > > $\mathbf F = \nabla(x^2y)$, so the integral is $1\cdot2 - 0 = 2$ along any path.
+>
+> $\int_C\mathbf F\cdot d\mathbf r = \int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt$: the work done by $\mathbf F$ along $C$. For a conservative field it depends only on the endpoints: $\phi(B) - \phi(A)$, and is zero round any closed loop.
+>
+> > [!example] $\mathbf F = (-y, x)$ round the unit circle
+> > $\mathbf r = (\cos t, \sin t)$, $\mathbf r' = (-\sin t, \cos t)$, $\mathbf F\cdot\mathbf r' = \sin^2t + \cos^2t = 1$. Integral $2\pi \ne 0$, so $\mathbf F$ is not conservative (its curl is $2\mathbf k$).
 
 
 ## 48.3 Surface integrals
 
 > [!sec]- Read 48.3
 > For a surface $\mathbf r(u, v)$, $d\mathbf S = (\mathbf r_u\times\mathbf r_v)\,du\,dv$. **Flux** $\iint_S\mathbf F\cdot d\mathbf S$ measures flow through $S$.
+>
+> For a surface $\mathbf r(u, v)$, the vector area element is $d\mathbf S = (\mathbf r_u\times\mathbf r_v)\,du\,dv$, and the flux of $\mathbf F$ is $\iint\mathbf F\cdot d\mathbf S$.
+>
+> > [!example] Flux of $\mathbf F = (x, y, z)$ out of the sphere of radius $a$
+> > On the sphere $\mathbf F = a\hat{\mathbf n}$, so $\mathbf F\cdot\hat{\mathbf n} = a$ and the flux is $a \times 4\pi a^2 = 4\pi a^3$.
 
 
 ## 48.4 The big theorems
 
 > [!sec]- Read 48.4
 > **Green**: $\oint_C(P\,dx + Q\,dy) = \iint_D(Q_x - P_y)\,dA$ for a positively oriented boundary. **Stokes**: $\oint_{\partial S}\mathbf F\cdot d\mathbf r = \iint_S(\nabla\times\mathbf F)\cdot d\mathbf S$. **Divergence (Gauss)**: $\oiint_{\partial V}\mathbf F\cdot d\mathbf S = \iiint_V\nabla\cdot\mathbf F\,dV$. Each says: the integral of a derivative over a region equals an integral over its boundary.
+>
+> **Green** (plane): $\oint_C P\,dx + Q\,dy = \iint_R(Q_x - P_y)\,dA$. **Stokes**: $\oint_C\mathbf F\cdot d\mathbf r = \iint_S(\nabla\times\mathbf F)\cdot d\mathbf S$. **Divergence (Gauss)**: $\iint_{\partial V}\mathbf F\cdot d\mathbf S = \iiint_V\nabla\cdot\mathbf F\,dV$. All say "the integral of a derivative over a region equals the integral over its boundary", generalising the fundamental theorem of calculus.
+>
+> > [!example] Check the sphere flux with Gauss
+> > $\nabla\cdot(x, y, z) = 3$, so the flux is $3 \times \frac43\pi a^3 = 4\pi a^3$ ✓.
+>
+> > [!example] Area by Green's theorem
+> > With $P = -\frac y2$, $Q = \frac x2$: area $= \frac12\oint(x\,dy - y\,dx)$. For the ellipse $(a\cos t, b\sin t)$ this gives $\frac12\int_0^{2\pi}ab\,dt = \pi ab$.
 
 
 ## 48.5 Applications
 
 > [!sec]- Read 48.5
 > Green gives areas: $A = \frac12\oint(x\,dy - y\,dx)$. Gauss gives conservation laws (continuity equation) and Gauss's law in electrostatics. Stokes underlies circulation and Faraday's law.
+>
+> Physics in vector calculus: Gauss's law $\nabla\cdot\mathbf E = \frac{\rho}{\varepsilon_0}$; conservation of mass $\frac{\partial\rho}{\partial t} + \nabla\cdot(\rho\mathbf u) = 0$ (derived from the divergence theorem applied to any fixed volume); heat flow $\frac{\partial T}{\partial t} = k\nabla^2T$, where $\nabla^2 = \nabla\cdot\nabla$ is the Laplacian.
 
 ## Key Terms
 

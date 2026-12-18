@@ -6,7 +6,7 @@ tags: ["oc/ch23", "oc/source"]
 ---
 
 > [!site]
-> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
+> [[00 Home|∑ Maths]] [[Search|Search chapters, definitions, formulae…]] **[[Chapters|Chapters]]** [[Trainers|Trainers]] [[Challenges|Challenges]] [[Exam Prep|Exams]] [[Look Up|Look Up]] [[Explore|Explore]] [[Progress|Progress]]
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -23,6 +23,8 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Chapters",
 
 > [!hero] Chapter 23 · Source Notes
 > Written for this site from the OCR A-level Mathematics specification (H240), Core Statistics and Hogg's Probability and Statistical Inference, with worked examples and exam links.
+>
+> **Read alongside:** Hogg, McKean and Craig, chapter 3.4 (the normal distribution); Wasserman, *All of Statistics*, chapter 2.4 and chapter 5 (the central limit theorem).
 
 ```dataviewjs
 if (!window.ocMathObs) { try { await dv.view("_Scripts/math"); } catch (e) {} }
@@ -41,6 +43,8 @@ await dv.view("_Scripts/recall", {chapter: 23})
 
 > [!sec]- Read 23.1
 > $X \sim N(\mu, \sigma^2)$ is continuous, symmetric about $\mu$, bell-shaped, with points of inflection at $\mu \pm \sigma$. About 68% lies within $\mu \pm \sigma$, 95% within $\mu \pm 2\sigma$, 99.7% within $\mu \pm 3\sigma$. For a continuous variable $P(X = a) = 0$, so $<$ and $\le$ give the same probability.
+>
+> The normal p.d.f. is $f(x) = \frac{1}{\sigma\sqrt{2\pi}}e^{-(x - \mu)^2/(2\sigma^2)}$. As a continuous distribution, $P(X = a) = 0$, so $<$ and $\le$ give the same probabilities. Areas under the curve are probabilities and the total area is $1$.
 
 
 ## 23.2 Standardising
@@ -50,24 +54,42 @@ await dv.view("_Scripts/recall", {chapter: 23})
 >
 > > [!example] $X \sim N(50, 16)$
 > > $P(X > 56) = P(Z > 1.5) = 1 - 0.9332 = 0.0668$.
+>
+> > [!example] Finding $\mu$ and $\sigma$ from two facts
+> > $P(X < 30) = 0.2$ and $P(X > 52) = 0.1$. Inverse normal: $\frac{30 - \mu}{\sigma} = -0.8416$ and $\frac{52 - \mu}{\sigma} = 1.2816$. Subtract: $\frac{22}{\sigma} = 2.1232$, so $\sigma = 10.36$ and $\mu = 30 + 0.8416\sigma = 38.7$.
+>
+> > [!example] Symmetric intervals
+> > $X \sim N(100, 15^2)$. Find $a$ with $P(100 - a < X < 100 + a) = 0.9$: each tail is $0.05$, $z = 1.6449$, $a = 24.7$.
 
 
 ## 23.3 Normal approximation to the binomial
 
 > [!sec]- Read 23.3
 > If $n$ is large and $p$ not too close to 0 or 1 (roughly $np > 5$ and $n(1-p) > 5$), $B(n, p) \approx N(np, np(1 - p))$. Apply a **continuity correction**: $P(X \le 10) \approx P(Y < 10.5)$, $P(X \ge 10) \approx P(Y > 9.5)$.
+>
+> **Why the continuity correction**: the binomial puts probability on whole numbers, which the normal spreads over intervals; the value $10$ corresponds to the interval $9.5$ to $10.5$.
+>
+> > [!example] $X \sim B(100, 0.4)$, approximate $P(35 \le X \le 45)$
+> > $Y \sim N(40, 24)$. $P(34.5 < Y < 45.5) = P(-1.1227 < Z < 1.1227) = 0.7384$. (Exact binomial: $0.7386$.)
 
 
 ## 23.4 Sample means
 
 > [!sec]- Read 23.4
 > If $X \sim N(\mu, \sigma^2)$ then the sample mean $\bar X \sim N\left(\mu, \frac{\sigma^2}{n}\right)$. To test $H_0: \mu = \mu_0$ with known $\sigma$, use $z = \frac{\bar x - \mu_0}{\sigma/\sqrt n}$. Two-tailed 5% critical values are $\pm1.96$; one-tailed 5% is $1.645$.
+>
+> The sample mean is less variable than single observations: its standard deviation $\frac{\sigma}{\sqrt n}$ (the **standard error**) halves when $n$ quadruples. By the central limit theorem this is approximately true even when $X$ is not normal, provided $n$ is large.
+>
+> > [!example] Test for a mean
+> > Bags are filled with mass $N(\mu, 4^2)$ g, nominal $\mu = 500$. A sample of 25 has $\bar x = 498.1$. Test at 5% whether the mean is below 500. $z = \frac{498.1 - 500}{4/5} = -2.375 < -1.645$: reject $H_0$; evidence that bags are underfilled.
 
 
 ## 23.5 Choosing a model
 
 > [!sec]- Read 23.5
 > Normal fits measurements clustered symmetrically. Check with a histogram (bell shape) or the mean ≈ median and about 95% within 2 SD. It is a poor model for skewed data or data with hard bounds near the mean.
+>
+> Comment on a model with evidence: "The data are roughly symmetric with mean 41.2 and median 41.0, and 96% of values lie within two standard deviations of the mean, so a normal model is reasonable." Times, masses and lengths are often normal; counts of rare events (Poisson) or waiting times (exponential) usually are not.
 
 ## Key Terms
 

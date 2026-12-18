@@ -5,7 +5,7 @@ Shell: shell-app/ + shell-root/. Output: a static site (index.html, app/, v/ vau
 import sys, os, json, hashlib, shutil, re, time, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "lib"))
-import content, chapters as CH, engine, hubs, trdata, papers, refpages, drills, texfix
+import content, challenges, chapters as CH, engine, hubs, trdata, papers, refpages, drills, texfix
 import mgen
 from mgen.core import make_from
 from registry import TRAINERS
@@ -54,6 +54,9 @@ for p in sorted(glob.glob(os.path.join(HERE, "content", "ch*.md"))):
     CHS[C["n"]] = C
 for C in CHS.values():
     C.setdefault("thm", []); C.setdefault("walk", []); C.setdefault("explain", [])
+for p in sorted(glob.glob(os.path.join(HERE, "content", "deep", "*.md"))):
+    for n, D in content.parse_deep(p).items():
+        content.merge_deep(CHS[n], D)
 for p in sorted(glob.glob(os.path.join(HERE, "content", "extras", "*.md"))):
     for n, X in content.parse_extras(p).items():
         for k, v in X.items():
@@ -61,11 +64,13 @@ for p in sorted(glob.glob(os.path.join(HERE, "content", "extras", "*.md"))):
 N = len(CHS)
 TOTAL = max(CHS)
 chapters_json, glossary, equations, qfiles, book_spec, spec_modules, cards_by_ch = {}, [], [], {}, [], [], {}
+nums_all = []
 n_cards = n_q = n_derivs = 0
 for n, C in sorted(CHS.items()):
     nn = f"{n:02d}"
     folder = CH.folder(C)
     nums = [it for it in (make_from(f, f"pq{n}-{k}") for k, (f, t, w) in enumerate((mgen.GENS[n] * 3)[:16])) if it.get("kind") != "mcq"][:14]
+    nums_all += nums
     Q = CH.practice_questions(C, nums)
     qfiles[n] = Q
     put(f"{folder}/{nn} Source Notes.md", CH.source_page(C, TOTAL))
@@ -126,6 +131,16 @@ for k, t in TR.items():
 tr_counts = {k: t.get("n") or len(t["items"]) for k, t in TR.items()}
 WALK = [{"id": f"w{n:02d}-{i}", "c": n, "title": CHS[n]["title"], **w} for n in sorted(CHS) for i, w in enumerate(CHS[n]["walk"])]
 putj("_Data/walk.json", WALK)
+# ------------------------------------------------------------------ challenges: 25 topics x 500 new questions
+avoid = [it["q"] for v in DR.values() for it in v] + [q["q"] for q in QB] + [q.get("md", "") for v in qfiles.values() for q in v] + [it["q"] for it in nums_all]
+CH_TOPICS, CHAL = challenges.build(avoid)
+CH_IDX = []
+for key, title, icon, rc, blurb in CH_TOPICS:
+    page = f"{title} Challenge"
+    putj(f"_Data/challenge/{key}.json", {"key": key, "title": title, "items": CHAL[key]})
+    CH_IDX.append({"key": key, "title": title, "icon": icon, "c": rc, "blurb": blurb, "page": page, "n": len(CHAL[key])})
+putj("_Data/challenge.json", CH_IDX)
+n_chal = sum(t["n"] for t in CH_IDX)
 pool = {"walk": len(WALK), "qbank": len(QB), "chq": n_q, "daily": None, "mini": len(minis), "mock": len(QB), "paper": len(PAPERS), "srs": len(equations) + len(glossary), "redo": None, "glossary": len(glossary)}
 putj("_Data/trainers.json", [{"k": k, "i": i, "t": page, "p": page, "d": d, "g": g, "n": tr_counts.get(k, pool.get(k))} for k, page, i, d, g, s in TRAINERS])
 putj("_Data/home.json", {"mechs": n_derivs, "mols": n_drill, "tables": 0, "tablesOk": 0})
@@ -134,7 +149,7 @@ putj("_Data/explore.json", refpages.explore_json(CHS))
 # ------------------------------------------------------------------ hubs, tools, reference pages
 S = {"chapters": N, "parts": [p for p in PARTS if p[1] <= TOTAL], "defs": len(glossary), "eqns": len(equations), "derivs": n_derivs, "qbank": len(QB), "chq": n_q,
      "papers": len(PAPERS), "minis": len(minis), "spec": sum(len(m["points"]) for m in spec_modules), "tr_counts": tr_counts, "tr_about": {k: t["about"] for k, t in TR.items()},
-     "paper_list": papers.list_block(PAPERS), "drill": n_drill, "course_map": course_map()}
+     "paper_list": papers.list_block(PAPERS), "drill": n_drill, "challenges": CH_IDX, "n_chal": n_chal, "course_map": course_map()}
 for rel, txt in hubs.pages(S).items():
     put(rel, txt)
 for rel, txt in refpages.pages(CHS, S).items():
@@ -197,6 +212,7 @@ for top in ("index.html", "sw.js", "manifest.webmanifest", "404.html"):
         open(os.path.join(OUT, top), "w", encoding="utf-8").write(open(p, encoding="utf-8").read().replace("__VER__", ver + "-" + appver))
 shutil.copytree(os.path.join(HERE, "shell-root", "icons"), os.path.join(OUT, "icons"))
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
+print(f"challenges {n_chal} in {len(CH_IDX)} topics")
 print(f"chapters {N} · flashcards {n_cards} · practice questions {n_q} · drill {n_drill} · qbank {len(QB)} · papers {len(PAPERS)} · minis {len(minis)} · defs {len(glossary)} · eqns {len(equations)} · derivs {n_derivs}")
 print("trainers", {k: v for k, v in tr_counts.items()})
 print("files", len(files), "ver", ver, appver)

@@ -296,7 +296,7 @@
         case "ineq": return { ok: ineqSame(a, chk.e, chk.v || "x", chk.pts) };
         case "cplx": { const z = cplxOf(stripLhs(a)); return { ok: close(z[0], chk.re, chk.tol || 1e-6) && close(z[1], chk.im, chk.tol || 1e-6) }; }
         case "cset": { const P = pieces(a).map(stripLhs); if (P.length !== chk.items.length) return { ok: false, why: `Expected ${chk.items.length} values` };
-          const used = new Set(); return { ok: chk.items.every(c => { const j = P.findIndex((x, i) => { if (used.has(i)) return false; try { const z = cplxOf(x); return close(z[0], c.re, 1e-6) && close(z[1], c.im, 1e-6); } catch (e) { return false; } }); if (j < 0) return false; used.add(j); return true; }) }; }
+          const used = new Set(); return { ok: chk.items.every(c => { const j = P.findIndex((x, i) => { if (used.has(i)) return false; try { const z = cplxOf(x); return close(z[0], c.re, chk.tol || 1e-6) && close(z[1], c.im, chk.tol || 1e-6); } catch (e) { return false; } }); if (j < 0) return false; used.add(j); return true; }) }; }
         case "mat": { const flat = a.replace(/[\[\]{}]/g, " ").trim(); let nums = flat.split(/[,;](?![^()]*\))/).map(x => x.trim()).filter(Boolean); if (nums.length === 1 || /;/.test(flat) && !/,/.test(flat)) nums = flat.split(/[;]|\s+(?![^()]*\))/).map(x => x.trim()).filter(Boolean); const want = chk.rows.flat(); if (nums.length !== want.length) return { ok: false, why: `Expected ${want.length} entries` };
           return { ok: want.every((w, i) => numMatch(nums[i], w, {})) }; }
         case "text": { const n = x => String(x).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); return { ok: (chk.alts || []).some(x => n(a) === n(x) || (n(x).length > 3 && n(a).includes(n(x)))) }; }
