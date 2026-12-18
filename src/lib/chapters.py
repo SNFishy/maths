@@ -90,7 +90,7 @@ def simple_page(C, total):
         head(C, "simple", [], "oc/simple"),
         site("Chapters"), crumbs(C), tabs(C, "Simple", total, "Simple Notes"),
         f"# {n} · {C['title']} (simple)",
-        lede(f"Short notes for chapter {n}: the key ideas in plain words, then the common mistakes."),
+        lede(f"Chapter {n} in plain words: what each idea means, a worked example, how exams test it, then a quick summary and the common mistakes."),
         dv("readtrack", raw=f'{{ch: {n}, page: "Simple"}}'),
         dv("recall", raw=f'{{chapter: {n}}}'),
         C["simple"],

@@ -57,6 +57,14 @@ for C in CHS.values():
 for p in sorted(glob.glob(os.path.join(HERE, "content", "deep", "*.md"))):
     for n, D in content.parse_deep(p).items():
         content.merge_deep(CHS[n], D)
+# longer simple notes: '@@ N' blocks in content/simple/*.md go after the one-line summary, before the quick bullets
+for p in sorted(glob.glob(os.path.join(HERE, "content", "simple", "*.md"))):
+    parts = re.split(r"^@@ (\d+)\s*$", open(p, encoding="utf-8").read(), flags=re.M)[1:]
+    for i in range(0, len(parts), 2):
+        C, extra = CHS[int(parts[i])], parts[i + 1].strip("\n")
+        m = re.search(r"^## ", C["simple"], flags=re.M)
+        cut = m.start() if m else len(C["simple"])
+        C["simple"] = C["simple"][:cut].rstrip("\n") + "\n\n" + extra + "\n\n## Quick summary\n\n" + C["simple"][cut:].replace("\n## ", "\n### ").replace("## ", "### ", 1)
 for p in sorted(glob.glob(os.path.join(HERE, "content", "extras", "*.md"))):
     for n, X in content.parse_extras(p).items():
         for k, v in X.items():

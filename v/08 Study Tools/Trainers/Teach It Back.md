@@ -18,7 +18,7 @@ await dv.view("_Scripts/back", {"crumbs": [["00 Home", "⌂ Home"], ["Trainers",
 # Teach It Back
 
 > [!lede]
-> Explain a topic in your own words · 160 in the pool · Understanding
+> Explain a topic in your own words · 186 in the pool · Understanding
 
 > [!about]- How this page works
 > Explain a topic as if teaching a friend. It is auto-marked against the key points from the Simple Notes.
