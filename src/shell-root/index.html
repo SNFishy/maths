@@ -14,13 +14,15 @@
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Arimo:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Arimo:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
 <link rel="stylesheet" href="app/vendor/katex.min.css?__VER__">
 <link rel="stylesheet" href="app/base.css?__VER__">
 <link rel="stylesheet" href="app/vault.css?__VER__">
 <link rel="stylesheet" href="app/web.css?__VER__">
 <link rel="stylesheet" href="app/polish.css?__VER__">
 <link rel="stylesheet" href="app/remaster.css?__VER__">
+<link rel="stylesheet" href="app/bounce.css?__VER__">
 </head>
 <body class="theme-dark oc-web">
 <script>try{if(localStorage.getItem("z-theme")==="dark")document.documentElement.classList.add("z-dark")}catch(e){}</script>
@@ -49,6 +51,7 @@
 <script src="app/pages.js?__VER__"></script>
 <script src="app/offline.js?__VER__"></script>
 <script src="app/extras.js?__VER__"></script>
+<script src="app/bounce.js?__VER__"></script>
 <script>
   OC.boot().catch(function (e) { console.error(e); });
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(function () {});

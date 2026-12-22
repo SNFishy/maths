@@ -6,7 +6,7 @@
     async all(btn, out) {
       if (!("caches" in window)) { out.textContent = "This browser can't save the site for offline use."; return; }
       btn.disabled = true;
-      const c = await caches.open("ap-v");
+      const c = await caches.open("mt-v");
       const have = new Set((await c.keys()).map(r => r.url));
       const todo = V.files.map(f => new URL(V.url(f), location.href).href).filter(u => !have.has(u));
       let done = 0, bytes = 0, fail = 0; const total = todo.length;
@@ -26,10 +26,10 @@
     },
     async tidy() {
       if (!("caches" in window)) return;
-      const c = await caches.open("ap-v");
+      const c = await caches.open("mt-v");
       const want = new Set(V.files.map(f => new URL(V.url(f), location.href).href));
       want.add(new URL("v/_manifest.json", location.href).href);
-      for (const r of await c.keys()) if (!want.has(r.url)) await c.delete(r);
+      for (const r of await c.keys()) if (!want.has(r.url) && r.url.startsWith(new URL("./", location.href).href)) await c.delete(r);
     },
   };
   window.OCOffline = O;
